@@ -1,40 +1,77 @@
 ---
-title: "How to Save PSD as PNG and Replace Missing Fonts in Java with Aspose"
-linktitle: Replace Fonts
-second_title: Aspose.PSD Java API
-description: "Learn how to save PSD as PNG, replace missing fonts, and export images using Aspose.PSD for Java – handle missing fonts PSD files quickly."
-date: 2026-06-23
-weight: 10
-url: /java/advanced-image-manipulation/replace-fonts/
+date: 2026-12-06
+description: Learn how to save PSD as PNG, replace missing fonts, and export images
+  using Aspose.PSD for Java – handle missing fonts PSD files quickly.
+images:
+- /java/advanced-image-manipulation/replace-fonts/og-image.png
 keywords:
-- save psd as png
-- how to replace fonts
-- convert psd to bmp
-- export psd to jpeg
-- handle missing fonts psd
-schemas:
-- type: TechArticle
-  headline: How to Save PSD as PNG and Replace Missing Fonts in Java with Aspose
+- replace missing fonts
+- save psd png
+- convert psd jpeg
+- save psd tiff
+- export psd bmp
+- author: Aspose
+  dateModified: '2026-12-06'
   description: Learn how to save PSD as PNG, replace missing fonts, and export images
     using Aspose.PSD for Java – handle missing fonts PSD files quickly.
-  dateModified: '2026-06-23'
-  author: Aspose
-- type: FAQPage
-  questions:
-  - question: Can I replace fonts in other image formats besides PSD?
-    answer: Yes. While the primary use‑case is PSD, Aspose.PSD also supports PNG,
+  headline: How to Save PSD as PNG and Replace Missing Fonts in Java with Aspose
+  type: TechArticle
+- questions:
+  - answer: Yes. While the primary use‑case is PSD, Aspose.PSD also supports PNG,
       JPEG, BMP, and TIFF, allowing font replacement wherever text layers exist.
-  - question: Is the default replacement font mandatory?
-    answer: No. You can set any TrueType font you prefer, or omit the setting to let
+    question: Can I replace fonts in other image formats besides PSD?
+  - answer: No. You can set any TrueType font you prefer, or omit the setting to let
       Aspose use its internal default.
-  - question: Are there licensing requirements for using Aspose.PSD?
-    answer: A commercial license is required for production deployments. See the [purchase
+    question: Is the default replacement font mandatory?
+  - answer: A commercial license is required for production deployments. See the [purchase
       page](https://purchase.aspose.com/buy) for details.
-  - question: Can I obtain a temporary license for testing?
-    answer: Absolutely. Aspose offers free temporary licenses for evaluation – visit
+    question: Are there licensing requirements for using Aspose.PSD?
+  - answer: Absolutely. Aspose offers free temporary licenses for evaluation – visit
       the [temporary license page](https://purchase.aspose.com/temporary-license/).
-  - question: Where can I find additional support or discuss Aspose.PSD‑related issues?
-    answer: 'The community forum is a great place to ask questions: [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).'
+    question: Can I obtain a temporary license for testing?
+  - answer: 'The community forum is a great place to ask questions: [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).'
+    question: Where can I find additional support or discuss Aspose.PSD‑related issues?
+  type: FAQPage
+lastmod: 2026-12-06
+linktitle: Replace Fonts
+og_description: Replace missing fonts and save PSD as PNG in Java using Aspose. Quickly
+  export to JPEG, TIFF, BMP and more while handling missing fonts automatically.
+og_image_alt: 'Developer guide: Replace missing fonts and save PSD as PNG in Java
+  with Aspose'
+og_title: Replace missing fonts and save PSD as PNG in Java – Aspose
+schemas:
+- author: Aspose
+  dateModified: '2026-12-06'
+  description: Learn how to save PSD as PNG, replace missing fonts, and export images
+    using Aspose.PSD for Java – handle missing fonts PSD files quickly.
+  headline: Replace missing fonts and save PSD as PNG in Java
+  type: TechArticle
+- questions:
+  - answer: Yes. While the primary use‑case is PSD, Aspose.PSD also supports PNG,
+      JPEG, BMP, and TIFF, allowing font replacement wherever text layers exist.
+    question: Can I replace fonts in other image formats besides PSD?
+  - answer: No. You can set any TrueType font you prefer, or omit the setting to let
+      Aspose use its internal default.
+    question: Is the default replacement font mandatory?
+  - answer: A commercial license is required for production deployments. See the [purchase
+      page](https://purchase.aspose.com/buy) for details.
+    question: Are there licensing requirements for using Aspose.PSD?
+  - answer: Absolutely. Aspose offers free temporary licenses for evaluation – visit
+      the [temporary license page](https://purchase.aspose.com/temporary-license/).
+    question: Can I obtain a temporary license for testing?
+  - answer: 'The community forum is a great place to ask questions: [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).'
+    question: Where can I find additional support or discuss Aspose.PSD‑related issues?
+  type: FAQPage
+second_title: Aspose.PSD Java API
+tags:
+- replace missing fonts
+- save psd png
+- Aspose.PSD
+- Java image processing
+- PSD font substitution
+title: Replace missing fonts and save PSD as PNG in Java
+url: /java/advanced-image-manipulation/replace-fonts/
+weight: 10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
@@ -54,19 +91,19 @@ If you need to **save PSD as PNG** while swapping out missing or unwanted typefa
 - **Can I save to formats other than PNG?** Yes – PSD, JPEG, BMP, and more are supported  
 - **Do I need a license for production?** A valid Aspose.PSD license is required for non‑trial use  
 
-## What is Aspose PSD Font Substitution?
+## What is Aspose PSD font substitution?
 
 Aspose PSD font substitution is the process of specifying a substitute typeface that the library will use whenever it encounters a missing or unsupported font in a PSD file. This ensures that text layers render correctly without manual editing in Photoshop and lets you **handle missing fonts PSD** files automatically.
 
-## Why Use Aspose.PSD for Java?
+## Why use Aspose.PSD for Java?
 
-Aspose.PSD for Java provides a comprehensive, high‑performance solution for working with Photoshop files directly from Java code, eliminating the need for Photoshop itself. It supports a wide range of layer types, effects, and large file sizes while offering simple APIs for tasks such as font substitution, image conversion, and metadata handling.
+Aspose.PSD for Java delivers a robust, high‑performance engine for reading, editing, and converting Photoshop files directly from Java code, eliminating the need for Photoshop itself. It supports a wide range of layer types, effects, and large file sizes while providing simple APIs for tasks such as font substitution, image conversion, and metadata handling.
 
 - **Full‑featured PSD handling** – Aspose.PSD supports **30+ layer types**, **20+ effects**, and can process files up to **2 GB** without loading the entire document into memory.  
 - **Cross‑platform** – works on any OS that supports Java 8+.  
 - **No external dependencies** – the library handles font substitution internally, so you don’t need to ship extra fonts with your app.  
 
-## How to Replace Missing Fonts in PSD Using Aspose PSD
+## How to replace missing fonts in PSD using Aspose.PSD
 
 To replace missing fonts you first load the PSD with a fallback font defined in the load options, then render or save the image. The library automatically substitutes the missing typefaces with the font you specify, ensuring the visual output matches your expectations without manual editing.
 
@@ -78,9 +115,15 @@ Before we dive in, make sure you have:
 - **Aspose.PSD for Java** – download the latest JAR from the [release page](https://releases.aspose.com/psd/java/).  
 - **An IDE** – IntelliJ IDEA, Eclipse, or any editor you prefer.  
 
-## Import Packages
+## Import packages
 
-The `PsdImage` class represents a Photoshop document in memory, providing access to layers, text, and rendering capabilities. `PsdLoadOptions` controls how the file is read, including the fallback font, while `SaveOptions` (or format‑specific subclasses) define how the image is written.
+`PsdImage` is the core class that encapsulates a Photoshop file in memory. The `PsdLoadOptions` class controls how the file is read, including the fallback font, while `SaveOptions` (or format‑specific subclasses) define how the image is written.
+
+## Step 1: set your document directory
+
+Specify the folder that contains the source PSD file. Replace the placeholder with the actual path on your machine.
+
+The `File` object simply points to the PSD you want to process; no additional configuration is required here.  
 
 ```java
 import com.aspose.psd.Image;
@@ -90,21 +133,21 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import com.aspose.psd.imageoptions.PngOptions;
 ```
 
-## Step 1: Set Your Document Directory
+## Step 2: load the image with a replacement font
 
-Specify the folder that contains the source PSD file. Replace the placeholder with the actual path on your machine.
+Create a `PsdLoadOptions` instance, set the default replacement font (e.g., **Arial**), and load the PSD. Aspose will automatically apply the fallback whenever it encounters a missing font.
 
-The `File` object simply points to the PSD you want to process; no additional configuration is required here.  
+`PsdLoadOptions` lets you define loading behavior, including the fallback font that substitutes any missing typeface during the import phase.  
 
 ```java
 String dataDir = "Your Document Directory";
 ```
 
-## Step 2: Load the Image with a Replacement Font
+## Step 3: save the replaced image as PNG
 
-Create a `PsdLoadOptions` instance, set the default replacement font (e.g., **Arial**), and load the PSD. Aspose will automatically apply the fallback whenever it encounters a missing font.
+After the font substitution, you can export the image in any supported format. Here we save it as PNG, but you could also choose JPEG, BMP, or even write it back to PSD.
 
-`PsdLoadOptions` lets you define loading behavior, including the fallback font that substitutes any missing typeface during the import phase.  
+The `save` method of `PsdImage` accepts a `SaveOptions` object; using `PngOptions` ensures the output is a loss‑less PNG suitable for web or further processing.  
 
 ```java
 PsdLoadOptions psdLoadOptions = new PsdLoadOptions(); 
@@ -113,22 +156,23 @@ psdLoadOptions.setDefaultReplacementFont("Arial");
 PsdImage psdImage = (PsdImage)Image.load(dataDir + "Cloud_AzPlat_Banner3A_SB_EN_US_160x600_chinese_font.psd", psdLoadOptions);
 ```
 
-## Step 3: Save the Replaced Image as PNG
-
-After the font substitution, you can export the image in any supported format. Here we save it as PNG, but you could also choose JPEG, BMP, or even write it back to PSD.
-
-The `save` method of `PsdImage` accepts a `SaveOptions` object; using `PngOptions` ensures the output is a loss‑less PNG suitable for web or further processing.  
-
-```java
-PngOptions pngOptions = new PngOptions();
-psdImage.save(dataDir + "replaced_font.png", pngOptions);
-```
-
 ## How do I save PSD as PNG after replacing fonts?
 
 Load the PSD with a fallback font, then call `psdImage.save("output.png", new PngOptions())`. This single‑line save operation writes a fully rendered PNG that reflects the substituted typeface, letting you embed the image anywhere without worrying about missing fonts. Ensure you have applied the replacement font before saving, and optionally adjust PNG compression settings via the `PngOptions` object for optimal file size.
 
-## Common Issues and Solutions
+## How to convert PSD to JPEG in Java?
+
+Use `JpegOptions` instead of `PngOptions` when calling `save`. The conversion preserves the visual fidelity of the original PSD while applying the fallback font you defined during loading. This approach works for any PSD, regardless of layer complexity, and produces a compact JPEG suitable for email or web delivery.
+
+## How to save PSD as TIFF in Java?
+
+Instantiate `TiffOptions` and pass it to the `save` method. TIFF output retains lossless quality and supports multi‑page documents, making it ideal for archival purposes. The fallback font is applied during the load step, so the resulting TIFF reflects the corrected typography.
+
+## How to export PSD as BMP in Java?
+
+Create a `BmpOptions` object and call `psdImage.save("output.bmp", new BmpOptions())`. BMP files are uncompressed raster images, useful when you need pixel‑perfect data for further processing in graphics pipelines. The font substitution you configured earlier ensures text appears correctly in the exported BMP.
+
+## Common issues and solutions
 
 | Issue | Cause | Fix |
 |-------|-------|-----|
@@ -136,7 +180,7 @@ Load the PSD with a fallback font, then call `psdImage.save("output.png", new Pn
 | `OutOfMemoryError` on large PSDs | Loading a very high‑resolution file without enough heap | Increase JVM heap size (`-Xmx2g`) or load the image in a streaming mode if available. |
 | License exception | Using the trial version in production | Apply a valid permanent or temporary license before loading the image. |
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 **Q: Can I replace fonts in other image formats besides PSD?**  
 A: Yes. While the primary use‑case is PSD, Aspose.PSD also supports PNG, JPEG, BMP, and TIFF, allowing font replacement wherever text layers exist.
@@ -153,30 +197,36 @@ A: Absolutely. Aspose offers free temporary licenses for evaluation – visit th
 **Q: Where can I find additional support or discuss Aspose.PSD‑related issues?**  
 A: The community forum is a great place to ask questions: [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-**Q: How do I handle PSD files that contain multiple missing fonts?**  
-A: Set the default replacement font once (as shown) – it will be applied to *all* missing fonts during the load operation.
-
-**Q: Is it possible to replace fonts after the image has been saved?**  
-A: Font substitution must occur during the load phase. To change fonts later, reload the PSD with a different replacement font and resave.
-
 ## Conclusion
 
 You’ve now seen a complete **save psd as png** workflow in Java—from importing the right classes, configuring a fallback font, loading the PSD, to exporting the corrected PNG. Incorporate this pattern into your image‑processing pipelines to ensure consistent typography across all your PSD assets and to **handle missing fonts PSD** automatically.
 
 ---
 
-**Last Updated:** 2026-06-23  
+**Last Updated:** 2026-12-06  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Settings for Replacing Missing Fonts in Aspose.PSD for Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Save PSD as PNG and Apply Rendering Drop Shadow in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 
 
+
+
+
+
+
+```java
+PngOptions pngOptions = new PngOptions();
+psdImage.save(dataDir + "replaced_font.png", pngOptions);
+```
+
 {{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

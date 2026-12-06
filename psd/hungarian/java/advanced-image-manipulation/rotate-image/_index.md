@@ -1,38 +1,44 @@
 ---
-date: 2026-05-19
-description: Ismerje meg, hogyan konvertálhatja a PSD-t JPEG-re és forgathatja a képet
-  270 fokkal az Aspose.PSD for Java használatával. Ez az útmutató bemutatja, hogyan
-  lehet PSD fájlokat forgatni, képeket tükrözni, és a PSD-t JPEG-re konvertálni.
+date: 2026-12-06
+description: Ismerje meg, hogyan fordíthatja meg a képet és konvertálhatja a PSD-t
+  JPEG-re az Aspose.PSD for Java segítségével. Ez a lépésről‑lépésre útmutató azt
+  is bemutatja, hogyan lehet a PSD rétegeket elforgatni Photoshop nélkül.
 keywords:
-- convert psd to jpeg
+- how to flip image
 - how to rotate psd
 - flip image java
 - rotate psd layer
-- rotate image without photoshop
-linktitle: Kép 270° forgatása
+- rotate image no photoshop
+lastmod: 2026-12-06
+linktitle: Kép forgatása 270 fokkal
+og_description: Ismerje meg, hogyan fordíthatja meg a képet és konvertálhatja a PSD-t
+  JPEG-re az Aspose.PSD for Java segítségével. Ez a lépésről‑lépésre útmutató azt
+  is bemutatja, hogyan lehet a PSD rétegeket elforgatni Photoshop nélkül.
+og_image_alt: Developer guide showing how to flip image and convert PSD to JPEG with
+  Aspose.PSD for Java
+og_title: Hogyan fordítsuk meg a képet és konvertáljuk a PSD-t JPEG-re az Aspose.PSD
+  használatával
 schemas:
 - author: Aspose
-  dateModified: '2026-05-19'
-  description: Learn how to convert PSD to JPEG and rotate image 270 degrees using
-    Aspose.PSD for Java. This guide shows how to rotate PSD files, flip images, and
-    convert PSD to JPEG.
-  headline: Convert PSD to JPEG & Rotate 270° with Aspose.PSD for Java
+  dateModified: '2026-12-06'
+  description: Learn how to flip image and convert PSD to JPEG using Aspose.PSD for
+    Java. This step‑by‑step guide also shows how to rotate PSD layers without Photoshop.
+  headline: How to flip image and convert PSD to JPEG using Aspose.PSD
   type: TechArticle
-- description: Learn how to convert PSD to JPEG and rotate image 270 degrees using
-    Aspose.PSD for Java. This guide shows how to rotate PSD files, flip images, and
-    convert PSD to JPEG.
-  name: Convert PSD to JPEG & Rotate 270° with Aspose.PSD for Java
+- description: Learn how to flip image and convert PSD to JPEG using Aspose.PSD for
+    Java. This step‑by‑step guide also shows how to rotate PSD layers without Photoshop.
+  name: How to flip image and convert PSD to JPEG using Aspose.PSD
   steps:
-  - name: Load the PSD File
+  - name: Load the PSD file
     text: '`Image` is Aspose.PSD''s core class that represents a single PSD document
       in memory. Instantiating it reads only the header information, keeping memory
       usage low.'
-  - name: Rotate the Image 270 Degrees
+  - name: Rotate the image 270 degrees
     text: '`rotateFlip` performs the specified rotation and optional flip on the image.
       `RotateFlipType.Rotate270FlipNone` rotates the canvas 270 degrees clockwise
       while leaving the image orientation unchanged. > **Pro tip:** If you also need
       to flip the image horizontally or vertically, choose a different `Ro'
-  - name: Convert PSD to JPEG and Save
+  - name: Convert PSD to JPEG and save
     text: '`JpegOptions` defines JPEG‑specific parameters such as compression quality.
       The `save` method writes the transformed image to disk in the desired format.
       The file `RotatedImage_out.jpg` now contains the original PSD content rotated
@@ -49,12 +55,19 @@ schemas:
       in the `save` method.
     question: How do I convert the rotated PSD to another format, such as PNG?
   - answer: For community help, visit the [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34).
+      You can also browse discussions on the Aspose.PSD Forum for more examples.
     question: Where can I find additional support or assistance?
   - answer: Yes, you can explore Aspose.PSD with a [free trial](https://releases.aspose.com/).
     question: Is there a free trial available?
   type: FAQPage
 second_title: Aspose.PSD Java API
-title: PSD konvertálása JPEG-re és 270° forgatás az Aspose.PSD for Java segítségével
+tags:
+- image rotation Java
+- Aspose.PSD
+- PSD to JPEG conversion
+- flip image tutorial
+title: Hogyan fordítsuk meg a képet és konvertáljuk a PSD-t JPEG-re az Aspose.PSD
+  használatával
 url: /hu/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
@@ -63,37 +76,43 @@ weight: 19
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# PSD konvertálása JPEG‑re és a kép 270 fokos forgatása az Aspose.PSD for Java segítségével
+# Hogyan fordítsuk meg a képet és konvertáljuk a PSD-t JPEG-re az Aspose.PSD használatával
 
 ## Bevezetés
 
-Ebben a **Java képfeldolgozási útmutatóban** megtanulja, hogyan **konvertálja a PSD‑t JPEG‑re**, miközben a képet 270 fokkal forgatja az Aspose.PSD for Java használatával. Akár kötegelt feldolgozási csővezeték, webes szerkesztő vagy asztali segédprogram építésén dolgozik, a könyvtár lehetővé teszi a PSD rétegek manipulálását Photoshop nélkül. Emellett bemutatjuk a választható tükrözést, és megmutatjuk a teljes vég‑től‑vég folyamatot a PSD fájl betöltésétől a JPEG mentéséig.
+Ebben a **Java képfeldolgozó oktatóanyagban** megtanulja, hogyan **fordítsa meg a képet** miközben egy PSD fájlt JPEG-re konvertál, és a vásznat 270 fokkal elforgatja. Akár kötegelt feldolgozási csővezetéket, webes szerkesztőt vagy asztali segédprogramot épít, a könyvtár lehetővé teszi a PSD rétegek manipulálását Photoshop nélkül. Emellett láthatja, hogyan **forgassuk el a PSD rétegeket** és hajtsunk végre egy **flip image Java** műveletet egyetlen hívásban.
 
 ## Gyors válaszok
 - **Melyik könyvtár kezeli a forgatást?** Aspose.PSD for Java  
-- **Melyik forgatási szöget használja a példa?** 270 degrees  
-- **Tükrözhetem is a képet?** Igen – használja a `RotateFlipType` opciókat, például `Rotate90FlipX`  
-- **Hogyan mentem az eredményt?** A példában JPEG‑ként mentjük a `JpegOptions` használatával  
-- **Szükségem van licencre a termeléshez?** Érvényes Aspose.PSD licenc szükséges kereskedelmi használathoz  
+- **Milyen forgatási szöget használ a példa?** 270 fok  
+- **Forgathatom is a képet?** Igen – használja a `RotateFlipType` opciókat, például `Rotate90FlipX`  
+- **Hogyan mentem az eredményt?** A példában JPEG-ként mentünk a `JpegOptions` segítségével  
+- **Szükségem van licencre a termeléshez?** Érvényes Aspose.PSD licenc szükséges kereskedelmi felhasználáshoz  
+- **Ingyenes próba:** [free trial](https://releases.aspose.com/)  
 
-## Mi az a „kép 270 fokos forgatása”?
-A kép 270 fokos forgatása azt jelenti, hogy a képet a teljes kör háromnegyedével forgatjuk az óramutató járásával megegyező irányba (vagy 90 fokkal az óramutató járásával ellentétesen). Ez az orientáció gyakran visszaállítja az eredeti álló formát korábbi átalakítások után, és gyakran használják, amikor a képeket fekvő módban rögzítették, de álló módban kell megjeleníteni őket. Az eredmény egy helyesen tájolású kép minőségromlás nélkül.
+## Mi az a „rotate image 270 degrees”?
 
-## Miért használja az Aspose.PSD‑t ehhez a feladathoz?
-Az Aspose.PSD **50+ bemeneti és kimeneti formátumot** támogat — beleértve a PSD, JPEG, PNG, BMP, GIF és TIFF formátumokat — és akár **2 GB** méretű fájlokat is feldolgozhat anélkül, hogy a teljes dokumentumot a memóriába töltené. Az API bármely Java futtatókörnyezetben (JDK 8+) működik, nem igényel natív Photoshop telepítést, és egyetlen `rotateFlip` hívással képes a forgatást és a tükrözést egy lépésben elvégezni.
+Egy kép 270 fokos forgatása azt jelenti, hogy a képet háromnegyed körrel (90 fokkal) forgatjuk az óramutató járásával megegyező irányba (vagy 90 fokkal az ellenkező irányba). Ez a tájolás gyakran visszaállítja az eredeti álló (portrait) elrendezést korábbi átalakítások után, és gyakran használják, amikor a képeket tájolásban (landscape) rögzítették, de álló módra kell megjeleníteni őket. Az eredmény egy helyesen orientált vizuális megjelenítés minőségromlás nélkül.
+
+## Miért használjuk az Aspose.PSD-t ehhez a feladathoz?
+
+Az Aspose.PSD **50+ bemeneti és kimeneti formátumot** támogat – köztük PSD, JPEG, PNG, BMP, GIF és TIFF – és akár **2 GB** méretű fájlokat is képes feldolgozni anélkül, hogy a teljes dokumentumot a memóriába töltené. Az API bármely Java futtatókörnyezeten (JDK 8+) működik, nem igényel natív Photoshop telepítést, és egyetlen `rotateFlip` hívással kezeli a forgatást és a tükrözést egy lépésben.
 
 ## Előfeltételek
 
-- **Aspose.PSD for Java** library installed. You can download it and view the full API reference [here](https://reference.aspose.com/psd/java/).  
-- Java fejlesztői környezet (JDK 8 vagy újabb).  
-- Egy minta PSD fájl, amelyet forgatni szeretne. Frissítse a `sourceFile` változót a kódban a fájl helyes elérési útjára.
+Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
+
+- **Aspose.PSD for Java** könyvtárral telepítve. Letöltheti, és megtekintheti a **teljes API referenciát** [full API reference](https://reference.aspose.com/psd/java/).  
+- Java fejlesztői környezettel (JDK 8 vagy újabb).  
+- Egy mint PSD fájllal, amelyet forgatni szeretne. Frissítse a `sourceFile` változót a kódban a fájl helyes elérési útjára.  
 
 ## Csomagok importálása
 
-A `Image`, `RotateFlipType` és `JpegOptions` osztályok szükségesek a fájl betöltéséhez, átalakításához és mentéséhez.  
-`Image` a PSD dokumentumot a memóriában képviselő alaposztály.  
+Az `Image`, `RotateFlipType` és `JpegOptions` osztályok szükségesek a fájl betöltéséhez, átalakításához és mentéséhez.  
+
+`Image` az a magosztály, amely egy PSD dokumentumot képvisel a memóriában.  
 `RotateFlipType` felsorolja a támogatott forgatási és tükrözési műveleteket.  
-`JpegOptions` a JPEG kimeneti beállításokat, például a minőséget konfigurálja.
+`JpegOptions` a JPEG kimeneti beállításokat konfigurálja, például a minőséget.  
 
 ```java
 import com.aspose.psd.Image;
@@ -102,13 +121,13 @@ import com.aspose.psd.RotateFlipType;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
 
-## Hogyan konvertáljuk a PSD‑t JPEG‑re a forgatás után?
+## Hogyan konvertáljuk a PSD-t JPEG-re a forgatás után?
 
-Töltse be a forrás PSD‑t, alkalmazza a 270 fokos forgatást, és azonnal mentse JPEG‑ként. Ez a háromlépéses folyamat egy modern CPU‑n tipikus 10 MP képnél kevesebb, mint egy másodperc alatt lefut, így ideális nagy áteresztőképességű kötegelt feladatokhoz. Csak a szükséges képadatokat feldolgozva alacsony marad a memóriahasználat, és a kapott JPEG megőrzi a vizuális hűséget, miközben csökkenti a fájlméretet.
+Töltse be a forrás PSD-t, alkalmazzon egy 270‑fokos forgatást, majd azonnal mentse JPEG‑ként. Ez a háromlépéses folyamat tipikusan kevesebb, mint egy másodperc alatt lefut egy modern CPU‑n 10‑MP képek esetén, így ideális nagy áteresztőképességű kötegelt feladatokhoz. Csak a szükséges képadatokat dolgozza fel, így az memóriahasználat alacsony marad, és a kapott JPEG megőrzi a vizuális hűséget, miközben csökkenti a fájlméretet.
 
 ### 1. lépés: PSD fájl betöltése
 
-`Image` az Aspose.PSD alaposztálya, amely egy PSD dokumentumot képvisel a memóriában. Példányosításakor csak a fejlécinformációkat olvassa, így alacsony a memóriahasználat.
+`Image` az Aspose.PSD magosztálya, amely egyetlen PSD dokumentumot képvisel a memóriában. Példányosítása csak a fejlécinformációkat olvassa be, így alacsony a memóriahasználat.
 
 ```java
 String dataDir = "Your Document Directory";
@@ -116,70 +135,74 @@ String sourceFile = dataDir + "sample.psd";
 Image image = Image.load(sourceFile);
 ```
 
-### 2. lépés: A kép 270 fokos forgatása
+### 2. lépés: Kép forgatása 270 fokkal
 
-`rotateFlip` végrehajtja a megadott forgatást és opcionális tükrözést a képen. A `RotateFlipType.Rotate270FlipNone` a vásznat 270 fokkal az óramutató járásával megegyező irányban forgatja, miközben a kép orientációja változatlan marad.
+`rotateFlip` végrehajtja a megadott forgatást és opcionális tükrözést a képen. A `RotateFlipType.Rotate270FlipNone` 270 fokkal forgatja el a vásznat az óramutató járásával megegyező irányba, miközben a kép orientációja változatlan marad.
 
 ```java
 image.rotateFlip(RotateFlipType.Rotate270FlipNone);
 ```
 
-> **Pro tip:** Ha a képet vízszintesen vagy függőlegesen is tükrözni kell, válasszon másik `RotateFlipType`-ot, például `Rotate90FlipX` vagy `Rotate180FlipY`.
+> **Pro tip:** Ha a képet vízszintesen vagy függőlegesen is tükrözni szeretné, válasszon másik `RotateFlipType` értéket, például `Rotate90FlipX` vagy `Rotate180FlipY`.
 
-### 3. lépés: PSD konvertálása JPEG‑re és mentés
+### 3. lépés: PSD konvertálása JPEG-re és mentése
 
-`JpegOptions` a JPEG‑specifikus paramétereket, például a tömörítési minőséget definiálja. A `save` metódus a átalakított képet a kívánt formátumban a lemezre írja.
+`JpegOptions` meghatározza a JPEG‑specifikus paramétereket, például a tömörítési minőséget. A `save` metódus a transzformált képet a kívánt formátumban írja a lemezre.
 
 ```java
 String destName = dataDir + "RotatedImage_out.jpg";
 image.save(destName, new JpegOptions());
 ```
 
-A `RotatedImage_out.jpg` fájl most már a 270 fokkal forgatott eredeti PSD tartalmat tartalmazza, JPEG‑ként mentve.
+A `RotatedImage_out.jpg` fájl most már a 270 fokkal elforgatott eredeti PSD tartalmat tartalmazza, JPEG‑ként mentve.
+
+## Miért fontos ez a fejlesztők számára
+
+A **kép megfordítása** és a **PSD rétegek forgatása** programozott módon lehetővé teszi a drága asztali szoftverlicencek elkerülését, és teljesen automatizált csővezetékek kialakítását. Az Aspose.PSD több száz oldalas dokumentumot kevesebb, mint 2 másodperc alatt dolgoz fel egy tipikus szerveren, és memóriahatékony tervezése révén több ezer konverzió futtatható párhuzamosan GC‑nyomás nélkül.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Megoldás |
 |----------|----------|
-| **A kép fejjel lefelé jelenik meg** | Ellenőrizze, hogy a `Rotate270FlipNone`-t használta-e. 90 fokos óramutató járásával megegyező forgatáshoz használja a `Rotate90FlipNone`-t. |
-| **A kimeneti fájl sérült** | Győződjön meg arról, hogy a célmappa létezik, és van írási jogosultsága. |
+| **A kép fejjel lefelé jelenik meg** | Ellenőrizze, hogy a `Rotate270FlipNone` opciót használta. 90 fokos óramutató járásával megegyező forgatáshoz használja a `Rotate90FlipNone` értéket. |
+| **A kimeneti fájl sérült** | Győződjön meg arról, hogy a célmappa létezik, és rendelkezik írási jogosultsággal. |
 | **Licenckivétel** | Telepítsen ideiglenes vagy állandó Aspose.PSD licencet a kép betöltése előtt a termelésben. |
 
-## Gyakran feltett kérdések
+## Gyakran ismételt kérdések
 
-**Q: Kompatibilis az Aspose.PSD különböző képformátumokkal?**  
-A: Igen, az Aspose.PSD támogatja a PSD, JPEG, PNG, BMP, GIF, TIFF és számos más raszteres formátumot.
+**Q:** Az Aspose.PSD kompatibilis különböző képtípusokkal?  
+**A:** Igen, az Aspose.PSD támogatja a PSD, JPEG, PNG, BMP, GIF, TIFF és számos más raszteres formátumot.
 
-**Q: Alkalmazhatok egyedi forgatásokat, nem csak előre definiált tükrözéseket?**  
-A: Természetesen! Bár a `RotateFlipType` közös szögeket biztosít, több hívást láncolhat vagy transzformációs mátrixokat használhat tetszőleges szögekhez.
+**Q:** Alkalmazhatok egyedi forgatásokat, nem csak előre definiált tükrözéseket?  
+**A:** Természetesen! Bár a `RotateFlipType` a gyakori szögeket biztosítja, több hívást láncolhat vagy transzformációs mátrixokat használhat tetszőleges szögekhez.
 
-**Q: Hogyan konvertálom a forgatott PSD‑t egy másik formátumba, például PNG‑be?**  
-A: Cserélje le a `JpegOptions`-t `PngOptions`-ra (vagy a megfelelő opciós osztályra) a `save` metódusban.
+**Q:** Hogyan konvertáljam a forgatott PSD-t egy másik formátumba, például PNG‑re?  
+**A:** Cserélje le a `JpegOptions`‑t `PngOptions`‑ra (vagy a megfelelő opciós osztályra) a `save` metódusban.
 
-**Q: Hol találok további támogatást vagy segítséget?**  
-A: Közösségi segítségért látogassa meg a [Aspose.PSD Fórumot](https://forum.aspose.com/c/psd/34).
+**Q:** Hol találok további támogatást vagy segítséget?  
+**A:** Közösségi segítségért látogasson el az [Aspose.PSD Fórumra](https://forum.aspose.com/c/psd/34). További példákért böngészheti az Aspose.PSD Fórum beszélgetéseit is.
 
-**Q: Van ingyenes próba elérhető?**  
-A: Igen, az Aspose.PSD-t egy [ingyenes próbaverzióval](https://releases.aspose.com/) fedezheti fel.
+**Q:** Van ingyenes próba?  
+**A:** Igen, felfedezheti az Aspose.PSD-t egy [free trial](https://releases.aspose.com/) segítségével.
 
-**Q: Hogyan szerezhetek ideiglenes licencet?**  
-A: Ha ideiglenes licencre van szüksége, azt [itt](https://purchase.aspose.com/temporary-license/) szerezheti meg.
+**Q:** Hogyan szerezhetek ideiglenes licencet?  
+**A:** Ha ideiglenes licencre van szüksége, azt a **temporary license** oldalon szerezheti be: [temporary license](https://purchase.aspose.com/temporary-license/).
 
 ---
 
-**Utolsó frissítés:** 2026-05-19  
-**Tesztelve ezzel:** Aspose.PSD for Java 24.12  
+**Utolsó frissítés:** 2026-12-06  
+**Tesztelve a következővel:** Aspose.PSD for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+## Kapcsolódó oktatóanyagok
 
-## Kapcsolódó útmutatók
-
-- [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-- [PSD konvertálása PNG‑re és rétegek forgatása PSD fájlokban Java használatával](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
-- [Hogyan forgassuk a képet Java‑ban az Aspose.PSD segítségével](/psd/java/advanced-image-manipulation/)
-
+- [PSD konvertálása raszteres képformátumokra Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
+- [PSD konvertálása PNG-re és rétegek forgatása PSD fájlokban Java használatával](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
+- [Hogyan forgassuk el a képet Java-ban az Aspose.PSD segítségével](/psd/java/advanced-image-manipulation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
