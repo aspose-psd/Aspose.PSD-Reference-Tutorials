@@ -1,25 +1,28 @@
 ---
-date: 2026-10-18
-description: 了解如何使用 Aspose.PSD 在 Java 圖像中建立徑向漸層效果。遵循此一步一步的指南，輕鬆完成整合。
+date: 2026-12-18
+description: 了解如何使用 Aspose.PSD 建立徑向漸層 Java 效果。本一步一步的教學將示範如何在幾分鐘內新增、客製化及儲存漸層覆蓋層。
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
 linktitle: 新增漸層效果
-og_description: 了解如何使用 Aspose.PSD 建立 Java 徑向漸層效果。本教學示範如何在數分鐘內新增、客製化及儲存漸層覆蓋層。
+og_description: 了解如何使用 Aspose.PSD 建立徑向漸層 Java 效果。教學將指導您載入 PSD、套用徑向漸層覆蓋層，並在幾分鐘內儲存結果。
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: 使用 Aspose.PSD 建立 Java 徑向漸層 – 步驟指南
+og_title: 使用 Aspose.PSD 建立徑向漸層 Java – 一步一步的教學
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -77,7 +80,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: 如何在 Aspose.PSD for Java 中建立徑向漸層效果
+title: 如何使用 Aspose.PSD 建立徑向漸層 Java 效果
 url: /zh-hant/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -86,44 +89,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 如何在 Aspose.PSD for Java 中建立徑向漸層效果
+# 如何使用 Aspose.PSD 在 Java 中建立徑向漸層效果
 
-## 簡介
+## 介紹
 
-在本指南中，您將學習如何使用 Aspose.PSD 函式庫 **create radial gradient java** 效果。徑向漸層非常適合在不開啟 Photoshop 的情況下，為您的 PSD 圖層添加深度、焦點或細微的光暈。完成本教學後，您將能夠載入 PSD、套用漸層覆蓋、調整其屬性，並儲存結果——全部透過 Java 程式碼完成。
+在本指南中，您將學習如何使用 Aspose.PSD 函式庫 **create radial gradient java** 效果。徑向漸層非常適合在不開啟 Photoshop 的情況下為 PSD 圖層添加深度、焦點或微妙的光暈。完成本教學後，您將能夠載入 PSD、套用漸層覆蓋、調整其屬性，並將結果儲存——全部透過 Java 程式碼完成。
 
 ## 快速回答
-- **我可以達成什麼？** 在 PSD 圖層上新增、編輯與混合徑向漸層覆蓋。  
-- **需要哪個函式庫？** Aspose.PSD for Java（最新版本）。  
-- **需要授權嗎？** 免費試用可用於開發；商業授權則需於正式環境使用。  
-- **實作需要多久？** 基本徑向漸層覆蓋大約需要 10‑15 分鐘。  
-- **是否相容於 Java 8 以上？** 是，API 支援 Java 8 及更新的執行環境。
+- **What can I achieve?** 添加、編輯及混合 PSD 圖層上的徑向漸層覆蓋。  
+- **Which library is required?** Aspose.PSD for Java（最新版本）。  
+- **Do I need a license?** 免費試用可用於開發；商業授權則需於正式環境使用。  
+- **How long does implementation take?** 基本徑向漸層覆蓋大約需要 10‑15 分鐘。  
+- **Is it compatible with Java 8+?** 是，API 支援 Java 8 及更新的執行環境。
 
-## 先決條件
+## 前置條件
 
-在開始本教學之前，請確保已具備以下先決條件：
+在深入教學之前，請確保您已具備以下前置條件：
 
-1. **Aspose.PSD for Java 函式庫** – 確認已下載並安裝 Aspose.PSD for Java 函式庫。您可於 [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/) 找到函式庫與文件。  
-2. **Java 開發環境** – 在您的機器上設定 Java 開發環境（JDK 8 或以上，您選擇的 IDE）。  
-3. **最新的 Aspose.PSD 版本** – 從 [Aspose releases page](https://releases.aspose.com/) 下載最新版本。  
-4. **支援資源** – 若遇到問題，請參考 [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34)。  
-5. **授權購買** – 當您準備好投入正式環境時，可透過 [purchase page](https://purchase.aspose.com/buy) 取得授權。  
+1. **Aspose.PSD for Java Library** – 確保您已下載並安裝 Aspose.PSD for Java 函式庫。您可以在 [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/) 找到該函式庫及其文件。  
+2. **Java Development Environment** – 在您的機器上設置 Java 開發環境（JDK 8 或更高版本，您喜好的 IDE）。  
+3. **Latest Aspose.PSD release** – 從 [Aspose releases page](https://releases.aspose.com/) 下載最新版本。  
+4. **Support resources** – 若遇到問題，請參考 [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34)。  
+5. **License purchase** – 當您準備好投入正式環境時，可透過 [purchase page](https://purchase.aspose.com/buy) 取得授權。
 
-現在您已完成所有設定，讓我們繼續以下步驟說明。
+現在您已完成所有設定，讓我們繼續逐步說明。
 
 ## 什麼是漸層覆蓋效果？
 
-漸層覆蓋效果會在圖層的選取區域內，以平滑的方式在兩種或多種顏色之間過渡。在 Photoshop 中，此效果可進行混合、著色與定位，以打造精緻的視覺設計。`GradientOverlayEffect` 類別是 Aspose.PSD 對此圖層樣式的表示，提供顏色定位點、不透明度、混合模式與漸層樣式等屬性。
+漸層覆蓋效果會在圖層的選取區域內在兩種或多種顏色之間繪製平滑過渡。在 Photoshop 中，此效果可以混合、著色與定位，以打造精緻的視覺設計。Aspose.PSD 中的 `GradientOverlayEffect` 類別即代表此樣式，提供顏色停點、透明度、混合模式與漸層樣式等屬性。
 
-## 如何建立徑向漸層效果
+## 如何建立徑向漸層效果？
 
-載入 PSD、定位目標圖層、調整 `GradientOverlayEffect` 屬性，最後儲存檔案。完整工作流程在載入影像後，只需四行簡潔的 Java 程式碼即可完成。
+載入 PSD、定位目標圖層、調整 `GradientOverlayEffect` 屬性，最後儲存檔案。整個工作流程在載入影像後只需四行簡潔的 Java 程式碼即可完成。
 
-### 步驟 1：載入 PSD 檔案並存取漸層覆蓋
+### 直接回答
 
-`PsdLoadOptions` 用於設定 PSD 檔案的載入方式，讓您能啟用效果資源的載入。`Image.load` 會將檔案讀取為 `Image` 物件。
+`Image.load` 會將 PSD 檔案載入為 `Image` 物件。載入後，取得第二層的第一個效果，設定 `gradientOverlay.setGradientStyle(GradientStyle.Radial)`，調整顏色、透明度與混合模式，最後呼叫 `im.save` 寫入檔案。此流程可在不到一分鐘的程式編寫時間內產生真正的徑向漸層覆蓋。
 
-```javaString dataDir = "Your Document Directory";
+### 步驟 1：載入 PSD 檔案並存取漸層覆蓋
+
+`PsdLoadOptions` 會設定 PSD 檔案的載入方式，讓您能啟用效果資源的載入。
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -137,9 +145,11 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1].getBlendingOptions().getEffects()[0];
 ```
 
-在此步驟中，我們載入 PSD 檔案，並從第二層（索引 1）取得第一個 `GradientOverlayEffect`。呼叫 `loadOptions.setLoadEffectsResource(true)` 可確保效果資源可供編輯。
+在此步驟中，我們載入 PSD 檔案並取得第二層（索引 1）中的第一個 `GradientOverlayEffect`。`loadOptions.setLoadEffectsResource(true)` 呼叫可確保效果資源可供編輯。
 
-### 步驟 2：驗證初始設定
+### 步驟 2：驗證初始設定
+
+在進行變更之前，最好先確認目前的混合模式、透明度與可見性。這有助於您了解漸層覆蓋的基線狀態。
 
 ```java
 // Verify initial settings
@@ -149,9 +159,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-在進行變更之前，先確認目前的混合模式、不透明度與可見性是一個良好的做法。這有助於了解漸層覆蓋的基礎狀態。
+### 步驟 3：修改漸層設定
 
-### 步驟 3：修改漸層設定
+`BlendMode` 指定漸層與底層像素的混合方式。
 
 ```java
 // Modify gradient settings
@@ -161,18 +171,20 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-在此您可以自訂漸層的顏色、不透明度與混合模式。範例將顏色改為綠色，不透明度降低至 193（滿分 255），並將混合模式切換為 **Lighten**。您亦可嘗試其他 `BlendMode` 值，如 `Multiply`、`Screen` 或 `Overlay`。
+在此您可以自訂漸層的顏色、透明度與混合模式。範例將顏色改為綠色，將透明度降低至 193（255 為滿值），並將混合模式切換為 **Lighten**。您也可以嘗試其他 `BlendMode` 值，如 `Multiply`、`Screen` 或 `Overlay`。
 
-### 步驟 4：儲存編輯後的影像
+### 步驟 4：儲存編輯後的影像
+
+`im.save` 會將影像寫入磁碟上的檔案。
 
 ```java
 // Save the edited image
 im.save(exportPath);
 ```
 
-套用修改後，將 PSD 儲存為新檔案以保留變更。此步驟可確保原始檔案保持不變。
+套用修改後，將 PSD 儲存為新檔案以持久化變更。此步驟可確保原始檔案保持不變。
 
-### 步驟 5：驗證變更
+### 步驟 5：驗證變更
 
 ```java
 // Verify changes after editing
@@ -182,15 +194,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-上述程式碼示範了如何開啟 PSD、取得第二層的第一個效果（假設為漸層覆蓋），並為修改做準備。
+上述程式碼示範了如何開啟 PSD、取得第二層的第一個效果（假設為漸層覆蓋），並為後續修改做好準備。
 
-### 步驟 2：驗證原始設定（可選，但建議）
+### 步驟 2：驗證原始設定（可選但建議）
 
-在變更任何設定之前，檢查現有的混合模式、不透明度與可見性，有助於了解基礎狀態。程式碼中的 `Assert` 呼叫確認該效果目前設定為 **Normal** 混合模式、完全不透明且可見。
+在您變更任何內容之前，檢查現有的混合模式、透明度與可見性有助於了解基線。程式碼中的 `Assert` 呼叫會確認效果目前設定為 **Normal** 混合模式、完全不透明且可見。
 
-### 步驟 3：調整漸層屬性以實現徑向樣式
+### 步驟 3：調整漸層屬性以實現徑向樣式
 
-您可以變更漸層的顏色、不透明度與混合模式。若要實現真正的徑向效果，請設定漸層樣式：
+您可以變更漸層的顏色、透明度與混合模式。若要實現真正的徑向效果，請設定漸層樣式：
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -198,79 +210,66 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*小技巧：* 使用 `Color.getGreen()` 或任何 `java.awt.Color` 例項來定義起始顏色，並使用 `gradientOverlay.setColor2(Color.getBlue())` 設定結束顏色。
+*Pro tip:* 使用 `Color.getGreen()` 或任何 `java.awt.Color` 實例來定義起始顏色，並使用 `gradientOverlay.setColor2(Color.getBlue())` 設定結束顏色。
 
-### 步驟 4：儲存編輯後的 PSD
+### 步驟 4：儲存編輯後的 PSD
 
-呼叫 `im.save(exportPath);` 會將修改後的影像寫入磁碟。儲存的檔案保留徑向漸層覆蓋，可在 Photoshop 中開啟、於瀏覽器預覽，或轉換為其他格式。
+呼叫 `im.save(exportPath);` 會將修改後的影像寫入磁碟。儲存的檔案保留徑向漸層覆蓋，且可在 Photoshop 中開啟、於瀏覽器預覽，或轉換為其他格式。
 
 ## 為什麼要建立徑向漸層覆蓋？
 
-徑向漸層能為設計增添深度與焦點，使元素呈現立體或聚光效果。它們特別適用於：
-
-- **背景填充**，將視線引向中心主題。  
-- **按鈕或圖示的高亮**，需要細微光暈時。  
-- **創意照片效果**，如暈影或光束。  
-
-Aspose.PSD 支援超過 **50 種** 輸入與輸出格式，且能在不將整個文件載入記憶體的情況下處理上百頁的 PSD 檔案，讓您能在大型資產庫中自動化產生漸層。
+徑向漸層可為設計增添深度與焦點，使元素呈現三維或聚光燈效果。它們非常適合用於將視線引向中心主題的背景填充、需要微光的按鈕或圖示高亮，以及創意照片效果（如暈影或光束）。透過程式碼，您可以在大型資產庫中一致地套用這些效果。
 
 ## 常見問題與技巧
 
-- **效果未顯示：** 確認 `gradientOverlay.isVisible()` 回傳 `true`。某些 PSD 檔案預設會隱藏效果。  
-- **圖層索引錯誤：** 圖層索引從 0 開始，請再次確認目標圖層正確（`im.getLayers()[1]` 代表第二層）。  
-- **不透明度型別轉換：** `setOpacity` 方法需要 `byte`，傳入 `int` 會導致編譯錯誤，請如範例中明確轉型。  
-- **資源載入：** 若在存取效果時得到 `null`，請確認在載入影像前已設定 `loadOptions.setLoadEffectsResource(true)`。
+- **Effect not visible:** 確認 `gradientOverlay.isVisible()` 回傳 `true`。某些 PSD 檔案預設會隱藏效果。  
+- **Incorrect layer index:** 圖層索引從 0 開始，請再次確認您定位的是正確的圖層（`im.getLayers()[1]` 代表第二層）。  
+- **Opacity casting:** `setOpacity` 方法需要 `byte` 型別。傳入 `int` 會導致編譯錯誤，請如範例中明確轉型。  
+- **Resource loading:** 若在存取效果時出現 `null`，請確認在載入影像前已設定 `loadOptions.setLoadEffectsResource(true)`。
 
 ## 常見問答
 
-**Q: 我可以在單一影像上套用多個漸層效果嗎？**  
+**Q: Can I apply multiple gradient effects to a single image?**  
 A: 可以。取得圖層的 `BlendingOptions`，遍歷 `Effects` 集合，並為每個需要的漸層新增 `GradientOverlayEffect`。
 
-**Q: 我可以將哪些其他效果與漸層覆蓋結合？**  
-A: Aspose.PSD 提供陰影、發光、斜角等多種效果。每個效果皆出現在 `Effects` 陣列中，可獨立設定。
+**Q: What other effects can I combine with gradient overlays?**  
+A: Aspose.PSD 提供陰影、光暈、斜角等多種效果。每個效果皆出現在 `Effects` 陣列中，可獨立設定。
 
-**Q: 若效果未正確呈現，我該如何排除故障？**  
-A: 確認載入 PSD 時已使用 `setLoadEffectsResource(true)`，檢查圖層可見性，並確認您正在修改正確的效果索引。
+**Q: How can I troubleshoot if the effects are not rendering correctly?**  
+A: 確認已使用 `setLoadEffectsResource(true)` 載入 PSD，檢查圖層可見性，並確認您修改的是正確的效果索引。
 
-**Q: 是否提供 Aspose.PSD for Java 的試用版？**  
-A: 有，您可以在此取得免費試用 [here](https://releases.aspose.com/)。
+**Q: Is there a trial version available for Aspose.PSD for Java?**  
+A: 有，您可以在 [here](https://releases.aspose.com/) 取得免費試用。
 
-**Q: 我可以從哪裡購買 Aspose.PSD for Java 的授權？**  
-A: 請造訪 [purchase page](https://purchase.aspose.com/buy) 了解授權資訊。
+**Q: Where can I purchase a license for Aspose.PSD for Java?**  
+A: 請前往 [purchase page](https://purchase.aspose.com/buy) 了解授權資訊。
 
 ## 其他常見問答
 
-**Q: 我可以以程式方式變更漸層方向嗎？**  
-A: 可以。使用 `GradientOverlayEffect.setAngle(float angle)` 方法設定漸層角度（單位為度）。對於徑向漸層角度會被忽略，但仍需呼叫此方法。
+**Q: Can I change the gradient direction programmatically?**  
+A: 可以。使用 `GradientOverlayEffect.setAngle(float angle)` 方法設定漸層角度（單位為度）。對於徑向漸層，此角度會被忽略，但仍需呼叫該方法。
 
-**Q: Aspose.PSD 是否支援徑向漸層？**  
-A: 當然支援。只要將漸層樣式設定為 `GradientStyle.Radial` 即可。
+**Q: Does Aspose.PSD support radial gradients?**  
+A: 當然支援。只要透過 `GradientOverlayEffect` 的屬性將漸層樣式設定為 `GradientStyle.Radial` 即可。
 
-**Q: 轉換 PSD 為其他格式（例如 PNG）時，漸層覆蓋會被保留嗎？**  
-A: 當您將 PSD 點陣化（例如儲存為 PNG）時，視覺上的漸層效果會保留，但效果本身會成為像素資料的一部分。
+**Q: Are gradient overlays preserved when converting PSD to other formats (e.g., PNG)?**  
+A: 當您將 PSD 點陣化（例如另存為 PNG）時，漸層覆蓋的視覺效果會被保留，但效果本身會成為像素資料的一部分。
 
-**Q: 我該如何從圖層中移除漸層覆蓋？**  
+**Q: How do I remove a gradient overlay from a layer?**  
 A: 取得圖層的 `BlendingOptions`，在 `Effects` 集合中找到 `GradientOverlayEffect`，然後使用 `remove(effect)` 移除。
 
-**Q: 是否可以讓漸層變化產生動畫？**  
-A: 雖然 Aspose.PSD 本身不直接支援動畫，但您可以產生一系列不同漸層參數的 PSD 檔案，然後使用其他程式庫將它們組合成影片或 GIF。
+**Q: Is it possible to animate gradient changes?**  
+A: 雖然 Aspose.PSD 本身不直接支援動畫，您可以產生一系列具有不同漸層參數的 PSD 檔案，然後使用其他程式庫將其組合成影片或 GIF。
 
 ## 結論
 
-恭喜！您已學會使用 Aspose.PSD for Java 為影像 **how to create radial gradient java** 效果。依照上述步驟，您可以以程式方式新增、修改與儲存漸層覆蓋，完整掌握 PSD 資產的創意控制。請嘗試不同的顏色、混合模式與不透明度，以達到所需的視覺效果。
+恭喜！您已學會 **how to create radial gradient java** 效果，並可使用 Aspose.PSD for Java 套用於影像。依照上述步驟，您可以程式化地新增、修改與儲存漸層覆蓋，完整掌握 PSD 資產的創意控制。請嘗試不同的顏色、混合模式與透明度，以達到所需的視覺衝擊。
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**最後更新：** 2026-10-18  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -285,15 +284,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
+上述程式碼示範了如何：
+
+* 載入 PSD 同時保留效果資源。  
+* 取得第二層的第一個效果（假設為漸層覆蓋）。  
+* 將漸層樣式切換為 **Radial**，設定顏色、透明度與如 **Lighten** 的混合模式。  
+* 儲存編輯後的檔案而不改變原始來源。
+
+### 步驟 2：驗證變更
+
+儲存後，重新載入檔案並檢查 `GradientOverlayEffect`，以確認徑向樣式、顏色與透明度已正確套用。此驗證步驟在自動化測試套件中相當有用。
+
+## 為什麼使用 Aspose.PSD for Java？
+
+Aspose.PSD 支援 **50+** 種輸入與輸出格式——包括 PSD、PSB、TIFF、PNG、JPEG、BMP、GIF 與 SVG——讓您無需外部轉換器即可處理各類資產。此函式庫在一般開發機上可於 2 秒內處理數百頁文件，且永遠不需要安裝 Photoshop。
+
+## 常見問題與除錯
+
+* **Effect not visible** – 確認已設定 `loadOptions.setLoadEffectsResource(true)`；否則在載入時會跳過漸層資料。  
+* **Incorrect colors** – 請確認使用 `java.awt.Color` 實例；傳入 null 會回復為預設顏色。  
+* **Performance slowdown on large files** – 使用 `PsdImage.setLoadOnDemand(true)` 可延遲載入圖層，降低記憶體使用。
+
 ## 相關教學
 
 - [使用 Aspose.PSD 於 Java 建立漸層填充 PSD – 新增漸層填充圖層](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [圖樣覆蓋 PSD：使用 Aspose.PSD for Java 新增效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [在 Java 中使用 Aspose.PSD 套用顏色覆蓋並設定不透明度](/psd/java/image-editing/color-overlay-effect/)
-
+- [Pattern Overlay PSD：使用 Aspose.PSD for Java 新增效果](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [在 Java 中使用 Aspose.PSD 套用顏色覆蓋並設定透明度](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

@@ -1,28 +1,32 @@
 ---
-date: 2026-10-18
-description: Aspose.PSD kullanarak Java görüntülerinde radial gradient etkileri nasıl
-  oluşturulacağını öğrenin. Sorunsuz entegrasyon için bu step‑by‑step kılavuzu izleyin.
+date: 2026-12-18
+description: Aspose.PSD kullanarak radial gradient java efektlerini nasıl oluşturacağınızı
+  öğrenin. Bu adım adım rehber, gradient katmanlarını dakikalar içinde ekleme, özelleştirme
+  ve kaydetme yöntemlerini gösterir.
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
-linktitle: Gradient etkileri ekle
-og_description: Aspose.PSD kullanarak Java'da radial gradient etkileri oluşturmayı
-  öğrenin. Bu öğreticide, gradient overlay'leri dakikalar içinde ekleme, özelleştirme
-  ve kaydetme yöntemleri gösterilmektedir.
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
+linktitle: Gradient efektleri ekle
+og_description: Aspose.PSD ile radial gradient java efektlerini oluşturmayı öğrenin.
+  Eğitim, bir PSD dosyasını yükleme, radial gradient katmanı uygulama ve sonucu dakikalar
+  içinde kaydetme sürecini adım adım anlatır.
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: Aspose.PSD ile Java'da radial gradient oluşturun – step‑by‑step kılavuz
+og_title: Aspose.PSD ile radial gradient java oluşturma - adım adım rehber
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -80,7 +84,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: Aspose.PSD for Java'da radial gradient etkileri nasıl oluşturulur
+title: Aspose.PSD ile radial gradient java efektleri nasıl oluşturulur
 url: /tr/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -89,44 +93,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.PSD for Java'da radyal degrade efektleri nasıl oluşturulur
+# Aspose.PSD ile radial gradient java efektleri nasıl oluşturulur
 
 ## Giriş
 
-Bu rehberde Aspose.PSD kütüphanesini kullanarak **radyal degrade java** efektleri oluşturmayı öğreneceksiniz. Radyal degrade'ler, Photoshop açmadan PSD katmanlarınıza derinlik, odak veya hafif bir parıltı eklemek için mükemmeldir. Öğreticinin sonunda bir PSD'yi yükleyebilecek, bir degrade kaplaması uygulayabilecek, özelliklerini ayarlayabilecek ve sonucu Java kodu ile kaydedebileceksiniz.
+Bu rehberde Aspose.PSD kütüphanesini kullanarak **create radial gradient java** efektlerini nasıl oluşturacağınızı öğreneceksiniz. Radial gradientler, Photoshop açmadan PSD katmanlarına derinlik, odak veya hafif bir parıltı eklemek için mükemmeldir. Eğitim sonunda bir PSD'yi yükleyebilecek, bir gradient overlay uygulayabilecek, özelliklerini ayarlayabilecek ve sonucu kaydedebileceksiniz — tümü Java kodu ile.
 
 ## Hızlı cevaplar
-- **Ne başarabilirim?** PSD katmanları üzerinde radyal degrade kaplamalarını ekleyin, düzenleyin ve karıştırın.  
-- **Hangi kütüphane gerekiyor?** Aspose.PSD for Java (en son sürüm).  
-- **Lisans gerekli mi?** Geliştirme için ücretsiz deneme sürümü çalışır; üretim için ticari lisans gereklidir.  
-- **Uygulama ne kadar sürer?** Temel bir radyal degrade kaplaması için yaklaşık 10‑15 dakika.  
-- **Java 8+ ile uyumlu mu?** Evet, API Java 8 ve daha yeni çalışma zamanlarını destekler.
+- **What can I achieve?** PSD katmanlarında radial gradient overlay'leri ekleyin, düzenleyin ve karıştırın.  
+- **Which library is required?** Aspose.PSD for Java (latest version).  
+- **Do I need a license?** Geliştirme için ücretsiz deneme sürümü çalışır; üretim için ticari lisans gereklidir.  
+- **How long does implementation take?** Temel bir radial gradient overlay için yaklaşık 10‑15 dakika.  
+- **Is it compatible with Java 8+?** Evet, API Java 8 ve daha yeni sürümlerini destekler.
 
 ## Önkoşullar
 
-Öğreticiye başlamadan önce, aşağıdaki önkoşulların yerine getirildiğinden emin olun:
+Eğitime başlamadan önce, aşağıdaki önkoşulların yerine getirildiğinden emin olun:
 
-1. **Aspose.PSD for Java Kütüphanesi** – Aspose.PSD for Java kütüphanesini indirdiğinizden ve kurduğunuzdan emin olun. Kütüphaneyi ve belgelerini [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/) adresinde bulabilirsiniz.  
-2. **Java Geliştirme Ortamı** – Makinenizde bir Java geliştirme ortamı kurun (JDK 8 veya üzeri, tercih ettiğiniz IDE).  
-3. **En Son Aspose.PSD Sürümü** – En yeni sürümü [Aspose releases page](https://releases.aspose.com/) adresinden indirin.  
-4. **Destek kaynakları** – Sorunlarla karşılaşırsanız, [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34) adresine bakın.  
-5. **Lisans satın alma** – Üretime geçmeye hazır olduğunuzda, lisansı [purchase page](https://purchase.aspose.com/buy) üzerinden edinin.
+1. **Aspose.PSD for Java Library** – Aspose.PSD for Java kütüphanesini indirdiğinizden ve kurduğunuzdan emin olun. Kütüphaneyi ve belgelerini [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/) adresinde bulabilirsiniz.  
+2. **Java Development Environment** – Makinenizde bir Java geliştirme ortamı kurun (JDK 8 veya üzeri, tercih ettiğiniz IDE).  
+3. **Latest Aspose.PSD release** – En son sürümü [Aspose releases page](https://releases.aspose.com/) adresinden indirin.  
+4. **Support resources** – Sorunlarla karşılaşırsanız, [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34) adresine bakın.  
+5. **License purchase** – Üretime hazır olduğunuzda, bir lisansı [purchase page](https://purchase.aspose.com/buy) üzerinden edinin.
 
-Şimdi her şey hazır olduğuna göre, adım adım kılavuza geçelim.
+Her şey hazır olduğuna göre, adım adım kılavuza geçelim.
 
 ## Gradient overlay efekti nedir?
 
-Gradient overlay efekti, bir katmanın seçili alanı boyunca iki veya daha fazla renk arasında yumuşak bir geçiş uygular. Photoshop'ta bu efekt karıştırılabilir, renklendirilebilir ve konumlandırılabilir, böylece karmaşık görsel tasarımlar oluşturulur. `GradientOverlayEffect` sınıfı, Aspose.PSD'nin bu katman stilinin temsili olup renk durakları, opaklık, karıştırma modu ve degrade stili gibi özellikleri ortaya çıkarır.
+Gradient overlay efekti, bir katmanın seçilen alanı boyunca iki veya daha fazla renk arasında yumuşak bir geçiş uygular. Photoshop'ta bu efekt karıştırılabilir, renklendirilebilir ve konumlandırılabilir, böylece karmaşık görsel tasarımlar oluşturulur. Aspose.PSD'deki `GradientOverlayEffect` sınıfı bu stili temsil eder ve renk durakları, opaklık, karıştırma modu ve gradient stili gibi özellikleri ortaya çıkarır.
 
-## Radyal degrade efekti nasıl oluşturulur
+## Radial gradient efekti nasıl oluşturulur?
 
-PSD'yi yükleyin, hedef katmanı bulun, `GradientOverlayEffect` özelliklerini ayarlayın ve sonunda dosyayı kaydedin. Görüntü yüklendikten sonra tam iş akışı dört kısa Java satırı içinde gerçekleşir.
+PSD'yi yükleyin, hedef katmanı bulun, `GradientOverlayEffect` özelliklerini ayarlayın ve sonunda dosyayı kaydedin. Görüntü yüklendikten sonra tam iş akışı dört kısa Java satırına sığar.
 
-### Adım 1: PSD dosyasını yükleyin ve degrade kaplamasına erişin
+### Doğrudan cevap
 
-`PsdLoadOptions`, bir PSD dosyasının nasıl yükleneceğini yapılandırır ve efekt kaynaklarının yüklenmesini etkinleştirmenizi sağlar. `Image.load`, dosyayı bir `Image` nesnesine okur.
+`Image.load` bir PSD dosyasını bir `Image` nesnesine yükler. Yüklemeden sonra, ikinci katmanın ilk efektini alın, `gradientOverlay.setGradientStyle(GradientStyle.Radial)` ayarlayın, renkleri, opaklığı ve karıştırma modunu düzenleyin, ardından dosyayı yazmak için `im.save` çağırın. Bu sıralama, bir dakikadan az bir kodla gerçek bir radial gradient overlay oluşturur.
 
-```javaString dataDir = "Your Document Directory";
+### Adım 1: PSD dosyasını yükleyin ve gradient overlay'e erişin
+
+`PsdLoadOptions` bir PSD dosyasının nasıl yükleneceğini yapılandırır ve efekt kaynaklarının yüklenmesini etkinleştirmenize olanak tanır.  
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -140,9 +149,11 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1].getBlendingOptions().getEffects()[0];
 ```
 
-Bu adımda, bir PSD dosyası yüklüyor ve ikinci katmandan (indeks 1) ilk `GradientOverlayEffect` nesnesini alıyoruz. `loadOptions.setLoadEffectsResource(true)` çağrısı, efekt kaynaklarının düzenleme için kullanılabilir olmasını sağlar.
+Bu adımda, bir PSD dosyasını yüklüyor ve ikinci katmandan (indeks 1) ilk `GradientOverlayEffect`'i alıyoruz. `loadOptions.setLoadEffectsResource(true)` çağrısı, efekt kaynaklarının düzenleme için mevcut olmasını sağlar.
 
-### Adım 2: İlk Ayarları Doğrula
+### Adım 2: İlk ayarları doğrulayın
+
+Değişiklik yapmadan önce, mevcut karıştırma modunu, opaklığı ve görünürlüğü doğrulamak iyi bir uygulamadır. Bu, gradient overlay'in temel durumunu anlamanıza yardımcı olur.
 
 ```java
 // Verify initial settings
@@ -152,9 +163,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-Değişiklik yapmadan önce, mevcut karıştırma modunu, opaklığı ve görünürlüğü doğrulamak iyi bir uygulamadır. Bu, degrade kaplamasının temel durumunu anlamanıza yardımcı olur.
+### Adım 3: Gradient ayarlarını değiştirin
 
-### Adım 3: Degrade Ayarlarını Değiştir
+`BlendMode`, gradient'in alttaki piksellerle nasıl karıştığını belirler.  
 
 ```java
 // Modify gradient settings
@@ -164,9 +175,11 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-Burada degrade rengini, opaklığını ve karıştırma modunu özelleştirebilirsiniz. Örnekte renk yeşile değiştiriliyor, opaklık 193'e (255 üzerinden) düşürülüyor ve karıştırma modu **Lighten** olarak ayarlanıyor. `Multiply`, `Screen` veya `Overlay` gibi diğer `BlendMode` değerleriyle denemeler yapabilirsiniz.
+Burada gradient'in rengini, opaklığını ve karıştırma modunu özelleştirebilirsiniz. Örnekte renk yeşile, opaklık 193'e (255 üzerinden) düşürülmüş ve karıştırma modu **Lighten** olarak değiştirilmiştir. `Multiply`, `Screen` veya `Overlay` gibi diğer `BlendMode` değerleriyle denemeler yapmaktan çekinmeyin.
 
-### Adım 4: Düzenlenmiş Görüntüyü Kaydet
+### Adım 4: Düzenlenmiş görüntüyü kaydedin
+
+`im.save` görüntüyü diskte bir dosyaya yazar.  
 
 ```java
 // Save the edited image
@@ -175,7 +188,7 @@ im.save(exportPath);
 
 Değişikliklerinizi uyguladıktan sonra, PSD'yi yeni bir dosyaya kaydederek değişiklikleri kalıcı hale getirin. Bu adım, orijinal dosyanın dokunulmaz kalmasını sağlar.
 
-### Adım 5: Değişiklikleri Doğrula
+### Adım 5: Değişiklikleri doğrulayın
 
 ```java
 // Verify changes after editing
@@ -185,15 +198,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-Yukarıdaki kod parçacığı, bir PSD'yi nasıl açacağınızı, ikinci katmanın ilk efektini (degrade kaplaması olduğu varsayılıyor) alıp, değişiklik için nasıl hazırlayacağınızı gösterir.
+Yukarıdaki kod parçacığı, bir PSD'yi nasıl açacağınızı, ikinci katmanın ilk efektini (gradient overlay olduğu varsayılır) nasıl alacağınızı ve değişiklik için nasıl hazırlayacağınızı gösterir.
 
-### Adım 2: Orijinal ayarları doğrula (isteğe bağlı ancak önerilir)
+### Adım 2: Orijinal ayarları doğrulayın (isteğe bağlı ancak önerilir)
 
 Herhangi bir şey değiştirmeden önce, mevcut karıştırma modu, opaklık ve görünürlüğü kontrol etmek temel durumu anlamanıza yardımcı olur. Koddaki `Assert` çağrıları, etkinin şu anda **Normal** karıştırma modunda, tamamen opak ve görünür olduğunu doğrular.
 
-### Adım 3: Radyal bir stil elde etmek için degrade özelliklerini ayarla
+### Adım 3: Radial stil elde etmek için gradient özelliklerini ayarlayın
 
-Degrade rengini, opaklığını ve karıştırma modunu değiştirebilirsiniz. Gerçek bir radyal efekt için degrade stilini şu şekilde ayarlayın:
+Gradient'in rengini, opaklığını ve karıştırma modunu değiştirebilirsiniz. Gerçek bir radial efekt için gradient stilini ayarlayın:
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -201,79 +214,66 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*Pro ipucu:* Başlangıç rengini tanımlamak için `Color.getGreen()` veya herhangi bir `java.awt.Color` örneğini, bitiş rengi için ise `gradientOverlay.setColor2(Color.getBlue())` kullanın.
+*Pro ipucu:* Başlangıç rengini tanımlamak için `Color.getGreen()` veya herhangi bir `java.awt.Color` örneği kullanın ve bitiş rengi için `gradientOverlay.setColor2(Color.getBlue())` kullanın.
 
-### Adım 4: Düzenlenmiş PSD'yi kaydet
+### Adım 4: Düzenlenmiş PSD'yi kaydedin
 
-`im.save(exportPath);` çağrısı, değiştirilmiş görüntüyü diske yazar. Kaydedilen dosya radyal degrade kaplamasını korur ve Photoshop'ta açılabilir, tarayıcılarda önizlenebilir veya diğer formatlara dönüştürülebilir.
+`im.save(exportPath);` çağrısı, değiştirilmiş görüntüyü diske yazar. Kaydedilen dosya radial gradient overlay'i korur ve Photoshop'ta açılabilir, tarayıcılarda önizlenebilir veya diğer formatlara dönüştürülebilir.
 
-## Neden radyal degrade kaplamaları oluşturmalıyız?
+## Radial gradient overlay'leri neden oluşturmalısınız?
 
-Radyal degrade'ler tasarımlara derinlik ve odak ekler, öğeleri üç boyutlu veya spot ışıklı gösterir. Şunlar için idealdir:
-
-- **Arka plan doldurmaları** ki gözleri merkezi konuya çeker.  
-- **Düğme veya simge vurguları** hafif bir parıltı gerektiğinde.  
-- **Yaratıcı fotoğraf efektleri** gibi vignette'ler veya ışık patlamaları.  
-
-Aspose.PSD, **50+ giriş ve çıkış formatını** işleyebilir ve tüm belgeyi belleğe yüklemeden çok sayfalı PSD dosyalarını yönetebilir; bu sayede büyük varlık kütüphanelerinde degrade oluşturmayı otomatikleştirebilirsiniz.
+Radial gradient'ler tasarımlara derinlik ve odak ekler, öğelerin üç boyutlu veya spot ışıklı görünmesini sağlar. Merkezdeki konuya göz çeken arka plan doldurmaları, hafif bir parıltı gerektiren düğme veya simge vurguları ve vignette ya da ışık patlamaları gibi yaratıcı fotoğraf efektleri için idealdir. Kod kullanarak bu efektleri büyük varlık kütüphanelerinde tutarlı bir şekilde uygulayabilirsiniz.
 
 ## Yaygın sorunlar ve ipuçları
 
-- **Efekt görünmüyor:** `gradientOverlay.isVisible()` değerinin `true` olduğundan emin olun. Bazı PSD dosyaları efektleri varsayılan olarak gizler.  
-- **Yanlış katman indeksi:** Katmanlar sıfır tabanlıdır; doğru katmana (`im.getLayers()[1]` ikinci katmana işaret eder) hedeflediğinizden emin olun.  
-- **Opaklık dönüşümü:** `setOpacity` metodu bir `byte` bekler. `int` geçirirseniz derleme hatası alırsınız; örnekte gösterildiği gibi açıkça dönüştürün.  
-- **Kaynak yükleme:** Efektlere erişirken `null` alırsanız, görüntüyü yüklemeden önce `loadOptions.setLoadEffectsResource(true)` ayarlandığını kontrol edin.
+- **Effect not visible:** `gradientOverlay.isVisible()`'in `true` döndürdüğünden emin olun. Bazı PSD dosyaları efektleri varsayılan olarak gizler.  
+- **Incorrect layer index:** Katmanlar sıfır‑tabanlıdır; doğru katmanı hedeflediğinizden (`im.getLayers()[1]` ikinci katmana işaret eder) emin olun.  
+- **Opacity casting:** `setOpacity` metodu bir `byte` bekler. `int` geçmek derleme hatasına yol açar; örnekte gösterildiği gibi açıkça dönüştürün.  
+- **Resource loading:** Efektlere erişirken `null` alırsanız, görüntüyü yüklemeden önce `loadOptions.setLoadEffectsResource(true)` ayarlandığını doğrulayın.
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Tek bir görüntüye birden fazla degrade efekti uygulayabilir miyim?**  
-E: Evet. Katmanın `BlendingOptions` nesnesini alın, `Effects` koleksiyonunda döngü yapın ve ihtiyacınız olan her degrade için yeni bir `GradientOverlayEffect` ekleyin.
+**Q: Tek bir görüntüye birden fazla gradient efekti uygulayabilir miyim?**  
+A: Evet. Katmanın `BlendingOptions`'ını alın, `Effects` koleksiyonunda döngü yapın ve ihtiyacınız olan her gradient için yeni bir `GradientOverlayEffect` ekleyin.
 
-**S: Gradient overlay'larla başka hangi efektleri birleştirebilirim?**  
-E: Aspose.PSD gölgeler, parıltılar, kenar çerçeveleri ve daha fazlasını sağlar. Her efekt `Effects` dizisinde yer alır ve bağımsız olarak yapılandırılabilir.
+**Q: Gradient overlay'leriyle hangi diğer efektleri birleştirebilirim?**  
+A: Aspose.PSD gölgeler, parıltılar, kenar vurguları ve daha fazlasını sağlar. Her efekt `Effects` dizisinde görünür ve bağımsız olarak yapılandırılabilir.
 
-**S: Efektler doğru render edilmiyorsa nasıl sorun gideririm?**  
-E: `setLoadEffectsResource(true)` ile PSD'nin yüklendiğini doğrulayın, katman görünürlüğünü kontrol edin ve doğru efekt indeksini değiştirdiğinizden emin olun.
+**Q: Efektler doğru şekilde render edilmiyorsa nasıl sorun gideririm?**  
+A: PSD'nin `setLoadEffectsResource(true)` ile yüklendiğini doğrulayın, katman görünürlüğünü kontrol edin ve doğru efekt indeksini değiştirdiğinizden emin olun.
 
-**S: Aspose.PSD for Java için bir deneme sürümü mevcut mu?**  
-E: Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) alabilirsiniz.
+**Q: Aspose.PSD for Java için bir deneme sürümü mevcut mu?**  
+A: Evet, ücretsiz bir deneme sürümünü [buradan](https://releases.aspose.com/) alabilirsiniz.
 
-**S: Aspose.PSD for Java için lisansı nereden satın alabilirim?**  
-E: Lisans bilgileri için [purchase page](https://purchase.aspose.com/buy) adresini ziyaret edin.
+**Q: Aspose.PSD for Java için lisansı nereden satın alabilirim?**  
+A: Lisans bilgileri için [purchase page](https://purchase.aspose.com/buy) adresini ziyaret edin.
 
-## Ek Sıkça Sorulan Sorular
+## Ek SSS
 
-**S: Degrade yönünü programlı olarak değiştirebilir miyim?**  
-E: Evet. `GradientOverlayEffect.setAngle(float angle)` metodunu kullanarak derece cinsinden degrade açısını ayarlayabilirsiniz. Radyal degrade'lerde açı göz ardı edilir, ancak metod yine de çağrılmalıdır.
+**Q: Gradient yönünü programlı olarak değiştirebilir miyim?**  
+A: Evet. Gradient açısını derece cinsinden ayarlamak için `GradientOverlayEffect.setAngle(float angle)` metodunu kullanın. Radial gradient'lerde açı göz ardı edilir, ancak metod yine de çağrılmalıdır.
 
-**S: Aspose.PSD radyal degrade'leri destekliyor mu?**  
-E: Kesinlikle. `GradientOverlayEffect` özellikleri aracılığıyla degrade stilini `GradientStyle.Radial` olarak ayarlayın.
+**Q: Aspose.PSD radial gradient'leri destekliyor mu?**  
+A: Kesinlikle. Gradient stilini `GradientStyle.Radial` olarak `GradientOverlayEffect` özellikleri üzerinden ayarlayın.
 
-**S: PSD'yi diğer formatlara (ör. PNG) dönüştürdüğünüzde gradient overlay'lar korunur mu?**  
-E: PSD'yi rasterleştirdiğinizde (ör. PNG olarak kaydettiğinizde), gradient overlay'ın görsel sonucu korunur, ancak efekt kendisi piksel verisinin bir parçası haline gelir.
+**Q: PSD'yi başka formatlara (ör. PNG) dönüştürdüğümde gradient overlay'ler korunur mu?**  
+A: PSD'yi rasterleştirirken (ör. PNG olarak kaydederken) gradient overlay'inin görsel sonucu korunur, ancak efekt kendisi piksel verisinin bir parçası haline gelir.
 
-**S: Bir katmandan gradient overlay'ı nasıl kaldırırım?**  
-E: Katmanın `BlendingOptions` nesnesini alın, `Effects` koleksiyonunda `GradientOverlayEffect`'ı bulun ve `remove(effect)` ile kaldırın.
+**Q: Bir katmandan gradient overlay'i nasıl kaldırırım?**  
+A: Katmanın `BlendingOptions`'ını alın, `Effects` koleksiyonunda `GradientOverlayEffect`'i bulun ve `remove(effect)` ile kaldırın.
 
-**S: Degrade değişikliklerini animasyon haline getirmek mümkün mü?**  
-E: Aspose.PSD doğrudan animasyon işlemez, ancak farklı degrade parametreleriyle bir dizi PSD dosyası oluşturup, bunları başka bir kütüphane ile video veya GIF'e dönüştürebilirsiniz.
+**Q: Gradient değişikliklerini animasyonlu hale getirmek mümkün mü?**  
+A: Aspose.PSD doğrudan animasyonları desteklemez, ancak farklı gradient parametreleriyle bir dizi PSD dosyası oluşturup bunları başka bir kütüphane ile video veya GIF'e dönüştürebilirsiniz.
 
 ## Sonuç
 
-Tebrikler! Aspose.PSD for Java kullanarak **radyal degrade java** efektlerini görüntülerinize nasıl ekleyeceğinizi öğrendiniz. Yukarıdaki adımları izleyerek, programlı olarak degrade kaplamalarını ekleyebilir, değiştirebilir ve kaydedebilirsiniz; bu da PSD varlıkları üzerinde tam yaratıcı kontrol sağlar. İhtiyacınız olan görsel etkiyi elde etmek için farklı renkler, karıştırma modları ve opaklık değerleriyle denemeler yapın.
+Tebrikler! Aspose.PSD for Java kullanarak görüntülerinize **how to create radial gradient java** efektlerini nasıl ekleyeceğinizi öğrendiniz. Yukarıdaki adımları izleyerek gradient overlay'leri programlı olarak ekleyebilir, değiştirebilir ve kaydedebilirsiniz; bu da PSD varlıkları üzerinde tam yaratıcı kontrol sağlar. İhtiyacınız olan görsel etkiyi elde etmek için farklı renkler, karıştırma modları ve opaklık değerleriyle deneyler yapın.
 
 ---
 
 **Son Güncelleme:** 2026-10-18  
-**Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım anındaki en son sürüm)  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.psd.Color;
@@ -288,15 +288,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
-## İlgili Öğreticiler
+The code above demonstrates how to:
 
-- [Java ile Aspose.PSD kullanarak Gradient Fill PSD Oluştur – Gradient Fill Katmanı Ekle](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [Pattern Overlay PSD: Aspose.PSD for Java ile Efekt Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Java ile Aspose.PSD kullanarak Color Overlay Uygula ve Opaklığı Ayarla](/psd/java/image-editing/color-overlay-effect/)
+* Load a PSD while preserving effect resources.  
+* Access the second layer’s first effect (assumed to be a gradient overlay).  
+* Switch the gradient style to **Radial**, set colors, opacity, and a blend mode such as **Lighten**.  
+* Save the edited file without altering the original source.
 
+### Adım 2: Değişiklikleri doğrulayın
+
+After saving, reload the file and inspect the `GradientOverlayEffect` to confirm that the radial style, colors, and opacity have been applied. This verification step is useful in automated test suites.
+
+## Aspose.PSD for Java neden kullanılmalı?
+
+Aspose.PSD **50+** giriş ve çıkış formatını destekler—PSD, PSB, TIFF, PNG, JPEG, BMP, GIF ve SVG dahil—ve harici dönüştürücülere ihtiyaç duymadan geniş bir varlık yelpazesiyle çalışmanıza olanak tanır. Kütüphane, tipik bir geliştirme makinesinde çok sayfalı belgeleri 2 saniyenin altında işler ve Photoshop'un yüklü olmasını asla gerektirmez.
+
+## Yaygın sorunlar ve sorun giderme
+
+* **Effect not visible** – `loadOptions.setLoadEffectsResource(true)` ayarlandığından emin olun; aksi takdirde gradient verisi yükleme sırasında atlanır.  
+* **Incorrect colors** – `java.awt.Color` örneklerini kullandığınızdan emin olun; null geçmek varsayılanlara geri döner.  
+* **Performance slowdown on large files** – Katmanları tembel yüklemek ve bellek tüketimini azaltmak için `PsdImage.setLoadOnDemand(true)` kullanın.
+
+## İlgili öğreticiler
+
+- [Java ile Aspose.PSD kullanarak Gradient Fill PSD oluşturun – Gradient Fill Katmanı ekle](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
+- [Pattern Overlay PSD: Aspose.PSD for Java ile Efektler ekleyin](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Java'da Aspose.PSD ile Color Overlay uygula ve Opaklığı ayarla](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

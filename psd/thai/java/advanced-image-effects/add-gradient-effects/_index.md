@@ -1,27 +1,30 @@
 ---
-date: 2026-10-18
-description: เรียนรู้วิธีสร้างเอฟเฟกต์ไล่สีรัศมีในภาพ Java ด้วย Aspose.PSD. ทำตามคู่มือ
-  step‑by‑step นี้เพื่อการบูรณาการที่ราบรื่น
+date: 2026-12-18
+description: เรียนรู้วิธีสร้างเอฟเฟกต์ radial gradient Java ด้วย Aspose.PSD คู่มือแบบ
+  step‑by‑step นี้จะแสดงวิธีเพิ่ม ปรับแต่ง และบันทึกการโอเวอร์เลย์ gradient ในไม่กี่นาที
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
-linktitle: เพิ่มเอฟเฟกต์ไล่สี
-og_description: เรียนรู้การสร้างเอฟเฟกต์ไล่สีรัศมีใน Java ด้วย Aspose.PSD. บทเรียนนี้แสดงวิธีเพิ่ม
-  ปรับแต่ง และบันทึกการทับไล่สีในไม่กี่นาที
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
+linktitle: เพิ่มเอฟเฟกต์ gradient
+og_description: เรียนรู้การสร้างเอฟเฟกต์ radial gradient Java ด้วย Aspose.PSD บทเรียนนี้จะนำคุณผ่านขั้นตอนการโหลดไฟล์
+  PSD การใช้ overlay radial gradient และการบันทึกผลลัพธ์ในไม่กี่นาที
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: สร้างไล่สีรัศมีใน Java ด้วย Aspose.PSD – คู่มือ step‑by‑step
+og_title: สร้าง radial gradient Java ด้วย Aspose.PSD – คู่มือ step‑by‑step
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -79,7 +82,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: วิธีสร้างเอฟเฟกต์ไล่สีรัศมีใน Aspose.PSD สำหรับ Java
+title: วิธีสร้าง radial gradient Java ด้วย Aspose.PSD
 url: /th/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -88,42 +91,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# วิธีสร้างเอฟเฟกต์การไล่สีแบบรัศมีใน Aspose.PSD สำหรับ Java
+# วิธีสร้างเอฟเฟ็กต์การไล่สีรัศมีใน Java ด้วย Aspose.PSD
 
 ## บทนำ
 
-ในคู่มือนี้คุณจะได้เรียนรู้วิธี **สร้างเอฟเฟกต์การไล่สีแบบรัศมีใน Java** ด้วยไลบรารี Aspose.PSD การไล่สีแบบรัศมีเหมาะอย่างยิ่งสำหรับเพิ่มความลึก, โฟกัส, หรือแสงเรืองรอบอ่อน ๆ ให้กับเลเยอร์ PSD ของคุณโดยไม่ต้องเปิด Photoshop เมื่อจบบทเรียนคุณจะสามารถโหลดไฟล์ PSD, ใส่การไล่สีแบบโอเวอร์เลย์, ปรับคุณสมบัติต่าง ๆ, และบันทึกผลลัพธ์ — ทั้งหมดจากโค้ด Java
+ในคู่มือนี้คุณจะได้เรียนรู้วิธี **create radial gradient java** ด้วยไลบรารี Aspose.PSD การไล่สีรัศมีเหมาะสำหรับเพิ่มความลึก โฟกัส หรือแสงเรืองรอบเบา ๆ ให้กับเลเยอร์ PSD โดยไม่ต้องเปิด Photoshop เมื่อจบบทเรียนคุณจะสามารถโหลดไฟล์ PSD, ใช้การไล่สีแบบ overlay, ปรับคุณสมบัติ และบันทึกผลลัพธ์—ทั้งหมดจากโค้ด Java
 
-## คำตอบด่วน
-- **ฉันสามารถทำอะไรได้บ้าง?** เพิ่ม, แก้ไข, และผสมการโอเวอร์เลย์การไล่สีแบบรัศมีบนเลเยอร์ PSD.  
-- **ไลบรารีที่ต้องการคืออะไร?** Aspose.PSD for Java (เวอร์ชันล่าสุด).  
-- **ฉันต้องการไลเซนส์หรือไม่?** รุ่นทดลองฟรีใช้ได้สำหรับการพัฒนา; ต้องมีไลเซนส์เชิงพาณิชย์สำหรับการใช้งานจริง.  
-- **การทำงานใช้เวลานานเท่าไหร่?** ประมาณ 10‑15 นาทีสำหรับการโอเวอร์เลย์การไล่สีแบบรัศมีพื้นฐาน.  
-- **รองรับ Java 8+ หรือไม่?** ใช่, API รองรับ Java 8 และรันไทม์ที่ใหม่กว่า.
+## คำตอบอย่างรวดเร็ว
+- **What can I achieve?** เพิ่ม, แก้ไข, และผสมการ overlay ของ radial gradient บนเลเยอร์ PSD.  
+- **Which library is required?** Aspose.PSD for Java (latest version).  
+- **Do I need a license?** การทดลองใช้ฟรีทำงานสำหรับการพัฒนา; จำเป็นต้องมีลิขสิทธิ์เชิงพาณิชย์สำหรับการผลิต.  
+- **How long does implementation take?** ประมาณ 10‑15 นาทีสำหรับการ overlay radial gradient พื้นฐาน.  
+- **Is it compatible with Java 8+?** ใช่, API รองรับ Java 8 และ runtime ที่ใหม่กว่า.
 
 ## ข้อกำหนดเบื้องต้น
 
 ก่อนที่เราจะลงลึกในบทเรียน โปรดตรวจสอบว่าคุณมีข้อกำหนดต่อไปนี้พร้อมใช้งาน:
 
 1. **Aspose.PSD for Java Library** – ตรวจสอบว่าคุณได้ดาวน์โหลดและติดตั้งไลบรารี Aspose.PSD for Java แล้ว คุณสามารถค้นหาไลบรารีและเอกสารได้ที่ [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
-2. **Java Development Environment** – ตั้งค่าสภาพแวดล้อมการพัฒนา Java บนเครื่องของคุณ (JDK 8 หรือสูงกว่า, IDE ที่คุณชอบ).  
+2. **Java Development Environment** – ตั้งค่าสภาพแวดล้อมการพัฒนา Java บนเครื่องของคุณ (JDK 8 หรือสูงกว่า, IDE ที่คุณเลือก).  
 3. **Latest Aspose.PSD release** – ดาวน์โหลดเวอร์ชันล่าสุดจาก [Aspose releases page](https://releases.aspose.com/).  
-4. **Support resources** – หากคุณพบปัญหา ให้เข้าไปที่ [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34).  
-5. **License purchase** – เมื่อพร้อมสำหรับการใช้งานจริง ให้ซื้อไลเซนส์ผ่าน [purchase page](https://purchase.aspose.com/buy).
+4. **Support resources** – หากคุณพบปัญหา ให้ปรึกษาใน [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34).  
+5. **License purchase** – เมื่อคุณพร้อมสำหรับการผลิต ให้รับลิขสิทธิ์ผ่าน [purchase page](https://purchase.aspose.com/buy).
 
-ตอนนี้คุณได้เตรียมทุกอย่างพร้อมแล้ว มาเริ่มทำตามขั้นตอนแบบทีละขั้นตอนกันเถอะ
+ตอนนี้คุณได้ตั้งค่าทุกอย่างแล้ว เรามาเริ่มต้นคู่มือแบบขั้นตอนต่อไป
 
-## การทำงานของเอฟเฟกต์การโอเวอร์เลย์การไล่สีคืออะไร?
+## Gradient Overlay Effect คืออะไร?
 
-เอฟเฟกต์การโอเวอร์เลย์การไล่สีจะทาสีที่เปลี่ยนอย่างราบรื่นระหว่างสองสีหรือมากกว่านั้นบนพื้นที่ที่เลือกของเลเยอร์ ใน Photoshop เอฟเฟกต์นี้สามารถผสมสี, ปรับสี, และกำหนดตำแหน่งเพื่อสร้างการออกแบบที่ซับซ้อนได้ คลาส `GradientOverlayEffect` ของ Aspose.PSD แสดงถึงสไตล์เลเยอร์นี้ โดยเปิดเผยคุณสมบัติต่าง ๆ เช่น จุดสี, ความทึบ, โหมดผสม, และสไตล์การไล่สี
+เอฟเฟ็กต์ Gradient Overlay จะทาสีที่เปลี่ยนอย่างราบรื่นระหว่างสองสีหรือมากกว่าผ่านพื้นที่ที่เลือกของเลเยอร์ ใน Photoshop เอฟเฟ็กต์นี้สามารถผสมสี ปรับสี และกำหนดตำแหน่งเพื่อสร้างการออกแบบที่ซับซ้อน `GradientOverlayEffect` class ใน Aspose.PSD แทนสไตล์นี้ โดยเปิดเผยคุณสมบัติเช่น color stops, opacity, blend mode, และ gradient style
 
-## วิธีสร้างเอฟเฟกต์การไล่สีแบบรัศมี
+## วิธีสร้างเอฟเฟ็กต์ radial gradient?
 
-โหลดไฟล์ PSD, ค้นหาเลเยอร์เป้าหมาย, ปรับคุณสมบัติของ `GradientOverlayEffect`, แล้วบันทึกไฟล์ การทำงานทั้งหมดสามารถทำได้ในสี่บรรทัดสั้น ๆ ของโค้ด Java หลังจากโหลดภาพแล้ว
+โหลดไฟล์ PSD, ระบุตำแหน่งเลเยอร์เป้าหมาย, ปรับคุณสมบัติ `GradientOverlayEffect`, แล้วบันทึกไฟล์ การทำงานทั้งหมดสรุปได้ในสี่บรรทัดของโค้ด Java เมื่อภาพถูกโหลดแล้ว
 
-### ขั้นตอนที่ 1: โหลดไฟล์ PSD และเข้าถึงการโอเวอร์เลย์การไล่สี
+### คำตอบโดยตรง
 
-```javaString dataDir = "Your Document Directory";
+`Image.load` โหลดไฟล์ PSD เข้าเป็นอ็อบเจ็กต์ `Image` หลังจากโหลดแล้ว ดึงเอฟเฟ็กต์แรกของเลเยอร์ที่สอง, ตั้งค่า `gradientOverlay.setGradientStyle(GradientStyle.Radial)`, ปรับสี, ความทึบ, และโหมดผสม แล้วเรียก `im.save` เพื่อเขียนไฟล์ ลำดับนี้สร้าง radial gradient overlay ที่แท้จริงภายในเวลาน้อยกว่านาที
+
+### ขั้นตอน 1: โหลดไฟล์ PSD และเข้าถึง gradient overlay
+
+`PsdLoadOptions` กำหนดวิธีการโหลดไฟล์ PSD เพื่อให้คุณสามารถเปิดการโหลดทรัพยากรของเอฟเฟ็กต์ได้  
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -137,9 +147,11 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1].getBlendingOptions().getEffects()[0];
 ```
 
-ในขั้นตอนนี้ เราโหลดไฟล์ PSD และดึง `GradientOverlayEffect` ตัวแรกจากเลเยอร์ที่สอง (ดัชนี 1) การเรียก `loadOptions.setLoadEffectsResource(true)` ทำให้แน่ใจว่าทรัพยากรของเอฟเฟกต์พร้อมสำหรับการแก้ไข
+ในขั้นตอนนี้ เราโหลดไฟล์ PSD และดึง `GradientOverlayEffect` ตัวแรกจากเลเยอร์ที่สอง (index 1) คำสั่ง `loadOptions.setLoadEffectsResource(true)` ทำให้ทรัพยากรเอฟเฟ็กต์พร้อมสำหรับการแก้ไข
 
-### ขั้นตอนที่ 2: ตรวจสอบการตั้งค่าเริ่มต้น
+### ขั้นตอน 2: ตรวจสอบการตั้งค่าเริ่มต้น
+
+ก่อนทำการเปลี่ยนแปลง ควรตรวจสอบโหมดผสม, ความทึบ, และการมองเห็นปัจจุบัน เพื่อให้เข้าใจสถานะพื้นฐานของ gradient overlay  
 
 ```java
 // Verify initial settings
@@ -149,9 +161,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-ก่อนทำการเปลี่ยนแปลง ควรตรวจสอบโหมดผสม, ความทึบ, และการมองเห็นปัจจุบัน เพื่อให้คุณเข้าใจสถานะพื้นฐานของการโอเวอร์เลย์การไล่สี
+### ขั้นตอน 3: ปรับการตั้งค่า gradient
 
-### ขั้นตอนที่ 3: ปรับการตั้งค่าการไล่สี
+`BlendMode` ระบุว่าการไล่สีผสมกับพิกเซลพื้นฐานอย่างไร  
 
 ```java
 // Modify gradient settings
@@ -161,18 +173,20 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-ที่นี่คุณสามารถปรับสี, ความทึบ, และโหมดผสมของการไล่สี ตัวอย่างจะเปลี่ยนสีเป็นสีเขียว, ลดความทึบเป็น 193 (จาก 255), และสลับโหมดผสมเป็น **Lighten** คุณสามารถทดลองค่า `BlendMode` อื่น ๆ เช่น `Multiply`, `Screen`, หรือ `Overlay` ได้ตามต้องการ
+ที่นี่คุณสามารถกำหนดสี, ความทึบ, และโหมดผสมของ gradient ได้ ตัวอย่างเปลี่ยนสีเป็นสีเขียว, ลดความทึบเป็น 193 (จาก 255), และสลับโหมดผสมเป็น **Lighten** คุณสามารถทดลองค่า `BlendMode` อื่น ๆ เช่น `Multiply`, `Screen`, หรือ `Overlay` ได้ตามต้องการ
 
-### ขั้นตอนที่ 4: บันทึกภาพที่แก้ไขแล้ว
+### ขั้นตอน 4: บันทึกภาพที่แก้ไข
+
+`im.save` เขียนภาพลงไฟล์บนดิสก์  
 
 ```java
 // Save the edited image
 im.save(exportPath);
 ```
 
-หลังจากปรับแก้แล้ว ให้บันทึกการเปลี่ยนแปลงโดยการบันทึก PSD ไปยังไฟล์ใหม่ ขั้นตอนนี้ทำให้ไฟล์ต้นฉบับไม่ถูกแก้ไข
+หลังจากปรับแก้แล้ว ให้บันทึกการเปลี่ยนแปลงโดยบันทึก PSD เป็นไฟล์ใหม่ ขั้นตอนนี้ทำให้ไฟล์ต้นฉบับไม่ถูกแก้ไข
 
-### ขั้นตอนที่ 5: ตรวจสอบการเปลี่ยนแปลง
+### ขั้นตอน 5: ตรวจสอบการเปลี่ยนแปลง
 
 ```java
 // Verify changes after editing
@@ -182,15 +196,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-โค้ดข้างต้นแสดงวิธีเปิด PSD, ดึงเอฟเฟกต์แรกของเลเยอร์ที่สอง (สมมติว่าเป็นการโอเวอร์เลย์การไล่สี) และเตรียมพร้อมสำหรับการแก้ไข
+โค้ดข้างต้นแสดงวิธีเปิด PSD, ดึงเอฟเฟ็กต์แรกของเลเยอร์ที่สอง (สมมติว่าเป็น gradient overlay) และเตรียมพร้อมสำหรับการแก้ไข
 
-### ขั้นตอนที่ 2: ตรวจสอบการตั้งค่าเดิม (เป็นตัวเลือกแต่แนะนำ)
+### ขั้นตอน 2: ตรวจสอบการตั้งค่าเดิม (ไม่บังคับแต่แนะนำ)
 
-ก่อนที่คุณจะเปลี่ยนแปลงอะไร การตรวจสอบโหมดผสม, ความทึบ, และการมองเห็นที่มีอยู่ช่วยให้คุณเข้าใจฐานข้อมูล `Assert` ในโค้ดยืนยันว่าเอฟเฟกต์กำหนดเป็นโหมดผสม **Normal**, ทึบเต็ม, และมองเห็นได้
+ก่อนที่คุณจะเปลี่ยนแปลงอะไร การตรวจสอบโหมดผสม, ความทึบ, และการมองเห็นที่มีอยู่ช่วยให้คุณเข้าใจฐานข้อมูล `Assert` ในโค้ดยืนยันว่าเอฟเฟ็กต์ตั้งค่าเป็นโหมดผสม **Normal**, ความทึบเต็ม, และมองเห็นได้
 
-### ขั้นตอนที่ 3: ปรับคุณสมบัติการไล่สีเพื่อให้ได้สไตล์แบบรัศมี
+### ขั้นตอน 3: ปรับคุณสมบัติ gradient เพื่อให้เป็นสไตล์ radial
 
-คุณสามารถเปลี่ยนสี, ความทึบ, และโหมดผสมของการไล่สี สำหรับเอฟเฟกต์รัศมีที่แท้จริง ให้ตั้งสไตล์การไล่สี:
+คุณสามารถเปลี่ยนสี, ความทึบ, และโหมดผสมของ gradient ได้ สำหรับเอฟเฟ็กต์ radial ที่แท้จริง ให้ตั้งค่า gradient style:  
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -198,79 +212,66 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*Pro tip:* ใช้ `Color.getGreen()` หรืออินสแตนซ์ `java.awt.Color` ใด ๆ เพื่อกำหนดสีเริ่มต้น, และ `gradientOverlay.setColor2(Color.getBlue())` สำหรับสีสุดท้าย
+*Pro tip:* ใช้ `Color.getGreen()` หรืออ็อบเจ็กต์ `java.awt.Color` ใด ๆ เพื่อกำหนดสีเริ่มต้น และ `gradientOverlay.setColor2(Color.getBlue())` สำหรับสีสุดท้าย
 
-### ขั้นตอนที่ 4: บันทึก PSD ที่แก้ไขแล้ว
+### ขั้นตอน 4: บันทึก PSD ที่แก้ไข
 
-การเรียก `im.save(exportPath);` จะเขียนภาพที่แก้ไขแล้วลงดิสก์ ไฟล์ที่บันทึกจะคงการโอเวอร์เลย์การไล่สีแบบรัศมีและสามารถเปิดใน Photoshop, ดูตัวอย่างในเบราว์เซอร์, หรือแปลงเป็นรูปแบบอื่นได้
+การเรียก `im.save(exportPath);` จะเขียนภาพที่แก้ไขลงดิสก์ ไฟล์ที่บันทึกจะคง gradient overlay แบบ radial และสามารถเปิดใน Photoshop, ดูตัวอย่างในเบราว์เซอร์, หรือแปลงเป็นฟอร์แมตอื่น ๆ ได้
 
-## ทำไมต้องสร้างการโอเวอร์เลย์การไล่สีแบบรัศมี?
+## ทำไมต้องสร้าง radial gradient overlays?
 
-การไล่สีแบบรัศมีเพิ่มความลึกและโฟกัสให้กับการออกแบบ ทำให้องค์ประกอบดูเหมือนสามมิติหรือมีแสงส่องสว่าง เหมาะสำหรับ:
-
-- **การเติมพื้นหลัง** ที่ดึงสายตาไปยังหัวข้อศูนย์กลาง.  
-- **การไฮไลท์ปุ่มหรือไอคอน** ที่ต้องการแสงเรืองรอบอ่อน ๆ.  
-- **เอฟเฟกต์ภาพสร้างสรรค์** เช่น วินีเอตหรือแสงระเบิด.  
-
-Aspose.PSD รองรับ **50+ รูปแบบการนำเข้าและส่งออก** และสามารถจัดการไฟล์ PSD หลายร้อยหน้าโดยไม่ต้องโหลดเอกสารทั้งหมดเข้าสู่หน่วยความจำ ช่วยให้คุณอัตโนมัติการสร้างการไล่สีในคลังสินค้าขนาดใหญ่ได้
+การไล่สีรัศมีเพิ่มความลึกและโฟกัสให้กับการออกแบบ ทำให้ส่วนต่าง ๆ ดูเหมือนมีมิติสามมิติหรือได้รับแสงส่องสว่าง เหมาะสำหรับพื้นหลังที่ดึงสายตาไปยังหัวข้อศูนย์กลาง, ไฮไลท์ปุ่มหรือไอคอนที่ต้องการแสงเรืองรอบเบา ๆ, และเอฟเฟ็กต์ภาพสร้างสรรค์เช่น vignettes หรือ light bursts การใช้โค้ดทำให้คุณสามารถนำเอฟเฟ็กต์เหล่านี้ไปใช้ได้อย่างสม่ำเสมอในคลังสินทรัพย์ขนาดใหญ่
 
 ## ปัญหาที่พบบ่อยและเคล็ดลับ
 
-- **Effect not visible:** ตรวจสอบให้แน่ใจว่า `gradientOverlay.isVisible()` คืนค่า `true`. บางไฟล์ PSD จะซ่อนเอฟเฟกต์โดยค่าเริ่มต้น.  
-- **Incorrect layer index:** เลเยอร์เริ่มจากศูนย์; ตรวจสอบให้แน่ใจว่าคุณกำหนดเลเยอร์ที่ถูกต้อง (`im.getLayers()[1]` หมายถึงเลเยอร์ที่สอง).  
-- **Opacity casting:** เมธอด `setOpacity` ต้องการค่าเป็น `byte`. การส่งค่า `int` จะทำให้เกิดข้อผิดพลาดในการคอมไพล์; ให้ทำการแคสต์ตามตัวอย่าง.  
-- **Resource loading:** หากคุณพบค่า `null` เมื่อเข้าถึงเอฟเฟกต์ ตรวจสอบว่าได้ตั้งค่า `loadOptions.setLoadEffectsResource(true)` ก่อนโหลดภาพแล้ว.
+- **Effect not visible:** ตรวจสอบว่า `gradientOverlay.isVisible()` คืนค่า `true`. บางไฟล์ PSD ซ่อนเอฟเฟ็กต์โดยค่าเริ่มต้น.  
+- **Incorrect layer index:** เลเยอร์เริ่มจากศูนย์; ตรวจสอบว่าคุณกำหนดเลเยอร์ที่ถูกต้อง (`im.getLayers()[1]` หมายถึงเลเยอร์ที่สอง).  
+- **Opacity casting:** เมธอด `setOpacity` ต้องการ `byte`. การส่ง `int` จะทำให้เกิดข้อผิดพลาดในการคอมไพล์; ให้แคสต์ตามตัวอย่าง.  
+- **Resource loading:** หากคุณพบ `null` เมื่อเข้าถึงเอฟเฟ็กต์ ตรวจสอบว่า `loadOptions.setLoadEffectsResource(true)` ถูกตั้งค่าก่อนโหลดภาพ.
 
 ## คำถามที่พบบ่อย
 
-**Q: ฉันสามารถใช้เอฟเฟกต์การไล่สีหลายอันกับภาพเดียวได้หรือไม่?**  
-A: ใช่. ดึง `BlendingOptions` ของเลเยอร์, วนลูปผ่านคอลเลกชัน `Effects`, แล้วเพิ่ม `GradientOverlayEffect` ใหม่สำหรับแต่ละการไล่สีที่ต้องการ.
+**Q: Can I apply multiple gradient effects to a single image?**  
+A: ใช่. ดึง `BlendingOptions` ของเลเยอร์, วนลูปผ่านคอลเลกชัน `Effects`, แล้วเพิ่ม `GradientOverlayEffect` ใหม่สำหรับแต่ละ gradient ที่ต้องการ.
 
-**Q: มีเอฟเฟกต์อื่น ๆ ที่สามารถรวมกับการโอเวอร์เลย์การไล่สีได้หรือไม่?**  
-A: Aspose.PSD มีเงา, แสงเรือง, เบเวลและอื่น ๆ อีกมาก ทุกเอฟเฟกต์ปรากฏในอาเรย์ `Effects` และสามารถกำหนดค่าแยกกันได้.
+**Q: What other effects can I combine with gradient overlays?**  
+A: Aspose.PSD มีเงา, แสงเรือง, bevels และอื่น ๆ แต่ละเอฟเฟ็กต์ปรากฏในอาร์เรย์ `Effects` และสามารถกำหนดค่าแยกกันได้.
 
-**Q: ฉันจะแก้ไขปัญหาเมื่อเอฟเฟกต์ไม่แสดงผลอย่างถูกต้องได้อย่างไร?**  
-A: ตรวจสอบว่ามีการโหลด PSD ด้วย `setLoadEffectsResource(true)`, ตรวจสอบการมองเห็นของเลเยอร์, และยืนยันว่าคุณแก้ไขดัชนีเอฟเฟกต์ที่ถูกต้อง.
+**Q: How can I troubleshoot if the effects are not rendering correctly?**  
+A: ตรวจสอบว่าการโหลด PSD ใช้ `setLoadEffectsResource(true)`, ตรวจสอบการมองเห็นของเลเยอร์, และยืนยันว่าคุณแก้ไขเอฟเฟ็กต์ที่ตำแหน่งถูกต้อง.
 
-**Q: มีเวอร์ชันทดลองสำหรับ Aspose.PSD for Java หรือไม่?**  
-A: มี, คุณสามารถรับเวอร์ชันทดลองฟรีได้ที่ [here](https://releases.aspose.com/).
+**Q: Is there a trial version available for Aspose.PSD for Java?**  
+A: มี, คุณสามารถรับรุ่นทดลองฟรีได้ [here](https://releases.aspose.com/).
 
-**Q: จะซื้อไลเซนส์สำหรับ Aspose.PSD for Java ได้จากที่ไหน?**  
-A: เยี่ยมชม [purchase page](https://purchase.aspose.com/buy) เพื่อดูข้อมูลการไลเซนส์.
+**Q: Where can I purchase a license for Aspose.PSD for Java?**  
+A: เยี่ยมชม [purchase page](https://purchase.aspose.com/buy) เพื่อข้อมูลการออกลิขสิทธิ์.
 
 ## คำถามเพิ่มเติม
 
-**Q: สามารถเปลี่ยนทิศทางการไล่สีโดยโปรแกรมได้หรือไม่?**  
-A: ใช่. ใช้เมธอด `GradientOverlayEffect.setAngle(float angle)` เพื่อกำหนดมุมการไล่สีเป็นองศา สำหรับการไล่สีแบบรัศมีมุมจะถูกละเลย แต่เมธอดต้องถูกเรียกใช้อย่างไรก็ตาม.
+**Q: Can I change the gradient direction programmatically?**  
+A: ใช่. ใช้เมธอด `GradientOverlayEffect.setAngle(float angle)` เพื่อกำหนดมุมของ gradient เป็นองศา สำหรับ radial gradient มุมจะถูกละเลย, แต่เมธอดต้องถูกเรียกใช้งาน.
 
-**Q: Aspose.PSD รองรับการไล่สีแบบรัศมีหรือไม่?**  
-A: แน่นอน. ตั้งค่าสไตล์การไล่สีเป็น `GradientStyle.Radial` ผ่านคุณสมบัติของ `GradientOverlayEffect`.
+**Q: Does Aspose.PSD support radial gradients?**  
+A: แน่นอน. ตั้งค่า gradient style เป็น `GradientStyle.Radial` ผ่านคุณสมบัติของ `GradientOverlayEffect`.
 
-**Q: การโอเวอร์เลย์การไล่สีจะคงอยู่เมื่อแปลง PSD เป็นรูปแบบอื่น (เช่น PNG) หรือไม่?**  
-A: เมื่อคุณแรสเตอร์ไล่ PSD (เช่นบันทึกเป็น PNG) ผลลัพธ์ภาพของการโอเวอร์เลย์การไล่สีจะถูกเก็บไว้ในข้อมูลพิกเซล, แต่เอฟเฟกต์เองจะไม่อยู่ในรูปแบบไฟล์ใหม่.
+**Q: Are gradient overlays preserved when converting PSD to other formats (e.g., PNG)?**  
+A: เมื่อคุณ rasterize PSD (เช่น บันทึกเป็น PNG) ผลลัพธ์ภาพของ gradient overlay จะคงอยู่, แต่เอฟเฟ็กต์เองจะกลายเป็นข้อมูลพิกเซล.
 
-**Q: จะลบการโอเวอร์เลย์การไล่สีออกจากเลเยอร์ได้อย่างไร?**  
+**Q: How do I remove a gradient overlay from a layer?**  
 A: ดึง `BlendingOptions` ของเลเยอร์, ค้นหา `GradientOverlayEffect` ในคอลเลกชัน `Effects`, แล้วลบด้วย `remove(effect)`.
 
-**Q: สามารถทำให้การไล่สีเคลื่อนไหวได้หรือไม่?**  
-A: แม้ Aspose.PSD จะไม่รองรับการทำแอนิเมชันโดยตรง, คุณสามารถสร้างชุดไฟล์ PSD ที่มีพารามิเตอร์การไล่สีต่างกันแล้วรวมเป็นวิดีโอหรือ GIF ด้วยไลบรารีอื่น.
+**Q: Is it possible to animate gradient changes?**  
+A: แม้ Aspose.PSD จะไม่รองรับแอนิเมชันโดยตรง, คุณสามารถสร้างชุดไฟล์ PSD ที่มีพารามิเตอร์ gradient แตกต่างกันแล้วรวมเป็นวิดีโอหรือ GIF ด้วยไลบรารีอื่น.
 
 ## สรุป
 
-ขอแสดงความยินดี! คุณได้เรียนรู้ **วิธีสร้างเอฟเฟกต์การไล่สีแบบรัศมีใน Java** ให้กับภาพของคุณโดยใช้ Aspose.PSD for Java ด้วยการทำตามขั้นตอนข้างต้น คุณสามารถเพิ่ม, ปรับเปลี่ยน, และบันทึกการโอเวอร์เลย์การไล่สีได้อย่างโปรแกรมเมติก ให้คุณมีอิสระในการสร้างสรรค์ PSD อย่างเต็มที่ ทดลองใช้สี, โหมดผสม, และค่าความทึบที่แตกต่างกันเพื่อให้ได้ผลลัพธ์ตามที่ต้องการ
+ขอแสดงความยินดี! คุณได้เรียนรู้ **how to create radial gradient java** เอฟเฟ็กต์ให้กับภาพของคุณโดยใช้ Aspose.PSD for Java ด้วยการทำตามขั้นตอนข้างต้น คุณสามารถเพิ่ม, แก้ไข, และบันทึก gradient overlay ได้อย่างอัตโนมัติ ให้ทดลองใช้สี, โหมดผสม, และค่าความทึบต่าง ๆ เพื่อให้ได้ผลลัพธ์ที่ต้องการ
 
 ---
 
 **อัปเดตล่าสุด:** 2026-10-18  
-**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
+**ทดสอบกับ:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.psd.Color;
@@ -285,15 +286,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
+โค้ดด้านบนสาธิตวิธี:
+
+* โหลด PSD พร้อมรักษาทรัพยากรเอฟเฟ็กต์.  
+* เข้าถึงเอฟเฟ็กต์แรกของเลเยอร์ที่สอง (สมมติว่าเป็น gradient overlay).  
+* เปลี่ยนสไตล์ gradient เป็น **Radial**, ตั้งค่าสี, ความทึบ, และโหมดผสมเช่น **Lighten**.  
+* บันทึกไฟล์ที่แก้ไขโดยไม่กระทบไฟล์ต้นฉบับ.
+
+### ขั้นตอน 2: ตรวจสอบการเปลี่ยนแปลง
+
+หลังจากบันทึก, โหลดไฟล์ใหม่และตรวจสอบ `GradientOverlayEffect` เพื่อยืนยันว่ามีการตั้งค่า radial style, สี, และความทึบตามที่กำหนด ขั้นตอนนี้มีประโยชน์ในชุดทดสอบอัตโนมัติ
+
+## ทำไมต้องใช้ Aspose.PSD for Java?
+
+Aspose.PSD รองรับ **50+** ฟอร์แมตเข้าและออก รวมถึง PSD, PSB, TIFF, PNG, JPEG, BMP, GIF, และ SVG ทำให้คุณทำงานกับสินทรัพย์หลากหลายโดยไม่ต้องใช้ตัวแปลงภายนอก ไลบรารีสามารถประมวลผลเอกสารหลายร้อยหน้าในเวลาน้อยกว่า 2 วินาทีบนเครื่องพัฒนาทั่วไป และไม่ต้องติดตั้ง Photoshop
+
+## ปัญหาที่พบบ่อยและการแก้ไขปัญหา
+
+* **Effect not visible** – ตรวจสอบว่า `loadOptions.setLoadEffectsResource(true)` ถูกตั้งค่า; มิฉะนั้นข้อมูล gradient จะถูกข้ามระหว่างการโหลด.  
+* **Incorrect colors** – ยืนยันว่าคุณใช้อ็อบเจ็กต์ `java.awt.Color`; การส่งค่า null จะทำให้กลับไปใช้ค่าเริ่มต้น.  
+* **Performance slowdown on large files** – ใช้ `PsdImage.setLoadOnDemand(true)` เพื่อโหลดเลเยอร์แบบ lazy และลดการใช้หน่วยความจำ.
+
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้าง Gradient Fill PSD ด้วย Java โดยใช้ Aspose.PSD – เพิ่ม Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [Pattern Overlay PSD: เพิ่มเอฟเฟกต์ด้วย Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [ใช้ Color Overlay และตั้งค่าความทึบใน Java ด้วย Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
+- [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
+- [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

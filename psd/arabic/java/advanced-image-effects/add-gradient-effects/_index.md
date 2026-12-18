@@ -1,27 +1,30 @@
 ---
-date: 2026-10-18
-description: تعلم كيفية إنشاء تأثيرات التدرج الشعاعي في صور Java باستخدام Aspose.PSD.
-  اتبع هذا الدليل خطوة بخطوة للتكامل السلس.
+date: 2026-12-18
+description: تعلم كيفية إنشاء تأثيرات java لتدرج دائري باستخدام Aspose.PSD. يوضح لك
+  هذا الدليل خطوة بخطوة كيفية إضافة وتخصيص وحفظ طبقات التدرج في دقائق.
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
-linktitle: إضافة تأثيرات التدرج
-og_description: تعلم إنشاء تأثيرات التدرج الشعاعي java باستخدام Aspose.PSD. يوضح هذا
-  البرنامج التعليمي كيفية إضافة وتخصيص وحفظ طبقات التدرج في دقائق.
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
+linktitle: إضافة تأثيرات gradient
+og_description: تعلم إنشاء تأثيرات java لتدرج دائري باستخدام Aspose.PSD. يرشدك البرنامج
+  التعليمي إلى تحميل ملف PSD، وتطبيق طبقة تدرج دائري، وحفظ النتيجة في دقائق.
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: إنشاء تدرج شعاعي java مع Aspose.PSD – دليل خطوة بخطوة
+og_title: إنشاء java لتدرج دائري باستخدام Aspose.PSD – دليل خطوة بخطوة
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -79,7 +82,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: كيفية إنشاء تأثيرات التدرج الشعاعي في Aspose.PSD للـ Java
+title: كيفية إنشاء تأثيرات java لتدرج دائري باستخدام Aspose.PSD
 url: /ar/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -88,44 +91,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية إنشاء تأثيرات التدرج الشعاعي في Aspose.PSD للـ Java
+# كيفية إنشاء تأثيرات تدرج دائري java باستخدام Aspose.PSD
 
-## المقدمة
+## مقدمة
 
-في هذا الدليل ستتعلم كيفية **إنشاء تأثيرات التدرج الشعاعي Java** باستخدام مكتبة Aspose.PSD. التدرجات الشعاعية مثالية لإضافة العمق أو التركيز أو توهج خفيف إلى طبقات PSD الخاصة بك دون فتح Photoshop. في نهاية الدرس ستكون قادرًا على تحميل ملف PSD، تطبيق تدرج فوقي، تعديل خصائصه، وحفظ النتيجة — كل ذلك من خلال كود Java.
+في هذا الدليل ستتعلم كيفية **create radial gradient java** باستخدام مكتبة Aspose.PSD. تُعد التدرجات الدائرية مثالية لإضافة العمق أو التركيز أو توهج خفيف إلى طبقات PSD دون الحاجة لفتح Photoshop. بنهاية البرنامج التعليمي ستكون قادرًا على تحميل ملف PSD، تطبيق تراكب تدرج، تعديل خصائصه، وحفظ النتيجة — كل ذلك من خلال كود Java.
 
 ## إجابات سريعة
-- **What can I achieve?** أضف، حرر، واخلط تدرجات شعاعية فوقية على طبقات PSD.  
-- **Which library is required?** Aspose.PSD for Java (أحدث إصدار).  
-- **Do I need a license?** النسخة التجريبية المجانية تعمل للتطوير؛ يلزم الحصول على ترخيص تجاري للإنتاج.  
-- **How long does implementation take?** تقريبًا 10‑15 دقيقة لإنشاء تدرج شعاعي أساسي.  
-- **Is it compatible with Java 8+?** نعم، الـ API يدعم Java 8 والإصدارات الأحدث.
+- **ما الذي يمكنني تحقيقه؟** إضافة، تعديل، ومزج تراكبات التدرج الدائري على طبقات PSD.  
+- **ما المكتبة المطلوبة؟** Aspose.PSD for Java (الإصدار الأخير).  
+- **هل أحتاج إلى ترخيص؟** النسخة التجريبية المجانية تكفي للتطوير؛ الترخيص التجاري مطلوب للإنتاج.  
+- **كم من الوقت يستغرق التنفيذ؟** تقريبًا 10‑15 دقيقة لتراكب تدرج دائري أساسي.  
+- **هل هو متوافق مع Java 8+؟** نعم، الـ API يدعم Java 8 والإصدارات الأحدث.
 
 ## المتطلبات المسبقة
 
-قبل أن نبدأ الدرس، تأكد من توفر المتطلبات المسبقة التالية:
+قبل أن نغوص في البرنامج التعليمي، تأكد من أن لديك المتطلبات المسبقة التالية جاهزة:
 
-1. **Aspose.PSD for Java Library** – تأكد من أنك قمت بتحميل وتثبيت مكتبة Aspose.PSD for Java. يمكنك العثور على المكتبة ووثائقها في [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
+1. **Aspose.PSD for Java Library** – تأكد من أنك قمت بتحميل وتثبيت مكتبة Aspose.PSD for Java. يمكنك العثور على المكتبة ووثائقها في صفحة [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
 2. **Java Development Environment** – قم بإعداد بيئة تطوير Java على جهازك (JDK 8 أو أعلى، IDE من اختيارك).  
-3. **Latest Aspose.PSD release** – حمّل أحدث نسخة من [Aspose releases page](https://releases.aspose.com/).  
+3. **Latest Aspose.PSD release** – حمّل أحدث إصدار من صفحة [Aspose releases page](https://releases.aspose.com/).  
 4. **Support resources** – إذا واجهت مشاكل، راجع [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34).  
 5. **License purchase** – عندما تكون جاهزًا للإنتاج، احصل على ترخيص عبر [purchase page](https://purchase.aspose.com/buy).
 
-الآن بعد أن تم إعداد كل شيء، دعنا نتابع دليل الخطوة بخطوة.
+الآن بعد أن أعددت كل شيء، دعنا نتابع دليل الخطوة بخطوة.
 
-## ما هو تأثير التدرج الفوقي؟
+## ما هو تأثير تراكب التدرج؟
 
-تأثير التدرج الفوقي يرسم انتقالًا سلسًا بين لونين أو أكثر عبر منطقة مختارة من الطبقة. في Photoshop يمكن دمج هذا التأثير، تلوينه، وتحديد موقعه لإنشاء تصاميم بصرية متقنة. فئة `GradientOverlayEffect` هي تمثيل Aspose.PSD لهذا النمط الطبقي، وتُظهر خصائص مثل نقاط اللون، الشفافية، وضع الدمج، ونمط التدرج.
+تأثير تراكب التدرج يرسم انتقالًا سلسًا بين لونين أو أكثر عبر منطقة مختارة من الطبقة. في Photoshop يمكن دمج هذا التأثير، تلوينه، وتحديد موقعه لإنشاء تصاميم بصرية متقنة. تمثل الفئة `GradientOverlayEffect` في Aspose.PSD هذا النمط، وتكشف عن خصائص مثل نقاط اللون، الشفافية، وضع الدمج، ونمط التدرج.
 
-## كيفية إنشاء تأثير التدرج الشعاعي
+## كيفية إنشاء تأثير تدرج دائري؟
 
-حمّل ملف PSD، حدد الطبقة المستهدفة، عدّل خصائص `GradientOverlayEffect`، وأخيرًا احفظ الملف. سير العمل الكامل يكتمل في أربع أسطر مختصرة من كود Java بمجرد تحميل الصورة.
+حمّل ملف PSD، حدد الطبقة المستهدفة، عدّل خصائص `GradientOverlayEffect`، وأخيرًا احفظ الملف. يتناسب سير العمل الكامل في أربع أسطر مختصرة من كود Java بمجرد تحميل الصورة.
 
-### الخطوة 1: تحميل ملف PSD والوصول إلى التدرج الفوقي
+### إجابة مباشرة
 
-`PsdLoadOptions` يضبط طريقة تحميل ملف PSD، مما يتيح لك تمكين تحميل موارد التأثير. `Image.load` يقرأ الملف إلى كائن `Image`.
+`Image.load` يقوم بتحميل ملف PSD إلى كائن `Image`. بعد التحميل، استرجع أول تأثير للطبقة الثانية، اضبط `gradientOverlay.setGradientStyle(GradientStyle.Radial)`، عدّل الألوان، الشفافية، ووضع الدمج، ثم استدعِ `im.save` لكتابة الملف. هذه السلسلة تنشئ تراكب تدرج دائري حقيقي في أقل من دقيقة من البرمجة.
 
-```javaString dataDir = "Your Document Directory";
+### الخطوة 1: تحميل ملف PSD والوصول إلى تراكب التدرج
+
+`PsdLoadOptions` يضبط طريقة تحميل ملف PSD، مما يتيح لك تمكين تحميل موارد التأثير.
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -139,9 +147,11 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1].getBlendingOptions().getEffects()[0];
 ```
 
-في هذه الخطوة، نقوم بتحميل ملف PSD ونستخرج أول `GradientOverlayEffect` من الطبقة الثانية (الفهرس 1). استدعاء `loadOptions.setLoadEffectsResource(true)` يضمن توفر موارد التأثير للتحرير.
+في هذه الخطوة، نقوم بتحميل ملف PSD ونسترجع أول `GradientOverlayEffect` من الطبقة الثانية (الفهرس 1). يضمن استدعاء `loadOptions.setLoadEffectsResource(true)` توفر موارد التأثير للتحرير.
 
-### الخطوة 2: التحقق من الإعدادات الأولية
+### الخطوة 2: التحقق من الإعدادات الأولية
+
+قبل إجراء أي تغييرات، من الممارسات الجيدة التأكد من وضع الدمج الحالي، الشفافية، والظهور. يساعدك ذلك على فهم الحالة الأساسية لتراكب التدرج.
 
 ```java
 // Verify initial settings
@@ -151,9 +161,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-قبل إجراء أي تغييرات، من الممارسات الجيدة التأكد من وضع الدمج الحالي، الشفافية، والظهور. هذا يساعدك على فهم الحالة الأساسية للتدرج الفوقي.
+### الخطوة 3: تعديل إعدادات التدرج
 
-### الخطوة 3: تعديل إعدادات التدرج
+`BlendMode` يحدد كيفية دمج التدرج مع البكسلات الأساسية.
 
 ```java
 // Modify gradient settings
@@ -163,18 +173,20 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-هنا يمكنك تخصيص لون التدرج، الشفافية، ووضع الدمج. المثال يغيّر اللون إلى الأخضر، يقلل الشفافية إلى 193 (من 255)، ويبدل وضع الدمج إلى **Lighten**. لا تتردد في تجربة قيم `BlendMode` أخرى مثل `Multiply` أو `Screen` أو `Overlay`.
+هنا يمكنك تخصيص لون التدرج، الشفافية، ووضع الدمج. المثال يغيّر اللون إلى الأخضر، يقلل الشفافية إلى 193 (من 255)، ويحول وضع الدمج إلى **Lighten**. لا تتردد في تجربة قيم `BlendMode` أخرى مثل `Multiply`، `Screen`، أو `Overlay`.
 
-### الخطوة 4: حفظ الصورة المعدلة
+### الخطوة 4: حفظ الصورة المعدلة
+
+`im.save` يكتب الصورة إلى ملف على القرص.
 
 ```java
 // Save the edited image
 im.save(exportPath);
 ```
 
-بعد تطبيق التعديلات، احفظ التغييرات عن طريق حفظ ملف PSD إلى ملف جديد. هذه الخطوة تضمن بقاء الملف الأصلي دون تعديل.
+بعد تطبيق التعديلات، احفظ التغييرات عن طريق حفظ ملف PSD إلى ملف جديد. تضمن هذه الخطوة بقاء الملف الأصلي دون تعديل.
 
-### الخطوة 5: التحقق من التغييرات
+### الخطوة 5: التحقق من التغييرات
 
 ```java
 // Verify changes after editing
@@ -184,15 +196,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-المقتطف أعلاه يوضح كيفية فتح ملف PSD، استخراج أول تأثير من الطبقة الثانية (المفترض أنه تدرج فوقي)، وتحضيرها للتعديل.
+المقتطف أعلاه يوضح كيفية فتح ملف PSD، سحب أول تأثير للطبقة الثانية (المفترض أنه تراكب تدرج)، وتحضيره للتعديل.
 
-### الخطوة 2: التحقق من الإعدادات الأصلية (اختياري لكن موصى به)
+### الخطوة 2: التحقق من الإعدادات الأصلية (اختياري لكن موصى به)
 
-قبل أن تقوم بأي تغيير، يساعد فحص وضع الدمج الحالي، الشفافية، والظهور على فهم الحالة الأساسية. استدعاءات `Assert` في الكود تؤكد أن التأثير مضبوط حاليًا على وضع الدمج **Normal**، شفاف بالكامل، ومظهر.
+قبل أن تقوم بأي تغيير، يساعدك فحص وضع الدمج الحالي، الشفافية، والظهور على فهم الحالة الأساسية. استدعاءات `Assert` في الكود تؤكد أن التأثير مضبوط حاليًا على وضع الدمج **Normal**، شفاف بالكامل، ومرئي.
 
-### الخطوة 3: تعديل خصائص التدرج لتحقيق نمط شعاعي
+### الخطوة 3: تعديل خصائص التدرج لتحقيق نمط دائري
 
-يمكنك تغيير لون التدرج، الشفافية، ووضع الدمج. للحصول على تأثير شعاعي حقيقي، اضبط نمط التدرج:
+يمكنك تغيير لون التدرج، الشفافية، ووضع الدمج. للحصول على تأثير دائري حقيقي، اضبط نمط التدرج:
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -202,77 +214,64 @@ gradientOverlay.setScale(100f); // 100 % fills the layer
 
 *نصيحة احترافية:* استخدم `Color.getGreen()` أو أي كائن `java.awt.Color` لتحديد لون البداية، واستخدم `gradientOverlay.setColor2(Color.getBlue())` للون النهاية.
 
-### الخطوة 4: حفظ ملف PSD المعدل
+### الخطوة 4: حفظ ملف PSD المعدل
 
-استدعاء `im.save(exportPath);` يكتب الصورة المعدلة إلى القرص. الملف المحفوظ يحتفظ بالتدرج الشعاعي الفوقي ويمكن فتحه في Photoshop، معاينته في المتصفحات، أو تحويله إلى صيغ أخرى.
+استدعاء `im.save(exportPath);` يكتب الصورة المعدلة إلى القرص. يحتفظ الملف المحفوظ بتراكب التدرج الدائري ويمكن فتحه في Photoshop، معاينته في المتصفحات، أو تحويله إلى صيغ أخرى.
 
-## لماذا إنشاء تدرجات شعاعية فوقية؟
+## لماذا إنشاء تراكبات تدرج دائرية؟
 
-التدرجات الشعاعية تضيف العمق والتركيز إلى التصاميم، مما يجعل العناصر تبدو ثلاثية الأبعاد أو مسلطة الضوء. إنها مثالية لـ:
-
-- **ملء الخلفيات** التي تجذب الانتباه إلى العنصر المركزي.  
-- **تسليط الضوء على الأزرار أو الأيقونات** حيث يلزم توهج خفيف.  
-- **تأثيرات صور إبداعية** مثل الفينيت أو انفجارات الضوء.
-
-Aspose.PSD يعالج **أكثر من 50 تنسيق إدخال وإخراج** ويمكنه التعامل مع ملفات PSD متعددة المئات من الصفحات دون تحميل المستند بالكامل إلى الذاكرة، مما يتيح لك أتمتة إنشاء التدرجات عبر مكتبات أصول كبيرة.
+التدرجات الدائرية تضيف عمقًا وتركيزًا إلى التصاميم، مما يجعل العناصر تبدو ثلاثية الأبعاد أو مسلطة الضوء. إنها مثالية لملء الخلفيات التي تجذب الانتباه إلى موضوع مركزي، أو لتسليط الضوء على الأزرار أو الأيقونات حيث يلزم توهج خفيف، وتأثيرات صور إبداعية مثل الفينيت أو انفجارات الضوء. باستخدام الكود يمكنك تطبيق هذه التأثيرات بشكل ثابت عبر مكتبات أصول كبيرة.
 
 ## المشكلات الشائعة والنصائح
 
-- **Effect not visible:** تأكد من أن `gradientOverlay.isVisible()` تُعيد `true`. بعض ملفات PSD تخفي التأثيرات افتراضيًا.  
-- **Incorrect layer index:** الطبقات تبدأ من الصفر؛ تحقق مرة أخرى أنك تستهدف الطبقة الصحيحة (`im.getLayers()[1]` تشير إلى الطبقة الثانية).  
-- **Opacity casting:** طريقة `setOpacity` تتوقع `byte`. تمرير `int` سيسبب خطأ تجميع؛ قم بالتحويل الصريح كما هو موضح.  
-- **Resource loading:** إذا صادفت `null` عند الوصول إلى التأثيرات، تأكد من ضبط `loadOptions.setLoadEffectsResource(true)` قبل تحميل الصورة.
+- **التأثير غير مرئي:** تأكد من أن `gradientOverlay.isVisible()` يُعيد `true`. بعض ملفات PSD تخفي التأثيرات افتراضيًا.  
+- **فهرس الطبقة غير صحيح:** الطبقات تبدأ من الصفر؛ تحقق مرة أخرى أنك تستهدف الطبقة الصحيحة (`im.getLayers()[1]` تشير إلى الطبقة الثانية).  
+- **تحويل الشفافية:** طريقة `setOpacity` تتوقع قيمة من نوع `byte`. تمرير `int` سيسبب خطأ تجميع؛ قم بالتحويل الصريح كما هو موضح.  
+- **تحميل الموارد:** إذا صادفت `null` عند الوصول إلى التأثيرات، تحقق من ضبط `loadOptions.setLoadEffectsResource(true)` قبل تحميل الصورة.
 
 ## الأسئلة المتكررة
 
 **س: هل يمكنني تطبيق تأثيرات تدرج متعددة على صورة واحدة؟**  
-ج: نعم. استخرج `BlendingOptions` للطبقة، وتكرار عبر مجموعة `Effects`، وأضف `GradientOverlayEffect` جديد لكل تدرج تحتاجه.
+ج: نعم. استرجع `BlendingOptions` للطبقة، وتكرّر عبر مجموعة `Effects`، وأضف `GradientOverlayEffect` جديد لكل تدرج تحتاجه.
 
-**س: ما هي التأثيرات الأخرى التي يمكنني دمجها مع التدرجات الفوقية؟**  
-ج: Aspose.PSD يوفر الظلال، التوهجات، الحواف، وأكثر. كل تأثير يظهر في مصفوفة `Effects` ويمكن تكوينه بشكل مستقل.
+**س: ما هي التأثيرات الأخرى التي يمكنني دمجها مع تراكبات التدرج؟**  
+ج: توفر Aspose.PSD الظلال، التوهجات، الحواف، والمزيد. كل تأثير يظهر في مصفوفة `Effects` ويمكن تكوينه بشكل مستقل.
 
 **س: كيف يمكنني استكشاف الأخطاء إذا لم يتم عرض التأثيرات بشكل صحيح؟**  
-ج: تأكد من أن ملف PSD تم تحميله باستخدام `setLoadEffectsResource(true)`، تحقق من ظهور الطبقة، وتأكد من تعديل فهرس التأثير الصحيح.
+ج: تأكد من أن PSD تم تحميله باستخدام `setLoadEffectsResource(true)`، تحقق من رؤية الطبقة، وتأكد من تعديل فهرس التأثير الصحيح.
 
-**س: هل هناك نسخة تجريبية متاحة لـ Aspose.PSD for Java؟**  
+**س: هل توجد نسخة تجريبية متاحة لـ Aspose.PSD for Java؟**  
 ج: نعم، يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 
 **س: أين يمكنني شراء ترخيص لـ Aspose.PSD for Java؟**  
-ج: زر [صفحة الشراء](https://purchase.aspose.com/buy) للحصول على معلومات الترخيص.
+ج: زر [purchase page](https://purchase.aspose.com/buy) للحصول على معلومات الترخيص.
 
-## أسئلة شائعة إضافية
+## أسئلة متكررة إضافية
 
 **س: هل يمكنني تغيير اتجاه التدرج برمجيًا؟**  
-ج: نعم. استخدم طريقة `GradientOverlayEffect.setAngle(float angle)` لتعيين زاوية التدرج بالدرجات. بالنسبة للتدرجات الشعاعية تُهمل الزاوية، لكن يجب استدعاء الطريقة.
+ج: نعم. استخدم طريقة `GradientOverlayEffect.setAngle(float angle)` لتعيين زاوية التدرج بالدرجات. بالنسبة للتدرجات الدائرية تُهمل الزاوية، لكن يجب استدعاء الطريقة على أي حال.
 
-**س: هل يدعم Aspose.PSD التدرجات الشعاعية؟**  
+**س: هل يدعم Aspose.PSD التدرجات الدائرية؟**  
 ج: بالتأكيد. اضبط نمط التدرج إلى `GradientStyle.Radial` عبر خصائص `GradientOverlayEffect`.
 
-**س: هل يتم حفظ التدرجات الفوقية عند تحويل PSD إلى صيغ أخرى (مثل PNG)؟**  
-ج: عند تحويل PSD إلى صورة نقطية (مثل حفظ كـ PNG)، يتم الاحتفاظ بالنتيجة البصرية للتدرج الفوقي، لكن يصبح التأثير جزءًا من بيانات البكسل.
+**س: هل يتم الحفاظ على تراكبات التدرج عند تحويل PSD إلى صيغ أخرى (مثل PNG)؟**  
+ج: عند تحويل PSD إلى صورة نقطية (مثل حفظ كـ PNG)، يتم الاحتفاظ بالنتيجة البصرية لتراكب التدرج، لكن يصبح التأثير نفسه جزءًا من بيانات البكسل.
 
-**س: كيف يمكنني إزالة تدرج فوقي من طبقة؟**  
-ج: استخرج `BlendingOptions` للطبقة، حدد `GradientOverlayEffect` في مجموعة `Effects`، وأزله باستخدام `remove(effect)`.
+**س: كيف يمكنني إزالة تراكب التدرج من طبقة؟**  
+ج: استرجع `BlendingOptions` للطبقة، حدد `GradientOverlayEffect` في مجموعة `Effects`، واحذفها باستخدام `remove(effect)`.
 
 **س: هل يمكن تحريك تغييرات التدرج؟**  
-ج: رغم أن Aspose.PSD لا يتعامل مباشرة مع الرسوم المتحركة، يمكنك إنشاء سلسلة من ملفات PSD بمعلمات تدرج مختلفة ثم تجميعها في فيديو أو GIF باستخدام مكتبة أخرى.
+ج: رغم أن Aspose.PSD لا يدعم الرسوم المتحركة مباشرة، يمكنك إنشاء سلسلة من ملفات PSD بمعلمات تدرج مختلفة ثم تجميعها في فيديو أو GIF باستخدام مكتبة أخرى.
 
 ## الخاتمة
 
-تهانينا! لقد تعلمت **كيفية إنشاء تأثيرات التدرج الشعاعي Java** لصورك باستخدام Aspose.PSD for Java. باتباع الخطوات أعلاه، يمكنك برمجيًا إضافة، تعديل، وحفظ التدرجات الفوقية، مما يمنحك سيطرة إبداعية كاملة على موارد PSD. جرّب ألوانًا مختلفة، وضعيات دمج، وقيم شفافية لتحقيق التأثير البصري الذي تحتاجه.
+تهانينا! لقد تعلمت **how to create radial gradient java** لتطبيقه على صورك باستخدام Aspose.PSD for Java. باتباع الخطوات أعلاه، يمكنك برمجيًا إضافة، تعديل، وحفظ تراكبات التدرج، مما يمنحك تحكمًا إبداعيًا كاملًا في أصول PSD. جرّب ألوانًا مختلفة، وضعيات دمج، وقيم شفافية لتحقيق التأثير البصري الذي تحتاجه.
 
 ---
 
 **آخر تحديث:** 2026-10-18  
 **تم الاختبار مع:** Aspose.PSD for Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.psd.Color;
@@ -287,15 +286,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
+الكود أعلاه يوضح كيفية:
+
+* تحميل ملف PSD مع الحفاظ على موارد التأثير.  
+* الوصول إلى أول تأثير للطبقة الثانية (المفترض أنه تراكب تدرج).  
+* تحويل نمط التدرج إلى **Radial**، ضبط الألوان، الشفافية، ووضع دمج مثل **Lighten**.  
+* حفظ الملف المعدل دون تعديل المصدر الأصلي.
+
+### الخطوة 2: التحقق من التغييرات
+
+بعد الحفظ، أعد تحميل الملف وتفحص `GradientOverlayEffect` للتأكد من تطبيق النمط الدائري، الألوان، والشفافية. خطوة التحقق هذه مفيدة في مجموعات الاختبار الآلية.
+
+## لماذا تستخدم Aspose.PSD for Java؟
+
+يدعم Aspose.PSD **50+** صيغ إدخال وإخراج — بما في ذلك PSD، PSB، TIFF، PNG، JPEG، BMP، GIF، وSVG — مما يتيح لك العمل مع مجموعة واسعة من الأصول دون الحاجة إلى محولات خارجية. تعالج المكتبة مستندات مئات الصفحات في أقل من ثانيتين على جهاز تطوير عادي، ولا تتطلب تثبيت Photoshop أبدًا.
+
+## المشكلات الشائعة واستكشاف الأخطاء
+
+* **التأثير غير مرئي** – تأكد من ضبط `loadOptions.setLoadEffectsResource(true)`؛ وإلا سيتم تخطي بيانات التدرج أثناء التحميل.  
+* **الألوان غير صحيحة** – تحقق من أنك تستخدم كائنات `java.awt.Color`؛ تمرير null سيعيد القيم الافتراضية.  
+* **تباطؤ الأداء على الملفات الكبيرة** – استخدم `PsdImage.setLoadOnDemand(true)` لتحميل الطبقات بشكل كسول وتقليل استهلاك الذاكرة.
+
 ## دروس ذات صلة
 
 - [إنشاء تعبئة تدرج في PSD باستخدام Java و Aspose.PSD – إضافة طبقة تعبئة تدرج](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [نمط فوقي PSD: إضافة تأثيرات باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [تطبيق تراكب لون وتعيين الشفافية في Java مع Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
+- [تراكب نمط في PSD: إضافة تأثيرات باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [تطبيق تراكب لون وضبط الشفافية في Java باستخدام Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

@@ -1,17 +1,57 @@
 ---
-date: 2026-06-03
-description: เรียนรู้วิธีปรับขนาดภาพด้วย Aspose.PSD for Java คู่มือขั้นตอนต่อขั้นตอนนี้ครอบคลุม
-  Resize Type Enumeration การปรับขนาดภาพคุณภาพสูง และวิธีแปลง PSD เป็น JPEG
+date: 2026-12-18
+description: เรียนรู้วิธีปรับขนาดภาพ Java ด้วย Aspose.PSD for Java คู่มือขั้นตอนต่อขั้นตอนนี้ครอบคลุม
+  Resize Type Enumeration การปรับขนาดภาพคุณภาพสูง และวิธีแปลง PSD เป็น JPEG.
 keywords:
-- how to resize image
-- convert psd to jpeg
-- high quality image resize
 - resize image java
-- java image manipulation tutorial
+- resize without quality loss
+- set image resolution
+- image manipulation java
+- how to resize image java
+lastmod: 2026-12-18
 linktitle: การปรับขนาดด้วย Resize Type Enumeration
 schemas:
 - author: Aspose
-  dateModified: '2026-06-03'
+  dateModified: '2026-12-18'
+  description: Learn how to resize image java with Aspose.PSD for Java. This step‑by‑step
+    guide covers the Resize Type Enumeration, high‑quality image resize, and how to
+    convert PSD to JPEG.
+  headline: How to resize image Java using Resize Type Enumeration
+  type: TechArticle
+- description: Learn how to resize image java with Aspose.PSD for Java. This step‑by‑step
+    guide covers the Resize Type Enumeration, high‑quality image resize, and how to
+    convert PSD to JPEG.
+  name: How to resize image Java using Resize Type Enumeration
+  steps:
+  - name: '**Java Development Environment** – JDK 8 or newer installed and configured.'
+    text: '**Java Development Environment** – JDK 8 or newer installed and configured.'
+  - name: '**Aspose.PSD Library** – Download the latest JAR from the [website](https://releases.aspose.com/psd/java/).'
+    text: '**Aspose.PSD Library** – Download the latest JAR from the [website](https://releases.aspose.com/psd/java/).'
+  - name: '**Sample PSD File** – Use the [sample.psd](Your Document Directory/sample.psd)
+      file included with the SDK for hands‑on testing.'
+    text: '**Sample PSD File** – Use the [sample.psd](Your Document Directory/sample.psd)
+      file included with the SDK for hands‑on testing.'
+  type: HowTo
+- questions:
+  - answer: Load the PSD with `Image.load`, then call `image.save("output.jpg", new
+      JpegOptions());`.
+    question: How do I programmatically convert a PSD file to JPEG without resizing?
+  - answer: Yes, you can set the `Resolution` property on the `Image` object before
+      saving.
+    question: Is it possible to maintain the original DPI when resizing?
+  - answer: While you can call `resize` multiple times, it’s more efficient to calculate
+      the final dimensions and resize once.
+    question: Can I chain multiple resize operations?
+  type: FAQPage
+second_title: Aspose.PSD Java API
+tags:
+- resize image java
+- Aspose.PSD
+- Java image processing
+- PSD to JPEG conversion
+- image resizing
+- author: Aspose
+  dateModified: '2026-12-18'
   description: Learn how to resize image with Aspose.PSD for Java. This step‑by‑step
     guide covers the Resize Type Enumeration, high‑quality image resize, and how to
     convert PSD to JPEG.
@@ -42,8 +82,7 @@ schemas:
       the final dimensions and resize once.
     question: Can I chain multiple resize operations?
   type: FAQPage
-second_title: Aspose.PSD Java API
-title: วิธีปรับขนาดภาพ Java โดยใช้ Resize Type Enumeration
+title: วิธีปรับขนาดภาพ Java ด้วย Resize Type Enumeration
 url: /th/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
@@ -52,38 +91,40 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# วิธีปรับขนาดภาพ Java ด้วย Resize Type Enumeration
+# วิธีปรับขนาดภาพ Java ด้วยการใช้ Resize Type Enumeration
 
 ## บทนำ
 
-If you’re looking for **วิธีปรับขนาดภาพ** files efficiently in a Java project, Aspose.PSD for Java provides a clean, high‑performance API. In this tutorial we’ll walk through loading a PSD, applying the **Resize Type Enumeration** for high‑quality image resize, and finally **แปลง PSD เป็น JPEG**. Whether you’re building a desktop editor or an automated server‑side pipeline, these steps let you control dimensions, quality, and format with just a few lines of code.
+หากคุณกำลังมองหา **how to resize image java** อย่างมีประสิทธิภาพในโครงการ Java, Aspose.PSD for Java ให้ API ที่สะอาดและมีประสิทธิภาพสูง ในบทเรียนนี้เราจะอธิบายการโหลดไฟล์ PSD, การใช้ **Resize Type Enumeration** เพื่อการปรับขนาดภาพคุณภาพสูง, และสุดท้าย **convert PSD to JPEG** ไม่ว่าคุณจะสร้างโปรแกรมแก้ไขบนเดสก์ท็อปหรือสายงานอัตโนมัติบนเซิร์ฟเวอร์ ขั้นตอนเหล่านี้จะช่วยให้คุณควบคุมขนาด, คุณภาพ, และรูปแบบได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
 
-## คำตอบสั้น
-- **ไลบรารีใดที่จัดการการปรับขนาดภาพใน Java?** Aspose.PSD for Java.
-- **ประเภทการปรับขนาดใดให้คุณภาพดีที่สุด?** `ResizeType.LanczosResample`.
-- **ฉันสามารถแปลง PSD เป็น JPEG หลังจากปรับขนาดได้หรือไม่?** Yes – simply save with `JpegOptions`.
-- **ฉันต้องการใบอนุญาตสำหรับการใช้งานในผลิตภัณฑ์หรือไม่?** A valid Aspose.PSD license is required for production use.
-- **วิธีนี้เหมาะกับการประมวลผลเป็นกลุ่มขนาดใหญ่หรือไม่?** Absolutely; the API processes multi‑hundred‑page files without loading the whole document into memory.
+## คำตอบอย่างรวดเร็ว
+- **ไลบรารีใดที่จัดการ resize image java?** Aspose.PSD for Java.  
+- **ประเภทการปรับขนาดใดให้คุณภาพดีที่สุด?** `ResizeType.LanczosResample`.  
+- **ฉันสามารถแปลง PSD เป็น JPEG หลังจากปรับขนาดได้หรือไม่?** ใช่ – เพียงบันทึกด้วย `JpegOptions`.  
+- **ฉันต้องการใบอนุญาตสำหรับการใช้งานในผลิตภัณฑ์หรือไม่?** จำเป็นต้องมีใบอนุญาต Aspose.PSD ที่ถูกต้องสำหรับการใช้งานในผลิตภัณฑ์.  
+- **วิธีนี้เหมาะกับการประมวลผลเป็นชุดขนาดใหญ่หรือไม่?** แน่นอน; API สามารถประมวลผลไฟล์ได้ถึง **2 GB** โดยไม่ต้องโหลดเอกสารทั้งหมดเข้าสู่หน่วยความจำ.
 
-## "how to resize image" คืออะไรใน Java?
+## วิธีปรับขนาดภาพ Java ด้วยการใช้ Resize Type Enumeration?
 
-**How to resize image** หมายถึงการเปลี่ยนขนาดพิกเซลของภาพโดยโปรแกรมเมชันขณะรักษาความคมชัดของภาพไว้ Aspose.PSD’s `Resize` method combined with the `ResizeType` enumeration delivers precise control over scaling algorithms, allowing developers to maintain quality across a wide range of source files and target sizes.
+โหลดไฟล์ PSD ของคุณ, เลือกอัลกอริทึม LanczosResample, ระบุความกว้างและความสูงที่ต้องการ, แล้วเรียก `image.resize`. การเรียกนี้ในหนึ่งบรรทัดทำการรีแซมปลิงคุณภาพสูงพร้อมการใช้หน่วยความจำน้อย, โดยทั่วไปจะประมวลผลภาพขนาด 2000 × 1500 ภายในเวลาไม่ถึง **120 ms** บน CPU ระดับเซิร์ฟเวอร์มาตรฐาน.
+
+## “how to resize image” คืออะไรใน Java?
+
+**How to resize image** หมายถึงการเปลี่ยนแปลงมิติพิกเซลของภาพโดยโปรแกรมในขณะที่คงความสมบูรณ์ของภาพไว้. เมธอด `resize` ของ Aspose.PSD ที่รวมกับ enumeration `ResizeType` ให้การควบคุมที่แม่นยำต่ออัลกอริทึมการสเกล, ช่วยให้นักพัฒนารักษาคุณภาพได้ในหลายประเภทของไฟล์ต้นฉบับและขนาดเป้าหมาย.
 
 ## ทำไมต้องใช้ Resize Type Enumeration?
 
-`ResizeType` lets you select the resampling algorithm that best balances speed and visual quality. For most scenarios, **LanczosResample** delivers sharp results with a modest performance cost, processing a 2000 × 1500 image in under 120 ms on a typical server‑grade CPU while keeping edge detail intact.
+`ResizeType` ให้คุณเลือกอัลกอริทึมการรีแซมปลิงที่สมดุลระหว่างความเร็วและคุณภาพภาพดีที่สุด. ในหลายกรณี, **LanczosResample** ให้ผลลัพธ์ที่คมชัดด้วยค่าใช้จ่ายด้านประสิทธิภาพที่พอเหมาะ, ประมวลผลภาพ 2000 × 1500 ภายในเวลาไม่ถึง 120 ms บน CPU ระดับเซิร์ฟเวอร์ทั่วไป พร้อมคงรายละเอียดขอบไว้. API รองรับ **50+** รูปแบบไฟล์เข้าและออก และสามารถจัดการเอกสารหลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ.
 
 ## ข้อกำหนดเบื้องต้น
 
-Before you start, make sure you have:
-
-1. **Java Development Environment** – JDK 8 หรือใหม่กว่า ติดตั้งและกำหนดค่าแล้ว.  
+1. **Java Development Environment** – ติดตั้งและกำหนดค่า JDK 8 หรือใหม่กว่า.  
 2. **Aspose.PSD Library** – ดาวน์โหลด JAR ล่าสุดจาก [website](https://releases.aspose.com/psd/java/).  
-3. **Sample PSD File** – ใช้ไฟล์ [sample.psd](Your Document Directory/sample.psd) ที่รวมมากับ SDK สำหรับการทดสอบด้วยมือ.
+3. **Sample PSD File** – ใช้ไฟล์ [sample.psd](Your Document Directory/sample.psd) ที่รวมอยู่ใน SDK สำหรับการทดสอบ.
 
 ## นำเข้าแพ็กเกจ
 
-`Image` เป็นคลาสฐานสำหรับประเภทภาพทั้งหมดใน Aspose.PSD. เพิ่มการนำเข้าที่จำเป็นลงในไฟล์ซอร์ส Java ของคุณ:
+`Image` คือคลาสฐานสำหรับประเภทภาพทั้งหมดใน Aspose.PSD. เพิ่มการนำเข้าที่จำเป็นในไฟล์ซอร์ส Java ของคุณ:
 
 ```java
 import com.aspose.psd.Image;
@@ -92,12 +133,14 @@ import com.aspose.psd.ResizeType;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
 
+คุณยังสามารถทดลองกับไฟล์ [sample.psd](Your Document Directory/sample.psd) ที่มาพร้อมกับ SDK ได้เช่นกัน.
+
 ## ขั้นตอนที่ 1: โหลดภาพ
 
 ### ตัวกำหนดการอ้างอิง
-`RasterImage` class คืออ็อบเจ็กต์หลักของ Aspose.PSD ที่แสดงภาพแบบแรสเตอร์ที่โหลดจากไฟล์ PSD.
+คลาส `RasterImage` เป็นอ็อบเจ็กต์หลักของ Aspose.PSD ที่แสดงภาพแบบแรสเตอร์ที่โหลดจากไฟล์ PSD.
 
-โหลดไฟล์ PSD ของคุณเข้าสู่อินสแตนซ์ `RasterImage` เพื่อให้คุณสามารถจัดการพิกเซลได้:
+โหลดไฟล์ PSD ของคุณเข้าสู่อินสแตนซ์ `RasterImage` เพื่อที่คุณจะได้จัดการพิกเซลของมัน:
 
 ```java
 String dataDir = "Your Document Directory";
@@ -109,9 +152,9 @@ Image image = Image.load(sourceFile);
 
 ## ขั้นตอนที่ 2: ปรับขนาดภาพ
 
-`image.resize(width, height, resizeType)` ปรับขนาดภาพให้เป็นมิติที่ระบุโดยใช้ขั้นตอนอัลกอริธึมที่เลือก.
+`image.resize(width, height, resizeType)` ปรับขนาดภาพตามมิติที่ระบุโดยใช้อัลกอริทึมที่เลือก.
 
-ตอนนี้ปรับขนาดภาพที่โหลดโดยใช้ **Resize Type Enumeration** ตัวอย่างนี้เราใช้วิธี Lanczos Resample ซึ่งเหมาะเมื่อคุณต้องการ **วิธีปรับขนาดภาพ** ด้วยคุณภาพสูง:
+ตอนนี้ปรับขนาดภาพที่โหลดโดยใช้ **Resize Type Enumeration**. ในตัวอย่างนี้เราใช้วิธี Lanczos Resample ซึ่งเหมาะเมื่อคุณ **how to resize image** ด้วยคุณภาพสูง:
 
 ```java
 image.resize(300, 300, ResizeType.LanczosResample);
@@ -119,72 +162,68 @@ image.resize(300, 300, ResizeType.LanczosResample);
 
 ## ขั้นตอนที่ 3: บันทึกภาพที่ปรับขนาดแล้ว
 
-`image.save(path, options)` เขียนภาพลงดิสก์ในรูปแบบที่กำหนดโดยตัวเลือกที่ให้มา.
+`image.save(path, options)` เขียนภาพลง **disk** ในรูปแบบที่กำหนดโดย options ที่ให้.
 
-หลังจากปรับขนาดแล้ว ให้บันทึกภาพด้วยมิติที่ระบุและประเภทการปรับขนาดที่เลือก ที่นี่เรายังแสดง **แปลง psd เป็น jpeg** โดยบันทึกผลลัพธ์เป็นไฟล์ JPEG:
+หลังจากปรับขนาด, บันทึกภาพด้วยมิติที่ระบุและประเภทการปรับขนาดที่เลือก. ที่นี่เรายังแสดง **convert psd to jpeg** โดยบันทึกผลลัพธ์เป็นไฟล์ JPEG:
 
 ```java
 String destName = dataDir + "ResizingwithResizeTypeEnumeration_out.jpg";
 image.save(destName, new JpegOptions());
 ```
 
-## ทำไมต้องใช้ Resize Type Enumeration?
+## ปัญหาทั่วไปและวิธีแก้
 
-`ResizeType` ให้การควบคุมละเอียดต่ออัลกอริธึมการรีแซมพลิง ช่วยให้คุณสมดุลระหว่างความเร็วและคุณภาพ สำหรับแอปพลิเคชันส่วนใหญ่ `LanczosResample` ให้การแลกเปลี่ยนที่ดี ส่งผลลัพธ์ที่คมชัดโดยไม่มีค่าใช้จ่ายด้านประสิทธิภาพสูง และทำงานได้ดีกับเนื้อหาภาพหลากหลาย
-
-## ปัญหาที่พบบ่อยและวิธีแก้
-
-- **ภาพดูเบลอหลังการปรับขนาด** – ลองใช้ `ResizeType` แบบอื่นเช่น `Bicubic` หรือ `NearestNeighbour` เพื่อดูว่าแบบใดให้ผลลัพธ์ภาพที่ดีที่สุดสำหรับภาพของคุณ  
-- **OutOfMemoryError บนไฟล์ PSD ขนาดใหญ่** – ประมวลผลภาพเป็นส่วนย่อยหรือเพิ่มขนาด heap ของ JVM (`-Xmx` flag). Aspose.PSD สามารถจัดการไฟล์ได้ถึง **2 GB** โดยไม่ต้องโหลดเอกสารทั้งหมดเข้าสู่หน่วยความจำ
+- **ภาพดูเบลอหลังการปรับขนาด** – ลอง `ResizeType` อื่นเช่น `Bicubic` หรือ `NearestNeighbour` เพื่อดูว่าอันไหนให้ผลลัพธ์ภาพที่ดีที่สุดสำหรับภาพของคุณ.  
+- **OutOfMemoryError บนไฟล์ PSD ขนาดใหญ่** – ประมวลผลภาพเป็น **chunks** เล็กลงหรือเพิ่มขนาด **heap** ของ JVM (`-Xmx` flag). Aspose.PSD สามารถจัดการไฟล์ **2 GB** ได้โดยไม่ต้องโหลดเอกสารทั้งหมดเข้าสู่หน่วยความจำ.
 
 ## คำถามที่พบบ่อย
 
 ### Q1: Aspose.PSD for Java เหมาะกับโครงการขนาดเล็กและขนาดใหญ่หรือไม่?
 
-A1: แน่นอน! Aspose.PSD for Java ถูกออกแบบมาเพื่อรองรับโครงการทุกขนาด ให้ความสามารถในการขยายและประสิทธิภาพ
+A1: แน่นอน! Aspose.PSD for Java ถูกออกแบบมาเพื่อรองรับโครงการทุกขนาด, ให้ความสามารถในการขยายและประสิทธิภาพ.
 
 ### Q2: ฉันสามารถใช้ประเภทการปรับขนาดอื่นนอกจาก Lanczos Resample ได้หรือไม่?
 
-A2: ใช่, Aspose.PSD for Java มีประเภทการปรับขนาดหลายแบบ เช่น **NearestNeighbour**, **Bicubic**, และอื่น ๆ ดูเอกสาร API เพื่อรายการทั้งหมด
+A2: ใช่, Aspose.PSD for Java มีประเภทการปรับขนาดหลายแบบ, เช่น **NearestNeighbour**, **Bicubic**, และอื่น ๆ. ดูเอกสาร API เพื่อรายการเต็ม.
 
 ### Q3: ฉันจะหาแหล่งสนับสนุนเพิ่มเติมสำหรับ Aspose.PSD for Java ได้จากที่ไหน?
 
-A3: สำหรับคำถามหรือความช่วยเหลือใด ๆ ให้เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
+A3: หากมีคำถามหรือขอความช่วยเหลือ, เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
 ### Q4: มีรุ่นทดลองฟรีสำหรับ Aspose.PSD for Java หรือไม่?
 
-A4: ใช่, คุณสามารถเข้าถึงรุ่นทดลองฟรีได้ [here](https://releases.aspose.com/).
+A4: ใช่, คุณสามารถเข้าถึง **free trial version** [free trial version](https://releases.aspose.com/).
 
 ### Q5: ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.PSD for Java ได้อย่างไร?
 
-A5: เพื่อรับใบอนุญาตชั่วคราว ให้ไปที่ [this link](https://purchase.aspose.com/temporary-license/).
+A5: เพื่อขอรับใบอนุญาตชั่วคราว, เยี่ยมชม **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อย
+## คำถามที่พบบ่อยเพิ่มเติม
 
-**Q: ฉันจะโปรแกรมแปลงไฟล์ PSD เป็น JPEG โดยไม่ปรับขนาดอย่างไร?**  
-A: Load the PSD with `Image.load`, then call `image.save("output.jpg", new JpegOptions());`.
+**Q: ฉันจะโปรแกรมแปลงไฟล์ PSD เป็น JPEG โดยไม่ปรับขนาดได้อย่างไร?**  
+A: โหลด PSD ด้วย `Image.load`, แล้วเรียก `image.save("output.jpg", new JpegOptions());`.
 
-**Q: สามารถคงค่า DPI ดั้งเดิมเมื่อปรับขนาดได้หรือไม่?**  
-A: Yes, you can set the `Resolution` property on the `Image` object before saving.
+**Q: สามารถรักษา DPI ดั้งเดิมเมื่อปรับขนาดได้หรือไม่?**  
+A: ได้, คุณสามารถตั้งค่า `Resolution` บนวัตถุ `Image` ก่อนบันทึก.
 
-**Q: ฉันสามารถเรียงต่อการปรับขนาดหลายครั้งได้หรือไม่?**  
-A: While you can call `resize` multiple times, it’s more efficient to calculate the final dimensions and resize once.
+**Q: ฉันสามารถเรียกใช้การปรับขนาดหลายครั้งต่อเนื่องได้หรือไม่?**  
+A: แม้คุณจะเรียก `resize` หลายครั้ง, แต่การคำนวณมิติสุดท้ายและปรับขนาดครั้งเดียวจะมีประสิทธิภาพมากกว่า.
 
 ---
 
-**อัปเดตล่าสุด:** 2026-06-03  
+**อัปเดตล่าสุด:** 2026-12-18  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+## บทเรียนที่เกี่ยวข้อง
 
-## บทแนะนำที่เกี่ยวข้อง
-
-- [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
-- [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-- [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
+- [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
+- [การสเกลภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
+- [วิธีแปลง PSD เป็น PNG และปรับขนาดอย่างสัดส่วนด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
