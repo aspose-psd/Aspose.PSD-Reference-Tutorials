@@ -1,29 +1,32 @@
 ---
-date: 2026-10-18
-description: Naučte se, jak vytvořit efekty radiálního gradientu v obrázcích Java
-  pomocí Aspose.PSD. Postupujte podle tohoto krok‑za‑krokem průvodce pro bezproblémovou
-  integraci.
+date: 2026-12-18
+description: Naučte se, jak vytvořit radiální gradientové efekty java pomocí Aspose.PSD.
+  Tento krok‑za‑krokem průvodce vám ukáže, jak během několika minut přidat, přizpůsobit
+  a uložit gradientové překryvy.
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
-linktitle: Přidat efekty gradientu
-og_description: Naučte se vytvářet efekty radiálního gradientu v Java pomocí Aspose.PSD.
-  Tento tutoriál ukazuje, jak během několika minut přidat, přizpůsobit a uložit překrytí
-  gradientu.
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
+linktitle: Přidat gradientové efekty
+og_description: Naučte se vytvářet radiální gradientové efekty java s Aspose.PSD.
+  Tutoriál vás provede načtením souboru PSD, aplikací radiálního gradientového překryvu
+  a uložením výsledku během několika minut.
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: Vytvořte radiální gradient v Java s Aspose.PSD – krok‑za‑krokem průvodce
+og_title: Vytvořte radiální gradient java s Aspose.PSD – krok‑za‑krokem průvodce
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -81,7 +84,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: Jak vytvořit efekty radiálního gradientu v Aspose.PSD pro Java
+title: Jak vytvořit radiální gradientové efekty v Java s Aspose.PSD
 url: /cs/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -90,15 +93,15 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak vytvořit radiální gradientové efekty v Aspose.PSD pro Java
+# Jak vytvořit radiální gradientové efekty v Javě s Aspose.PSD
 
 ## Úvod
 
-V tomto průvodci se naučíte, jak pomocí knihovny Aspose.PSD **create radial gradient java** vytvořit efekty. Radiální gradienty jsou ideální pro přidání hloubky, zaměření nebo jemného záře do vašich PSD vrstev, aniž byste museli otevírat Photoshop. Na konci tutoriálu budete schopni načíst PSD, aplikovat překrytí gradientem, upravit jeho vlastnosti a výsledek uložit – vše z Java kódu.
+V tomto průvodci se naučíte, jak pomocí knihovny Aspose.PSD **vytvořit radiální gradientové efekty v Javě**. Radiální gradienty jsou ideální pro přidání hloubky, zaměření nebo jemného záře do vrstev PSD bez otevírání Photoshopu. Na konci tutoriálu budete schopni načíst PSD, aplikovat překrytí gradientem, upravit jeho vlastnosti a výsledek uložit – vše z Java kódu.
 
 ## Rychlé odpovědi
-- **Co mohu dosáhnout?** Přidávat, upravovat a míchat radiální gradientové překrytí na PSD vrstvách.  
-- **Která knihovna je vyžadována?** Aspose.PSD for Java (latest version).  
+- **Co mohu dosáhnout?** Přidávat, upravovat a míchat radiální gradientové překrytí na vrstvách PSD.  
+- **Která knihovna je vyžadována?** Aspose.PSD pro Java (nejnovější verze).  
 - **Potřebuji licenci?** Bezplatná zkušební verze funguje pro vývoj; pro produkci je vyžadována komerční licence.  
 - **Jak dlouho trvá implementace?** Přibližně 10‑15 minut pro základní radiální gradientové překrytí.  
 - **Je kompatibilní s Java 8+?** Ano, API podporuje Java 8 a novější runtime.
@@ -107,27 +110,32 @@ V tomto průvodci se naučíte, jak pomocí knihovny Aspose.PSD **create radial 
 
 Než se ponoříme do tutoriálu, ujistěte se, že máte následující požadavky připravené:
 
-1. **Aspose.PSD for Java Library** – Ujistěte se, že jste stáhli a nainstalovali knihovnu Aspose.PSD for Java. Knihovnu a její dokumentaci najdete na [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
-2. **Java Development Environment** – Nastavte si vývojové prostředí Java na vašem počítači (JDK 8 nebo vyšší, IDE dle vašeho výběru).  
+1. **Aspose.PSD for Java Library** – Ujistěte se, že jste si stáhli a nainstalovali knihovnu Aspose.PSD pro Java. Knihovnu a její dokumentaci najdete na [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
+2. **Java Development Environment** – Nastavte si vývojové prostředí Java na svém počítači (JDK 8 nebo vyšší, IDE dle výběru).  
 3. **Latest Aspose.PSD release** – Stáhněte nejnovější verzi ze [Aspose releases page](https://releases.aspose.com/).  
-4. **Support resources** – Pokud narazíte na problémy, konzultujte [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34).  
-5. **License purchase** – Až budete připraveni na produkci, získejte licenci prostřednictvím [purchase page](https://purchase.aspose.com/buy).
+4. **Support resources** – Pokud narazíte na problémy, podívejte se na [Aspose.PSD Support forum](https://forum.aspose.com/c/psd/34).  
+5. **License purchase** – Když budete připraveni na produkci, zakupte licenci přes [purchase page](https://purchase.aspose.com/buy).
 
-Nyní, když máte vše nastavené, přejděme k podrobnému průvodci.
+Nyní, když máte vše nastaveno, přejděme k podrobnému návodu.
 
 ## Co je efekt překrytí gradientem?
 
-Efekt překrytí gradientem maluje plynulý přechod mezi dvěma nebo více barvami napříč vybranou oblastí vrstvy. Ve Photoshopu lze tento efekt míchat, barvit a umisťovat tak, aby vytvořil sofistikované vizuální návrhy. Třída `GradientOverlayEffect` je v Aspose.PSD reprezentací tohoto stylu vrstvy a poskytuje vlastnosti jako barevné zastávky, neprůhlednost, režim míchání a styl gradientu.
+Efekt překrytí gradientem maluje plynulý přechod mezi dvěma nebo více barvami přes vybranou oblast vrstvy. V Photoshopu lze tento efekt míchat, barvit a umisťovat tak, aby vznikly sofistikované vizuální návrhy. Třída `GradientOverlayEffect` v Aspose.PSD představuje tento styl a poskytuje vlastnosti jako barevné zastávky, neprůhlednost, režim míchání a styl gradientu.
 
-## Jak vytvořit radiální gradientový efekt
+## Jak vytvořit radiální gradientový efekt?
 
-Načtěte PSD, najděte cílovou vrstvu, upravte vlastnosti `GradientOverlayEffect` a nakonec soubor uložte. Kompletní pracovní postup se vejde do čtyř stručných řádků Java kódu po načtení obrázku.
+Načtěte PSD, najděte cílovou vrstvu, upravte vlastnosti `GradientOverlayEffect` a nakonec soubor uložte. Kompletní workflow se vejde do čtyř stručných řádků Java kódu po načtení obrázku.
 
-### Krok 1: Načtení souboru PSD a přístup k překrytí gradientem
+### Přímá odpověď
 
-`PsdLoadOptions` konfiguruje, jak je soubor PSD načítán, což vám umožní povolit načítání zdrojů efektů. `Image.load` načte soubor do objektu `Image`.
+`Image.load` načte soubor PSD do objektu `Image`. Po načtení získáte první efekt druhé vrstvy, nastavíte `gradientOverlay.setGradientStyle(GradientStyle.Radial)`, upravíte barvy, neprůhlednost a režim míchání a nakonec zavoláte `im.save` pro zápis souboru. Tento postup vytvoří pravé radiální gradientové překrytí během méně než minuty kódování.
 
-```javaString dataDir = "Your Document Directory";
+### Krok 1: načíst soubor PSD a získat přístup k překrytí gradientem
+
+`PsdLoadOptions` konfiguruje, jak se PSD soubor načítá, a umožňuje povolit načítání zdrojů efektů.  
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -143,7 +151,9 @@ GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1]
 
 V tomto kroku načteme soubor PSD a získáme první `GradientOverlayEffect` ze druhé vrstvy (index 1). Volání `loadOptions.setLoadEffectsResource(true)` zajišťuje, že zdroje efektů jsou k dispozici pro úpravy.
 
-### Krok 2: Ověření počátečních nastavení
+### Krok 2: ověřit počáteční nastavení
+
+Před provedením změn je dobré potvrdit aktuální režim míchání, neprůhlednost a viditelnost. To vám pomůže pochopit výchozí stav gradientového překrytí.
 
 ```java
 // Verify initial settings
@@ -153,9 +163,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-Před provedením změn je dobré ověřit aktuální režim míchání, neprůhlednost a viditelnost. To vám pomůže pochopit výchozí stav překrytí gradientem.
+### Krok 3: upravit nastavení gradientu
 
-### Krok 3: Úprava nastavení gradientu
+`BlendMode` určuje, jak se gradient míchá s podkladovými pixely.  
 
 ```java
 // Modify gradient settings
@@ -165,18 +175,20 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-Zde můžete přizpůsobit barvu gradientu, neprůhlednost a režim míchání. Příklad mění barvu na zelenou, snižuje neprůhlednost na 193 (z 255) a přepíná režim míchání na **Lighten**. Klidně experimentujte s dalšími hodnotami `BlendMode`, jako jsou `Multiply`, `Screen` nebo `Overlay`.
+Zde můžete přizpůsobit barvu gradientu, neprůhlednost a režim míchání. Příklad mění barvu na zelenou, snižuje neprůhlednost na 193 (z 255) a přepíná režim míchání na **Lighten**. Klidně experimentujte s dalšími hodnotami `BlendMode`, jako jsou `Multiply`, `Screen` nebo `Overlay`.
 
-### Krok 4: Uložení upraveného obrázku
+### Krok 4: uložit upravený obrázek
+
+`im.save` zapisuje obrázek do souboru na disku.  
 
 ```java
 // Save the edited image
 im.save(exportPath);
 ```
 
-Po aplikaci úprav uložte změny tím, že PSD uložíte do nového souboru. Tento krok zajistí, že původní soubor zůstane nedotčen.
+Po aplikaci úprav uložte změny do nového souboru PSD. Tento krok zajistí, že původní soubor zůstane nedotčen.
 
-### Krok 5: Ověření změn
+### Krok 5: ověřit změny
 
 ```java
 // Verify changes after editing
@@ -186,15 +198,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-Ukázka výše demonstruje, jak otevřít PSD, získat první efekt druhé vrstvy (předpokládaný jako překrytí gradientem) a připravit jej k úpravě.
+Ukázka výše demonstruje, jak otevřít PSD, získat první efekt druhé vrstvy (předpokládá se, že jde o překrytí gradientem) a připravit jej k úpravě.
 
-### Krok 2: Ověření původních nastavení (volitelné, ale doporučené)
+### Krok 2: ověřit původní nastavení (volitelné, ale doporučené)
 
-Než něco změníte, kontrola existujícího režimu míchání, neprůhlednosti a viditelnosti vám pomůže pochopit výchozí stav. Volání `Assert` v kódu potvrzují, že efekt je aktuálně nastaven na režim **Normal**, plně neprůhledný a viditelný.
+Než cokoliv změníte, kontrola existujícího režimu míchání, neprůhlednosti a viditelnosti vám pomůže pochopit výchozí stav. Volání `Assert` v kódu potvrzují, že efekt je aktuálně nastaven na režim **Normal**, je plně neprůhledný a viditelný.
 
-### Krok 3: Úprava vlastností gradientu pro dosažení radiálního stylu
+### Krok 3: upravit vlastnosti gradientu pro dosažení radiálního stylu
 
-Můžete změnit barvu gradientu, neprůhlednost a režim míchání. Pro skutečný radiální efekt nastavte styl gradientu:
+Můžete změnit barvu gradientu, neprůhlednost a režim míchání. Pro pravý radiální efekt nastavte styl gradientu:
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -202,41 +214,36 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*Tip:* Použijte `Color.getGreen()` nebo jakoukoli instanci `java.awt.Color` pro definování počáteční barvy a `gradientOverlay.setColor2(Color.getBlue())` pro koncovou barvu.
+*Pro tip:* Použijte `Color.getGreen()` nebo libovolnou instanci `java.awt.Color` pro definování počáteční barvy a `gradientOverlay.setColor2(Color.getBlue())` pro koncovou barvu.
 
-### Krok 4: Uložení upraveného PSD
+### Krok 4: uložit upravený PSD
 
-Volání `im.save(exportPath);` zapíše upravený obrázek na disk. Uložený soubor zachová radiální gradientové překrytí a může být otevřen ve Photoshopu, zobrazen v prohlížečích nebo převeden do jiných formátů.
+Volání `im.save(exportPath);` zapisuje upravený obrázek na disk. Uložený soubor zachovává radiální gradientové překrytí a lze jej otevřít ve Photoshopu, zobrazit v prohlížečích nebo převést do jiných formátů.
 
 ## Proč vytvářet radiální gradientová překrytí?
 
-Radiální gradienty přidávají hloubku a zaměření do návrhů, díky čemuž prvky vypadají trojrozměrně nebo pod světelným zvýrazněním. Jsou ideální pro:
-- **Výplně pozadí** které přitahují pohled k centrálnímu objektu.  
-- **Zvýraznění tlačítek nebo ikon** kde je potřeba jemná záře.  
-- **Kreativní foto efekty** jako vinětace nebo světelné výbuchy.  
-
-Aspose.PSD zpracovává **více než 50 vstupních a výstupních formátů** a dokáže pracovat s PSD soubory o stovkách stránek, aniž by načítal celý dokument do paměti, což vám umožní automatizovat tvorbu gradientů napříč rozsáhlými knihovnami aktiv.
+Radiální gradienty přidávají hloubku a zaměření do návrhů, díky čemuž prvky působí trojrozměrně nebo jako osvětlené. Jsou ideální pro výplně pozadí, které upoutají pozornost na centrální objekt, zvýraznění tlačítek nebo ikon, kde je potřeba jemná záře, a kreativní fotografické efekty jako vinětace nebo světelné výbuchy. Pomocí kódu můžete tyto efekty aplikovat konzistentně napříč velkými knihovnami zdrojů.
 
 ## Časté problémy a tipy
 
 - **Efekt není viditelný:** Ujistěte se, že `gradientOverlay.isVisible()` vrací `true`. Některé soubory PSD skrývají efekty ve výchozím nastavení.  
-- **Nesprávný index vrstvy:** Vrstvy jsou indexovány od nuly; dvakrát zkontrolujte, že cílíte na správnou vrstvu (`im.getLayers()[1]` odkazuje na druhou vrstvu).  
-- **Přetypování neprůhlednosti:** Metoda `setOpacity` očekává `byte`. Předání `int` způsobí chybu při kompilaci; přetypujte explicitně, jak je ukázáno.  
+- **Nesprávný index vrstvy:** Vrstvy jsou číslovány od nuly; ověřte, že cílíte na správnou vrstvu (`im.getLayers()[1]` odkazuje na druhou vrstvu).  
+- **Přetypování opacity:** Metoda `setOpacity` očekává `byte`. Předání `int` způsobí chybu kompilace; přetypujte explicitně, jak je ukázáno.  
 - **Načítání zdrojů:** Pokud při přístupu k efektům narazíte na `null`, ověřte, že `loadOptions.setLoadEffectsResource(true)` je nastaveno před načtením obrázku.
 
 ## Často kladené otázky
 
 **Q: Mohu na jeden obrázek aplikovat více gradientových efektů?**  
-A: Ano. Získejte `BlendingOptions` vrstvy, projděte kolekci `Effects` a přidejte nový `GradientOverlayEffect` pro každý potřebný gradient.
+A: Ano. Získejte `BlendingOptions` vrstvy, projděte kolekci `Effects` a přidejte nový `GradientOverlayEffect` pro každý požadovaný gradient.
 
 **Q: Jaké další efekty mohu kombinovat s gradientovými překrytími?**  
-A: Aspose.PSD poskytuje stíny, záře, zkosení a další. Každý efekt se objevuje v poli `Effects` a lze jej konfigurovat nezávisle.
+A: Aspose.PSD poskytuje stíny, záře, reliéfy a další. Každý efekt se objeví v poli `Effects` a lze jej nezávisle konfigurovat.
 
-**Q: Jak mohu řešit problémy, pokud se efekty nezobrazují správně?**  
-A: Ověřte, že PSD byl načten s `setLoadEffectsResource(true)`, zkontrolujte viditelnost vrstvy a potvrďte, že upravujete správný index efektu.
+**Q: Jak řešit, pokud se efekty nezobrazují správně?**  
+A: Ověřte, že PSD byl načten s `setLoadEffectsResource(true)`, zkontrolujte viditelnost vrstvy a ujistěte se, že upravujete správný index efektu.
 
-**Q: Je k dispozici zkušební verze Aspose.PSD pro Java?**  
-A: Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
+**Q: Existuje zkušební verze Aspose.PSD pro Java?**  
+A: Ano, bezplatnou zkušební verzi získáte [zde](https://releases.aspose.com/).
 
 **Q: Kde mohu zakoupit licenci pro Aspose.PSD pro Java?**  
 A: Navštivte [purchase page](https://purchase.aspose.com/buy) pro informace o licencování.
@@ -244,23 +251,23 @@ A: Navštivte [purchase page](https://purchase.aspose.com/buy) pro informace o l
 ## Další časté otázky
 
 **Q: Mohu programově změnit směr gradientu?**  
-A: Ano. Použijte metodu `GradientOverlayEffect.setAngle(float angle)` k nastavení úhlu gradientu ve stupních. Pro radiální gradienty se úhel ignoruje, ale metoda musí být stále volána.
+A: Ano. Použijte metodu `GradientOverlayEffect.setAngle(float angle)` pro nastavení úhlu gradientu ve stupních. U radiálních gradientů se úhel ignoruje, ale metoda musí být stále volána.
 
 **Q: Podporuje Aspose.PSD radiální gradienty?**  
 A: Rozhodně. Nastavte styl gradientu na `GradientStyle.Radial` pomocí vlastností `GradientOverlayEffect`.
 
-**Q: Zůstávají gradientová překrytí zachována při konverzi PSD do jiných formátů (např. PNG)?**  
-A: Když rasterizujete PSD (např. uložíte jako PNG), vizuální výsledek gradientového překrytí je zachován, ale samotný efekt se stane součástí pixelových dat.
+**Q: Zachovají se gradientová překrytí při konverzi PSD do jiných formátů (např. PNG)?**  
+A: Při rasterizaci PSD (např. uložení jako PNG) se vizuální výsledek gradientového překrytí zachová, ale samotný efekt se stane součástí pixelových dat.
 
-**Q: Jak odstraním gradientové překrytí z vrstvy?**  
-A: Získejte `BlendingOptions` vrstvy, najděte `GradientOverlayEffect` v kolekci `Effects` a odstraňte jej pomocí `remove(effect)`.
+**Q: Jak odebrat gradientové překrytí z vrstvy?**  
+A: Získejte `BlendingOptions` vrstvy, najděte `GradientOverlayEffect` v kolekci `Effects` a odeberte jej pomocí `remove(effect)`.
 
 **Q: Je možné animovat změny gradientu?**  
-A: I když Aspose.PSD přímo nepracuje s animacemi, můžete vygenerovat sekvenci PSD souborů s různými parametry gradientu a poté je sestavit do videa nebo GIFu pomocí jiné knihovny.
+A: Přestože Aspose.PSD přímo animaci nepodporuje, můžete vygenerovat sekvenci souborů PSD s různými parametry gradientu a následně je spojit do videa nebo GIFu pomocí jiné knihovny.
 
 ## Závěr
 
-Gratulujeme! Naučili jste se **how to create radial gradient java** efekty pro své obrázky pomocí Aspose.PSD pro Java. Dodržením výše uvedených kroků můžete programově přidávat, upravovat a ukládat gradientová překrytí, což vám poskytuje plnou kreativní kontrolu nad PSD soubory. Experimentujte s různými barvami, režimy míchání a hodnotami neprůhlednosti, abyste dosáhli požadovaného vizuálního efektu.
+Gratulujeme! Naučili jste se **jak vytvořit radiální gradientové efekty v Javě** pro své obrázky pomocí Aspose.PSD pro Java. Dodržením výše uvedených kroků můžete programově přidávat, upravovat a ukládat gradientová překrytí, což vám poskytne plnou kreativní kontrolu nad PSD aktivy. Experimentujte s různými barvami, režimy míchání a hodnotami neprůhlednosti, abyste dosáhli požadovaného vizuálního dopadu.
 
 ---
 
@@ -281,15 +288,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
+Kód výše ukazuje, jak:
+
+* Načíst PSD při zachování zdrojů efektů.  
+* Získat první efekt druhé vrstvy (předpokládá se, že jde o překrytí gradientem).  
+* Přepnout styl gradientu na **Radial**, nastavit barvy, opacity a režim míchání jako **Lighten**.  
+* Uložit upravený soubor bez změny původního zdroje.
+
+### Krok 2: ověřit změny
+
+Po uložení soubor znovu načtěte a zkontrolujte `GradientOverlayEffect`, abyste potvrdili, že byl aplikován radiální styl, barvy a neprůhlednost. Tento ověřovací krok je užitečný v automatizovaných testovacích sadách.
+
+## Proč používat Aspose.PSD pro Java?
+
+Aspose.PSD podporuje **50+** vstupních a výstupních formátů – včetně PSD, PSB, TIFF, PNG, JPEG, BMP, GIF a SVG – což vám umožní pracovat s širokou škálou aktiv bez externích konvertorů. Knihovna zpracovává dokumenty s více než stovkou stran za méně než 2 sekundy na typickém vývojovém počítači a nikdy nevyžaduje instalaci Photoshopu.
+
+## Časté problémy a řešení
+
+* **Efekt není viditelný** – Ujistěte se, že je nastaveno `loadOptions.setLoadEffectsResource(true)`; jinak se během načítání přeskakuje data gradientu.  
+* **Nesprávné barvy** – Ověřte, že používáte instance `java.awt.Color`; předání `null` vrátí výchozí hodnoty.  
+* **Snížení výkonu u velkých souborů** – Použijte `PsdImage.setLoadOnDemand(true)` pro líné načítání vrstev a snížení spotřeby paměti.
+
 ## Související tutoriály
 
-- [Vytvořit výplň gradientem PSD s Java pomocí Aspose.PSD – Přidat vrstvu výplně gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [Překrytí vzorem PSD: Přidat efekty s Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Použít barevné překrytí a nastavit neprůhlednost v Java s Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
+- [Vytvořit výplň gradientem PSD v Javě pomocí Aspose.PSD – Přidat vrstvu výplně gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
+- [Pattern Overlay PSD: Přidat efekty pomocí Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Použít barevné překrytí a nastavit průhlednost v Javě s Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

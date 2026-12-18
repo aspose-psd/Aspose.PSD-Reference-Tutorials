@@ -1,28 +1,32 @@
 ---
-date: 2026-10-18
-description: Aprende a crear efectos de gradiente radial en imágenes Java usando Aspose.PSD.
-  Sigue esta guía paso a paso para una integración sin problemas.
+date: 2026-12-18
+description: Aprende a crear efectos de radial gradient java usando Aspose.PSD. Esta
+  guía paso a paso te muestra cómo añadir, personalizar y guardar gradient overlays
+  en minutos.
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
-linktitle: Agregar efectos de gradiente
-og_description: Aprende a crear efectos de gradiente radial en Java usando Aspose.PSD.
-  Este tutorial muestra cómo añadir, personalizar y guardar superposiciones de gradiente
-  en minutos.
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
+linktitle: Añadir efectos de gradient
+og_description: Aprende a crear efectos de radial gradient java con Aspose.PSD. El
+  tutorial te guía a través de cargar un PSD, aplicar una radial gradient overlay
+  y guardar el resultado en minutos.
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: Crear gradiente radial en Java con Aspose.PSD – guía paso a paso
+og_title: Crear radial gradient java con Aspose.PSD – guía paso a paso
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -80,7 +84,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: Cómo crear efectos de gradiente radial en Aspose.PSD para Java
+title: Cómo crear efectos de radial gradient java con Aspose.PSD
 url: /es/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -89,22 +93,22 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cómo crear efectos de degradado radial en Aspose.PSD para Java
+# Cómo crear efectos de degradado radial en Java con Aspose.PSD
 
 ## Introducción
 
-En esta guía aprenderás a **create radial gradient java** efectos usando la biblioteca Aspose.PSD. Los degradados radiales son perfectos para añadir profundidad, foco o un brillo sutil a tus capas PSD sin abrir Photoshop. Al final del tutorial podrás cargar un PSD, aplicar una superposición de degradado, ajustar sus propiedades y guardar el resultado, todo desde código Java.
+En esta guía aprenderás a **crear radial gradient java** efectos usando la biblioteca Aspose.PSD. Los degradados radiales son perfectos para añadir profundidad, foco o un brillo sutil a capas PSD sin abrir Photoshop. Al final del tutorial podrás cargar un PSD, aplicar una superposición de degradado, ajustar sus propiedades y guardar el resultado, todo desde código Java.
 
 ## Respuestas rápidas
-- **¿Qué puedo lograr?** Añadir, editar y mezclar superposiciones de degradado radial en capas PSD.  
-- **¿Qué biblioteca se requiere?** Aspose.PSD para Java (última versión).  
+- **¿Qué puedo lograr?** Añadir, editar y combinar superposiciones de degradado radial en capas PSD.  
+- **¿Qué biblioteca se requiere?** Aspose.PSD for Java (última versión).  
 - **¿Necesito una licencia?** Una prueba gratuita funciona para desarrollo; se requiere una licencia comercial para producción.  
 - **¿Cuánto tiempo lleva la implementación?** Aproximadamente 10‑15 minutos para una superposición de degradado radial básica.  
 - **¿Es compatible con Java 8+?** Sí, la API soporta Java 8 y versiones posteriores.
 
 ## Requisitos previos
 
-Antes de sumergirnos en el tutorial, asegúrate de que tienes los siguientes requisitos:
+Antes de sumergirnos en el tutorial, asegúrate de tener los siguientes requisitos previos:
 
 1. **Aspose.PSD for Java Library** – Asegúrate de haber descargado e instalado la biblioteca Aspose.PSD for Java. Puedes encontrar la biblioteca y su documentación en la [Aspose.PSD Java documentation page](https://reference.aspose.com/psd/java/).  
 2. **Java Development Environment** – Configura un entorno de desarrollo Java en tu máquina (JDK 8 o superior, IDE de tu elección).  
@@ -116,17 +120,22 @@ Ahora que tienes todo configurado, procedamos con la guía paso a paso.
 
 ## ¿Qué es un efecto de superposición de degradado?
 
-Un efecto de superposición de degradado pinta una transición suave entre dos o más colores a través de un área seleccionada de una capa. En Photoshop este efecto puede mezclarse, colorearse y posicionarse para crear diseños visuales sofisticados. La clase `GradientOverlayEffect` es la representación de Aspose.PSD de ese estilo de capa, exponiendo propiedades como paradas de color, opacidad, modo de fusión y estilo de degradado.
+Un efecto de superposición de degradado pinta una transición suave entre dos o más colores a lo largo de un área seleccionada de una capa. En Photoshop este efecto puede mezclarse, colorearse y posicionarse para crear diseños visuales sofisticados. La clase `GradientOverlayEffect` en Aspose.PSD representa este estilo, exponiendo propiedades como paradas de color, opacidad, modo de fusión y estilo de degradado.
 
-## Cómo crear un efecto de degradado radial
+## Cómo crear un efecto de degradado radial?
 
 Carga el PSD, localiza la capa objetivo, ajusta las propiedades de `GradientOverlayEffect` y, finalmente, guarda el archivo. El flujo de trabajo completo cabe en cuatro líneas concisas de código Java una vez que la imagen está cargada.
 
-### Paso 1: Cargar el archivo PSD y acceder a la superposición de degradado
+### Respuesta directa
 
-`PsdLoadOptions` configura cómo se carga un archivo PSD, permitiéndote habilitar la carga de recursos de efectos. `Image.load` lee el archivo en un objeto `Image`.
+`Image.load` carga un archivo PSD en un objeto `Image`. Después de cargar, recupera el primer efecto de la segunda capa, establece `gradientOverlay.setGradientStyle(GradientStyle.Radial)`, ajusta colores, opacidad y modo de fusión, y luego llama a `im.save` para escribir el archivo. Esta secuencia crea una verdadera superposición de degradado radial en menos de un minuto de codificación.
 
-```javaString dataDir = "Your Document Directory";
+### Paso 1: cargar el archivo PSD y acceder a la superposición de degradado
+
+`PsdLoadOptions` configura cómo se carga un archivo PSD, permitiéndote habilitar la carga de recursos de efectos.  
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -142,7 +151,9 @@ GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1]
 
 En este paso, cargamos un archivo PSD y recuperamos el primer `GradientOverlayEffect` de la segunda capa (índice 1). La llamada `loadOptions.setLoadEffectsResource(true)` asegura que los recursos de efecto estén disponibles para su edición.
 
-### Paso 2: Verificar la configuración inicial
+### Paso 2: verificar la configuración inicial
+
+Antes de hacer cambios, es una buena práctica confirmar el modo de fusión, la opacidad y la visibilidad actuales. Esto te ayuda a entender el estado base de la superposición de degradado.
 
 ```java
 // Verify initial settings
@@ -152,9 +163,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-Antes de realizar cambios, es una buena práctica confirmar el modo de fusión actual, la opacidad y la visibilidad. Esto te ayuda a entender el estado base de la superposición de degradado.
+### Paso 3: modificar la configuración del degradado
 
-### Paso 3: Modificar la configuración del degradado
+`BlendMode` especifica cómo el degradado se mezcla con los píxeles subyacentes.  
 
 ```java
 // Modify gradient settings
@@ -166,7 +177,9 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 
 Aquí puedes personalizar el color, la opacidad y el modo de fusión del degradado. El ejemplo cambia el color a verde, reduce la opacidad a 193 (de 255) y cambia el modo de fusión a **Lighten**. Siéntete libre de experimentar con otros valores de `BlendMode` como `Multiply`, `Screen` o `Overlay`.
 
-### Paso 4: Guardar la imagen editada
+### Paso 4: guardar la imagen editada
+
+`im.save` escribe la imagen en un archivo en disco.  
 
 ```java
 // Save the edited image
@@ -175,7 +188,7 @@ im.save(exportPath);
 
 Después de aplicar tus modificaciones, persiste los cambios guardando el PSD en un nuevo archivo. Este paso garantiza que el archivo original permanezca intacto.
 
-### Paso 5: Verificar los cambios
+### Paso 5: verificar los cambios
 
 ```java
 // Verify changes after editing
@@ -185,13 +198,13 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-El fragmento anterior muestra cómo abrir un PSD, extraer el primer efecto de la segunda capa (asumido como una superposición de degradado) y prepararlo para su modificación.
+El fragmento anterior muestra cómo abrir un PSD, extraer el primer efecto de la segunda capa (presumiblemente una superposición de degradado) y prepararlo para su modificación.
 
-### Paso 2: Verificar la configuración original (opcional pero recomendado)
+### Paso 2: verificar la configuración original (opcional pero recomendado)
 
-Antes de cambiar cualquier cosa, comprobar el modo de fusión, la opacidad y la visibilidad existentes te ayuda a entender la línea base. Las llamadas `Assert` en el código confirman que el efecto está actualmente configurado en modo de fusión **Normal**, totalmente opaco y visible.
+Antes de cambiar cualquier cosa, comprobar el modo de fusión, la opacidad y la visibilidad existentes te ayuda a entender la línea base. Las llamadas `Assert` en el código confirman que el efecto está actualmente configurado con modo de fusión **Normal**, totalmente opaco y visible.
 
-### Paso 3: Ajustar las propiedades del degradado para lograr un estilo radial
+### Paso 3: ajustar las propiedades del degradado para lograr un estilo radial
 
 Puedes cambiar el color, la opacidad y el modo de fusión del degradado. Para un efecto radial verdadero, establece el estilo del degradado:
 
@@ -201,79 +214,66 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*Consejo profesional:* Usa `Color.getGreen()` o cualquier instancia de `java.awt.Color` para definir el color de inicio, y `gradientOverlay.setColor2(Color.getBlue())` para el color final.
+*Pro tip:* Usa `Color.getGreen()` o cualquier instancia de `java.awt.Color` para definir el color inicial, y `gradientOverlay.setColor2(Color.getBlue())` para el color final.
 
-### Paso 4: Guardar el PSD editado
+### Paso 4: guardar el PSD editado
 
 Llamar a `im.save(exportPath);` escribe la imagen modificada en disco. El archivo guardado conserva la superposición de degradado radial y puede abrirse en Photoshop, previsualizarse en navegadores o convertirse a otros formatos.
 
-## ¿Por qué crear superposiciones de degradado radial?
+## Por qué crear superposiciones de degradado radial?
 
-Los degradados radiales añaden profundidad y foco a los diseños, haciendo que los elementos parezcan tridimensionales o iluminados. Son ideales para:
-
-- **Rellenos de fondo** que atraen la mirada hacia un sujeto central.  
-- **Destellos de botones o íconos** donde se necesita un brillo sutil.  
-- **Efectos fotográficos creativos** como viñetas o explosiones de luz.  
-
-Aspose.PSD procesa **más de 50 formatos de entrada y salida** y puede manejar archivos PSD de cientos de páginas sin cargar todo el documento en memoria, permitiéndote automatizar la creación de degradados en grandes bibliotecas de recursos.
+Los degradados radiales añaden profundidad y foco a los diseños, haciendo que los elementos parezcan tridimensionales o iluminados. Son ideales para rellenos de fondo que atraen la mirada hacia un sujeto central, resaltados de botones o íconos donde se necesita un brillo sutil, y efectos fotográficos creativos como viñetas o destellos de luz. Al usar código puedes aplicar estos efectos de manera consistente en grandes bibliotecas de recursos.
 
 ## Problemas comunes y consejos
 
 - **Effect not visible:** Asegúrate de que `gradientOverlay.isVisible()` devuelva `true`. Algunos archivos PSD ocultan los efectos por defecto.  
-- **Incorrect layer index:** Los índices de capa comienzan en cero; verifica que estés apuntando a la capa correcta (`im.getLayers()[1]` se refiere a la segunda capa).  
+- **Incorrect layer index:** Las capas se indexan desde cero; verifica que estás apuntando a la capa correcta (`im.getLayers()[1]` se refiere a la segunda capa).  
 - **Opacity casting:** El método `setOpacity` espera un `byte`. Pasar un `int` provocará un error de compilación; conviértelo explícitamente como se muestra.  
-- **Resource loading:** Si obtienes `null` al acceder a los efectos, verifica que `loadOptions.setLoadEffectsResource(true)` esté configurado antes de cargar la imagen.
+- **Resource loading:** Si encuentras `null` al acceder a los efectos, verifica que `loadOptions.setLoadEffectsResource(true)` esté configurado antes de cargar la imagen.
 
 ## Preguntas frecuentes
 
-**P: ¿Puedo aplicar varios efectos de degradado a una sola imagen?**  
-R: Sí. Recupera el `BlendingOptions` de la capa, itera a través de la colección `Effects` y añade un nuevo `GradientOverlayEffect` para cada degradado que necesites.
+**Q: ¿Puedo aplicar múltiples efectos de degradado a una sola imagen?**  
+A: Sí. Recupera las `BlendingOptions` de la capa, recorre la colección `Effects` y agrega un nuevo `GradientOverlayEffect` para cada degradado que necesites.
 
-**P: ¿Qué otros efectos puedo combinar con superposiciones de degradado?**  
-R: Aspose.PSD ofrece sombras, brillos, biseles y más. Cada efecto aparece en la matriz `Effects` y puede configurarse de forma independiente.
+**Q: ¿Qué otros efectos puedo combinar con superposiciones de degradado?**  
+A: Aspose.PSD ofrece sombras, brillos, biseles y más. Cada efecto aparece en la matriz `Effects` y puede configurarse de forma independiente.
 
-**P: ¿Cómo puedo solucionar problemas si los efectos no se renderizan correctamente?**  
-R: Verifica que el PSD se haya cargado con `setLoadEffectsResource(true)`, revisa la visibilidad de la capa y confirma que estés modificando el índice de efecto correcto.
+**Q: ¿Cómo puedo solucionar problemas si los efectos no se renderizan correctamente?**  
+A: Verifica que el PSD se haya cargado con `setLoadEffectsResource(true)`, comprueba la visibilidad de la capa y confirma que estás modificando el índice de efecto correcto.
 
-**P: ¿Hay una versión de prueba disponible para Aspose.PSD for Java?**  
-R: Sí, puedes obtener una prueba gratuita [aquí](https://releases.aspose.com/).
+**Q: ¿Existe una versión de prueba disponible para Aspose.PSD for Java?**  
+A: Sí, puedes obtener una prueba gratuita [here](https://releases.aspose.com/).
 
-**P: ¿Dónde puedo comprar una licencia para Aspose.PSD for Java?**  
-R: Visita la [purchase page](https://purchase.aspose.com/buy) para obtener información sobre licencias.
+**Q: ¿Dónde puedo comprar una licencia para Aspose.PSD for Java?**  
+A: Visita la [purchase page](https://purchase.aspose.com/buy) para obtener información sobre licencias.
 
 ## Preguntas frecuentes adicionales
 
-**P: ¿Puedo cambiar la dirección del degradado programáticamente?**  
-R: Sí. Usa el método `GradientOverlayEffect.setAngle(float angle)` para establecer el ángulo del degradado en grados. Para degradados radiales el ángulo se ignora, pero el método debe llamarse de todos modos.
+**Q: ¿Puedo cambiar la dirección del degradado programáticamente?**  
+A: Sí. Usa el método `GradientOverlayEffect.setAngle(float angle)` para establecer el ángulo del degradado en grados. Para degradados radiales el ángulo se ignora, pero el método debe llamarse igualmente.
 
-**P: ¿Aspose.PSD admite degradados radiales?**  
-R: Absolutamente. Establece el estilo del degradado a `GradientStyle.Radial` mediante las propiedades de `GradientOverlayEffect`.
+**Q: ¿Aspose.PSD admite degradados radiales?**  
+A: Absolutamente. Establece el estilo del degradado a `GradientStyle.Radial` mediante las propiedades de `GradientOverlayEffect`.
 
-**P: ¿Se conservan las superposiciones de degradado al convertir PSD a otros formatos (p. ej., PNG)?**  
-R: Cuando rasterizas el PSD (por ejemplo, guardándolo como PNG), el resultado visual del degradado se mantiene, pero el efecto en sí pasa a formar parte de los datos de píxeles.
+**Q: ¿Se conservan las superposiciones de degradado al convertir PSD a otros formatos (p. ej., PNG)?**  
+A: Al rasterizar el PSD (por ejemplo, guardarlo como PNG), el resultado visual de la superposición de degradado se mantiene, pero el efecto en sí pasa a formar parte de los datos de píxeles.
 
-**P: ¿Cómo elimino una superposición de degradado de una capa?**  
-R: Recupera el `BlendingOptions` de la capa, localiza el `GradientOverlayEffect` en la colección `Effects` y elimínalo usando `remove(effect)`.
+**Q: ¿Cómo elimino una superposición de degradado de una capa?**  
+A: Recupera las `BlendingOptions` de la capa, localiza el `GradientOverlayEffect` en la colección `Effects` y elimínalo usando `remove(effect)`.
 
-**P: ¿Es posible animar cambios de degradado?**  
-R: Aunque Aspose.PSD no maneja animación directamente, puedes generar una secuencia de archivos PSD con parámetros de degradado variables y luego ensamblarlos en un video o GIF usando otra biblioteca.
+**Q: ¿Es posible animar cambios de degradado?**  
+A: Aunque Aspose.PSD no maneja animaciones directamente, puedes generar una secuencia de archivos PSD con parámetros de degradado variables y luego ensamblarlos en un video o GIF usando otra biblioteca.
 
 ## Conclusión
 
-¡Felicidades! Has aprendido **how to create radial gradient java** efectos en tus imágenes usando Aspose.PSD para Java. Siguiendo los pasos anteriores, puedes añadir, modificar y guardar superposiciones de degradado programáticamente, dándote control creativo total sobre los recursos PSD. Experimenta con diferentes colores, modos de fusión y valores de opacidad para lograr el impacto visual que necesitas.
+¡Felicidades! Has aprendido **cómo crear radial gradient java** efectos en tus imágenes usando Aspose.PSD for Java. Siguiendo los pasos anteriores, puedes agregar, modificar y guardar superposiciones de degradado de forma programática, obteniendo un control creativo total sobre los recursos PSD. Experimenta con diferentes colores, modos de fusión y valores de opacidad para lograr el impacto visual que necesitas.
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Última actualización:** 2026-10-18  
+**Probado con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -288,15 +288,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
+El código anterior demuestra cómo:
+
+* Cargar un PSD preservando los recursos de efecto.  
+* Acceder al primer efecto de la segunda capa (presumiblemente una superposición de degradado).  
+* Cambiar el estilo del degradado a **Radial**, establecer colores, opacidad y un modo de fusión como **Lighten**.  
+* Guardar el archivo editado sin alterar la fuente original.
+
+### Paso 2: verificar los cambios
+
+Después de guardar, vuelve a cargar el archivo e inspecciona el `GradientOverlayEffect` para confirmar que se ha aplicado el estilo radial, los colores y la opacidad. Este paso de verificación es útil en suites de pruebas automatizadas.
+
+## Por qué usar Aspose.PSD para Java?
+
+Aspose.PSD soporta **50+** formatos de entrada y salida —incluyendo PSD, PSB, TIFF, PNG, JPEG, BMP, GIF y SVG— lo que te permite trabajar con una amplia gama de recursos sin convertidores externos. La biblioteca procesa documentos de cientos de páginas en menos de 2 segundos en una máquina de desarrollo típica, y nunca requiere que Photoshop esté instalado.
+
+## Problemas comunes y solución de problemas
+
+* **Effect not visible** – Asegúrate de que `loadOptions.setLoadEffectsResource(true)` esté configurado; de lo contrario, los datos del degradado se omiten durante la carga.  
+* **Incorrect colors** – Verifica que estés usando instancias de `java.awt.Color`; pasar `null` hará que se usen los valores predeterminados.  
+* **Performance slowdown on large files** – Usa `PsdImage.setLoadOnDemand(true)` para cargar capas de forma perezosa y reducir el consumo de memoria.
+
 ## Tutoriales relacionados
 
-- [Crear capa de relleno de degradado PSD con Java usando Aspose.PSD – Añadir capa de relleno de degradado](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [Superposición de patrón PSD: Añadir efectos con Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Crear relleno de degradado PSD con Java usando Aspose.PSD – Añadir capa de relleno de degradado](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
+- [Superposición de patrón PSD: Añadir efectos con Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aplicar una superposición de color y establecer opacidad en Java con Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

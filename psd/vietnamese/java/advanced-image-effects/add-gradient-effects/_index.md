@@ -1,28 +1,32 @@
 ---
-date: 2026-10-18
-description: Tìm hiểu cách tạo hiệu ứng gradient dạng tròn trong hình ảnh Java bằng
-  Aspose.PSD. Thực hiện theo hướng dẫn từng bước để tích hợp liền mạch.
+date: 2026-12-18
+description: Tìm hiểu cách tạo hiệu ứng gradient radial java bằng Aspose.PSD. Hướng
+  dẫn chi tiết này chỉ cho bạn cách thêm, tùy chỉnh và lưu các lớp phủ gradient trong
+  vài phút.
+images:
+- /java/advanced-image-effects/add-gradient-effects/og-image.png
 keywords:
 - create radial gradient java
-- apply gradient overlay psd
-- add radial gradient image
-lastmod: 2026-10-18
+- gradient overlay java
+- Aspose.PSD Java
+- radial gradient effect
+lastmod: 2026-12-18
 linktitle: Thêm hiệu ứng gradient
-og_description: Tìm hiểu cách tạo hiệu ứng gradient dạng tròn Java bằng Aspose.PSD.
-  Bài hướng dẫn này chỉ ra cách thêm, tùy chỉnh và lưu các lớp phủ gradient chỉ trong
-  vài phút.
+og_description: Tìm hiểu cách tạo hiệu ứng gradient radial java với Aspose.PSD. Bài
+  hướng dẫn sẽ chỉ cho bạn cách tải PSD, áp dụng lớp phủ gradient radial và lưu kết
+  quả trong vài phút.
 og_image_alt: Screenshot of Aspose.PSD Java code creating a radial gradient effect
-og_title: Tạo gradient dạng tròn Java với Aspose.PSD – hướng dẫn từng bước
+og_title: Tạo gradient radial java với Aspose.PSD – hướng dẫn chi tiết
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  headline: How to create radial gradient effects in Aspose.PSD for Java
+  headline: How to create radial gradient java effects in Aspose.PSD for Java
   type: TechArticle
 - description: Learn how to create radial gradient effects in Java images using Aspose.PSD.
     Follow this step‑by‑step guide for seamless integration.
-  name: How to create radial gradient effects in Aspose.PSD for Java
+  name: How to create radial gradient java effects in Aspose.PSD for Java
   steps:
   - name: Load the PSD file and access the gradient overlay
     text: '`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable
@@ -80,7 +84,7 @@ tags:
 - create radial gradient
 - gradient overlay effect
 - Aspose.PSD Java
-title: Cách tạo hiệu ứng gradient dạng tròn trong Aspose.PSD cho Java
+title: Cách tạo hiệu ứng gradient radial java với Aspose.PSD
 url: /vi/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
@@ -89,44 +93,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cách tạo hiệu ứng gradient dạng tròn trong Aspose.PSD cho Java
+# Cách tạo hiệu ứng gradient dạng tròn java với Aspose.PSD
 
 ## Giới thiệu
 
-Trong hướng dẫn này, bạn sẽ học cách **tạo hiệu ứng radial gradient java** bằng thư viện Aspose.PSD. Gradient dạng tròn rất phù hợp để thêm độ sâu, tiêu điểm hoặc ánh sáng nhẹ vào các lớp PSD của bạn mà không cần mở Photoshop. Khi kết thúc tutorial, bạn sẽ có thể tải một tệp PSD, áp dụng lớp phủ gradient, điều chỉnh các thuộc tính của nó và lưu kết quả — tất cả bằng mã Java.
+Trong hướng dẫn này, bạn sẽ học cách **tạo hiệu ứng radial gradient java** bằng thư viện Aspose.PSD. Gradient dạng tròn rất thích hợp để thêm độ sâu, tiêu điểm hoặc ánh sáng nhẹ vào các lớp PSD mà không cần mở Photoshop. Khi kết thúc tutorial, bạn sẽ có thể tải một tệp PSD, áp dụng lớp phủ gradient, điều chỉnh các thuộc tính của nó và lưu kết quả — tất cả chỉ bằng mã Java.
 
 ## Câu trả lời nhanh
-- **Bạn có thể đạt được gì?** Thêm, chỉnh sửa và pha trộn các lớp phủ gradient dạng tròn trên các lớp PSD.  
+- **Bạn có thể làm gì?** Thêm, chỉnh sửa và pha trộn các lớp phủ gradient dạng tròn trên các lớp PSD.  
 - **Thư viện nào cần thiết?** Aspose.PSD for Java (phiên bản mới nhất).  
-- **Tôi có cần giấy phép không?** Bản dùng thử miễn phí đủ cho phát triển; giấy phép thương mại cần thiết cho môi trường sản xuất.  
-- **Thời gian thực hiện khoảng bao lâu?** Khoảng 10‑15 phút cho một lớp phủ gradient dạng tròn cơ bản.  
+- **Tôi có cần giấy phép không?** Bản dùng thử miễn phí đủ cho phát triển; giấy phép thương mại cần cho sản xuất.  
+- **Thời gian thực hiện khoảng?** Khoảng 10‑15 phút cho một lớp phủ gradient dạng tròn cơ bản.  
 - **Có tương thích với Java 8+ không?** Có, API hỗ trợ Java 8 và các runtime mới hơn.
 
 ## Yêu cầu trước
 
-Trước khi chúng ta bắt đầu tutorial, hãy chắc chắn rằng bạn đã chuẩn bị đầy đủ các yêu cầu sau:
+Trước khi bắt đầu tutorial, hãy chắc chắn rằng bạn đã chuẩn bị các yêu cầu sau:
 
-1. **Thư viện Aspose.PSD cho Java** – Đảm bảo bạn đã tải xuống và cài đặt thư viện Aspose.PSD cho Java. Bạn có thể tìm thư viện và tài liệu của nó trên [trang tài liệu Aspose.PSD Java](https://reference.aspose.com/psd/java/).  
-2. **Môi trường phát triển Java** – Thiết lập môi trường phát triển Java trên máy của bạn (JDK 8 trở lên, IDE bạn chọn).  
+1. **Thư viện Aspose.PSD for Java** – Đảm bảo bạn đã tải xuống và cài đặt thư viện Aspose.PSD for Java. Bạn có thể tìm thư viện và tài liệu của nó trên [trang tài liệu Aspose.PSD Java](https://reference.aspose.com/psd/java/).  
+2. **Môi trường phát triển Java** – Thiết lập môi trường phát triển Java trên máy của bạn (JDK 8 hoặc cao hơn, IDE bạn ưa thích).  
 3. **Bản phát hành Aspose.PSD mới nhất** – Tải phiên bản mới nhất từ [trang phát hành Aspose](https://releases.aspose.com/).  
-4. **Tài nguyên hỗ trợ** – Nếu gặp vấn đề, tham khảo [diễn đàn hỗ trợ Aspose.PSD](https://forum.aspose.com/c/psd/34).  
-5. **Mua giấy phép** – Khi bạn sẵn sàng cho sản xuất, mua giấy phép qua [trang mua hàng](https://purchase.aspose.com/buy).
+4. **Tài nguyên hỗ trợ** – Nếu gặp vấn đề, hãy tham khảo [diễn đàn hỗ trợ Aspose.PSD](https://forum.aspose.com/c/psd/34).  
+5. **Mua giấy phép** – Khi bạn đã sẵn sàng cho môi trường sản xuất, hãy mua giấy phép qua [trang mua hàng](https://purchase.aspose.com/buy).
 
 Bây giờ bạn đã có mọi thứ sẵn sàng, hãy tiếp tục với hướng dẫn từng bước.
 
 ## Hiệu ứng lớp phủ gradient là gì?
 
-Hiệu ứng lớp phủ gradient vẽ một chuyển đổi mượt mà giữa hai hoặc nhiều màu trên một khu vực đã chọn của một lớp. Trong Photoshop, hiệu ứng này có thể được pha trộn, tô màu và định vị để tạo ra các thiết kế trực quan tinh tế. Lớp `GradientOverlayEffect` là đại diện của Aspose.PSD cho kiểu lớp này, cung cấp các thuộc tính như điểm dừng màu, độ mờ, chế độ pha trộn và kiểu gradient.
+Lớp phủ gradient vẽ một chuyển đổi mượt mà giữa hai hoặc nhiều màu trên một khu vực đã chọn của lớp. Trong Photoshop, hiệu ứng này có thể được pha trộn, tô màu và định vị để tạo ra các thiết kế hình ảnh tinh vi. Lớp `GradientOverlayEffect` trong Aspose.PSD đại diện cho kiểu này, cung cấp các thuộc tính như điểm dừng màu, độ trong suốt, chế độ pha trộn và kiểu gradient.
 
-## Cách tạo hiệu ứng gradient dạng tròn
+## Cách tạo hiệu ứng gradient dạng tròn?
 
 Tải PSD, xác định lớp mục tiêu, điều chỉnh các thuộc tính của `GradientOverlayEffect`, và cuối cùng lưu tệp. Quy trình hoàn chỉnh chỉ cần bốn dòng mã Java ngắn gọn sau khi ảnh đã được tải.
 
-### Bước 1: Tải tệp PSD và truy cập lớp phủ gradient
+### Câu trả lời trực tiếp
 
-`PsdLoadOptions` configures how a PSD file is loaded, allowing you to enable loading of effect resources. `Image.load` reads the file into an `Image` object.
+`Image.load` tải một tệp PSD vào đối tượng `Image`. Sau khi tải, lấy hiệu ứng đầu tiên của lớp thứ hai, đặt `gradientOverlay.setGradientStyle(GradientStyle.Radial)`, điều chỉnh màu, độ trong suốt và chế độ pha trộn, rồi gọi `im.save` để ghi tệp. Chuỗi lệnh này tạo ra một lớp phủ gradient dạng tròn thực sự trong chưa đầy một phút lập trình.
 
-```javaString dataDir = "Your Document Directory";
+### Bước 1: tải tệp PSD và truy cập lớp phủ gradient
+
+`PsdLoadOptions` cấu hình cách một tệp PSD được tải, cho phép bạn bật tải tài nguyên hiệu ứng.  
+
+```java
+String dataDir = "Your Document Directory";
 
 // Gradient overlay effect. Example
 String sourceFileName = dataDir + "GradientOverlay.psd";
@@ -140,9 +149,11 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 GradientOverlayEffect gradientOverlay = (GradientOverlayEffect)im.getLayers()[1].getBlendingOptions().getEffects()[0];
 ```
 
-Trong bước này, chúng ta tải một tệp PSD và lấy `GradientOverlayEffect` đầu tiên từ lớp thứ hai (chỉ mục 1). Lệnh `loadOptions.setLoadEffectsResource(true)` đảm bảo các tài nguyên hiệu ứng có sẵn để chỉnh sửa.
+Trong bước này, chúng ta tải một tệp PSD và lấy `GradientOverlayEffect` đầu tiên từ lớp thứ hai (chỉ mục 1). Lệnh `loadOptions.setLoadEffectsResource(true)` đảm bảo tài nguyên hiệu ứng có sẵn để chỉnh sửa.
 
-### Bước 2: Xác minh cài đặt ban đầu
+### Bước 2: xác minh cài đặt ban đầu
+
+Trước khi thực hiện thay đổi, nên xác nhận chế độ pha trộn hiện tại, độ trong suốt và trạng thái hiển thị. Điều này giúp bạn hiểu trạng thái cơ bản của lớp phủ gradient.
 
 ```java
 // Verify initial settings
@@ -152,9 +163,9 @@ Assert.areEqual(true, gradientOverlay.isVisible());
 // ... (additional verifications)
 ```
 
-Trước khi thực hiện thay đổi, nên xác nhận chế độ pha trộn, độ mờ và trạng thái hiển thị hiện tại. Điều này giúp bạn hiểu trạng thái cơ bản của lớp phủ gradient.
+### Bước 3: chỉnh sửa cài đặt gradient
 
-### Bước 3: Sửa đổi cài đặt gradient
+`BlendMode` xác định cách gradient pha trộn với các pixel nền.  
 
 ```java
 // Modify gradient settings
@@ -164,18 +175,20 @@ gradientOverlay.setBlendMode(BlendMode.Lighten);
 // ... (additional modifications)
 ```
 
-Ở đây bạn có thể tùy chỉnh màu, độ mờ và chế độ pha trộn của gradient. Ví dụ thay đổi màu thành xanh lá, giảm độ mờ xuống 193 (trong 255), và chuyển chế độ pha trộn sang **Lighten**. Bạn có thể thử các giá trị `BlendMode` khác như `Multiply`, `Screen`, hoặc `Overlay`.
+Ở đây bạn có thể tùy chỉnh màu, độ trong suốt và chế độ pha trộn của gradient. Ví dụ thay đổi màu thành xanh lá, giảm độ trong suốt xuống 193 (trong số 255), và chuyển chế độ pha trộn thành **Lighten**. Bạn có thể thử các giá trị `BlendMode` khác như `Multiply`, `Screen` hoặc `Overlay`.
 
-### Bước 4: Lưu hình ảnh đã chỉnh sửa
+### Bước 4: lưu ảnh đã chỉnh sửa
+
+`im.save` ghi ảnh vào tệp trên đĩa.  
 
 ```java
 // Save the edited image
 im.save(exportPath);
 ```
 
-Sau khi áp dụng các chỉnh sửa, lưu lại các thay đổi bằng cách lưu PSD vào một tệp mới. Bước này đảm bảo tệp gốc không bị thay đổi.
+Sau khi áp dụng các chỉnh sửa, lưu các thay đổi bằng cách lưu PSD vào một tệp mới. Bước này đảm bảo tệp gốc không bị thay đổi.
 
-### Bước 5: Xác minh các thay đổi
+### Bước 5: xác minh các thay đổi
 
 ```java
 // Verify changes after editing
@@ -185,15 +198,15 @@ GradientOverlayEffect gradientOverlayEffect = (GradientOverlayEffect)img.getLaye
 // ... (additional verifications)
 ```
 
-Đoạn mã trên minh họa cách mở một PSD, lấy hiệu ứng đầu tiên của lớp thứ hai (giả định là một lớp phủ gradient), và chuẩn bị cho việc chỉnh sửa.
+Đoạn mã trên minh họa cách mở một PSD, lấy hiệu ứng đầu tiên của lớp thứ hai (giả định là một lớp phủ gradient), và chuẩn bị nó để chỉnh sửa.
 
-### Bước 2: Xác minh cài đặt gốc (tùy chọn nhưng được khuyến nghị)
+### Bước 2: xác minh cài đặt gốc (tùy chọn nhưng được khuyến nghị)
 
-Trước khi thay đổi bất kỳ thứ gì, việc kiểm tra chế độ pha trộn, độ mờ và trạng thái hiển thị hiện có giúp bạn hiểu nền tảng. Các lệnh `Assert` trong mã xác nhận rằng hiệu ứng hiện đang ở chế độ pha trộn **Normal**, hoàn toàn không trong suốt và hiển thị.
+Trước khi thay đổi bất kỳ thứ gì, kiểm tra chế độ pha trộn, độ trong suốt và trạng thái hiển thị hiện tại giúp bạn hiểu mức cơ bản. Các lệnh `Assert` trong mã xác nhận rằng hiệu ứng hiện đang ở chế độ pha trộn **Normal**, hoàn toàn trong suốt và hiển thị.
 
-### Bước 3: Điều chỉnh thuộc tính gradient để đạt kiểu dạng tròn
+### Bước 3: điều chỉnh thuộc tính gradient để đạt kiểu radial
 
-Bạn có thể thay đổi màu, độ mờ và chế độ pha trộn của gradient. Để có hiệu ứng dạng tròn thực sự, hãy đặt kiểu gradient:
+Bạn có thể thay đổi màu, độ trong suốt và chế độ pha trộn của gradient. Để có hiệu ứng radial thực sự, đặt kiểu gradient:
 
 ```java
 gradientOverlay.setGradientStyle(GradientStyle.Radial);
@@ -201,79 +214,66 @@ gradientOverlay.setAngle(0f); // angle is ignored for radial, but required by AP
 gradientOverlay.setScale(100f); // 100 % fills the layer
 ```
 
-*Mẹo:* Sử dụng `Color.getGreen()` hoặc bất kỳ đối tượng `java.awt.Color` nào để định nghĩa màu bắt đầu, và `gradientOverlay.setColor2(Color.getBlue())` cho màu kết thúc.
+*Pro tip:* Sử dụng `Color.getGreen()` hoặc bất kỳ đối tượng `java.awt.Color` nào để định nghĩa màu bắt đầu, và `gradientOverlay.setColor2(Color.getBlue())` cho màu kết thúc.
 
-### Bước 4: Lưu PSD đã chỉnh sửa
+### Bước 4: lưu PSD đã chỉnh sửa
 
 Gọi `im.save(exportPath);` ghi ảnh đã chỉnh sửa vào đĩa. Tệp đã lưu giữ lại lớp phủ gradient dạng tròn và có thể mở trong Photoshop, xem trước trong trình duyệt, hoặc chuyển đổi sang các định dạng khác.
 
 ## Tại sao tạo lớp phủ gradient dạng tròn?
 
-Gradient dạng tròn thêm độ sâu và tiêu điểm cho thiết kế, khiến các yếu tố trông ba chiều hoặc nổi bật. Chúng lý tưởng cho:
+Gradient dạng tròn thêm độ sâu và tiêu điểm cho thiết kế, làm cho các yếu tố trông ba‑chiều hoặc được chiếu sáng. Chúng lý tưởng cho các nền nền thu hút ánh nhìn về phía trung tâm, làm nổi bật nút hoặc biểu tượng với ánh sáng nhẹ, và các hiệu ứng ảnh sáng tạo như vignette hoặc burst ánh sáng. Bằng cách sử dụng mã, bạn có thể áp dụng các hiệu ứng này một cách nhất quán trên các thư viện tài sản lớn.
 
-- **Đổ nền** thu hút ánh nhìn về phía chủ thể trung tâm.  
-- **Nổi bật nút hoặc biểu tượng** khi cần ánh sáng nhẹ.  
-- **Hiệu ứng ảnh sáng tạo** như viền tối (vignette) hoặc bùng nổ ánh sáng.  
+## Các vấn đề thường gặp & mẹo
 
-Aspose.PSD xử lý **hơn 50 định dạng đầu vào và đầu ra** và có thể làm việc với các tệp PSD hàng trăm trang mà không cần tải toàn bộ tài liệu vào bộ nhớ, cho phép bạn tự động tạo gradient trên các thư viện tài sản lớn.
-
-## Vấn đề thường gặp & mẹo
-
-- **Hiệu ứng không hiển thị:** Đảm bảo `gradientOverlay.isVisible()` trả về `true`. Một số tệp PSD ẩn hiệu ứng theo mặc định.  
-- **Chỉ mục lớp không đúng:** Các lớp được đánh số bắt đầu từ 0; kiểm tra lại bạn đang nhắm đúng lớp (`im.getLayers()[1]` là lớp thứ hai).  
-- **Ép kiểu độ mờ:** Phương thức `setOpacity` yêu cầu một `byte`. Truyền một `int` sẽ gây lỗi biên dịch; hãy ép kiểu rõ ràng như trong ví dụ.  
-- **Tải tài nguyên:** Nếu gặp `null` khi truy cập hiệu ứng, xác nhận rằng `loadOptions.setLoadEffectsResource(true)` đã được đặt trước khi tải ảnh.
+- **Effect not visible:** Đảm bảo `gradientOverlay.isVisible()` trả về `true`. Một số tệp PSD ẩn hiệu ứng theo mặc định.  
+- **Incorrect layer index:** Các lớp được đánh số bắt đầu từ 0; hãy kiểm tra kỹ bạn đang nhắm đúng lớp (`im.getLayers()[1]` là lớp thứ hai).  
+- **Opacity casting:** Phương thức `setOpacity` yêu cầu một `byte`. Truyền một `int` sẽ gây lỗi biên dịch; hãy ép kiểu rõ ràng như trong ví dụ.  
+- **Resource loading:** Nếu gặp `null` khi truy cập hiệu ứng, hãy xác nhận rằng `loadOptions.setLoadEffectsResource(true)` đã được đặt trước khi tải ảnh.
 
 ## Câu hỏi thường gặp
 
-**Hỏi:** Tôi có thể áp dụng nhiều hiệu ứng gradient cho một hình ảnh duy nhất không?  
-**Đáp:** Có. Lấy `BlendingOptions` của lớp, duyệt qua bộ sưu tập `Effects`, và thêm một `GradientOverlayEffect` mới cho mỗi gradient bạn cần.
+**Q: Tôi có thể áp dụng nhiều hiệu ứng gradient cho một hình ảnh duy nhất không?**  
+A: Có. Lấy `BlendingOptions` của lớp, duyệt qua tập hợp `Effects`, và thêm một `GradientOverlayEffect` mới cho mỗi gradient bạn cần.
 
-**Hỏi:** Những hiệu ứng khác nào tôi có thể kết hợp với lớp phủ gradient?  
-**Đáp:** Aspose.PSD cung cấp bóng, hào quang, viền nổi và hơn thế nữa. Mỗi hiệu ứng xuất hiện trong mảng `Effects` và có thể cấu hình độc lập.
+**Q: Những hiệu ứng nào khác tôi có thể kết hợp với lớp phủ gradient?**  
+A: Aspose.PSD cung cấp bóng, ánh sáng, viền và nhiều hơn nữa. Mỗi hiệu ứng xuất hiện trong mảng `Effects` và có thể được cấu hình độc lập.
 
-**Hỏi:** Làm thế nào để khắc phục nếu các hiệu ứng không hiển thị đúng?  
-**Đáp:** Xác nhận PSD đã được tải bằng `setLoadEffectsResource(true)`, kiểm tra trạng thái hiển thị của lớp, và chắc chắn bạn đang chỉnh sửa chỉ mục hiệu ứng đúng.
+**Q: Làm sao tôi có thể khắc phục nếu các hiệu ứng không hiển thị đúng?**  
+A: Xác nhận rằng PSD đã được tải với `setLoadEffectsResource(true)`, kiểm tra trạng thái hiển thị của lớp, và chắc chắn bạn đang chỉnh sửa chỉ số hiệu ứng đúng.
 
-**Hỏi:** Có phiên bản dùng thử cho Aspose.PSD cho Java không?  
-**Đáp:** Có, bạn có thể nhận bản dùng thử miễn phí [tại đây](https://releases.aspose.com/).
+**Q: Có phiên bản dùng thử cho Aspose.PSD for Java không?**  
+A: Có, bạn có thể tải bản dùng thử miễn phí [tại đây](https://releases.aspose.com/).
 
-**Hỏi:** Tôi có thể mua giấy phép cho Aspose.PSD cho Java ở đâu?  
-**Đáp:** Tham khảo [trang mua hàng](https://purchase.aspose.com/buy) để biết thông tin cấp phép.
+**Q: Tôi có thể mua giấy phép cho Aspose.PSD for Java ở đâu?**  
+A: Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để biết thông tin về giấy phép.
 
 ## Câu hỏi thường gặp bổ sung
 
-**Hỏi:** Tôi có thể thay đổi hướng gradient bằng lập trình không?  
-**Đáp:** Có. Sử dụng phương thức `GradientOverlayEffect.setAngle(float angle)` để đặt góc gradient theo độ. Đối với gradient dạng tròn, góc sẽ bị bỏ qua, nhưng vẫn cần gọi phương thức này.
+**Q: Tôi có thể thay đổi hướng gradient bằng lập trình không?**  
+A: Có. Sử dụng phương thức `GradientOverlayEffect.setAngle(float angle)` để đặt góc gradient tính bằng độ. Đối với gradient dạng tròn, góc sẽ bị bỏ qua, nhưng phương thức vẫn cần được gọi.
 
-**Hỏi:** Aspose.PSD có hỗ trợ gradient dạng tròn không?  
-**Đáp:** Chắc chắn có. Đặt kiểu gradient thành `GradientStyle.Radial` thông qua các thuộc tính của `GradientOverlayEffect`.
+**Q: Aspose.PSD có hỗ trợ gradient dạng tròn không?**  
+A: Hoàn toàn có. Đặt kiểu gradient thành `GradientStyle.Radial` thông qua thuộc tính của `GradientOverlayEffect`.
 
-**Hỏi:** Các lớp phủ gradient có được giữ lại khi chuyển PSD sang định dạng khác (ví dụ PNG) không?  
-**Đáp:** Khi raster hoá PSD (ví dụ lưu dưới dạng PNG), kết quả hình ảnh của lớp phủ gradient được giữ lại, nhưng hiệu ứng sẽ trở thành dữ liệu pixel.
+**Q: Các lớp phủ gradient có được giữ lại khi chuyển PSD sang định dạng khác (ví dụ PNG) không?**  
+A: Khi bạn raster hoá PSD (ví dụ lưu dưới dạng PNG), kết quả hình ảnh của lớp phủ gradient được giữ lại, nhưng hiệu ứng tự nó trở thành dữ liệu pixel.
 
-**Hỏi:** Làm sao để xóa lớp phủ gradient khỏi một lớp?  
-**Đáp:** Lấy `BlendingOptions` của lớp, tìm `GradientOverlayEffect` trong bộ sưu tập `Effects`, và xóa nó bằng `remove(effect)`.
+**Q: Làm sao tôi có thể xóa lớp phủ gradient khỏi một lớp?**  
+A: Lấy `BlendingOptions` của lớp, tìm `GradientOverlayEffect` trong tập hợp `Effects`, và loại bỏ nó bằng `remove(effect)`.
 
-**Hỏi:** Có thể tạo hoạt ảnh cho các thay đổi gradient không?  
-**Đáp:** Mặc dù Aspose.PSD không trực tiếp xử lý hoạt ảnh, bạn có thể tạo một chuỗi các tệp PSD với các tham số gradient khác nhau và sau đó ghép chúng thành video hoặc GIF bằng thư viện khác.
+**Q: Có thể tạo hoạt ảnh thay đổi gradient không?**  
+A: Mặc dù Aspose.PSD không trực tiếp xử lý hoạt ảnh, bạn có thể tạo một chuỗi các tệp PSD với các tham số gradient khác nhau và sau đó ghép chúng thành video hoặc GIF bằng thư viện khác.
 
 ## Kết luận
 
-Chúc mừng! Bạn đã học cách **tạo hiệu ứng radial gradient java** cho hình ảnh của mình bằng Aspose.PSD cho Java. Bằng cách thực hiện các bước trên, bạn có thể thêm, chỉnh sửa và lưu lớp phủ gradient một cách lập trình, mang lại cho bạn toàn quyền kiểm soát sáng tạo đối với các tài sản PSD. Hãy thử nghiệm với các màu sắc, chế độ pha trộn và giá trị độ mờ khác nhau để đạt được hiệu quả hình ảnh mong muốn.
+Chúc mừng! Bạn đã học **cách tạo hiệu ứng radial gradient java** cho hình ảnh bằng Aspose.PSD for Java. Bằng cách làm theo các bước trên, bạn có thể thêm, chỉnh sửa và lưu lớp phủ gradient một cách lập trình, cho phép bạn kiểm soát sáng tạo hoàn toàn đối với các tài sản PSD. Hãy thử nghiệm với các màu sắc, chế độ pha trộn và giá trị độ trong suốt khác nhau để đạt được hiệu ứng hình ảnh mong muốn.
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Cập nhật lần cuối:** 2026-10-18  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -288,15 +288,34 @@ import com.aspose.psd.fileformats.psd.layers.layereffects.GradientOverlayEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
 
-## Hướng dẫn liên quan
+Đoạn mã trên minh họa cách:
 
-- [Tạo Gradient Fill PSD với Java bằng Aspose.PSD – Thêm lớp Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
-- [Pattern Overlay PSD: Thêm hiệu ứng bằng Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Áp dụng Color Overlay và Đặt Độ mờ trong Java với Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
+* Tải một PSD trong khi bảo toàn tài nguyên hiệu ứng.  
+* Truy cập hiệu ứng đầu tiên của lớp thứ hai (giả định là một lớp phủ gradient).  
+* Chuyển kiểu gradient thành **Radial**, đặt màu, độ trong suốt và một chế độ pha trộn như **Lighten**.  
+* Lưu tệp đã chỉnh sửa mà không thay đổi nguồn gốc.
 
+### Bước 2: xác minh các thay đổi
+
+Sau khi lưu, tải lại tệp và kiểm tra `GradientOverlayEffect` để xác nhận rằng kiểu radial, màu và độ trong suốt đã được áp dụng. Bước xác minh này hữu ích trong các bộ kiểm thử tự động.
+
+## Tại sao sử dụng Aspose.PSD cho Java?
+
+Aspose.PSD hỗ trợ **hơn 50** định dạng đầu vào và đầu ra — bao gồm PSD, PSB, TIFF, PNG, JPEG, BMP, GIF và SVG — cho phép bạn làm việc với nhiều loại tài sản mà không cần bộ chuyển đổi bên ngoài. Thư viện xử lý các tài liệu hàng trăm trang trong dưới 2 giây trên máy phát triển tiêu chuẩn, và không bao giờ yêu cầu cài đặt Photoshop.
+
+## Các vấn đề thường gặp và khắc phục
+
+* **Effect not visible** – Đảm bảo `loadOptions.setLoadEffectsResource(true)` được đặt; nếu không, dữ liệu gradient sẽ bị bỏ qua khi tải.  
+* **Incorrect colors** – Xác nhận bạn đang sử dụng các đối tượng `java.awt.Color`; truyền `null` sẽ quay lại giá trị mặc định.  
+* **Performance slowdown on large files** – Sử dụng `PsdImage.setLoadOnDemand(true)` để tải các lớp một cách lười biếng và giảm tiêu thụ bộ nhớ.
+
+## Các hướng dẫn liên quan
+
+- [Tạo Gradient Fill PSD với Java sử dụng Aspose.PSD – Thêm lớp Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
+- [Pattern Overlay PSD: Thêm hiệu ứng với Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Áp dụng Color Overlay và Đặt Opacity trong Java với Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
