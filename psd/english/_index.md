@@ -1,29 +1,30 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-18
+date: 2026-12-23
 description: Learn Aspose.PSD advanced image manipulation techniques, including PSD
-  to PNG conversion, saving as JPEG, adjusting brightness, adding layer effects, and
-  exporting to PDF.
+  to PNG conversion, JPEG export, brightness adjustment, layer effects, and PDF generation
+  for .NET and Java.
 keywords:
-- aspose.psd advanced image manipulation
+- aspose psd advanced image manipulation
 - psd to png conversion
-- layer effects with aspose.psd
-- convert psd to pdf
+- layer effects with aspose psd
 - batch image processing
-lastmod: 2026-10-18
+- convert psd to pdf
+lastmod: 2026-12-23
 linktitle: Aspose.PSD Tutorials
 og_description: Learn Aspose.PSD advanced image manipulation, including PSD to PNG
   conversion, JPEG export, brightness adjustment, layer effects, and PDF generation
   for .NET and Java.
 og_image_alt: Guide to advanced image manipulation with Aspose.PSD API
-og_title: How to perform Aspose.PSD advanced image manipulation
+og_title: Aspose.PSD advanced image manipulation guide – convert, edit, export PSD
+  files
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-23'
   description: Learn Aspose.PSD advanced image manipulation techniques, including
-    PSD to PNG conversion, saving as JPEG, adjusting brightness, adding layer effects,
-    and exporting to PDF.
-  headline: How to perform Aspose.PSD advanced image manipulation
+    PSD to PNG conversion, JPEG export, brightness adjustment, layer effects, and
+    PDF generation.
+  headline: Aspose.PSD advanced image manipulation guide
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license is required for production use, but a free trial
@@ -65,13 +66,15 @@ In this comprehensive guide you’ll discover how to use **Aspose.PSD advanced i
 - **Which platforms are supported?** .NET (Framework, .NET Core, .NET 5/6) and Java 8+.  
 - **Do I need a license?** A free trial is available; a commercial license is required for production use.  
 - **Can I batch‑process files?** Yes – the API supports loops and multi‑threaded processing.  
-- **Is source code required?** No, you work with the compiled Aspose.PSD libraries.
+- **Is source code required?** No, you work with the compiled Aspose.PSD libraries.  
+- **How fast is conversion?** Files up to 500 MB are converted in under a second on typical server hardware.  
+- **How many output formats are available?** More than 30 formats, including PNG, JPEG, TIFF, BMP, GIF, WebP, and PDF.
 
 ## What is Aspose.PSD advanced image manipulation?
 Aspose.PSD advanced image manipulation refers to programmatic operations such as layer compositing, color correction, non‑destructive edits, and format conversions that go beyond simple cropping or resizing. Using the API, you can automate these complex tasks without ever opening Photoshop, enabling server‑side image pipelines and CI/CD workflows.
 
 ## Why choose Aspose.PSD for advanced image manipulation?
-Aspose.PSD preserves 100 % of the original PSD fidelity while providing a single API that works on both .NET and Java platforms. The library processes files up to 500 MB in under a second on typical server hardware, supports over 30 output formats, and requires no Photoshop license, making it ideal for automated build servers and cloud services.
+Aspose.PSD preserves 100 % of the original PSD fidelity while providing a single API that works on both .NET and Java platforms. The library processes files up to 500 MB in under a second on typical server hardware, supports **30+ output formats**, and requires no Photoshop license, making it ideal for automated build servers and cloud services.
 
 ## Prerequisites
 - .NET 5/6 SDK **or** Java 8+ JDK installed on your development machine.  
@@ -107,19 +110,24 @@ These are links to some useful resources:
 Below are quick, practical guides for the most common **advanced image manipulation** tasks that developers ask about.
 
 ### How to convert PSD to PNG
-`PsdImage` is the Aspose.PSD class that represents a Photoshop document and provides methods to load and manipulate its contents. Load the PSD file with `PsdImage` and call `Save` specifying the PNG format; the API automatically retains transparency and layer effects, producing a web‑ready PNG in a single step.
+`PsdImage` is the Aspose.PSD class that represents a Photoshop document in memory.  
+Load your PSD with `PsdImage.Load("source.psd")` and call `Save("output.png", new PngOptions())`. The API automatically retains transparency, layer effects, and color profiles, delivering a web‑ready PNG in a single step.
 
 ### How to save PSD as JPEG
-`JpegOptions` configures JPEG‑specific settings such as quality when saving an image. Create a JPEG by loading the PSD and invoking `Save` with the JPEG format; you can also set the `JpegOptions.Quality` property (0‑100) to control the trade‑off between file size and visual fidelity.
+`JpegOptions` configures JPEG‑specific settings such as quality, chroma subsampling, and progressive encoding.  
+Create a `JpegOptions` instance, set `Quality` (0‑100) to control file size versus visual fidelity, then invoke `psdImage.Save("output.jpg", jpegOptions)`. This produces a tightly compressed JPEG while preserving the original visual intent.
 
 ### How to adjust image brightness
-`BrightnessContrastAdjustment` applies brightness and contrast changes to an image or layer. Use the `BrightnessContrastAdjustment` class to modify the brightness level of a specific layer or the whole image; the adjustment is applied non‑destructively, allowing you to revert changes later if needed.
+`BrightnessContrastAdjustment` is a non‑destructive filter that modifies pixel luminance and contrast.  
+Instantiate the adjustment with a desired brightness delta (e.g., `new BrightnessContrastAdjustment(30)`), apply it to a specific layer or the whole image via `layer.Adjustments.Add(adjustment)`, and then save. The operation can be reversed by removing the adjustment from the layer’s collection.
 
 ### How to add layer effects
-`LayerEffect` represents a visual effect that can be applied to a PSD layer. Instantiate a `LayerEffect` object (e.g., `DropShadowEffect` or `OuterGlowEffect`) and attach it to a target layer; the API renders the effect during export, so you get the same visual result as Photoshop without manual rasterization.
+`LayerEffect` is the base class for visual effects such as drop shadows, outer glows, and bevels.  
+Create a concrete effect like `new DropShadowEffect()` or `new OuterGlowEffect()`, configure its parameters (offset, blur radius, color), and attach it to a target layer using `layer.Effects.Add(effect)`. The effect is rendered during export, matching Photoshop’s appearance without rasterization.
 
 ### How to convert PSD to PDF
-Call `Save` with the PDF format; Aspose.PSD retains vector text layers and embeds color profiles, delivering a print‑ready PDF that matches the original design layout.
+`PdfOptions` defines PDF‑specific export settings, including embedding of color profiles and preservation of vector text.  
+Call `psdImage.Save("output.pdf", new PdfOptions())`. The conversion retains vector text layers, embeds ICC profiles, and produces a print‑ready PDF that mirrors the original layout.
 
 ## Aspose.PSD for Java tutorials
 {{% alert color="primary" %}}
@@ -170,9 +178,9 @@ A: The API also supports TIFF, BMP, GIF, and WebP, giving you flexibility for a 
 
 ---
 
-**Last updated:** 2026-10-18  
+**Last updated:** 2026-12-23  
 **Tested with:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Author:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,29 +1,30 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-18
-description: Tanulja meg az Aspose.PSD fejlett képmódosítási technikákat, beleértve
-  a PSD-t PNG-re konvertálást, JPEG-ként mentést, fényerő állítását, réteghatások
-  hozzáadását, és PDF-be exportálást.
+date: 2026-12-23
+description: Ismerje meg az Aspose.PSD fejlett képműveleti technikákat, beleértve
+  a PSD‑ról PNG‑re konvertálást, JPEG exportálást, fényerő beállítást, réteghatásokat
+  és PDF generálást .NET és Java környezetben.
 keywords:
-- aspose.psd advanced image manipulation
+- aspose psd advanced image manipulation
 - psd to png conversion
-- layer effects with aspose.psd
-- convert psd to pdf
+- layer effects with aspose psd
 - batch image processing
-lastmod: 2026-10-18
-linktitle: Aspose.PSD oktatóanyagok
-og_description: Tanulja meg az Aspose.PSD fejlett képmódosítást, beleértve a PSD-t
-  PNG-re konvertálást, JPEG exportot, fényerő állítást, réteghatásokat, és PDF generálást
-  .NET és Java számára.
+- convert psd to pdf
+lastmod: 2026-12-23
+linktitle: Aspose.PSD Oktatóanyagok
+og_description: Ismerje meg az Aspose.PSD fejlett képműveleteket, beleértve a PSD‑ról
+  PNG‑re konvertálást, JPEG exportálást, fényerő beállítást, réteghatásokat és PDF
+  generálást .NET és Java számára.
 og_image_alt: Guide to advanced image manipulation with Aspose.PSD API
-og_title: Hogyan hajtsunk végre fejlett képmódosítást az Aspose.PSD-vel
+og_title: Aspose.PSD fejlett képműveleti útmutató – konvertálás, szerkesztés, PSD
+  fájlok exportálása
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-23'
   description: Learn Aspose.PSD advanced image manipulation techniques, including
-    PSD to PNG conversion, saving as JPEG, adjusting brightness, adding layer effects,
-    and exporting to PDF.
-  headline: How to perform Aspose.PSD advanced image manipulation
+    PSD to PNG conversion, JPEG export, brightness adjustment, layer effects, and
+    PDF generation.
+  headline: Aspose.PSD advanced image manipulation guide
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license is required for production use, but a free trial
@@ -47,7 +48,7 @@ tags:
 - .net image processing
 - java image processing
 - psd conversion
-title: Hogyan hajtsunk végre fejlett képmódosítást az Aspose.PSD-vel
+title: Hogyan hajtson végre fejlett képműveleteket az Aspose.PSD-vel
 url: /hu/
 weight: 11
 ---
@@ -56,123 +57,130 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan végezzen el Aspose.PSD fejlett képműveleteket
+# Hogyan hajtsuk végre az Aspose.PSD fejlett képmódosítást
 
-Ebben az átfogó útmutatóban megtudja, hogyan használja a **Aspose.PSD advanced image manipulation**-t a Photoshop fájlok programozott konvertálásához, szerkesztéséhez és exportálásához. Akár .NET, akár Java platformra céloz, az API lehetővé teszi a PSD‑to‑PNG konverzió, JPEG export, fényerő finomhangolás, réteg‑effektus hozzáadások és PDF generálás automatizálását anélkül, hogy a Photoshopot elindítaná.
+Ebben az átfogó útmutatóban megtudja, hogyan használja a **Aspose.PSD advanced image manipulation**-t Photoshop fájlok programozott konvertálására, szerkesztésére és exportálására. Akár .NET, akár Java platformra céloz, az API lehetővé teszi a PSD‑to‑PNG konvertálás, JPEG export, fényerő finomhangolás, réteg‑effekt hozzáadások és PDF generálás automatizálását anélkül, hogy a Photoshopot elindítaná.
 
 ## Gyors válaszok
-- **Mit tud Aspose.PSD?** Fejlett képműveleteket, formátumkonverziót, rétegkezelést és kötegelt feldolgozást végez PSD, PSB és AI fájlokhoz.  
+- **Mi tud az Aspose.PSD?** Fejlett képmódosítást, formátumkonverziót, rétegkezelést és kötegelt feldolgozást végez PSD, PSB és AI fájlokhoz.  
 - **Mely platformok támogatottak?** .NET (Framework, .NET Core, .NET 5/6) és Java 8+.  
-- **Szükségem van licencre?** Ingyenes próba elérhető; kereskedelmi licenc szükséges a termelésben való használathoz.  
+- **Szükségem van licencre?** Elérhető egy ingyenes próba, a kereskedelmi licenc szükséges a termeléshez.  
 - **Kötegelt feldolgozhatok fájlokat?** Igen – az API támogatja a ciklusokat és a több szálas feldolgozást.  
-- **Szükséges forráskód?** Nem, a lefordított Aspose.PSD könyvtárakkal dolgozik.
+- **Szükséges forráskód?** Nem, a lefordított Aspose.PSD könyvtárakkal dolgozik.  
+- **Milyen gyors a konvertálás?** 500 MB-ig terjedő fájlok egy másodpercnél gyorsabban konvertálódnak tipikus szerverkörnyezetben.  
+- **Hány kimeneti formátum érhető el?** Több mint 30 formátum, köztük PNG, JPEG, TIFF, BMP, GIF, WebP és PDF.
 
-## Mi az Aspose.PSD fejlett képművelet?
-Az Aspose.PSD fejlett képművelet olyan programozott műveletekre utal, mint a rétegkompozíció, színkorrekció, nem destruktív szerkesztések és formátumkonverziók, amelyek túlmutatnak az egyszerű vágáson vagy átméretezésen. Az API használatával automatizálhatja ezeket a komplex feladatokat anélkül, hogy a Photoshopot megnyitná, lehetővé téve a szerveroldali képpipeline-okat és CI/CD munkafolyamatokat.
+## Mi az Aspose.PSD fejlett képmódosítás?
+Az Aspose.PSD fejlett képmódosítás olyan programozott műveleteket jelent, mint a rétegkompozíció, színkorrekció, nem destruktív szerkesztések és formátumkonverziók, amelyek túlmutatnak az egyszerű vágáson vagy átméretezésen. Az API segítségével ezeket a komplex feladatokat automatizálhatja anélkül, hogy megnyitná a Photoshopot, így szerveroldali képpipelines és CI/CD munkafolyamatok valósíthatók meg.
 
-## Miért válassza az Aspose.PSD-t a fejlett képműveletekhez?
-Az Aspose.PSD megőrzi az eredeti PSD 100 %-os hűségét, miközben egyetlen API-t biztosít, amely mind a .NET, mind a Java platformon működik. A könyvtár 500 MB-ig terjedő fájlokat kevesebb, mint egy másodperc alatt dolgoz fel a tipikus szerverhardveren, több mint 30 kimeneti formátumot támogat, és nem igényel Photoshop licencet, így ideális az automatizált build szerverekhez és felhőszolgáltatásokhoz.
+## Miért válassza az Aspose.PSD-t a fejlett képmódosításhoz?
+Az Aspose.PSD 100 % -ban megőrzi az eredeti PSD hűségét, miközben egyetlen API-t biztosít, amely mind .NET, mind Java platformon működik. A könyvtár 500 MB-ig terjedő fájlokat egy másodpercnél gyorsabban dolgoz fel tipikus szerverkörnyezetben, támogat **30+ kimeneti formátumot**, és nem igényel Photoshop licencet, így ideális automatizált build szerverekhez és felhőszolgáltatásokhoz.
 
 ## Előfeltételek
 - .NET 5/6 SDK **vagy** Java 8+ JDK telepítve a fejlesztői gépen.  
-- Aspose.PSD könyvtár (töltse le az ingyenes próbaverziót, vagy használjon meglévő licencelt példányt).  
-- Alapvető C# vagy Java szintaxis ismeret a fájl I/O-hoz.  
+- Aspose.PSD könyvtár (töltse le az ingyenes próbát vagy használjon meglévő licencelt példányt).  
+- Alapvető C# vagy Java szintaxis ismerete fájl I/O-hoz.  
 
 ## Gyakori felhasználási esetek
-- **Webes eszközcsövek** – igény szerint generál web‑kész PNG vagy JPEG fájlokat a fő PSD fájlokból.  
-- **Nyomtatásra kész PDF-ek** – konvertálja a tervezési fájlokat PDF-be, miközben megőrzi a vektoros szöveget a nagy felbontású kimenethez.  
-- **Dinamikus márkázás** – futásidőben alkalmazzon réteg‑effekteket vagy fényerő beállításokat a felhasználói preferenciák alapján.  
-- **Kötegelt konverzió** – nagy PSD mappákat dolgozzon fel éjszaka archiválási vagy migrációs projektekhez.  
+- **Webes eszközcsővezetékek** – webre kész PNG vagy JPEG generálása mester PSD fájlokból igény szerint.  
+- **Nyomtatásra kész PDF-ek** – a tervezési fájlok PDF-re konvertálása, miközben a vektoros szöveget megőrzi a nagy felbontású kimenethez.  
+- **Dinamikus márkázás** – réteg‑effektek vagy fényerő beállítások alkalmazása futásidőben a felhasználói preferenciák alapján.  
+- **Kötegelt konvertálás** – nagy PSD mappák éjszakai feldolgozása archiválás vagy migrációs projektekhez.
 
 ## Aspose.PSD .NET tutorialok
 {{% alert color="primary" %}}
-Fedezze fel az Aspose.PSD dinamikus világát .NET-hez a tömör és informatív tutorialjaink segítségével. A fejlesztők minden szintjére tervezve, ezek a tutorialok gyakorlati útmutatást nyújtanak az Aspose.PSD képességeinek kihasználásához .NET alkalmazásaiban. A fundamentális koncepcióktól a fejlett technikákig, betekintést nyer a hatékony képfeldolgozásba, manipulációba és konverzióba. Legyen Ön tapasztalt szakember vagy újonc, ezek a tutorialok egy egyszerűsített útvonalat biztosítanak az Aspose.PSD elsajátításához, lehetővé téve, hogy zökkenőmentesen integrálja a hatékony képszerkesztési funkciókat .NET projektjeibe. Kezdje el útját a .NET fejlesztés fejlesztéséhez az Aspose.PSD-vel még ma!
+Fedezze fel az Aspose.PSD dinamikus világát .NET környezetben tömör és informatív tutorialjaink segítségével. A fejlesztők minden szintjének szóló anyagok gyakorlati útmutatást nyújtanak az Aspose.PSD képességeinek kiaknázásához .NET alkalmazásaiban. Az alapfogalmaktól a fejlett technikákig betekintést kap a hatékony képfeldolgozásba, manipulációba és konvertálásba. Legyen Ön tapasztalt szakember vagy újonc, ezek a tutorialok strukturált útvonalat biztosítanak az Aspose.PSD elsajátításához, lehetővé téve, hogy erőteljes képszerkesztő funkciókat integráljon .NET projektjeibe. Kezdje el ma, és emelje .NET fejlesztését az Aspose.PSD segítségével!
 {{% /alert %}}
 
-Az alábbiakban néhány hasznos erőforrásra mutató hivatkozás található:
- 
-- [Image Processing](./net/image-processing/)
-- [PSD File Manipulation](./net/psd-file-manipulation/)
-- [Text and Font Manipulation](./net/text-and-font-manipulation/)
-- [File Saving and Exporting](./net/file-saving-and-exporting/)
-- [Image Adjustment](./net/image-adjustment/)
-- [Image Effects](./net/image-effects/)
-- [Image Manipulation](./net/image-manipulation/)
-- [File and Font Handling](./net/file-and-font-handling/)
-- [PSD Drawing Techniques](./net/psd-drawing-techniques/)
-- [Layer Effects](./net/layer-effects/)
-- [PSD File Resources](./net/psd-file-resources/)
+Ezek hasznos forrásokra mutató linkek:
 
-## Fejlett képműveleti technikák
-Az alábbiakban gyors, gyakorlati útmutatók találhatók a leggyakoribb **advanced image manipulation** feladatokhoz, amelyeket a fejlesztők kérdeznek.
+- [Képfeldolgozás](./net/image-processing/)
+- [PSD fájlkezelés](./net/psd-file-manipulation/)
+- [Szöveg- és betűkészlet-kezelés](./net/text-and-font-manipulation/)
+- [Fájl mentése és exportálása](./net/file-saving-and-exporting/)
+- [Képállítás](./net/image-adjustment/)
+- [Képhatások](./net/image-effects/)
+- [Képmódosítás](./net/image-manipulation/)
+- [Fájl- és betűkészlet-kezelés](./net/file-and-font-handling/)
+- [PSD rajzolási technikák](./net/psd-drawing-techniques/)
+- [Réteg hatások](./net/layer-effects/)
+- [PSD fájl források](./net/psd-file-resources/)
 
-### Hogyan konvertáljon PSD-t PNG-re
-`PsdImage` az Aspose.PSD osztály, amely egy Photoshop dokumentumot képvisel, és módszereket biztosít a tartalom betöltésére és manipulálására. Töltse be a PSD fájlt `PsdImage`-rel, és hívja meg a `Save`-et a PNG formátum megadásával; az API automatikusan megőrzi az átlátszóságot és a réteg‑effekteket, egy lépésben web‑kész PNG-t állít elő.
+## Fejlett képmódosítási technikák
+Az alábbiakban gyors, gyakorlati útmutatók találhatók a leggyakoribb **fejlett képmódosítási** feladatokhoz, amelyeket a fejlesztők gyakran kérdeznek.
 
-### Hogyan mentse a PSD-t JPEG-ként
-`JpegOptions` a JPEG‑specifikus beállításokat konfigurálja, például a minőséget a kép mentésekor. Hozzon létre JPEG-et a PSD betöltésével és a `Save` JPEG formátummal való meghívásával; a `JpegOptions.Quality` (0‑100) tulajdonságot is beállíthatja a fájlméret és a vizuális hűség közötti kompromisszum szabályozásához.
+### Hogyan konvertáljunk PSD-t PNG-re
+`PsdImage` az Aspose.PSD osztály, amely egy Photoshop dokumentumot képvisel a memóriában.  
+Töltse be a PSD-t a `PsdImage.Load("source.psd")` paranccsal, majd hívja meg a `Save("output.png", new PngOptions())` metódust. Az API automatikusan megtartja az átlátszóságot, réteg‑effekteket és színprofilokat, egy lépésben webre kész PNG-t eredményezve.
 
-### Hogyan állítsa be a kép fényerősségét
-`BrightnessContrastAdjustment` fényerő és kontraszt változtatásokat alkalmaz egy képre vagy rétegre. Használja a `BrightnessContrastAdjustment` osztályt egy adott réteg vagy a teljes kép fényerőszintjének módosításához; a módosítás nem destruktív módon történik, lehetővé téve a változtatások későbbi visszavonását, ha szükséges.
+### Hogyan mentsünk PSD-t JPEG-ként
+A `JpegOptions` JPEG‑specifikus beállításokat konfigurál, mint a minőség, kromatikus alulmintavételezés és progresszív kódolás.  
+Hozzon létre egy `JpegOptions` példányt, állítsa be a `Quality` (0‑100) értéket a fájlméret és a vizuális hűség szabályozásához, majd hívja meg a `psdImage.Save("output.jpg", jpegOptions)` metódust. Ez szorosan tömörített JPEG-et hoz létre, miközben megőrzi az eredeti vizuális szándékot.
 
-### Hogyan adjon hozzá réteg‑effekteket
-`LayerEffect` egy vizuális effektust képvisel, amely egy PSD rétegre alkalmazható. Hozzon létre egy `LayerEffect` objektumot (például `DropShadowEffect` vagy `OuterGlowEffect`) és csatolja a célréteghez; az API az exportálás során rendereli az effektust, így ugyanazt a vizuális eredményt kapja, mint a Photoshop, manuális rasterizálás nélkül.
+### Hogyan állítsuk be a kép fényerősségét
+A `BrightnessContrastAdjustment` egy nem destruktív szűrő, amely módosítja a pixel fényességét és kontrasztját.  
+Hozzon létre egy példányt a kívánt fényerő delta értékkel (pl. `new BrightnessContrastAdjustment(30)`), alkalmazza egy adott rétegre vagy a teljes képre a `layer.Adjustments.Add(adjustment)` segítségével, majd mentse el. A művelet visszavonható a beállítást a réteg gyűjteményéből eltávolítva.
 
-### Hogyan konvertáljon PSD-t PDF-re
-Hívja meg a `Save`-et PDF formátummal; az Aspose.PSD megőrzi a vektoros szövegrétegeket és beágyazza a színprofilokat, egy nyomtatásra kész PDF-et biztosítva, amely megegyezik az eredeti tervezési elrendezéssel.
+### Hogyan adjunk hozzá réteg hatásokat
+A `LayerEffect` az alaposztály a vizuális hatásokhoz, mint a vetett árnyék, külső ragyogás és szegély.  
+Hozzon létre egy konkrét hatást, például `new DropShadowEffect()` vagy `new OuterGlowEffect()`, állítsa be a paramétereket (eltolás, elmosási sugár, szín), és csatolja a célréteghez a `layer.Effects.Add(effect)` paranccsal. A hatás az exportálás során kerül renderelésre, a Photoshop megjelenését tükrözve rasterizálás nélkül.
+
+### Hogyan konvertáljunk PSD-t PDF-re
+A `PdfOptions` PDF‑specifikus export beállításokat definiál, beleértve a színprofilok beágyazását és a vektoros szöveg megőrzését.  
+Hívja meg a `psdImage.Save("output.pdf", new PdfOptions())` metódust. A konvertálás megőrzi a vektoros szövegrétegeket, beágyazza az ICC profilokat, és nyomtatásra kész PDF-et hoz létre, amely tükrözi az eredeti elrendezést.
 
 ## Aspose.PSD Java tutorialok
 {{% alert color="primary" %}}
-Induljon el egy kreatív úton az Aspose.PSD Java-val! Átfogó tutorialjaink mindent lefednek a fejlett képfeldolgozó szűrők elsajátításától a PSD konverzió titkainak feloldásáig, egészen a grafikai tervezés finomságainak felfedezéséig. Lépésről lépésre fejlessze képességeit, legyen szó képszerkesztő varázslatról, fejlett manipulációról vagy alapvető grafikai tervezési műveletekről. Az Aspose.PSD lehetővé teszi, hogy kreatív elképzeléseit életre keltse, a Java képfeldolgozást izgalmas és jutalmazó élménnyé alakítva. Merüljön el tutorialjainkban, fedezze fel a lehetőségeket, és szabadítsa fel teljes potenciálját a grafikai tervezés és képműveletek világában!
+Induljon el egy kreatív úton az Aspose.PSD Java-val! Átfogó tutorialjaink mindent lefednek a fejlett képfeldolgozó szűrők elsajátításától a PSD konvertálás titkainak feltárásáig, egészen a grafikai tervezés részleteiig. Lépésről lépésre fejlesztheti képességeit, legyen szó képszerkesztő varázslatról, fejlett manipulációról vagy alapvető grafikai tervezési műveletekről. Az Aspose.PSD lehetővé teszi, hogy kreatív elképzeléseit életre keltse, izgalmassá és jutalmazóvá téve a Java képfeldolgozást. Merüljön el tutorialjainkban, fedezze fel a lehetőségeket, és szabadítsa fel teljes potenciálját a grafikai tervezés és képmódosítás világában!
 {{% /alert %}}
 
-Az alábbiakban néhány hasznos erőforrásra mutató hivatkozás található:
+Ezek hasznos forrásokra mutató linkek:
 
-- [Image Processing](./java/image-processing/)
-- [PSD Conversion](./java/psd-conversion/)
-- [Advanced Techniques](./java/advanced-techniques/)
-- [Image Editing](./java/image-editing/)
-- [Advanced Image Manipulation](./java/advanced-image-manipulation/)
-- [Basic Image Operations](./java/basic-image-operations/)
-- [Advanced Image Effects](./java/advanced-image-effects/)
+- [Képfeldolgozás](./java/image-processing/)
+- [PSD konverzió](./java/psd-conversion/)
+- [Fejlett technikák](./java/advanced-techniques/)
+- [Képszerkesztés](./java/image-editing/)
+- [Fejlett képmódosítás](./java/advanced-image-manipulation/)
+- [Alapvető képműveletek](./java/basic-image-operations/)
+- [Fejlett képhatások](./java/advanced-image-effects/)
 
 ## Hibaelhárítási tippek
-`LoadOptions` lehetővé teszi, hogy megadja, hogyan töltődjön be egy PSD fájl, például a lusta betöltés engedélyezésével.  
-`ColorProfile` meghatározza a képpel társított ICC színprofilt.
+A `LoadOptions` lehetővé teszi, hogy meghatározza, hogyan töltődik be egy PSD fájl, például a lusta betöltés engedélyezésével.  
+A `ColorProfile` definiálja a képpel társított ICC színprofilt.  
 
-- **Memóriahasználat nagy PSD-knél:** Engedélyezze a lusta betöltést a `LoadOptions` segítségével, és dolgozza fel a rétegeket egyenként a memóriaigény alacsonyan tartásához.  
-- **Hiányzó réteg‑effektek a konverzió után:** Győződjön meg róla, hogy olyan formátummal ment, amely támogatja az effektusokat (pl. PNG vagy PDF), vagy rasterizálja a réteget JPEG-be mentés előtt.  
-- **Színprofil eltérések:** Használja a `ColorProfile` tulajdonságot ICC profilok beágyazásához vagy konvertálásához PDF exportáláskor.  
-- **Kötegelt feldolgozási hibák:** Tegye minden fájl műveletet try‑catch blokkba, és naplózza a fájl nevét; ez megakadályozza, hogy egy hibás PSD leállítsa az egész köteget.
+- **Memóriahasználat nagy PSD-ken:** Engedélyezze a lusta betöltést a `LoadOptions` segítségével, és dolgozza fel a rétegeket egyenként a memóriaigény alacsonyan tartása érdekében.  
+- **Hiányzó réteg‑effektek a konvertálás után:** Győződjön meg róla, hogy olyan formátummal ment, amely támogatja az effekteket (pl. PNG vagy PDF), vagy rasterizálja a réteget JPEG mentése előtt.  
+- **Színprofil eltérések:** Használja a `ColorProfile` tulajdonságot ICC profilok beágyazásához vagy konvertálásához PDF exportálásakor.  
+- **Kötegelt feldolgozási hibák:** Minden fájl műveletet csomagoljon try‑catch blokkba, és naplózza a fájl nevét; ez megakadályozza, hogy egy hibás PSD leállítsa az egész köteget.
 
 ## Gyakran ismételt kérdések
 
 **Q: Használhatom az Aspose.PSD-t kereskedelmi alkalmazásban?**  
-A: Igen. Kereskedelmi licenc szükséges a termelésben való használathoz, de ingyenes próba elérhető értékeléshez.
+A: Igen. Kereskedelmi licenc szükséges a termeléshez, de ingyenes próba elérhető értékeléshez.
 
 **Q: Támogatja az Aspose.PSD a jelszóval védett PSD fájlokat?**  
-A: Igen. A védett fájlokat a jelszó megadásával a betöltési beállításokban nyithatja meg.
+A: Igen. A védett fájlok megnyithatók a jelszót tartalmazó betöltési opciók megadásával.
 
 **Q: Mely .NET verziók kompatibilisek?**  
-A: A .NET Framework 4.5+, .NET Core 3.1+, .NET 5 és .NET 6 teljes mértékben támogatott.
+A: .NET Framework 4.5+, .NET Core 3.1+, .NET 5 és .NET 6 teljes mértékben támogatott.
 
 **Q: Hogyan kezeljem hatékonyan a nagy PSD fájlokat?**  
 A: Használja a `LoadOptions`-t a lusta betöltés engedélyezéséhez, és dolgozza fel a rétegeket egyenként a memóriafogyasztás csökkentése érdekében.
 
-**Q: Lehetséges sok PSD fájlt kötegelt módon PDF-re konvertálni?**  
-A: Teljesen. Iteráljon egy könyvtáron, töltse be minden PSD-t, és hívja meg a `Save`-et PDF formátummal – az API egy lépésben kezeli a konverziót.
+**Q: Lehetséges sok PSD fájlt kötegelt PDF‑re konvertálni?**  
+A: Teljesen. Iteráljon egy könyvtáron, töltse be minden PSD-t, és hívja meg a `Save` metódust PDF formátummal – az API egy lépésben kezeli a konvertálást.
 
-**Q: Megőrizhetem a vektoros szöveget PDF exportáláskor?**  
-A: Igen. PDF‑ként mentéskor az Aspose.PSD megőrzi a vektoros szövegrétegeket, biztosítva a tiszta, kereshető szöveget a létrehozott dokumentumban.
+**Q: Megőrizhető a vektoros szöveg PDF exportálásakor?**  
+A: Igen. PDF mentéskor az Aspose.PSD megőrzi a vektoros szövegrétegeket, biztosítva a tiszta, kereshető szöveget a végső dokumentumban.
 
-**Q: Milyen képkonverziós formátumok támogatottak a PNG és JPEG mellett?**  
-A: Az API támogatja a TIFF, BMP, GIF és WebP formátumokat is, így rugalmasan használható számos downstream szcenárióban.
+**Q: Milyen egyéb képkonvertálási formátumok támogatottak a PNG és JPEG mellett?**  
+A: Az API támogatja a TIFF, BMP, GIF és WebP formátumokat is, így széles körű rugalmasságot biztosít a különböző downstream forgatókönyvekhez.
 
 ---
 
-**Legutóbb frissítve:** 2026-10-18  
+**Legutóbb frissítve:** 2026-12-23  
 **Tesztelve a következőkkel:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Szerző:** Aspose  
+**Szerző:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

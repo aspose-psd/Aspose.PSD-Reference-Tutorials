@@ -1,28 +1,29 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-18
+date: 2026-12-23
 description: Aspose.PSD gelişmiş görüntü işleme tekniklerini öğrenin; PSD'den PNG'ye
-  dönüşüm, JPEG olarak kaydetme, parlaklık ayarı, katman efektleri ekleme ve PDF'ye
-  dışa aktarma.
+  dönüşüm, JPEG dışa aktarım, parlaklık ayarı, katman efektleri ve .NET ve Java için
+  PDF oluşturma dahil.
 keywords:
-- aspose.psd advanced image manipulation
+- aspose psd advanced image manipulation
 - psd to png conversion
-- layer effects with aspose.psd
-- convert psd to pdf
+- layer effects with aspose psd
 - batch image processing
-lastmod: 2026-10-18
+- convert psd to pdf
+lastmod: 2026-12-23
 linktitle: Aspose.PSD Eğitimleri
-og_description: Aspose.PSD gelişmiş görüntü işlemesini öğrenin; PSD'den PNG'ye dönüşüm,
-  JPEG dışa aktarımı, parlaklık ayarı, katman efektleri ve .NET ve Java için PDF oluşturma.
+og_description: Aspose.PSD gelişmiş görüntü işleme öğrenin; PSD'den PNG'ye dönüşüm,
+  JPEG dışa aktarım, parlaklık ayarı, katman efektleri ve .NET ve Java için PDF oluşturma.
 og_image_alt: Guide to advanced image manipulation with Aspose.PSD API
-og_title: Aspose.PSD gelişmiş görüntü işleme nasıl yapılır
+og_title: Aspose.PSD gelişmiş görüntü işleme rehberi – PSD dosyalarını dönüştür, düzenle,
+  dışa aktar
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-23'
   description: Learn Aspose.PSD advanced image manipulation techniques, including
-    PSD to PNG conversion, saving as JPEG, adjusting brightness, adding layer effects,
-    and exporting to PDF.
-  headline: How to perform Aspose.PSD advanced image manipulation
+    PSD to PNG conversion, JPEG export, brightness adjustment, layer effects, and
+    PDF generation.
+  headline: Aspose.PSD advanced image manipulation guide
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license is required for production use, but a free trial
@@ -55,99 +56,106 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.PSD gelişmiş görüntü işleme nasıl gerçekleştirilir
+# Aspose.PSD gelişmiş görüntü işleme nasıl yapılır
 
-Bu kapsamlı rehberde, **Aspose.PSD advanced image manipulation**'ı kullanarak Photoshop dosyalarını programlı olarak dönüştürmeyi, düzenlemeyi ve dışa aktarmayı keşfedeceksiniz. .NET ya da Java hedefleseniz, API PSD‑to‑PNG dönüşümünü, JPEG dışa aktarımını, parlaklık ayarlamalarını, katman‑efekti eklemelerini ve PDF oluşturmayı Photoshop'u hiç başlatmadan otomatikleştirmenizi sağlar.
+Bu kapsamlı rehberde **Aspose.PSD gelişmiş görüntü işleme**'yi kullanarak Photoshop dosyalarını programlı olarak dönüştürmeyi, düzenlemeyi ve dışa aktarmayı öğreneceksiniz. .NET ya da Java hedefliyor olun, API PSD‑to‑PNG dönüşümü, JPEG dışa aktarımı, parlaklık ayarlamaları, katman‑efekti eklemeleri ve PDF oluşturmayı Photoshop'u hiç başlatmadan otomatikleştirmenizi sağlar.
 
-## Hızlı yanıtlar
-- **Aspose.PSD ne yapabilir?** PSD, PSB ve AI dosyaları için gelişmiş görüntü işleme, format dönüşümü, katman yönetimi ve toplu işleme gerçekleştirir.  
+## Hızlı cevaplar
+- **Aspose.PSD ne yapabilir?** Gelişmiş görüntü işleme, format dönüşümü, katman yönetimi ve PSD, PSB ve AI dosyaları için toplu işleme gerçekleştirir.  
 - **Hangi platformlar destekleniyor?** .NET (Framework, .NET Core, .NET 5/6) ve Java 8+.  
-- **Bir lisansa ihtiyacım var mı?** Ücretsiz deneme mevcuttur; üretim kullanımı için ticari lisans gereklidir.  
-- **Dosyaları toplu işleyebilir miyim?** Evet – API döngüleri ve çoklu iş parçacıklı işleme destekler.  
-- **Kaynak kodu gerekli mi?** Hayır, derlenmiş Aspose.PSD kütüphaneleriyle çalışırsınız.
+- **Lisans gerekli mi?** Ücretsiz deneme mevcuttur; üretim kullanımı için ticari lisans gereklidir.  
+- **Dosyaları toplu işleyebilir miyim?** Evet – API döngüleri ve çok iş parçacıklı işleme destekler.  
+- **Kaynak kodu gerekli mi?** Hayır, derlenmiş Aspose.PSD kütüphaneleriyle çalışırsınız.  
+- **Dönüşüm ne kadar hızlı?** 500 MB'a kadar dosyalar tipik sunucu donanımında bir saniyeden kısa sürede dönüştürülür.  
+- **Kaç çıkış formatı mevcut?** PNG, JPEG, TIFF, BMP, GIF, WebP ve PDF dahil olmak üzere 30'dan fazla format.
 
 ## Aspose.PSD gelişmiş görüntü işleme nedir?
-Aspose.PSD gelişmiş görüntü işleme, katman birleştirme, renk düzeltme, yok edilemez düzenlemeler ve basit kırpma ya da yeniden boyutlandırmanın ötesine geçen format dönüşümleri gibi programlı işlemleri ifade eder. API'yi kullanarak bu karmaşık görevleri Photoshop'u hiç açmadan otomatikleştirebilir, sunucu‑tarafı görüntü hatları ve CI/CD iş akışlarını etkinleştirebilirsiniz.
+Aspose.PSD gelişmiş görüntü işleme, katman birleştirme, renk düzeltme, yok edici olmayan düzenlemeler ve basit kırpma ya da yeniden boyutlandırmanın ötesine geçen format dönüşümleri gibi programlı işlemleri ifade eder. API'yi kullanarak bu karmaşık görevleri Photoshop'u hiç açmadan otomatikleştirebilir, sunucu tarafı görüntü boru hatları ve CI/CD iş akışlarını etkinleştirebilirsiniz.
 
-## Neden gelişmiş görüntü işleme için Aspose.PSD seçilmeli?
-Aspose.PSD, orijinal PSD bütünlüğünün %100'ünü korurken .NET ve Java platformlarında çalışan tek bir API sunar. Kütüphane, tipik sunucu donanımında 500 MB'a kadar dosyaları bir saniyeden kısa sürede işler, 30'dan fazla çıktı formatını destekler ve Photoshop lisansı gerektirmez; bu da otomatik derleme sunucuları ve bulut hizmetleri için ideal kılar.
+## Neden Aspose.PSD'yi gelişmiş görüntü işleme için seçmelisiniz?
+Aspose.PSD, orijinal PSD bütünlüğünün %100'ünü korurken .NET ve Java platformlarında çalışan tek bir API sunar. Kütüphane, tipik sunucu donanımında 500 MB'a kadar dosyaları bir saniyeden kısa sürede işler, **30+ çıkış formatını** destekler ve Photoshop lisansı gerektirmez; bu da onu otomatik yapı sunucuları ve bulut hizmetleri için ideal kılar.
 
 ## Önkoşullar
-- .NET 5/6 SDK **or** Java 8+ JDK geliştirme makinenizde yüklü.  
+- .NET 5/6 SDK **veya** Java 8+ JDK geliştirme makinenizde kurulu olmalıdır.  
 - Aspose.PSD kütüphanesi (ücretsiz deneme sürümünü indirin veya mevcut lisanslı bir kopya kullanın).  
-- Dosya I/O için C# veya Java sözdizimi hakkında temel bilgi.  
+- Dosya I/O için C# veya Java sözdizimi hakkında temel bilgi.
 
 ## Yaygın kullanım senaryoları
-- **Web varlık hatları** – isteğe bağlı olarak ana PSD dosyalarından web‑hazır PNG veya JPEG'ler oluşturun.  
-- **Baskıya hazır PDF'ler** – tasarım dosyalarını yüksek çözünürlüklü çıktı için vektör metni koruyarak PDF'ye dönüştürün.  
-- **Dinamik marka yönetimi** – kullanıcı tercihine göre çalışma zamanında katman efektleri veya parlaklık ayarlamaları uygulayın.  
-- **Toplu dönüşüm** – arşivleme veya taşıma projeleri için büyük PSD klasörlerini gece boyunca işleyin.
+- **Web varlık boru hatları** – talep üzerine ana PSD dosyalarından web‑hazır PNG veya JPEG'ler oluşturur.  
+- **Baskıya hazır PDF'ler** – tasarım dosyalarını yüksek çözünürlüklü çıktı için vektör metni koruyarak PDF'ye dönüştürür.  
+- **Dinamik marka yönetimi** – kullanıcı tercihine göre çalışma zamanında katman efektleri veya parlaklık ayarlamaları uygular.  
+- **Toplu dönüşüm** – arşivleme veya taşıma projeleri için büyük PSD klasörlerini gece boyunca işler.
 
-## Aspose.PSD for .NET eğitimleri
+## Aspose.PSD .NET için öğreticiler
 {{% alert color="primary" %}}
-Aspose.PSD for .NET'in dinamik dünyasını kısa ve bilgilendirici eğitimlerimizle keşfedin. Tüm seviyelerdeki geliştiriciler için tasarlanmış bu eğitimler, Aspose.PSD'nin .NET uygulamalarınızdaki yeteneklerini kullanmanız için pratik rehberlik sunar. Temel kavramlardan ileri tekniklere kadar, verimli görüntü işleme, manipülasyon ve dönüşüm hakkında bilgi edineceksiniz. İster deneyimli bir profesyonel olun ister yeni başlayan, bu eğitimler Aspose.PSD'yi ustalaşmanız için düzenli bir yol sunar ve güçlü görüntü düzenleme işlevlerini .NET projelerinize sorunsuz bir şekilde entegre etmenizi sağlar. .NET geliştirme becerilerinizi Aspose.PSD ile yükseltmek için yolculuğunuza bugün başlayın!
+Kısa ve bilgilendirici öğreticilerimizle Aspose.PSD for .NET'in dinamik dünyasını keşfedin. Tüm seviyelerdeki geliştiriciler için tasarlanmış bu öğreticiler, Aspose.PSD'nin .NET uygulamalarınızdaki yeteneklerini kullanmanız için uygulamalı rehberlik sunar. Temel kavramlardan ileri tekniklere, verimli görüntü işleme, manipülasyon ve dönüşüm konularında içgörüler kazanacaksınız. İster deneyimli bir profesyonel, ister yeni başlayan olun, bu öğreticiler Aspose.PSD'yi ustalaşmanız için düzenli bir yol sağlar ve güçlü görüntü düzenleme işlevlerini .NET projelerinize sorunsuz bir şekilde entegre etmenizi mümkün kılar. .NET geliştirmelerinizi Aspose.PSD ile yükseltmek için yolculuğunuza bugün başlayın!
 {{% /alert %}}
 
-Bunlar bazı faydalı kaynaklara bağlantılardır:
-
-- [Görüntü İşleme](./net/image-processing/)
-- [PSD Dosya Manipülasyonu](./net/psd-file-manipulation/)
-- [Metin ve Yazı Tipi Manipülasyonu](./net/text-and-font-manipulation/)
-- [Dosya Kaydetme ve Dışa Aktarma](./net/file-saving-and-exporting/)
-- [Görüntü Ayarı](./net/image-adjustment/)
-- [Görüntü Efektleri](./net/image-effects/)
-- [Görüntü Manipülasyonu](./net/image-manipulation/)
-- [Dosya ve Yazı Tipi İşleme](./net/file-and-font-handling/)
-- [PSD Çizim Teknikleri](./net/psd-drawing-techniques/)
-- [Katman Efektleri](./net/layer-effects/)
-- [PSD Dosya Kaynakları](./net/psd-file-resources/)
+İşte bazı faydalı kaynaklara bağlantılar:
+ 
+- [Image Processing](./net/image-processing/)
+- [PSD File Manipulation](./net/psd-file-manipulation/)
+- [Text and Font Manipulation](./net/text-and-font-manipulation/)
+- [File Saving and Exporting](./net/file-saving-and-exporting/)
+- [Image Adjustment](./net/image-adjustment/)
+- [Image Effects](./net/image-effects/)
+- [Image Manipulation](./net/image-manipulation/)
+- [File and Font Handling](./net/file-and-font-handling/)
+- [PSD Drawing Techniques](./net/psd-drawing-techniques/)
+- [Layer Effects](./net/layer-effects/)
+- [PSD File Resources](./net/psd-file-resources/)
 
 ## Gelişmiş görüntü işleme teknikleri
-Aşağıda geliştiricilerin sıkça sorduğu en yaygın **gelişmiş görüntü işleme** görevleri için hızlı, pratik rehberler bulunmaktadır.
+Aşağıda geliştiricilerin sıkça sorduğu en yaygın **gelişmiş görüntü işleme** görevleri için hızlı, pratik rehberler bulabilirsiniz.
 
 ### PSD'yi PNG'ye nasıl dönüştürülür
-`PsdImage`, bir Photoshop belgesini temsil eden ve içeriğini yükleyip manipüle etme yöntemleri sağlayan Aspose.PSD sınıfıdır. PSD dosyasını `PsdImage` ile yükleyin ve PNG formatını belirterek `Save` metodunu çağırın; API otomatik olarak şeffaflığı ve katman efektlerini korur, tek adımda web‑hazır bir PNG üretir.
+`PsdImage`, bir Photoshop belgesini bellekte temsil eden Aspose.PSD sınıfıdır.  
+`PsdImage.Load("source.psd")` ile PSD'nizi yükleyin ve `Save("output.png", new PngOptions())` çağırın. API, şeffaflığı, katman efektlerini ve renk profillerini otomatik olarak korur ve tek adımda web‑hazır bir PNG sunar.
 
 ### PSD'yi JPEG olarak nasıl kaydedilir
-`JpegOptions`, bir görüntüyü kaydederken kalite gibi JPEG'e özgü ayarları yapılandırır. PSD'yi yükleyip JPEG formatı ile `Save` metodunu çağırarak bir JPEG oluşturun; ayrıca dosya boyutu ile görsel doğruluk arasındaki dengeyi kontrol etmek için `JpegOptions.Quality` özelliğini (0‑100) ayarlayabilirsiniz.
+`JpegOptions`, kalite, renk alt örnekleme ve ilerlemeli kodlama gibi JPEG'e özgü ayarları yapılandırır.  
+Bir `JpegOptions` örneği oluşturun, `Quality` (0‑100) değerini dosya boyutu ile görsel doğruluk arasında kontrol etmek için ayarlayın, ardından `psdImage.Save("output.jpg", jpegOptions)` çağırın. Bu, orijinal görsel niyeti korurken sıkı bir şekilde sıkıştırılmış bir JPEG üretir.
 
 ### Görüntü parlaklığını nasıl ayarlarsınız
-`BrightnessContrastAdjustment`, bir görüntüye veya katmana parlaklık ve kontrast değişiklikleri uygular. Belirli bir katmanın veya tüm görüntünün parlaklık seviyesini değiştirmek için `BrightnessContrastAdjustment` sınıfını kullanın; ayarlama yok edilemez bir şekilde uygulanır, böylece gerektiğinde değişiklikleri daha sonra geri alabilirsiniz.
+`BrightnessContrastAdjustment`, piksel parlaklığını ve kontrastını değiştiren yok edici olmayan bir filtredir.  
+İstediğiniz parlaklık farkı ile (ör. `new BrightnessContrastAdjustment(30)`) ayarlamayı örnekleyin, bunu belirli bir katmana veya tüm görüntüye `layer.Adjustments.Add(adjustment)` ile uygulayın ve ardından kaydedin. İşlem, ayarlamayı katmanın koleksiyonundan kaldırarak geri alınabilir.
 
 ### Katman efektleri nasıl eklenir
-`LayerEffect`, bir PSD katmanına uygulanabilen görsel bir efekti temsil eder. Bir `LayerEffect` nesnesi (ör. `DropShadowEffect` veya `OuterGlowEffect`) oluşturup hedef katmana ekleyin; API, dışa aktarım sırasında efekti işler, böylece manuel rasterleştirme yapmadan Photoshop'taki aynı görsel sonucu elde edersiniz.
+`LayerEffect`, gölge, dış parıltı ve kenar yumuşatma gibi görsel efektlerin temel sınıfıdır.  
+`new DropShadowEffect()` veya `new OuterGlowEffect()` gibi somut bir efekt oluşturun, parametrelerini (ofset, bulanıklık yarıçapı, renk) yapılandırın ve `layer.Effects.Add(effect)` ile hedef katmana ekleyin. Efekt, dışa aktarım sırasında işlenir ve Photoshop görünümüne rasterleştirme olmadan eşdeğer olur.
 
 ### PSD'yi PDF'ye nasıl dönüştürülür
-PDF formatı ile `Save` metodunu çağırın; Aspose.PSD, vektör metin katmanlarını korur ve renk profillerini gömer, orijinal tasarım düzeniyle eşleşen baskıya hazır bir PDF sunar.
+`PdfOptions`, renk profillerinin gömülmesi ve vektör metnin korunması gibi PDF'e özgü dışa aktarım ayarlarını tanımlar.  
+`psdImage.Save("output.pdf", new PdfOptions())` çağırın. Dönüşüm, vektör metin katmanlarını korur, ICC profillerini gömer ve orijinal düzeni yansıtan baskıya hazır bir PDF üretir.
 
-## Aspose.PSD for Java eğitimleri
+## Aspose.PSD Java için öğreticiler
 {{% alert color="primary" %}}
-Aspose.PSD for Java ile yaratıcı bir yolculuğa çıkın! Kapsamlı eğitimlerimiz, gelişmiş görüntü işleme filtrelerinde ustalaşmadan PSD dönüşümünün sırlarını keşfetmeye ve grafik tasarımın inceliklerine kadar her şeyi kapsar. Görüntü düzenleme sihrine, gelişmiş manipülasyona ya da temel grafik tasarım işlemlerine adım adım ilerleyerek becerilerinizi yükseltin. Aspose.PSD, yaratıcı vizyonlarınızı hayata geçirmenizi sağlar, Java görüntü işleme deneyimini heyecan verici ve ödüllendirici kılar. Eğitimlerimize dalın, olasılıkları keşfedin ve grafik tasarım ve görüntü işleme dünyasında tam potansiyelinizi ortaya çıkarın!
+Aspose.PSD for Java ile yaratıcı bir yolculuğa çıkın! Kapsamlı öğreticilerimiz, gelişmiş görüntü işleme filtrelerinde ustalaşmaktan PSD dönüşümünün sırlarını ortaya çıkarmaya ve grafik tasarımın inceliklerini keşfetmeye kadar her şeyi kapsar. Görüntü düzenleme büyüsü, ileri düzey manipülasyon ya da temel grafik tasarım işlemlerine adım adım ilerleyerek becerilerinizi geliştirin. Aspose.PSD, yaratıcı vizyonlarınızı hayata geçirmenizi sağlar ve Java görüntü işleme deneyimini heyecan verici ve ödüllendirici bir hâle getirir. Öğreticilerimize dalın, olasılıkları keşfedin ve grafik tasarım ve görüntü işleme dünyasında tam potansiyelinizi ortaya çıkarın!
 {{% /alert %}}
 
-Bunlar bazı faydalı kaynaklara bağlantılardır:
+These are links to some useful resources:
 
-- [Görüntü İşleme](./java/image-processing/)
-- [PSD Dönüşümü](./java/psd-conversion/)
-- [İleri Teknikler](./java/advanced-techniques/)
-- [Görüntü Düzenleme](./java/image-editing/)
-- [Gelişmiş Görüntü Manipülasyonu](./java/advanced-image-manipulation/)
-- [Temel Görüntü İşlemleri](./java/basic-image-operations/)
-- [İleri Görüntü Efektleri](./java/advanced-image-effects/)
+- [Image Processing](./java/image-processing/)
+- [PSD Conversion](./java/psd-conversion/)
+- [Advanced Techniques](./java/advanced-techniques/)
+- [Image Editing](./java/image-editing/)
+- [Advanced Image Manipulation](./java/advanced-image-manipulation/)
+- [Basic Image Operations](./java/basic-image-operations/)
+- [Advanced Image Effects](./java/advanced-image-effects/)
 
 ## Sorun giderme ipuçları
-`LoadOptions`, bir PSD dosyasının nasıl yükleneceğini, örneğin tembel yüklemeyi etkinleştirmeyi belirlemenizi sağlar.  
-`ColorProfile`, bir görüntüyle ilişkili ICC renk profilini tanımlar.  
+`LoadOptions`, bir PSD dosyasının nasıl yükleneceğini, örneğin tembel yüklemeyi etkinleştirmeyi, belirlemenizi sağlar.  
+`ColorProfile`, bir görüntüyle ilişkili ICC renk profilini tanımlar.
 
 - **Büyük PSD'lerde bellek kullanımı:** `LoadOptions` ile tembel yüklemeyi etkinleştirin ve katmanları tek tek işleyerek bellek ayak izini düşük tutun.  
-- **Dönüştürmeden sonra eksik katman efektleri:** Efektleri destekleyen bir formatta (ör. PNG veya PDF) kaydettiğinizden emin olun veya JPEG olarak kaydetmeden önce katmanı rasterleştirin.  
+- **Dönüşüm sonrası eksik katman efektleri:** Efektleri destekleyen bir formatta (ör. PNG veya PDF) kaydettiğinizden emin olun veya JPEG olarak kaydetmeden önce katmanı rasterleştirin.  
 - **Renk profili uyumsuzlukları:** PDF'ye dışa aktarırken ICC profillerini gömmek veya dönüştürmek için `ColorProfile` özelliğini kullanın.  
 - **Toplu işleme hataları:** Her dosya işlemini bir try‑catch bloğuna sarın ve dosya adını kaydedin; bu, tek bir bozuk PSD'nin tüm toplu işlemi durdurmasını önler.
 
 ## Sıkça Sorulan Sorular
 
 **S: Aspose.PSD'yi ticari bir uygulamada kullanabilir miyim?**  
-C: Evet. Üretim kullanımı için ticari lisans gereklidir, ancak değerlendirme için ücretsiz deneme mevcuttur.
+C: Evet. Üretim kullanımı için ticari lisans gereklidir, ancak değerlendirme için ücretsiz bir deneme mevcuttur.
 
 **S: Aspose.PSD parola korumalı PSD dosyalarını destekliyor mu?**  
 C: Evet. Yükleme seçeneklerinde şifre sağlayarak korumalı dosyaları açabilirsiniz.
@@ -159,19 +167,19 @@ C: .NET Framework 4.5+, .NET Core 3.1+, .NET 5 ve .NET 6 tam olarak destekle
 C: Bellek tüketimini azaltmak için `LoadOptions` ile tembel yüklemeyi etkinleştirin ve katmanları tek tek işleyin.
 
 **S: Birçok PSD dosyasını PDF'ye toplu olarak dönüştürmek mümkün mü?**  
-C: Kesinlikle. Bir dizinde döngü yapın, her PSD'yi yükleyin ve PDF formatı ile `Save` metodunu çağırın – API dönüşümü tek bir geçişte gerçekleştirir.
+C: Kesinlikle. Bir dizinde döngü oluşturun, her PSD'yi yükleyin ve PDF formatı ile `Save` çağırın – API dönüşümü tek bir geçişte gerçekleştirir.
 
 **S: PDF'ye dışa aktarırken vektör metni koruyabilir miyim?**  
-C: Evet. PDF olarak kaydettiğinizde, Aspose.PSD vektör metin katmanlarını korur ve ortaya çıkan belgede net, aranabilir metin sağlar.
+C: Evet. PDF olarak kaydettiğinizde Aspose.PSD vektör metin katmanlarını korur ve ortaya çıkan belgede net, aranabilir metin sağlar.
 
 **S: PNG ve JPEG dışında hangi görüntü dönüşüm formatları destekleniyor?**  
-C: API ayrıca TIFF, BMP, GIF ve WebP formatlarını da destekler, bu da çeşitli senaryolar için esneklik sağlar.
+C: API ayrıca TIFF, BMP, GIF ve WebP'yi de destekler; bu da geniş bir yelpazede senaryolar için esneklik sağlar.
 
 ---
 
-**Son güncelleme:** 2026-10-18  
+**Son güncelleme:** 2026-12-23  
 **Test edildiği sürüm:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Yazar:** Aspose  
+**Yazar:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
