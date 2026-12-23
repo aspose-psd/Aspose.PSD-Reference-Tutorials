@@ -1,30 +1,35 @@
 ---
-date: 2026-10-18
-description: Scopri come esportare PSD in PNG e aggiungere un nuovo regular layer
-  usando Aspose.PSD for Java con una licenza temporanea. Guida passo‑passo, posizionamento
-  del layer e risoluzione dei problemi.
+date: 2026-12-23
+description: Scopri come convertire PSD in PNG e aggiungere un nuovo livello regolare
+  usando Aspose.PSD for Java con una licenza temporanea. Guida passo-passo, consigli
+  per il posizionamento dei livelli e risoluzione dei problemi.
+images:
+- /java/advanced-image-effects/add-new-regular-layer/og-image.png
 keywords:
-- how to export psd
+- convert psd to png
 - aspose temporary license
 - set layer position
 - create new psd layer
-lastmod: 2026-10-18
-linktitle: Aggiungi un nuovo regular layer a PSD
-og_description: Scopri come esportare PSD in PNG e aggiungere un nuovo regular layer
-  usando Aspose.PSD for Java con una licenza temporanea. Include passaggi completi
-  senza codice e consigli sul posizionamento del layer.
+- transform psd layer
+lastmod: 2026-12-23
+linktitle: Aggiungi un nuovo livello regolare a PSD
+og_description: Scopri come convertire PSD in PNG e aggiungere un livello usando Aspose.PSD
+  for Java. Include una licenza temporanea, il posizionamento dei livelli e consigli
+  per l'esportazione.
 og_image_alt: Screenshot of Java code adding a layer to a PSD and exporting to PNG
-og_title: Come esportare PSD in PNG e aggiungere un layer con Aspose.PSD for Java
+og_title: Come convertire PSD in PNG e aggiungere un livello con Aspose.PSD for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  headline: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+  dateModified: '2026-12-23'
+  description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  headline: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  name: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+- description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  name: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   steps:
   - name: Load the PSD file
     text: '`PsdImage` is Aspose.PSD''s core class that represents a PSD document in
@@ -62,10 +67,11 @@ schemas:
   type: FAQPage
 second_title: Aspose.PSD Java API
 tags:
-- export psd to png
+- convert psd to png
 - aspose psd
 - java image processing
-title: Come esportare PSD in PNG e aggiungere un layer con Aspose.PSD for Java
+- transform psd layer
+title: Come convertire PSD in PNG e aggiungere un livello con Aspose.PSD for Java
 url: /it/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
@@ -74,32 +80,29 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Come esportare PSD in PNG e aggiungere un livello con Aspose.PSD per Java
+# Come convertire PSD in PNG e aggiungere un livello con Aspose.PSD per Java
 
-In questo **tutorial Aspose.PSD** imparerai **come esportare PSD in PNG** aggiungendo anche **un nuovo livello normale** allo stesso file, il tutto utilizzando una **licenza temporanea Aspose**. Che tu stia creando miniature web, preparando risorse per una pipeline di design, o sperimentando con la **manipolazione di immagini PSD**, questa guida mostra ogni passaggio—dall'apertura del file sorgente al salvataggio sia del PSD aggiornato che di una copia PNG—così potrai iniziare a lavorare con i livelli PSD immediatamente.
+In questo **tutorial Aspose.PSD** imparerai **come convertire PSD in PNG** aggiungendo anche **un nuovo livello normale** allo stesso file, il tutto usando una **licenza temporanea Aspose**. Che tu stia creando miniature web, preparando risorse per una pipeline di design, o sperimentando con **manipolazione di immagini PSD**, questa guida ti accompagna passo passo—dall'apertura del file sorgente al salvataggio sia del PSD aggiornato sia di una copia PNG—così potrai iniziare a lavorare con i livelli PSD immediatamente.
 
 ## Risposte rapide
 - **Posso esportare PSD in PNG con una singola chiamata?** Sì – dopo aver aggiunto i livelli basta chiamare `save` con `PngOptions`.
 - **Ho bisogno di una licenza completa per lo sviluppo?** Una licenza temporanea rimuove il watermark di valutazione e sblocca tutte le API; è necessaria una licenza permanente per l'uso in produzione.
-- **Quali versioni di Java sono supportate?** Aspose.PSD funziona con Java 8 e versioni successive.
-- **Il posizionamento dei livelli è basato sui pixel?** Assolutamente; imposti le coordinate sinistra, superiore, destra, inferiore in pixel tramite i metodi **set layer position**.
+- **Quali versioni di Java sono supportate?** Aspose.PSD funziona con Java 8 e successive.
+- **Il posizionamento del livello è basato sui pixel?** Assolutamente; imposti le coordinate sinistra, alto, destra, basso in pixel tramite i metodi **set layer position**.
 - **Il PNG manterrà la trasparenza del livello?** Il PNG esportato contiene il risultato unito di tutti i livelli visibili, preservando la trasparenza dove applicabile.
 
-## Perché usare una licenza temporanea Aspose?
-
-Una **licenza temporanea Aspose** ti consente di valutare l'intero set di funzionalità di Aspose.PSD senza restrizioni funzionali. Rimuove il watermark di valutazione, sblocca tutte le API—including la possibilità di **creare nuovi oggetti PSD layer**—e ti permette di testare il codice in un ambiente simile alla produzione prima di acquistare una licenza permanente.
+## Perché utilizzare una licenza temporanea Aspose?
+Una licenza temporanea ti consente di valutare l'intero set di funzionalità di Aspose.PSD senza restrizioni funzionali. Rimuove il watermark di valutazione, sblocca tutte le API—incluse la possibilità di **creare nuovi oggetti PSD layer**—e ti permette di testare il codice in un ambiente simile alla produzione prima di acquistare una licenza permanente.
 
 ## Prerequisiti
+Before you begin, make sure you have:
 
-Prima di iniziare, assicurati di avere:
+- **Java Development Environment** – JDK 8+ e uno strumento di build come Maven o Gradle installati.  
+- **Aspose.PSD for Java** – Scarica l'ultimo JAR dal sito ufficiale [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).  
+- **A sample PSD file** – Useremo `OneLayer.psd` negli esempi.
 
-- **Ambiente di sviluppo Java** – JDK 8+ e uno strumento di build come Maven o Gradle installati.
-- **Aspose.PSD per Java** – Scarica l'ultimo JAR dal sito ufficiale [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).
-- **Un file PSD di esempio** – Useremo `OneLayer.psd` negli esempi.
-
-## Importa i pacchetti
-
-Aggiungi le importazioni necessarie alla tua classe Java. Queste classi forniscono la funzionalità di base per la **manipolazione di immagini PSD** e la gestione dei livelli.
+## Importare i pacchetti
+Add the required imports to your Java class. These classes provide the core functionality for **PSD image manipulation** and layer handling.
 
 ```java
 import com.aspose.psd.Image;
@@ -112,13 +115,14 @@ import com.aspose.psd.imageoptions.PsdOptions;
 ```
 
 ## Cos'è “set layer position” e perché è importante?
+I metodi **set layer position** definiscono le coordinate pixel esatte dove un livello viene disegnato sulla tela PSD, controllando il posizionamento orizzontale e verticale. Un posizionamento corretto garantisce che la grafica sia allineata con precisione, il che è essenziale per comporre risorse UI, creare layout pronti per la stampa o generare miniature pixel‑perfect.
 
-I metodi **set layer position** definiscono le coordinate pixel esatte dove un livello viene disegnato sulla tela PSD, controllando il posizionamento orizzontale e verticale. Un posizionamento corretto garantisce che la grafica sia allineata con precisione, fondamentale per comporre risorse UI, creare layout pronti per la stampa o generare miniature pixel‑perfect.
+## Come convertire PSD in PNG
+Carica il tuo PSD, aggiungi i livelli desiderati, quindi invoca `save` con un'istanza di `PngOptions`. Questo flusso a due passaggi converte il documento mantenendo eventuali modifiche ai livelli apportate. L'esportazione PNG unisce i livelli visibili, così l'immagine finale riflette la composizione visiva esatta che hai progettato.
 
 ## Guida passo‑passo
 
-### Passo 1: Carica il file PSD
-
+### Passo 1: Caricare il file PSD
 `PsdImage` è la classe principale di Aspose.PSD che rappresenta un documento PSD in memoria. Caricare il file crea un oggetto manipolabile che puoi modificare.
 
 ```java
@@ -127,11 +131,8 @@ String sourceFileName = dataDir + "OneLayer.psd";
 PsdImage im = (PsdImage)Image.load(sourceFileName);
 ```
 
-### Passo 2: Prepara i dati pixel e i rettangoli
-
-Allochiamo due buffer di pixel (`int[]`) e definiamo le aree rettangolari dove verranno dipinti i nuovi livelli.
-
-Rectangle definisce una regione rettangolare con X, Y, larghezza e altezza usata per posizionare i pixel del livello.
+### Passo 2: Preparare i dati pixel e i rettangoli
+Allochiamo due buffer di pixel (`int[]`) e definiamo le aree rettangolari dove verranno dipinti i nuovi livelli. Rectangle definisce una regione rettangolare con X, Y, larghezza e altezza usata per posizionare i pixel del livello.
 
 ```java
 int[] data1 = new int[2500];
@@ -140,8 +141,7 @@ Rectangle rect1 = new Rectangle(0, 0, 50, 50);
 Rectangle rect2 = new Rectangle(0, 0, 100, 25);
 ```
 
-### Passo 3: Inizializza i dati del livello
-
+### Passo 3: Inizializzare i dati del livello
 Riempire i buffer di pixel con un valore ARGB predefinito. Il valore `-10000000` corrisponde a una tonalità scura semi‑trasparente, fornendo al nuovo livello un colore di base visibile.
 
 ```java
@@ -151,8 +151,7 @@ for (int i = 0; i < 2500; i++) {
 }
 ```
 
-### Passo 4: Aggiungi livelli normali (manipola i livelli PSD)
-
+### Passo 4: Aggiungere livelli normali (manipolare i livelli PSD)
 Layer rappresenta un singolo livello PSD e fornisce proprietà per i dati pixel, la visibilità e la posizione.
 
 ```java
@@ -171,11 +170,8 @@ layer2.setBottom(175);
 layer2.saveArgb32Pixels(rect2, data2);
 ```
 
-### Passo 5: Esporta PSD in PNG e salva il PSD aggiornato
-
-Dopo che i livelli sono al loro posto, salva il documento modificato. Prima esportiamo il risultato in PNG (il passo **export PSD to PNG**), poi persistenza il PSD con i nuovi livelli.
-
-PngOptions configura le impostazioni di esportazione PNG come livello di compressione e tipo di colore.
+### Passo 5: Esportare PSD in PNG e salvare il PSD aggiornato
+Dopo che i livelli sono al loro posto, salva il documento modificato. Prima esportiamo il risultato in PNG (il passo **export PSD to PNG**), poi persistiamo il PSD con i nuovi livelli. `PngOptions` configura le impostazioni di esportazione PNG come livello di compressione e tipo di colore.
 
 ```java
 String exportPath = dataDir + "Updated.psd";
@@ -185,53 +181,57 @@ im.save(exportPath, new PsdOptions());          // Save the updated PSD
 im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 ```
 
-> **Consiglio:** Se ti serve solo il PNG, puoi saltare la chiamata `save` del PSD e invocare direttamente `save` con `PngOptions`.
+> **Consiglio professionale:** Se ti serve solo il PNG, puoi saltare la chiamata `save` del PSD e invocare direttamente `save` con `PngOptions`.
 
 ## Benefici quantificati di Aspose.PSD per Java
-
-Aspose.PSD supporta **oltre 30 formati immagine** e può elaborare file PSD fino a **500 MB** senza caricare l'intero file in memoria, grazie alla sua architettura di streaming. Nei test di benchmark, aggiungere due livelli normali a un PSD di 300 pagine richiede meno di **0,8 secondi** su una CPU standard da 3,2 GHz.
+Aspose.PSD supporta **oltre 30 formati di immagine** e può elaborare file PSD fino a **500 MB** senza caricare l'intero file in memoria, grazie alla sua architettura di streaming. Nei test di benchmark, aggiungere due livelli normali a un PSD di 300 pagine richiede meno di **0,8 secondi** su una CPU standard da 3,2 GHz.
 
 ## Problemi comuni e risoluzione
-
-| Sintomo | Probabile causa | Soluzione |
-|---------|----------------|-----------|
+| Sintomo | Causa probabile | Correzione |
+|---------|-----------------|------------|
 | PNG appare vuoto | I livelli sono invisibili o completamente trasparenti | Assicurati di impostare valori pixel non trasparenti o chiama `layer.setVisible(true)`. |
 | `ArrayIndexOutOfBoundsException` | Discrepanza tra la dimensione del rettangolo e la lunghezza dell'array di pixel | Verifica che `rect.width * rect.height == dataArray.length`. |
 | LicenseException durante l'esecuzione | Nessuna licenza valida caricata | Carica una licenza temporanea o permanente prima di chiamare qualsiasi metodo API. |
 
 ## Domande frequenti
-
 **Q: Aspose.PSD è compatibile con Java 8?**  
 A: Sì, Aspose.PSD supporta Java 8 e versioni successive.
 
 **Q: Posso applicare trasformazioni (rotazione, scala) ai livelli aggiunti?**  
-A: Assolutamente! La classe `Layer` fornisce i metodi `rotate`, `scale` e `translate` per il controllo completo delle trasformazioni.
+A: Assolutamente! La classe `Layer` fornisce i metodi `rotate`, `scale` e `translate` per un controllo completo delle trasformazioni.
 
-**Q: Dove posso trovare ulteriore documentazione Aspose.PSD?**  
-A: La documentazione API dettagliata è disponibile [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
+**Q: Dove posso trovare ulteriore documentazione su Aspose.PSD?**  
+A: La documentazione dettagliata dell'API è disponibile [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
 
 **Q: Come posso ottenere una licenza temporanea per Aspose.PSD?**  
 A: Visita la pagina della licenza temporanea [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
-**Q: Esistono forum della community per il supporto Aspose.PSD?**  
+**Q: Esistono forum della community per il supporto di Aspose.PSD?**  
 A: Sì, partecipa alle discussioni sul forum della community Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Conclusione
+## Ulteriori domande frequenti
+**Q: La conversione da PSD a PNG preserva la trasparenza?**  
+A: Sì, l'esportazione PNG mantiene la trasparenza da tutti i livelli visibili, producendo un'immagine completamente composita con canale alfa quando appropriato.
 
-Ora sai **come esportare PSD in PNG** aggiungendo **nuovi livelli normali** usando Aspose.PSD per Java, e hai visto come una **licenza temporanea Aspose** ti consenta di provare questo flusso di lavoro senza restrizioni. Questo tutorial ha coperto il caricamento di un file, la creazione di livelli, il popolamento dei dati pixel, il posizionamento dei livelli e l'esportazione della composizione finale. Sperimenta con diverse dimensioni dei rettangoli, colori o effetti di livello per adattare l'output alle esigenze del tuo progetto.
+**Q: Posso elaborare in batch più file PSD in un'unica esecuzione?**  
+A: Assolutamente. Scorri una directory, carica ogni PSD con `PsdImage`, aggiungi i livelli necessari e chiama `save` con `PngOptions` per ciascun file.
+
+**Q: Qual è la dimensione massima dell'immagine che Aspose.PSD può gestire?**  
+A: La libreria elabora efficientemente file fino a **500 MB** e supporta dimensioni ben oltre le tipiche dimensioni dello schermo, limitate solo dalla memoria heap disponibile.
+
+## Conclusione
+Ora sai **come convertire PSD in PNG** aggiungendo **nuovi livelli normali** usando Aspose.PSD per Java, e hai visto come una **licenza temporanea Aspose** ti consenta di provare questo flusso di lavoro senza restrizioni. Questo tutorial ha coperto il caricamento di un file, la creazione di livelli, il popolamento dei dati pixel, il posizionamento dei livelli e l'esportazione della composizione finale. Sperimenta con diverse dimensioni dei rettangoli, colori o effetti di livello per adattare l'output alle esigenze del tuo progetto.
 
 ---
 
-**Ultimo aggiornamento:** 2026-10-18  
-**Testato con:** Aspose.PSD 24.11 per Java  
+**Ultimo aggiornamento:** 2026-12-23  
+**Testato con:** Aspose.PSD 24.11 for Java  
 **Autore:** Aspose
 
 ## Tutorial correlati
-
 - [Esporta PSD in PNG con effetti di livello usando Aspose.PSD per Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Esporta PSD in PNG e unisci i livelli usando Aspose.PSD per Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Esporta gruppo di livelli PSD in immagine usando Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

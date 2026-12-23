@@ -1,31 +1,36 @@
 ---
-date: 2026-10-18
-description: Ismerje meg, hogyan exportálhatja a PSD-t PNG-re, és adhat hozzá egy
-  új szabályos réteget az Aspose.PSD for Java segítségével ideiglenes licenc használatával.
-  Lépésről‑lépésre útmutató, rétegpozicionálás és hibaelhárítás.
+date: 2026-12-23
+description: Ismerje meg, hogyan konvertálhatja a PSD-t PNG-re, és adhat hozzá egy
+  új szabályos réteget az Aspose.PSD for Java segítségével egy ideiglenes licenc használatával.
+  Lépésről‑lépésre útmutató, rétegpozicionálási tippek és hibaelhárítás.
+images:
+- /java/advanced-image-effects/add-new-regular-layer/og-image.png
 keywords:
-- how to export psd
+- convert psd to png
 - aspose temporary license
 - set layer position
 - create new psd layer
-lastmod: 2026-10-18
+- transform psd layer
+lastmod: 2026-12-23
 linktitle: Új szabályos réteg hozzáadása a PSD-hez
-og_description: Ismerje meg, hogyan exportálhatja a PSD-t PNG-re, és adhat hozzá egy
-  új szabályos réteget az Aspose.PSD for Java segítségével ideiglenes licenc használatával.
-  Teljes kódfüggetlen lépések és rétegpozicionálási tippek.
+og_description: Ismerje meg, hogyan konvertálhatja a PSD-t PNG-re, és adhat hozzá
+  egy réteget az Aspose.PSD for Java segítségével. Ideiglenes licenc, rétegpozicionálás
+  és exportálási tippek.
 og_image_alt: Screenshot of Java code adding a layer to a PSD and exporting to PNG
-og_title: Hogyan exportáljuk a PSD-t PNG-re, és adunk hozzá egy réteget az Aspose.PSD
-  for Java segítségével
+og_title: Hogyan konvertáljuk a PSD-t PNG-re, és adjunk hozzá egy réteget az Aspose.PSD
+  for Java-val
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  headline: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+  dateModified: '2026-12-23'
+  description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  headline: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  name: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+- description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  name: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   steps:
   - name: Load the PSD file
     text: '`PsdImage` is Aspose.PSD''s core class that represents a PSD document in
@@ -63,11 +68,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.PSD Java API
 tags:
-- export psd to png
+- convert psd to png
 - aspose psd
 - java image processing
-title: Hogyan exportáljuk a PSD-t PNG-re, és adunk hozzá egy réteget az Aspose.PSD
-  for Java segítségével
+- transform psd layer
+title: Hogyan konvertáljuk a PSD-t PNG-re, és adjunk hozzá egy réteget az Aspose.PSD
+  for Java-val
 url: /hu/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
@@ -76,32 +82,27 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan exportáljunk PSD-t PNG-re, és adjunk hozzá egy réteget az Aspose.PSD for Java segítségével
+# Hogyan konvertáljunk PSD-t PNG-re, és adjunk hozzá egy réteget az Aspose.PSD for Java segítségével
 
-Ebben a **Aspose.PSD tutorial**‑ban megtanulja, **hogyan exportálja a PSD-t PNG-re**, miközben **új szabályos réteget ad hozzá** ugyanahhoz a fájlhoz, mindezt egy **Aspose ideiglenes licenc** használatával. Akár webes bélyegképeket készít, akár eszközöket készít elő egy tervezési csővezetékhez, vagy a **PSD képmanipuláció**‑val kísérletezik, ez az útmutató minden lépést bemutat – a forrásfájl betöltésétől a frissített PSD és egy PNG másolat mentéséig – így azonnal elkezdhet dolgozni a PSD rétegekkel.
+Ebben a **Aspose.PSD tutorial**‑ban megtanulja, **hogyan konvertáljunk PSD-t PNG-re**, miközben **új szabályos réteget adunk hozzá** ugyanahhoz a fájlhoz, mindezt egy **Aspose ideiglenes licenc** használatával. Akár webes bélyegképeket készít, akár eszközöket készít elő egy tervezési folyamat számára, vagy **PSD képmódosítással** kísérletezik, ez az útmutató minden lépésen végigvezet – a forrásfájl betöltésétől az frissített PSD és egy PNG másolat mentéséig – így azonnal elkezdhet dolgozni a PSD rétegekkel.
 
 ## Gyors válaszok
-- **Exportálhatok PSD-t PNG-re egyetlen hívással?** Igen – a rétegek hozzáadása után egyszerűen meghívja a `save` metódust `PngOptions`‑szal.
-- **Szükségem van teljes licencre a fejlesztéshez?** Egy ideiglenes licenc eltávolítja a kiértékelési vízjelet és feloldja az összes API‑t; a termeléshez állandó licenc szükséges.
-- **Mely Java verziók támogatottak?** Az Aspose.PSD a Java 8‑as és újabb verziókkal működik.
-- **Pixel‑alapú a réteg pozicionálása?** Teljesen; a **set layer position** metódusokkal pixelben állítja be a bal, felső, jobb, alsó koordinátákat.
-- **A PNG megőrzi a réteg átlátszóságát?** Az exportált PNG tartalmazza az összes látható réteg egyesített eredményét, megőrizve az átlátszóságot, ahol alkalmazható.
+- **Exportálhatok PSD-t PNG-re egyetlen hívással?** Igen – a rétegek hozzáadása után egyszerűen meghívja a `save`‑et a `PngOptions`‑szel.
+- **Szükségem van teljes licencre a fejlesztéshez?** Az ideiglenes licenc eltávolítja a kiértékelési vízjelet és feloldja az összes API‑t; a termeléshez állandó licenc szükséges.
+- **Mely Java verziók támogatottak?** Az Aspose.PSD a Java 8 és újabb verziókkal működik.
+- **Pixel‑alapú a rétegpozicionálás?** Természetesen; a **set layer position** metódusokkal pixelben állítja be a bal, felső, jobb, alsó koordinátákat.
+- **A PNG megőrzi a réteg átlátszóságát?** Az exportált PNG az összes látható réteg egyesített eredményét tartalmazza, megőrizve az átlátszóságot, ahol alkalmazható.
 
 ## Miért használjunk Aspose ideiglenes licencet?
-
-Egy **Aspose ideiglenes licenc** lehetővé teszi az Aspose.PSD teljes funkciókészletének kiértékelését funkcionális korlátozások nélkül. Eltávolítja a kiértékelési vízjelet, feloldja az összes API‑t – beleértve az **új PSD réteg** objektumok **létrehozásának** képességét – és lehetővé teszi a kód tesztelését egy termeléshez hasonló környezetben, mielőtt állandó licencet vásárolna.
+Az ideiglenes licenc lehetővé teszi, hogy a teljes Aspose.PSD funkciókészletet korlátozás nélkül értékelje. Eltávolítja a kiértékelési vízjelet, feloldja az összes API‑t – beleértve az **új PSD réteg** objektumok létrehozásának lehetőségét – és lehetővé teszi a kód tesztelését egy termeléshez hasonló környezetben, mielőtt állandó licencet vásárolna.
 
 ## Előfeltételek
-
-Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
-
-- **Java fejlesztői környezet** – JDK 8+ és egy építőeszköz, például a Maven vagy a Gradle telepítve.
-- **Aspose.PSD for Java** – Töltse le a legújabb JAR‑t a hivatalos oldalról [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).
+- **Java fejlesztői környezet** – JDK 8+ és egy építőeszköz, például Maven vagy Gradle telepítve.  
+- **Aspose.PSD for Java** – Töltse le a legújabb JAR‑t a hivatalos oldalról [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).  
 - **Minta PSD fájl** – A példákban a `OneLayer.psd` fájlt fogjuk használni.
 
 ## Csomagok importálása
-
-Adja hozzá a szükséges importokat a Java osztályához. Ezek az osztályok biztosítják a **PSD képmanipuláció** és a rétegkezelés alapfunkcióit.
+Adja hozzá a szükséges importokat a Java osztályához. Ezek a osztályok biztosítják a **PSD képmódosítás** és rétegkezelés alapfunkcióit.
 
 ```java
 import com.aspose.psd.Image;
@@ -114,14 +115,15 @@ import com.aspose.psd.imageoptions.PsdOptions;
 ```
 
 ## Mi az a „set layer position”, és miért fontos?
+A **set layer position** metódusok meghatározzák a pontos pixelkoordinátákat, ahol egy réteg a PSD vásznon megjelenik, szabályozva annak vízszintes és függőleges elhelyezkedését. A helyes pozicionálás biztosítja, hogy a grafikák pontosan illeszkedjenek, ami elengedhetetlen UI eszközök összerakásához, nyomtatásra kész elrendezések létrehozásához vagy pixel‑tökéletes bélyegképek generálásához.
 
-A **set layer position** metódusok határozzák meg a pontos pixelkoordinátákat, ahol egy réteg a PSD vásznon megjelenik, szabályozva annak vízszintes és függőleges elhelyezkedését. A helyes pozicionálás biztosítja, hogy a grafikák pontosan illeszkedjenek, ami elengedhetetlen UI eszközök kompozíciójához, nyomtatásra kész elrendezések létrehozásához vagy pixel‑tökéletes bélyegképek generálásához.
+## Hogyan konvertáljunk PSD-t PNG-re
+Töltse be a PSD‑t, adja hozzá a kívánt rétegeket, majd hívja meg a `save`‑et egy `PngOptions` példánnyal. Ez a kétlépéses folyamat konvertálja a dokumentumot, miközben megőrzi a végzett réteg módosításokat. A PNG export egyesíti a látható rétegeket, így a végső kép pontosan tükrözi a tervezett vizuális kompozíciót.
 
 ## Lépésről‑lépésre útmutató
 
 ### 1. lépés: PSD fájl betöltése
-
-`PsdImage` az Aspose.PSD alaposztálya, amely egy PSD dokumentumot képvisel a memóriában. A fájl betöltése egy manipulálható objektumot hoz létre, amelyet szerkeszthet.
+`PsdImage` az Aspose.PSD alaposztálya, amely egy PSD dokumentumot reprezentál a memóriában. A fájl betöltése egy manipulálható objektumot hoz létre, amelyet szerkeszthet.
 
 ```java
 String dataDir = "Your Document Directory";
@@ -130,10 +132,7 @@ PsdImage im = (PsdImage)Image.load(sourceFileName);
 ```
 
 ### 2. lépés: Pixeladatok és téglalapok előkészítése
-
-Két pixelpuffer (`int[]`) lefoglalásával és a téglalap alakú területek definiálásával határozzuk meg, ahol az új rétegeket festeni fogjuk.
-
-A Rectangle egy X, Y, szélesség és magasság értékekkel meghatározott téglalap területet definiál, amelyet a réteg pixeleinek pozicionálásához használunk.
+Két pixelpuffer (`int[]`) lefoglalását és a téglalap alakú területek meghatározását végezzük, ahol az új rétegeket festjük. A Rectangle egy X, Y, szélesség és magasság értékekkel definiált téglalap területet jelent, amelyet a réteg pixeleinek pozicionálásához használunk.
 
 ```java
 int[] data1 = new int[2500];
@@ -143,8 +142,7 @@ Rectangle rect2 = new Rectangle(0, 0, 100, 25);
 ```
 
 ### 3. lépés: Rétegadatok inicializálása
-
-Töltse fel a pixelpuffereket egy alapértelmezett ARGB értékkel. A `-10000000` érték egy félig átlátszó sötét árnyalatra utal, amely látható alapszínt ad az új rétegnek.
+Töltse fel a pixelpuffereket egy alapértelmezett ARGB értékkel. A `-10000000` érték egy félig átlátszó sötét árnyalatra vonatkozik, amely látható alapszínt ad az új rétegnek.
 
 ```java
 for (int i = 0; i < 2500; i++) {
@@ -154,7 +152,6 @@ for (int i = 0; i < 2500; i++) {
 ```
 
 ### 4. lépés: Szabályos rétegek hozzáadása (PSD rétegek manipulálása)
-
 A Layer egy egyedi PSD réteget képvisel, és tulajdonságokat biztosít a pixeladatokhoz, láthatósághoz és pozícióhoz.
 
 ```java
@@ -174,10 +171,7 @@ layer2.saveArgb32Pixels(rect2, data2);
 ```
 
 ### 5. lépés: PSD exportálása PNG-re és a frissített PSD mentése
-
-Miután a rétegek a helyükön vannak, mentse a módosított dokumentumot. Először exportáljuk az eredményt PNG‑re (a **export PSD to PNG** lépés), majd a PSD‑t az új rétegekkel mentjük.
-
-A PngOptions beállítja a PNG export beállításait, például a tömörítési szintet és a színtípust.
+Miután a rétegek a helyükön vannak, mentse a módosított dokumentumot. Először exportáljuk az eredményt PNG‑re (a **export PSD to PNG** lépés), majd a PSD‑t az új rétegekkel mentjük. A `PngOptions` beállítja a PNG export opciókat, például a tömörítési szintet és a színtípust.
 
 ```java
 String exportPath = dataDir + "Updated.psd";
@@ -187,45 +181,53 @@ im.save(exportPath, new PsdOptions());          // Save the updated PSD
 im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 ```
 
-> **Pro tipp:** Ha csak a PNG‑re van szüksége, kihagyhatja a PSD `save` hívást, és közvetlenül a `save` metódust hívhatja `PngOptions`‑szal.
+> **Pro tipp:** Ha csak a PNG‑re van szüksége, kihagyhatja a PSD `save` hívást, és közvetlenül meghívhatja a `save`‑et a `PngOptions`‑szel.
 
 ## Mennyiségi előnyök az Aspose.PSD for Java használatából
-
-Az Aspose.PSD **30+ képformátumot** támogat, és **500 MB**-ig képes PSD fájlokat feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, köszönhetően a streaming architektúrának. Teljesítménytesztekben két szabályos réteg hozzáadása egy 300 oldalas PSD-hez kevesebb, mint **0,8 másodpercet** vesz igénybe egy standard 3,2 GHz CPU‑n.
+Az Aspose.PSD **30+ képfájltípust** támogat, és **500 MB**-ig képes PSD fájlokat feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, köszönhetően a streaming architektúrájának. Teljesítménytesztekben két szabályos réteg hozzáadása egy 300 oldalas PSD-hez **0,8 másodperc** alatti időt vesz igénybe egy standard 3,2 GHz CPU-n.
 
 ## Gyakori problémák és hibaelhárítás
-
 | Tünet | Valószínű ok | Megoldás |
-|---------|--------------|-----|
-| A PNG üresnek jelenik meg | A rétegek láthatatlanok vagy teljesen átlátszóak | Győződjön meg arról, hogy nem átlátszó pixelértékeket állít be, vagy hívja meg a `layer.setVisible(true)` metódust. |
-| `ArrayIndexOutOfBoundsException` | A téglalap mérete és a pixel tömb hossza nem egyezik | Ellenőrizze, hogy `rect.width * rect.height == dataArray.length`. |
+|-------|--------------|----------|
+| A PNG üresnek jelenik meg | A rétegek láthatatlanok vagy teljesen átlátszóak | Győződjön meg róla, hogy nem átlátszó pixelértékeket állít be, vagy hívja meg a `layer.setVisible(true)`‑t. |
+| `ArrayIndexOutOfBoundsException` | Eltérés a téglalap mérete és a pixel tömb hossza között | Ellenőrizze, hogy `rect.width * rect.height == dataArray.length`. |
 | LicenseException at runtime | Nincs érvényes licenc betöltve | Töltsön be egy ideiglenes vagy állandó licencet, mielőtt bármely API metódust meghívná. |
 
 ## Gyakran ismételt kérdések
 
-**K: Az Aspose.PSD kompatibilis a Java 8‑al?**  
-V: Igen, az Aspose.PSD támogatja a Java 8‑at és a későbbi verziókat.
+**Q: Az Aspose.PSD kompatibilis a Java 8‑al?**  
+A: Igen, az Aspose.PSD támogatja a Java 8‑at és a későbbi verziókat.
 
-**K: Alkalmazhatok átalakításokat (forgatás, méretezés) a hozzáadott rétegekre?**  
-V: Teljesen! A `Layer` osztály `rotate`, `scale` és `translate` metódusokat biztosít a teljes átalakítási vezérléshez.
+**Q: Alkalmazhatok transzformációkat (forgatás, méretezés) a hozzáadott rétegekre?**  
+A: Természetesen! A `Layer` osztály `rotate`, `scale`, és `translate` metódusokat biztosít a teljes transzformációs vezérléshez.
 
-**K: Hol találok további Aspose.PSD dokumentációt?**  
-V: Részletes API dokumentáció elérhető a [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/) oldalon.
+**Q: Hol találok további Aspose.PSD dokumentációt?**  
+A: Részletes API dokumentáció elérhető itt: [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
 
-**K: Hogyan szerezhetek ideiglenes licencet az Aspose.PSD-hez?**  
-V: Látogassa meg az ideiglenes licenc oldalt: [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
+**Q: Hogyan szerezhetek ideiglenes licencet az Aspose.PSD‑hez?**  
+A: Látogassa meg az ideiglenes licenc oldalt: [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
-**K: Vannak közösségi fórumok az Aspose.PSD támogatásához?**  
-V: Igen, csatlakozzon a beszélgetésekhez az Aspose PSD közösségi fórumon: [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+**Q: Vannak közösségi fórumok az Aspose.PSD támogatásához?**  
+A: Igen, csatlakozzon a beszélgetésekhez az Aspose PSD közösségi fórumon: [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+
+## További gyakran ismételt kérdések
+
+**Q: A PSD PNG‑re konvertálása megőrzi az átlátszóságot?**  
+A: Igen, a PNG export megőrzi a látható rétegek átlátszóságát, és megfelelő esetben alfa csatornával ellátott teljesen összerakott képet hoz létre.
+
+**Q: Több PSD fájlt is batch‑módban feldolgozhatok egy futtatás során?**  
+A: Természetesen. Iteráljon egy könyvtáron, töltse be minden PSD‑t a `PsdImage`‑vel, adja hozzá a szükséges rétegeket, és minden fájlhoz hívja meg a `save`‑et a `PngOptions`‑szel.
+
+**Q: Mi a maximális képméret, amelyet az Aspose.PSD kezel?**  
+A: A könyvtár hatékonyan kezeli a **500 MB**-ig terjedő fájlokat, és a tipikus képernyőméreteknél jóval nagyobb dimenziókat támogat, csak a rendelkezésre álló heap memória korlátozza.
 
 ## Következtetés
-
-Most már tudja, **hogyan exportálja a PSD-t PNG-re**, miközben **új szabályos rétegeket ad hozzá** az Aspose.PSD for Java használatával, és látta, hogy egy **Aspose ideiglenes licenc** hogyan teszi lehetővé a munkafolyamat korlátozások nélküli kipróbálását. Ez az útmutató lefedte a fájl betöltését, rétegek létrehozását, pixeladatok feltöltését, rétegek pozicionálását és a végső kompozíció exportálását. Kísérletezzen különböző téglalapméretekkel, színekkel vagy réteghatásokkal, hogy a kimenetet a projekt igényeihez igazítsa.
+Most már tudja, **hogyan konvertáljunk PSD-t PNG-re**, miközben **új szabályos rétegeket adunk hozzá** az Aspose.PSD for Java használatával, és látta, hogy egy **Aspose ideiglenes licenc** hogyan teszi lehetővé a munkafolyamat korlátozások nélküli kipróbálását. Ez az útmutató lefedte a fájl betöltését, rétegek létrehozását, pixeladatok feltöltését, rétegek pozicionálását és a végső kompozíció exportálását. Kísérletezzen különböző téglalapméretekkel, színekkel vagy rétegeffektusokkal, hogy a kimenetet a projekt igényeihez igazítsa.
 
 ---
 
-**Legutóbb frissítve:** 2026-10-18  
-**Tesztelve a következővel:** Aspose.PSD 24.11 for Java  
+**Legutóbb frissítve:** 2026-12-23  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok

@@ -1,27 +1,27 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-18
-description: تعلم تقنيات معالجة الصور المتقدمة باستخدام Aspose.PSD، بما في ذلك تحويل
-  PSD إلى PNG، حفظ كـ JPEG، تعديل السطوع، إضافة تأثيرات الطبقة، وتصدير إلى PDF.
+date: 2026-12-23
+description: تعلم تقنيات معالجة الصور المتقدمة في Aspose.PSD، بما في ذلك تحويل PSD
+  إلى PNG، تصدير JPEG، تعديل السطوع، تأثيرات الطبقات، وإنشاء PDF لـ .NET و Java.
 keywords:
-- aspose.psd advanced image manipulation
+- aspose psd advanced image manipulation
 - psd to png conversion
-- layer effects with aspose.psd
-- convert psd to pdf
+- layer effects with aspose psd
 - batch image processing
-lastmod: 2026-10-18
+- convert psd to pdf
+lastmod: 2026-12-23
 linktitle: دروس Aspose.PSD
-og_description: تعلم معالجة الصور المتقدمة باستخدام Aspose.PSD، بما في ذلك تحويل PSD
-  إلى PNG، تصدير JPEG، تعديل السطوع، تأثيرات الطبقة، وإنشاء PDF لـ .NET و Java.
+og_description: تعلم معالجة الصور المتقدمة في Aspose.PSD، بما في ذلك تحويل PSD إلى
+  PNG، تصدير JPEG، تعديل السطوع، تأثيرات الطبقات، وإنشاء PDF لـ .NET و Java.
 og_image_alt: Guide to advanced image manipulation with Aspose.PSD API
-og_title: كيفية تنفيذ معالجة الصور المتقدمة باستخدام Aspose.PSD
+og_title: دليل معالجة الصور المتقدمة في Aspose.PSD – تحويل، تعديل، وتصدير ملفات PSD
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-23'
   description: Learn Aspose.PSD advanced image manipulation techniques, including
-    PSD to PNG conversion, saving as JPEG, adjusting brightness, adding layer effects,
-    and exporting to PDF.
-  headline: How to perform Aspose.PSD advanced image manipulation
+    PSD to PNG conversion, JPEG export, brightness adjustment, layer effects, and
+    PDF generation.
+  headline: Aspose.PSD advanced image manipulation guide
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license is required for production use, but a free trial
@@ -58,36 +58,38 @@ weight: 11
 
 في هذا الدليل الشامل ستكتشف كيفية استخدام **Aspose.PSD advanced image manipulation** لتحويل وتحرير وتصدير ملفات Photoshop برمجياً. سواء كنت تستهدف .NET أو Java، فإن API يتيح لك أتمتة تحويل PSD إلى PNG، وتصدير JPEG، وتعديل السطوع، وإضافة تأثيرات الطبقات، وإنشاء PDF دون الحاجة إلى تشغيل Photoshop.
 
-## الإجابات السريعة
-- **ما الذي يمكن لـ Aspose.PSD القيام به؟** يقوم بتنفيذ معالجة صور متقدمة، وتحويل الصيغ، وإدارة الطبقات، ومعالجة دفعات لملفات PSD و PSB و AI.  
-- **ما المنصات المدعومة؟** .NET (Framework، .NET Core، .NET 5/6) و Java 8+.  
-- **هل أحتاج إلى ترخيص؟** تتوفر نسخة تجريبية مجانية؛ ويتطلب الترخيص التجاري للاستخدام في الإنتاج.  
-- **هل يمكنني معالجة الملفات على دفعات؟** نعم – يدعم API الحلقات والمعالجة متعددة الخيوط.  
-- **هل يلزم وجود شفرة المصدر؟** لا، يمكنك العمل مع مكتبات Aspose.PSD المجمعة.
+## إجابات سريعة
+- **What can Aspose.PSD do?** يقوم بأداء معالجة صور متقدمة، تحويل الصيغ، التعامل مع الطبقات، ومعالجة دفعات لملفات PSD و PSB و AI.  
+- **Which platforms are supported?** .NET (Framework, .NET Core, .NET 5/6) و Java 8+.  
+- **Do I need a license?** يتوفر إصدار تجريبي مجاني؛ يلزم الحصول على ترخيص تجاري للاستخدام في الإنتاج.  
+- **Can I batch‑process files?** نعم – يدعم API الحلقات والمعالجة متعددة الخيوط.  
+- **Is source code required?** لا، تعمل مع مكتبات Aspose.PSD المجمعة.  
+- **How fast is conversion?** الملفات حتى 500 MB تُحوَّل في أقل من ثانية على عتاد الخادم العادي.  
+- **How many output formats are available?** أكثر من 30 صيغة، بما في ذلك PNG و JPEG و TIFF و BMP و GIF و WebP و PDF.
 
 ## ما هي معالجة الصور المتقدمة باستخدام Aspose.PSD؟
-تشير معالجة الصور المتقدمة باستخدام Aspose.PSD إلى العمليات البرمجية مثل تركيب الطبقات، وتصحيح الألوان، والتعديلات غير المدمرة، وتحويل الصيغ التي تتجاوز القص أو تغيير الحجم البسيط. باستخدام API، يمكنك أتمتة هذه المهام المعقدة دون الحاجة إلى فتح Photoshop، مما يتيح خطوط معالجة الصور على الخادم وتدفقات عمل CI/CD.
+تشير معالجة الصور المتقدمة باستخدام Aspose.PSD إلى العمليات البرمجية مثل تركيب الطبقات، تصحيح الألوان، التعديلات غير المدمرة، وتحويل الصيغ التي تتجاوز الاقتصاص أو تغيير الحجم البسيط. باستخدام API، يمكنك أتمتة هذه المهام المعقدة دون فتح Photoshop أبداً، مما يتيح خطوط معالجة الصور على الخادم وتدفقات عمل CI/CD.
 
 ## لماذا تختار Aspose.PSD لمعالجة الصور المتقدمة؟
-يحافظ Aspose.PSD على 100 % من دقة ملف PSD الأصلي مع توفير API موحد يعمل على منصتي .NET و Java. تقوم المكتبة بمعالجة ملفات تصل إلى 500 MB في أقل من ثانية على عتاد الخادم المعتاد، وتدعم أكثر من 30 صيغة إخراج، ولا تتطلب ترخيص Photoshop، مما يجعلها مثالية لخوادم البناء الآلية وخدمات السحابة.
+يحافظ Aspose.PSD على 100 % من دقة PSD الأصلية مع توفير API واحدة تعمل على منصتي .NET و Java. تقوم المكتبة بمعالجة ملفات حتى 500 MB في أقل من ثانية على عتاد الخادم العادي، وتدعم **30+ output formats**، ولا تتطلب ترخيص Photoshop، مما يجعلها مثالية لخوادم البناء الآلية وخدمات السحابة.
 
 ## المتطلبات المسبقة
-- .NET 5/6 SDK **أو** Java 8+ JDK مثبت على جهاز التطوير الخاص بك.  
-- مكتبة Aspose.PSD (قم بتنزيل النسخة التجريبية المجانية أو استخدم نسخة مرخصة موجودة).  
-- معرفة أساسية بـ C# أو Java للكتابة والقراءة من الملفات.  
+- .NET 5/6 SDK **or** Java 8+ JDK مثبت على جهاز التطوير الخاص بك.  
+- مكتبة Aspose.PSD (حمّل النسخة التجريبية المجانية أو استخدم نسخة مرخصة موجودة).  
+- معرفة أساسية بـ C# أو Java للتركيب النحوي للملفات (file I/O).  
 
 ## حالات الاستخدام الشائعة
-- **خطوط معالجة أصول الويب** – إنشاء PNGs أو JPEGs جاهزة للويب من ملفات PSD الرئيسية عند الطلب.  
-- **PDFs جاهزة للطباعة** – تحويل ملفات التصميم إلى PDF مع الحفاظ على النص المتجه للحصول على إخراج عالي الدقة.  
-- **العلامة التجارية الديناميكية** – تطبيق تأثيرات الطبقة أو تعديل السطوع أثناء التشغيل بناءً على تفضيلات المستخدم.  
-- **تحويل دفعي** – معالجة مجلدات كبيرة من ملفات PSD طوال الليل لأغراض الأرشفة أو مشاريع الهجرة.
+- **Web asset pipelines** – إنشاء PNG أو JPEG جاهزة للويب من ملفات PSD الرئيسية عند الطلب.  
+- **Print‑ready PDFs** – تحويل ملفات التصميم إلى PDF مع الحفاظ على النص المتجه للحصول على مخرجات عالية الدقة.  
+- **Dynamic branding** – تطبيق تأثيرات الطبقة أو تعديل السطوع أثناء التشغيل بناءً على تفضيلات المستخدم.  
+- **Batch conversion** – معالجة مجلدات كبيرة من ملفات PSD طوال الليل لأغراض الأرشفة أو مشاريع النقل.
 
 ## دروس Aspose.PSD لـ .NET
 {{% alert color="primary" %}}
-استكشف العالم الديناميكي لـ Aspose.PSD لـ .NET من خلال دروسنا المختصرة والمعلوماتية. صُممت هذه الدروس للمطورين على جميع المستويات، وتوفر إرشادات عملية لاستغلال إمكانيات Aspose.PSD في تطبيقات .NET الخاصة بك. من المفاهيم الأساسية إلى التقنيات المتقدمة، ستحصل على رؤى حول معالجة الصور بكفاءة، والتعديل، والتحويل. سواء كنت محترفًا مخضرمًا أو مبتدئًا، توفر هذه الدروس مسارًا مبسطًا لإتقان Aspose.PSD، مما يمكنك من دمج وظائف تحرير الصور القوية بسلاسة في مشاريع .NET الخاصة بك. ابدأ رحلتك للارتقاء بتطوير .NET باستخدام Aspose.PSD اليوم!
+استكشف العالم الديناميكي لـ Aspose.PSD لـ .NET من خلال دروسنا المختصرة والمفيدة. صُممت هذه الدروس للمطورين من جميع المستويات، وتوفر إرشادات عملية لاستغلال قدرات Aspose.PSD في تطبيقات .NET الخاصة بك. من المفاهيم الأساسية إلى التقنيات المتقدمة، ستحصل على رؤى حول معالجة الصور بكفاءة، والتعديل، والتحويل. سواء كنت محترفًا متمرسًا أو مبتدئًا، توفر هذه الدروس مسارًا مبسطًا لإتقان Aspose.PSD، مما يمكنك من دمج وظائف تحرير الصور القوية بسهولة في مشاريع .NET الخاصة بك. ابدأ رحلتك للارتقاء بتطوير .NET باستخدام Aspose.PSD اليوم!
 {{% /alert %}}
 
-هذه بعض الروابط لموارد مفيدة:
+هذه روابط لبعض الموارد المفيدة:
 
 - [معالجة الصور](./net/image-processing/)
 - [معالجة ملفات PSD](./net/psd-file-manipulation/)
@@ -102,75 +104,80 @@ weight: 11
 - [موارد ملفات PSD](./net/psd-file-resources/)
 
 ## تقنيات معالجة الصور المتقدمة
-فيما يلي أدلة سريعة وعملية لأكثر مهام **معالجة الصور المتقدمة** شيوعًا التي يسأل عنها المطورون.
+فيما يلي أدلة سريعة وعملية لأكثر مهام **advanced image manipulation** شيوعًا التي يسأل عنها المطورون.
 
 ### كيفية تحويل PSD إلى PNG
-`PsdImage` هو صف Aspose.PSD الذي يمثل مستند Photoshop ويوفر طرقًا لتحميل محتوياته ومعالجتها. قم بتحميل ملف PSD باستخدام `PsdImage` واستدعِ `Save` مع تحديد صيغة PNG؛ يحتفظ API تلقائيًا بالشفافية وتأثيرات الطبقة، مما ينتج PNG جاهز للويب في خطوة واحدة.
+`PsdImage` هو صف Aspose.PSD الذي يمثل مستند Photoshop في الذاكرة.  
+Load your PSD with `PsdImage.Load("source.psd")` and call `Save("output.png", new PngOptions())`. The API automatically retains transparency, layer effects, and color profiles, delivering a web‑ready PNG in a single step.
 
 ### كيفية حفظ PSD كـ JPEG
-`JpegOptions` يضبط إعدادات JPEG المحددة مثل الجودة عند حفظ الصورة. أنشئ JPEG بتحميل PSD واستدعاء `Save` بصيغة JPEG؛ يمكنك أيضًا تعيين خاصية `JpegOptions.Quality` (0‑100) للتحكم في التوازن بين حجم الملف والدقة البصرية.
+`JpegOptions` يضبط إعدادات JPEG الخاصة مثل الجودة، وتقسيم اللون، والترميز المتدرج.  
+Create a `JpegOptions` instance, set `Quality` (0‑100) to control file size versus visual fidelity, then invoke `psdImage.Save("output.jpg", jpegOptions)`. This produces a tightly compressed JPEG while preserving the original visual intent.
 
 ### كيفية تعديل سطوع الصورة
-`BrightnessContrastAdjustment` يطبق تغييرات السطوع والتباين على صورة أو طبقة. استخدم صف `BrightnessContrastAdjustment` لتعديل مستوى السطوع لطبقة معينة أو للصورة بأكملها؛ يتم تطبيق التعديل بشكل غير مدمر، مما يتيح لك الرجوع عن التغييرات لاحقًا إذا لزم الأمر.
+`BrightnessContrastAdjustment` هو مرشح غير مدمر يغيّر إضاءة البكسل والتباين.  
+Instantiate the adjustment with a desired brightness delta (e.g., `new BrightnessContrastAdjustment(30)`), apply it to a specific layer or the whole image via `layer.Adjustments.Add(adjustment)`, and then save. The operation can be reversed by removing the adjustment from the layer’s collection.
 
 ### كيفية إضافة تأثيرات الطبقة
-`LayerEffect` يمثل تأثيرًا بصريًا يمكن تطبيقه على طبقة PSD. أنشئ كائن `LayerEffect` (مثل `DropShadowEffect` أو `OuterGlowEffect`) وأرفقه بطبقة الهدف؛ يقوم API بتصيير التأثير أثناء التصدير، لذا تحصل على نفس النتيجة البصرية كما في Photoshop دون الحاجة إلى التحويل إلى نقطية يدويًا.
+`LayerEffect` هو الصف الأساسي للتأثيرات البصرية مثل الظلال، والتوهجات الخارجية، والحواف.  
+Create a concrete effect like `new DropShadowEffect()` or `new OuterGlowEffect()`, configure its parameters (offset, blur radius, color), and attach it to a target layer using `layer.Effects.Add(effect)`. The effect is rendered during export, matching Photoshop’s appearance without rasterization.
 
 ### كيفية تحويل PSD إلى PDF
-استدعِ `Save` بصيغة PDF؛ يحتفظ Aspose.PSD بطبقات النص المتجه ويضم ملفات تعريف الألوان، مما ينتج PDF جاهز للطباعة يتطابق مع تخطيط التصميم الأصلي.
+`PdfOptions` يحدد إعدادات التصدير الخاصة بـ PDF، بما في ذلك تضمين ملفات تعريف الألوان والحفاظ على النص المتجه.  
+Call `psdImage.Save("output.pdf", new PdfOptions())`. The conversion retains vector text layers, embeds ICC profiles, and produces a print‑ready PDF that mirrors the original layout.
 
 ## دروس Aspose.PSD لـ Java
 {{% alert color="primary" %}}
-انطلق في رحلة إبداعية مع Aspose.PSD لـ Java! تغطي دروسنا الشاملة كل شيء من إتقان فلاتر معالجة الصور المتقدمة إلى كشف أسرار تحويل PSD واستكشاف تفاصيل التصميم الجرافيكي. ارتق بمهاراتك خطوة بخطوة، سواء كنت تغوص في سحر تحرير الصور، أو المعالجة المتقدمة، أو عمليات التصميم الجرافيكي الأساسية. يمنحك Aspose.PSD القدرة على تحويل رؤاك الإبداعية إلى واقع، مما يجعل معالجة الصور في Java تجربة مثيرة ومجزية. استكشف دروسنا، واكتشف الإمكانيات، وأطلق العنان لإمكاناتك الكاملة في عالم التصميم الجرافيكي ومعالجة الصور!
+ابدأ رحلة إبداعية مع Aspose.PSD لـ Java! تغطي دوراتنا الشاملة كل شيء من إتقان فلاتر معالجة الصور المتقدمة إلى كشف أسرار تحويل PSD واستكشاف تعقيدات التصميم الجرافيكي. ارتق بمهاراتك خطوة بخطوة، سواء كنت تغوص في سحر تحرير الصور، أو المعالجة المتقدمة، أو عمليات التصميم الجرافيكي الأساسية. تمكّنك Aspose.PSD من تحويل رؤاك الإبداعية إلى حقيقة، مما يجعل معالجة الصور في Java تجربة مثيرة ومجزية. استكشف دوراتنا، واكتشف الإمكانيات، وأطلق العنان لإمكاناتك الكاملة في عالم التصميم الجرافيكي ومعالجة الصور!
 {{% /alert %}}
 
-هذه بعض الروابط لموارد مفيدة:
+هذه روابط لبعض الموارد المفيدة:
 
 - [معالجة الصور](./java/image-processing/)
 - [تحويل PSD](./java/psd-conversion/)
 - [تقنيات متقدمة](./java/advanced-techniques/)
 - [تحرير الصور](./java/image-editing/)
-- [معالجة صور متقدمة](./java/advanced-image-manipulation/)
-- [عمليات صور أساسية](./java/basic-image-operations/)
-- [تأثيرات صور متقدمة](./java/advanced-image-effects/)
+- [معالجة الصور المتقدمة](./java/advanced-image-manipulation/)
+- [عمليات الصور الأساسية](./java/basic-image-operations/)
+- [تأثيرات الصور المتقدمة](./java/advanced-image-effects/)
 
 ## نصائح استكشاف الأخطاء وإصلاحها
-`LoadOptions` يتيح لك تحديد طريقة تحميل ملف PSD، مثل تمكين التحميل الكسول.  
-`ColorProfile` يحدد ملف تعريف اللون ICC المرتبط بالصورة.
+`LoadOptions` يسمح لك بتحديد كيفية تحميل ملف PSD، مثل تمكين التحميل الكسول.  
+`ColorProfile` يحدد ملف تعريف اللون ICC المرتبط بالصورة.  
 
-- **استخدام الذاكرة في ملفات PSD الكبيرة:** فعّل التحميل الكسول عبر `LoadOptions` وعالج الطبقات بشكل فردي للحفاظ على استهلاك الذاكرة منخفضًا.  
-- **غياب تأثيرات الطبقة بعد التحويل:** تأكد من الحفظ بصيغة تدعم التأثيرات (مثل PNG أو PDF) أو حول الطبقة إلى نقطية قبل الحفظ كـ JPEG.  
-- **تعارض ملفات تعريف الألوان:** استخدم خاصية `ColorProfile` لتضمين أو تحويل ملفات تعريف ICC عند التصدير إلى PDF.  
-- **أخطاء المعالجة الدفعية:** ضع كل عملية ملف داخل كتلة try‑catch وسجّل اسم الملف؛ هذا يمنع فشل ملف PSD تالف واحد من إيقاف الدفعة بأكملها.
+- **Memory usage on large PSDs:** تمكين التحميل الكسول عبر `LoadOptions` ومعالجة الطبقات بشكل فردي للحفاظ على استهلاك الذاكرة منخفضًا.  
+- **Missing layer effects after conversion:** تأكد من الحفظ بصيغة تدعم التأثيرات (مثل PNG أو PDF) أو قم بتحويل الطبقة إلى نقطية قبل الحفظ كـ JPEG.  
+- **Color profile mismatches:** استخدم خاصية `ColorProfile` لتضمين أو تحويل ملفات تعريف ICC عند التصدير إلى PDF.  
+- **Batch processing errors:** غلف كل عملية ملف بكتلة try‑catch وسجّل اسم الملف؛ هذا يمنع فشل ملف PSD تالف واحد من إيقاف الدفعة بأكملها.
 
 ## الأسئلة المتكررة
 
 **س: هل يمكنني استخدام Aspose.PSD في تطبيق تجاري؟**  
-ج: نعم. يلزم الحصول على ترخيص تجاري للاستخدام في الإنتاج، ولكن تتوفر نسخة تجريبية مجانية للتقييم.
+**ج:** نعم. يلزم الحصول على ترخيص تجاري للاستخدام في الإنتاج، لكن نسخة تجريبية مجانية متاحة للتقييم.
 
 **س: هل يدعم Aspose.PSD ملفات PSD المحمية بكلمة مرور؟**  
-ج: نعم. يمكنك فتح الملفات المحمية عن طريق توفير كلمة المرور في خيارات التحميل.
+**ج:** نعم. يمكنك فتح الملفات المحمية عن طريق توفير كلمة المرور في خيارات التحميل.
 
-**س: ما إصدارات .NET المتوافقة؟**  
-ج: .NET Framework 4.5+، .NET Core 3.1+، .NET 5، و .NET 6 مدعومة بالكامل.
+**س: أي إصدارات .NET متوافقة؟**  
+**ج:** .NET Framework 4.5+، .NET Core 3.1+، .NET 5، و .NET 6 مدعومة بالكامل.
 
 **س: كيف يمكنني التعامل مع ملفات PSD الكبيرة بكفاءة؟**  
-ج: استخدم `LoadOptions` لتمكين التحميل الكسول ومعالجة الطبقات بشكل فردي لتقليل استهلاك الذاكرة.
+**ج:** استخدم `LoadOptions` لتمكين التحميل الكسول ومعالجة الطبقات بشكل فردي لتقليل استهلاك الذاكرة.
 
 **س: هل من الممكن تحويل دفعة من ملفات PSD إلى PDF؟**  
-ج: بالتأكيد. قم بالتكرار عبر دليل، حمّل كل ملف PSD، واستدعِ `Save` بصيغة PDF – يتولى API التحويل في خطوة واحدة.
+**ج:** بالتأكيد. قم بالتكرار عبر دليل، حمّل كل PSD، واستدعِ `Save` بصيغة PDF – يتعامل API مع التحويل في خطوة واحدة.
 
 **س: هل يمكنني الحفاظ على النص المتجه عند التصدير إلى PDF؟**  
-ج: نعم. عند الحفظ كـ PDF، يحتفظ Aspose.PSD بطبقات النص المتجه، مما يضمن نصًا واضحًا وقابلًا للبحث في المستند الناتج.
+**ج:** نعم. عند الحفظ كـ PDF، يحتفظ Aspose.PSD بطبقات النص المتجه، مما يضمن نصًا واضحًا وقابلًا للبحث في المستند الناتج.
 
-**س: ما صيغ تحويل الصور المدعومة بخلاف PNG و JPEG؟**  
-ج: يدعم API أيضًا TIFF، BMP، GIF، و WebP، مما يمنحك مرونة لمجموعة واسعة من السيناريوهات اللاحقة.
+**س: ما هي صيغ تحويل الصور المدعومة بخلاف PNG و JPEG؟**  
+**ج:** يدعم API أيضًا TIFF و BMP و GIF و WebP، مما يمنحك مرونة لمجموعة واسعة من السيناريوهات اللاحقة.
 
 ---
 
-**آخر تحديث:** 2026-10-18  
-**تم الاختبار مع:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**المؤلف:** Aspose  
+**آخر تحديث:** 2026-12-23  
+**تم الاختبار مع:** Aspose.PSD 24.11 لـ .NET / Aspose.PSD 24.11 لـ Java  
+**المؤلف:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
