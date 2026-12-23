@@ -1,31 +1,34 @@
 ---
-date: 2026-10-18
-description: Aspose.PSD for Java ve geçici lisans kullanarak PSD'yi PNG'ye nasıl dışa
-  aktaracağınızı ve yeni bir regular layer ekleyeceğinizi öğrenin. Adım adım kılavuz,
-  layer konumlandırma ve sorun giderme.
+date: 2026-12-23
+description: Aspose.PSD for Java'ı geçici bir lisansla kullanarak PSD'yi PNG'ye dönüştürmeyi
+  ve yeni bir normal katman eklemeyi öğrenin. Adım adım kılavuz, katman konumlandırma
+  ipuçları ve sorun giderme.
+images:
+- /java/advanced-image-effects/add-new-regular-layer/og-image.png
 keywords:
-- how to export psd
+- convert psd to png
 - aspose temporary license
 - set layer position
 - create new psd layer
-lastmod: 2026-10-18
-linktitle: PSD'ye Yeni Bir Regular Layer Ekleyin
-og_description: Aspose.PSD for Java ve geçici lisans ile PSD'yi PNG'ye nasıl dışa
-  aktaracağınızı ve yeni bir regular layer ekleyeceğinizi öğrenin. Tam kodsuz adımlar
-  ve layer konumlandırma ipuçları içerir.
+- transform psd layer
+lastmod: 2026-12-23
+linktitle: PSD'ye Yeni Bir Normal Katman Ekle
+og_description: Aspose.PSD for Java kullanarak PSD'yi PNG'ye dönüştürmeyi ve bir katman
+  eklemeyi öğrenin. Geçici lisans, katman konumlandırma ve dışa aktarma ipuçları içerir.
 og_image_alt: Screenshot of Java code adding a layer to a PSD and exporting to PNG
-og_title: Aspose.PSD for Java ile PSD'yi PNG'ye nasıl dışa aktarılır ve bir regular
-  layer eklenir
+og_title: Aspose.PSD for Java ile PSD'yi PNG'ye dönüştürme ve bir katman ekleme
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  headline: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+  dateModified: '2026-12-23'
+  description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  headline: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  name: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+- description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  name: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   steps:
   - name: Load the PSD file
     text: '`PsdImage` is Aspose.PSD''s core class that represents a PSD document in
@@ -63,11 +66,11 @@ schemas:
   type: FAQPage
 second_title: Aspose.PSD Java API
 tags:
-- export psd to png
+- convert psd to png
 - aspose psd
 - java image processing
-title: Aspose.PSD for Java ile PSD'yi PNG'ye nasıl dışa aktarılır ve bir regular layer
-  eklenir
+- transform psd layer
+title: Aspose.PSD for Java ile PSD'yi PNG'ye dönüştürme ve bir katman ekleme
 url: /tr/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
@@ -76,32 +79,32 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# PSD'yi PNG'ye Dışa Aktarma ve Aspose.PSD for Java ile Katman Ekleme
+# Aspose.PSD for Java ile PSD'yi PNG'ye dönüştürme ve bir katman ekleme
 
-Bu **Aspose.PSD öğreticisi**'nde **PSD'yi PNG'ye nasıl dışa aktaracağınızı** öğrenirken aynı dosyaya **yeni bir normal katman eklemeyi** bir **Aspose geçici lisansı** kullanarak öğreneceksiniz. Web küçük resimleri oluşturuyor, tasarım hattı için varlıklar hazırlıyor veya **PSD görüntü işleme** ile deneme yapıyor olun, bu kılavuz kaynak dosyanın yüklenmesinden güncellenmiş PSD ve bir PNG kopyasının kaydedilmesine kadar tüm adımları gösterir—böylece PSD katmanlarıyla hemen çalışmaya başlayabilirsiniz.
+Bu **Aspose.PSD öğreticisinde** **PSD'yi PNG'ye nasıl dönüştüreceğinizi** ve aynı dosyaya **yeni bir normal katman eklemeyi** bir **Aspose geçici lisansı** kullanarak öğreneceksiniz. Web küçük resimleri oluşturuyor, tasarım hattı için varlıklar hazırlıyor veya **PSD görüntü işleme** ile denemeler yapıyor olun, bu kılavuz sizi her adımda—kaynak dosyayı yüklemekten güncellenmiş PSD ve bir PNG kopyasını kaydetmeye kadar—yönlendirir, böylece PSD katmanlarıyla hemen çalışmaya başlayabilirsiniz.
 
-## Hızlı Yanıtlar
-- **Tek bir çağrı ile PSD'yi PNG'ye dışa aktarabilir miyim?** Evet – herhangi bir katman ekledikten sonra sadece `save` metodunu `PngOptions` ile çağırırsınız.
-- **Geliştirme için tam lisansa ihtiyacım var mı?** Geçici bir lisans değerlendirme filigranını kaldırır ve tüm API'leri açar; üretim kullanımı için kalıcı bir lisans gereklidir.
-- **Hangi Java sürümleri destekleniyor?** Aspose.PSD Java 8 ve üzeri sürümlerle çalışır.
-- **Katman konumlandırması piksel bazlı mı?** Kesinlikle; **set layer position** yöntemleriyle sol, üst, sağ, alt koordinatları pikseller cinsinden ayarlarsınız.
+## Hızlı cevaplar
+- **PSD'yi tek bir çağrı ile PNG'ye dışa aktarabilir miyim?** Evet – herhangi bir katman ekledikten sonra sadece `save` metodunu `PngOptions` ile çağırırsınız.  
+- **Geliştirme için tam lisansa ihtiyacım var mı?** Geçici lisans değerlendirme filigranını kaldırır ve tüm API'leri açar; üretim kullanımı için kalıcı lisans gereklidir.  
+- **Hangi Java sürümleri destekleniyor?** Aspose.PSD Java 8 ve üzeri sürümlerle çalışır.  
+- **Katman konumlandırması piksel tabanlı mı?** Kesinlikle; **set layer position** metodlarıyla sol, üst, sağ, alt koordinatları pikseller cinsinden ayarlarsınız.  
 - **PNG katman şeffaflığını korur mu?** Dışa aktarılan PNG, tüm görünür katmanların birleştirilmiş sonucunu içerir ve uygulanabilir olduğunda şeffaflığı korur.
 
-## Neden bir Aspose geçici lisansı kullanmalısınız?
+## Aspose geçici lisansını neden kullanmalısınız?
 
-Bir **Aspose geçici lisansı**, Aspose.PSD'nin tam özellik setini fonksiyonel kısıtlamalar olmadan değerlendirmenizi sağlar. Değerlendirme filigranını kaldırır, tüm API'leri açar—**yeni PSD katmanı** nesneleri oluşturma yeteneği dahil—ve kalıcı bir lisans satın almadan önce kodu üretim benzeri bir ortamda test etmenize olanak tanır.
+Geçici bir lisans, Aspose.PSD'nin tam özellik setini fonksiyonel kısıtlamalar olmadan değerlendirmenizi sağlar. Değerlendirme filigranını kaldırır, **yeni PSD katmanı** nesneleri oluşturma dahil tüm API'leri açar ve kalıcı bir lisans satın almadan önce kodu üretim benzeri bir ortamda test etmenize olanak tanır.
 
 ## Önkoşullar
 
-Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
+Başlamadan önce şunların kurulu olduğundan emin olun:
 
-- **Java Development Environment** – JDK 8+ ve Maven veya Gradle gibi bir yapı aracı kurulu.
-- **Aspose.PSD for Java** – Resmi siteden en son JAR'ı indirin [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).
-- **Bir örnek PSD dosyası** – Örneklerde `OneLayer.psd` dosyasını kullanacağız.
+- **Java Geliştirme Ortamı** – JDK 8+ ve Maven ya da Gradle gibi bir yapı aracı kurulu.  
+- **Aspose.PSD for Java** – En son JAR dosyasını resmi siteden indirin [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).  
+- **Örnek bir PSD dosyası** – Örneklerde `OneLayer.psd` dosyasını kullanacağız.
 
-## Paketleri İçe Aktarma
+## Paketleri içe aktar
 
-Gerekli importları Java sınıfınıza ekleyin. Bu sınıflar **PSD görüntü işleme** ve katman yönetimi için temel işlevselliği sağlar.
+Java sınıfınıza gerekli içe aktarmaları ekleyin. Bu sınıflar **PSD görüntü işleme** ve katman yönetimi için temel işlevselliği sağlar.
 
 ```java
 import com.aspose.psd.Image;
@@ -115,9 +118,13 @@ import com.aspose.psd.imageoptions.PsdOptions;
 
 ## “set layer position” nedir ve neden önemlidir?
 
-**set layer position** yöntemleri, bir katmanın PSD tuvalinde çizildiği tam piksel koordinatlarını tanımlar ve yatay ve dikey konumunu kontrol eder. Doğru konumlandırma, grafiklerin tam olarak hizalanmasını sağlar; bu, UI varlıklarını birleştirmek, baskıya hazır düzenler oluşturmak veya piksel‑tam küçük resimler üretmek için esastır.
+**set layer position** metodları, bir katmanın PSD tuvalinde çizildiği kesin piksel koordinatlarını tanımlar; yatay ve dikey konumlandırmasını kontrol eder. Doğru konumlandırma, grafiklerin tam olarak hizalanmasını sağlar; bu, UI varlıklarını birleştirmek, baskıya hazır düzenler oluşturmak veya piksel‑kusursuz küçük resimler üretmek için kritiktir.
 
-## Adım‑adım kılavuz
+## PSD'yi PNG'ye nasıl dönüştürülür
+
+PSD'nizi yükleyin, istediğiniz katmanları ekleyin, ardından bir `PngOptions` örneğiyle `save` metodunu çağırın. Bu iki adımlı akış, belgeyi dönüştürürken yaptığınız katman değişikliklerini korur. PNG dışa aktarımı görünür katmanları birleştirir, böylece son görüntü tasarladığınız tam görsel kompozisyonu yansıtır.
+
+## Adım adım kılavuz
 
 ### Adım 1: PSD dosyasını yükleyin
 
@@ -131,9 +138,7 @@ PsdImage im = (PsdImage)Image.load(sourceFileName);
 
 ### Adım 2: Piksel verilerini ve dikdörtgenleri hazırlayın
 
-İki piksel tamponu (`int[]`) ayıracağız ve yeni katmanların boyanacağı dikdörtgen alanları tanımlayacağız.
-
-Rectangle, katman piksellerini konumlandırmak için kullanılan X, Y, genişlik ve yükseklik değerleriyle bir dikdörtgen bölge tanımlar.
+İki piksel tamponu (`int[]`) ayıracağız ve yeni katmanların boyanacağı dikdörtgen alanları tanımlayacağız. Rectangle, X, Y, genişlik ve yükseklik ile katman piksellerinin konumlandırılmasında kullanılan dikdörtgen bir bölgeyi tanımlar.
 
 ```java
 int[] data1 = new int[2500];
@@ -144,7 +149,7 @@ Rectangle rect2 = new Rectangle(0, 0, 100, 25);
 
 ### Adım 3: Katman verilerini başlatın
 
-Piksel tamponlarını varsayılan bir ARGB değeriyle doldurun. `-10000000` değeri yarı şeffaf koyu bir tonla eşleşir ve yeni katmana görünür bir temel renk verir.
+Piksel tamponlarını varsayılan bir ARGB değeriyle doldurun. `-10000000` değeri yarı şeffaf koyu bir ton karşılık gelir ve yeni katmana görünür bir temel renk verir.
 
 ```java
 for (int i = 0; i < 2500; i++) {
@@ -153,9 +158,9 @@ for (int i = 0; i < 2500; i++) {
 }
 ```
 
-### Adım 4: Normal katmanlar ekleyin (PSD katmanlarını işleyin)
+### Adım 4: Normal katmanlar ekleyin (PSD katmanlarını manipüle edin)
 
-Layer, bireysel bir PSD katmanını temsil eder ve piksel verisi, görünürlük ve konum için özellikler sağlar.
+Layer, bireysel bir PSD katmanını temsil eder ve piksel verileri, görünürlük ve konum gibi özellikler sunar.
 
 ```java
 Layer layer1 = im.addRegularLayer();
@@ -175,9 +180,7 @@ layer2.saveArgb32Pixels(rect2, data2);
 
 ### Adım 5: PSD'yi PNG'ye dışa aktarın ve güncellenmiş PSD'yi kaydedin
 
-Katmanlar yerleştirildikten sonra, değiştirilmiş belgeyi kaydedin. İlk olarak sonucu PNG'ye dışa aktarırız (**export PSD to PNG** adımı), ardından yeni katmanlarla PSD'yi kalıcı hâle getiririz.
-
-PngOptions, sıkıştırma seviyesi ve renk tipi gibi PNG dışa aktarma ayarlarını yapılandırır.
+Katmanlar yerleştirildikten sonra değiştirilmiş belgeyi kaydedin. İlk olarak sonucu PNG'ye dışa aktarın (**export PSD to PNG** adımı), ardından yeni katmanlarla PSD'yi kalıcı olarak kaydedin. `PngOptions`, sıkıştırma seviyesi ve renk türü gibi PNG dışa aktarım ayarlarını yapılandırır.
 
 ```java
 String exportPath = dataDir + "Updated.psd";
@@ -187,53 +190,63 @@ im.save(exportPath, new PsdOptions());          // Save the updated PSD
 im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 ```
 
-> **Pro ipucu:** Yalnızca PNG'ye ihtiyacınız varsa, PSD `save` çağrısını atlayabilir ve doğrudan `save` metodunu `PngOptions` ile çağırabilirsiniz.
+> **Pro tip:** Yalnızca PNG'ye ihtiyacınız varsa, PSD `save` çağrısını atlayabilir ve doğrudan `PngOptions` ile `save` metodunu çağırabilirsiniz.
 
-## Aspose.PSD for Java'ın Sayısal Faydaları
+## Aspose.PSD for Java'nın nicel faydaları
 
-Aspose.PSD, **30+ görüntü formatını** destekler ve akış mimarisi sayesinde tüm dosyayı belleğe yüklemeden **500 MB**'a kadar PSD dosyalarını işleyebilir. Benchmark testlerinde, 300 sayfalık bir PSD'ye iki normal katman eklemek, standart bir 3.2 GHz CPU'da **0.8 saniyenin** altında sürer.
+Aspose.PSD **30+ görüntü formatını** destekler ve akış mimarisi sayesinde tüm dosyayı belleğe yüklemeden **500 MB**'a kadar PSD dosyalarını işleyebilir. Benchmark testlerinde, 300 sayfalık bir PSD'ye iki normal katman eklemek standart 3.2 GHz CPU'da **0.8 saniyenin** altında sürer.
 
 ## Yaygın sorunlar ve sorun giderme
 
-| Belirti | Muhtemel neden | Çözüm |
-|---------|----------------|------|
-| PNG boş görünüyor | Katmanlar görünmez veya tamamen şeffaf | Şeffaf olmayan piksel değerleri ayarladığınızdan emin olun veya `layer.setVisible(true)` çağırın. |
-| `ArrayIndexOutOfBoundsException` | Dikdörtgen boyutu ile piksel dizisi uzunluğu arasında eşleşme yok | `rect.width * rect.height == dataArray.length` olduğundan emin olun. |
-| Runtime'ta LicenseException | Geçerli bir lisans yüklenmemiş | Herhangi bir API metodunu çağırmadan önce geçici veya kalıcı bir lisans yükleyin. |
+| Semptom | Muhtemel neden | Çözüm |
+|---------|----------------|-------|
+| PNG boş görünüyor | Katmanlar görünmez veya tamamen şeffaf | Şeffaf olmayan piksel değerleri ayarladığınızdan veya `layer.setVisible(true)` çağırdığınızdan emin olun. |
+| `ArrayIndexOutOfBoundsException` | Dikdörtgen boyutu ile piksel dizisi uzunluğu eşleşmiyor | `rect.width * rect.height == dataArray.length` olduğundan emin olun. |
+| LicenseException at runtime | Geçerli bir lisans yüklenmemiş | Herhangi bir API metodunu çağırmadan önce geçici ya da kalıcı bir lisans yükleyin. |
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Aspose.PSD Java 8 ile uyumlu mu?**  
-C: Evet, Aspose.PSD Java 8 ve sonraki sürümleri destekler.
+**Q: Aspose.PSD Java 8 ile uyumlu mu?**  
+A: Evet, Aspose.PSD Java 8 ve sonraki sürümleri destekler.
 
-**S: Eklenen katmanlara dönüşümler (döndürme, ölçekleme) uygulayabilir miyim?**  
-C: Kesinlikle! `Layer` sınıfı tam dönüşüm kontrolü için `rotate`, `scale` ve `translate` metodlarını sağlar.
+**Q: Eklenen katmanlara dönüşüm (döndürme, ölçekleme) uygulayabilir miyim?**  
+A: Kesinlikle! `Layer` sınıfı tam dönüşüm kontrolü için `rotate`, `scale` ve `translate` metodlarını sağlar.
 
-**S: Ek Aspose.PSD belgelerini nerede bulabilirim?**  
-C: Ayrıntılı API belgeleri [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/) adresinde mevcuttur.
+**Q: Ek Aspose.PSD belgelerini nerede bulabilirim?**  
+A: Detaylı API belgeleri [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
 
-**S: Aspose.PSD için geçici lisans nasıl alabilirim?**  
-C: Geçici‑lisans sayfasını ziyaret edin [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
+**Q: Aspose.PSD için geçici lisansı nasıl alabilirim?**  
+A: Geçici lisans sayfasını ziyaret edin [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
-**S: Aspose.PSD desteği için topluluk forumları var mı?**  
-C: Evet, Aspose PSD topluluk forumunda tartışmalara katılabilirsiniz [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+**Q: Aspose.PSD desteği için topluluk forumları var mı?**  
+A: Evet, Aspose PSD topluluk forumunda tartışmalara katılabilirsiniz [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+
+## Ek sıkça sorulan sorular
+
+**Q: PSD'yi PNG'ye dönüştürmek şeffaflığı korur mu?**  
+A: Evet, PNG dışa aktarımı herhangi bir görünür katmandan şeffaflığı korur ve uygun olduğunda alfa kanallı tam bir birleştirilmiş görüntü üretir.
+
+**Q: Bir çalıştırmada birden fazla PSD dosyasını toplu işleyebilir miyim?**  
+A: Kesinlikle. Bir dizinde döngü oluşturup her PSD'yi `PsdImage` ile yükleyebilir, gerekli katmanları ekleyebilir ve her dosya için `PngOptions` ile `save` çağırabilirsiniz.
+
+**Q: Aspose.PSD işleyebileceği maksimum görüntü boyutu nedir?**  
+A: Kütüphane dosyaları **500 MB**'a kadar verimli bir şekilde işler ve tipik ekran boyutlarının çok ötesindeki boyutları destekler; sınırlama yalnızca mevcut yığın belleğiyle ilgilidir.
 
 ## Sonuç
 
-Artık Aspose.PSD for Java kullanarak **PSD'yi PNG'ye nasıl dışa aktaracağınızı** ve **yeni normal katmanlar ekleyerek** bildiniz; ayrıca bir **Aspose geçici lisansının** bu iş akışını kısıtlama olmadan denemenizi sağladığını gördünüz. Bu öğretici, bir dosyanın yüklenmesi, katmanların oluşturulması, piksel verisinin doldurulması, katmanların konumlandırılması ve son kompozisyonun dışa aktarılmasını kapsadı. Çıktıyı projenizin ihtiyaçlarına göre özelleştirmek için farklı dikdörtgen boyutları, renkler veya katman efektleriyle deneyler yapın.
+Artık **Aspose.PSD for Java** kullanarak **PSD'yi PNG'ye nasıl dönüştüreceğinizi** ve **yeni normal katmanlar ekleyeceğinizi** biliyorsunuz; ayrıca **Aspose geçici lisansı** sayesinde bu iş akışını kısıtlama olmadan deneyebileceksiniz. Bu öğretici dosya yükleme, katman oluşturma, piksel verilerini doldurma, katmanları konumlandırma ve nihai kompozisyonu dışa aktarma konularını kapsadı. Çıktıyı projenizin ihtiyaçlarına göre özelleştirmek için farklı dikdörtgen boyutları, renkler veya katman efektleriyle deneyler yapın.
 
 ---
 
-**Son Güncelleme:** 2026-10-18  
-**Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
-**Yazar:** Aspose
+**Last Updated:** 2026-12-23  
+**Tested With:** Aspose.PSD 24.11 for Java  
+**Author:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [Aspose.PSD for Java kullanarak Katman Efektleriyle PSD'yi PNG'ye Dışa Aktarma](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
+- [Aspose.PSD for Java kullanarak Katman Efektleri ile PSD'yi PNG'ye Dışa Aktarma](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java kullanarak PSD'yi PNG'ye Dışa Aktarma ve Katmanları Birleştirme](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Java kullanarak PSD Katman Grubunu Görüntüye Dışa Aktarma](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

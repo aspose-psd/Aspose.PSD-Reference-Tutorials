@@ -1,28 +1,34 @@
 ---
-date: 2026-10-18
-description: เรียนรู้วิธีส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD
-  for Java พร้อมใบอนุญาตชั่วคราว คู่มือขั้นตอนโดยละเอียด การจัดตำแหน่งเลเยอร์และการแก้ไขปัญหา
+date: 2026-12-23
+description: เรียนรู้วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD
+  for Java พร้อมลิขสิทธิ์ชั่วคราว คู่มือขั้นตอนโดยละเอียด เคล็ดลับการจัดตำแหน่งเลเยอร์
+  และการแก้ไขปัญหา
+images:
+- /java/advanced-image-effects/add-new-regular-layer/og-image.png
 keywords:
-- how to export psd
+- convert psd to png
 - aspose temporary license
 - set layer position
 - create new psd layer
-lastmod: 2026-10-18
+- transform psd layer
+lastmod: 2026-12-23
 linktitle: เพิ่มเลเยอร์ปกติใหม่ใน PSD
-og_description: เรียนรู้วิธีส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD
-  for Java พร้อมใบอนุญาตชั่วคราว รวมขั้นตอนเต็มรูปแบบโดยไม่ต้องเขียนโค้ดและเคล็ดลับการจัดตำแหน่งเลเยอร์
+og_description: เรียนรู้วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD for Java
+  รวมถึงลิขสิทธิ์ชั่วคราว การจัดตำแหน่งเลเยอร์ และเคล็ดลับการส่งออก
 og_image_alt: Screenshot of Java code adding a layer to a PSD and exporting to PNG
-og_title: วิธีส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD for Java
+og_title: วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  headline: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+  dateModified: '2026-12-23'
+  description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  headline: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  name: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+- description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  name: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   steps:
   - name: Load the PSD file
     text: '`PsdImage` is Aspose.PSD''s core class that represents a PSD document in
@@ -60,10 +66,11 @@ schemas:
   type: FAQPage
 second_title: Aspose.PSD Java API
 tags:
-- export psd to png
+- convert psd to png
 - aspose psd
 - java image processing
-title: วิธีส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD for Java
+- transform psd layer
+title: วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD for Java
 url: /th/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
@@ -72,32 +79,32 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# วิธีส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD สำหรับ Java
+# วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD สำหรับ Java
 
-ใน **Aspose.PSD tutorial** นี้ คุณจะได้เรียนรู้ **how to export PSD to PNG** พร้อมกับ **adding a new regular layer** ไปยังไฟล์เดียวกัน ทั้งหมดโดยใช้ **Aspose temporary license** ไม่ว่าคุณจะสร้างรูปย่อสำหรับเว็บ, เตรียมทรัพยากรสำหรับกระบวนการออกแบบ, หรือทดลองกับ **PSD image manipulation** คู่มือนี้จะแสดงขั้นตอนทั้งหมด — ตั้งแต่การโหลดไฟล์ต้นฉบับจนถึงการบันทึกทั้งไฟล์ PSD ที่อัปเดตและสำเนา PNG — เพื่อให้คุณเริ่มทำงานกับเลเยอร์ของ PSD ได้ทันที
+ใน **บทแนะนำ Aspose.PSD** นี้คุณจะได้เรียนรู้ **วิธีแปลง PSD เป็น PNG** พร้อมกับ **การเพิ่มเลเยอร์ปกติใหม่** ไปยังไฟล์เดียวกัน ทั้งหมดโดยใช้ **ใบอนุญาตชั่วคราวของ Aspose** ไม่ว่าคุณจะสร้างภาพขนาดย่อสำหรับเว็บ, เตรียมทรัพยากรสำหรับสายงานออกแบบ, หรือทดลอง **การจัดการภาพ PSD**, คู่มือนี้จะพาคุณผ่านทุกขั้นตอน—from การโหลดไฟล์ต้นฉบับจนถึงการบันทึกทั้งไฟล์ PSD ที่อัปเดตและสำเนา PNG—เพื่อให้คุณเริ่มทำงานกับเลเยอร์ PSD ได้ทันที
 
 ## คำตอบสั้น
-- **Can I export PSD to PNG with a single call?** ใช่ – หลังจากเพิ่มเลเยอร์ใด ๆ แล้วคุณเพียงเรียก `save` พร้อมกับ `PngOptions`.
-- **Do I need a full license for development?** ไลเซนส์ชั่วคราวจะลบลายน้ำการประเมินและปลดล็อก API ทั้งหมด; จำเป็นต้องมีไลเซนส์ถาวรสำหรับการใช้งานในผลิตภัณฑ์
-- **Which Java versions are supported?** Aspose.PSD ทำงานกับ Java 8 และรุ่นใหม่กว่า
-- **Is layer positioning pixel‑based?** แน่นอน; คุณตั้งค่าพิกัดซ้าย, บน, ขวา, ล่างเป็นพิกเซลผ่านเมธอด **set layer position**
-- **Will the PNG keep layer transparency?** PNG ที่ส่งออกจะมีผลลัพธ์ที่รวมของทุกเลเยอร์ที่มองเห็น, รักษาความโปร่งใสตามที่สามารถทำได้
+- **ฉันสามารถส่งออก PSD เป็น PNG ด้วยการเรียกเดียวได้หรือไม่?** ใช่ – หลังจากเพิ่มเลเยอร์ใด ๆ คุณเพียงแค่เรียก `save` พร้อม `PngOptions`
+- **ฉันต้องใช้ใบอนุญาตเต็มสำหรับการพัฒนาหรือไม่?** ใบอนุญาตชั่วคราวจะลบลายน้ำการประเมินและปลดล็อก API ทั้งหมด; ใบอนุญาตถาวรจำเป็นสำหรับการใช้งานในผลิตภัณฑ์
+- **เวอร์ชัน Java ใดที่รองรับ?** Aspose.PSD ทำงานกับ Java 8 ขึ้นไป
+- **การกำหนดตำแหน่งเลเยอร์เป็นพิกเซลหรือไม่?** แน่นอน; คุณตั้งค่าพิกัด left, top, right, bottom เป็นพิกเซลผ่านเมธอด **set layer position**
+- **PNG จะรักษาความโปร่งใสของเลเยอร์หรือไม่?** PNG ที่ส่งออกจะมีผลลัพธ์ที่รวมเลเยอร์ที่มองเห็นทั้งหมด, รักษาความโปร่งใสตามที่เหมาะสม
 
-## ทำไมต้องใช้ Aspose temporary license?
+## ทำไมต้องใช้ใบอนุญาตชั่วคราวของ Aspose?
 
-**Aspose temporary license** ช่วยให้คุณประเมินชุดคุณสมบัติทั้งหมดของ Aspose.PSD โดยไม่มีข้อจำกัดในการทำงาน มันลบลายน้ำการประเมิน, ปลดล็อก API ทั้งหมด — รวมถึงความสามารถในการ **create new PSD layer** objects — และให้คุณทดสอบโค้ดในสภาพแวดล้อมที่คล้ายการผลิตก่อนซื้อไลเซนส์ถาวร
+ใบอนุญาตชั่วคราวช่วยให้คุณประเมินชุดคุณสมบัติเต็มของ Aspose.PSD โดยไม่มีข้อจำกัดด้านการทำงาน. มันลบลายน้ำการประเมิน, ปลดล็อก API ทั้งหมด—including ความสามารถในการ **สร้างอ็อบเจ็กต์เลเยอร์ PSD ใหม่**—และให้คุณทดสอบโค้ดในสภาพแวดล้อมคล้ายการผลิตก่อนซื้อใบอนุญาตถาวร
 
 ## ข้อกำหนดเบื้องต้น
 
-Before you begin, make sure you have:
+ก่อนเริ่ม, โปรดตรวจสอบว่าคุณมี:
 
-- **Java Development Environment** – JDK 8+ และเครื่องมือสร้างเช่น Maven หรือ Gradle ที่ติดตั้งแล้ว.
-- **Aspose.PSD for Java** – ดาวน์โหลด JAR ล่าสุดจากเว็บไซต์อย่างเป็นทางการ [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).
-- **A sample PSD file** – เราจะใช้ `OneLayer.psd` ในตัวอย่าง
+- **สภาพแวดล้อมการพัฒนา Java** – JDK 8+ และเครื่องมือสร้างเช่น Maven หรือ Gradle ที่ติดตั้งแล้ว  
+- **Aspose.PSD for Java** – ดาวน์โหลด JAR ล่าสุดจากหน้าเว็บไซต์อย่างเป็นทางการ [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/)  
+- **ไฟล์ PSD ตัวอย่าง** – เราจะใช้ `OneLayer.psd` ในตัวอย่าง
 
 ## นำเข้าแพ็กเกจ
 
-เพิ่มการ import ที่จำเป็นในคลาส Java ของคุณ คลาสเหล่านี้ให้ฟังก์ชันหลักสำหรับ **PSD image manipulation** และการจัดการเลเยอร์
+เพิ่มการนำเข้าที่จำเป็นลงในคลาส Java ของคุณ. คลาสเหล่านี้ให้ฟังก์ชันหลักสำหรับ **การจัดการภาพ PSD** และการจัดการเลเยอร์
 
 ```java
 import com.aspose.psd.Image;
@@ -111,13 +118,17 @@ import com.aspose.psd.imageoptions.PsdOptions;
 
 ## “set layer position” คืออะไรและทำไมจึงสำคัญ?
 
-เมธอด **set layer position** กำหนดพิกเซลพิกัดที่แน่นอนที่เลเยอร์จะถูกวาดบนแคนวาส PSD, ควบคุมการวางตำแหน่งแนวนอนและแนวตั้ง การวางตำแหน่งที่ถูกต้องทำให้กราฟิกจัดเรียงอย่างแม่นยำ ซึ่งจำเป็นสำหรับการรวม UI assets, การสร้างเลย์เอาต์พร้อมพิมพ์, หรือการสร้างรูปย่อที่พิกเซลสมบูรณ์
+เมธอด **set layer position** กำหนดพิกัดพิกเซลที่แน่นอนที่เลเยอร์จะถูกวาดบนแคนวาส PSD, ควบคุมการวางแนวนอนและแนวตั้ง. การกำหนดตำแหน่งที่ถูกต้องทำให้กราฟิกจัดเรียงได้อย่างแม่นยำ, ซึ่งสำคัญสำหรับการรวม UI assets, สร้างเลย์เอาต์พร้อมพิมพ์, หรือสร้างภาพขนาดย่อที่พิกเซล‑เพอร์เฟค
 
-## คู่มือขั้นตอนต่อขั้นตอน
+## วิธีแปลง PSD เป็น PNG
+
+โหลด PSD ของคุณ, เพิ่มเลเยอร์ที่ต้องการ, แล้วเรียก `save` พร้อมอินสแตนซ์ `PngOptions`. กระบวนการสองขั้นตอนนี้จะแปลงเอกสารพร้อมคงการแก้ไขเลเยอร์ที่คุณทำไว้. การส่งออก PNG จะรวมเลเยอร์ที่มองเห็น, ทำให้ภาพสุดท้ายสะท้อนการจัดวางที่คุณออกแบบไว้
+
+## คู่มือทีละขั้นตอน
 
 ### ขั้นตอนที่ 1: โหลดไฟล์ PSD
 
-`PsdImage` คือคลาสหลักของ Aspose.PSD ที่แสดงเอกสาร PSD ในหน่วยความจำ การโหลดไฟล์จะสร้างอ็อบเจกต์ที่สามารถจัดการได้สำหรับการแก้ไข
+`PsdImage` เป็นคลาสหลักของ Aspose.PSD ที่แทนเอกสาร PSD ในหน่วยความจำ. การโหลดไฟล์จะสร้างอ็อบเจ็กต์ที่สามารถแก้ไขได้
 
 ```java
 String dataDir = "Your Document Directory";
@@ -127,9 +138,7 @@ PsdImage im = (PsdImage)Image.load(sourceFileName);
 
 ### ขั้นตอนที่ 2: เตรียมข้อมูลพิกเซลและสี่เหลี่ยม
 
-เราจะจัดสรรบัฟเฟอร์พิกเซลสองตัว (`int[]`) และกำหนดพื้นที่สี่เหลี่ยมที่เลเยอร์ใหม่จะถูกวาด
-
-`Rectangle` กำหนดพื้นที่สี่เหลี่ยมที่มีค่า X, Y, ความกว้าง, และความสูง ที่ใช้ในการกำหนดตำแหน่งพิกเซลของเลเยอร์
+เราจะจัดสรรบัฟเฟอร์พิกเซลสองชุด (`int[]`) และกำหนดพื้นที่สี่เหลี่ยมที่เลเยอร์ใหม่จะถูกวาด. Rectangle นิยามพื้นที่สี่เหลี่ยมโดยใช้ค่า X, Y, ความกว้าง, และความสูงเพื่อกำหนดตำแหน่งพิกเซลของเลเยอร์
 
 ```java
 int[] data1 = new int[2500];
@@ -140,7 +149,7 @@ Rectangle rect2 = new Rectangle(0, 0, 100, 25);
 
 ### ขั้นตอนที่ 3: เริ่มต้นข้อมูลเลเยอร์
 
-เติมบัฟเฟอร์พิกเซลด้วยค่า ARGB เริ่มต้น ค่า `-10000000` ตรงกับสีเข้มกึ่งโปร่งใส ทำให้เลเยอร์ใหม่มีสีพื้นฐานที่มองเห็นได้
+เติมบัฟเฟอร์พิกเซลด้วยค่า ARGB เริ่มต้น. ค่า `-10000000` แทนสีเข้มกึ่งโปร่งใส, ทำให้เลเยอร์ใหม่มีสีพื้นฐานที่มองเห็นได้
 
 ```java
 for (int i = 0; i < 2500; i++) {
@@ -151,7 +160,7 @@ for (int i = 0; i < 2500; i++) {
 
 ### ขั้นตอนที่ 4: เพิ่มเลเยอร์ปกติ (จัดการเลเยอร์ PSD)
 
-`Layer` แทนเลเยอร์ PSD แต่ละอันและให้คุณสมบัติสำหรับข้อมูลพิกเซล, การมองเห็น, และตำแหน่ง
+Layer แทนเลเยอร์ PSD แต่ละอันและให้คุณสมบัติสำหรับข้อมูลพิกเซล, ความมองเห็น, และตำแหน่ง
 
 ```java
 Layer layer1 = im.addRegularLayer();
@@ -171,9 +180,7 @@ layer2.saveArgb32Pixels(rect2, data2);
 
 ### ขั้นตอนที่ 5: ส่งออก PSD เป็น PNG และบันทึก PSD ที่อัปเดต
 
-หลังจากที่เลเยอร์ถูกวางเรียบร้อยแล้ว ให้บันทึกเอกสารที่แก้ไขไว้ ขั้นแรกเราจะส่งออกผลลัพธ์เป็น PNG (ขั้นตอน **export PSD to PNG**) จากนั้นบันทึก PSD พร้อมเลเยอร์ใหม่
-
-`PngOptions` กำหนดการตั้งค่าการส่งออก PNG เช่น ระดับการบีบอัดและประเภทสี
+หลังจากเลเยอร์ถูกวางตำแหน่งแล้ว, ให้บันทึกเอกสารที่แก้ไข. ขั้นแรกเราจะส่งออกผลลัพธ์เป็น PNG (ขั้นตอน **export PSD to PNG**), จากนั้นบันทึก PSD พร้อมเลเยอร์ใหม่. `PngOptions` กำหนดการตั้งค่าการส่งออก PNG เช่น ระดับการบีบอัดและประเภทสี
 
 ```java
 String exportPath = dataDir + "Updated.psd";
@@ -183,53 +190,63 @@ im.save(exportPath, new PsdOptions());          // Save the updated PSD
 im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 ```
 
-> **Pro tip:** หากคุณต้องการเพียง PNG เท่านั้น คุณสามารถข้ามการเรียก `save` ของ PSD และเรียก `save` โดยตรงด้วย `PngOptions`.
+> **เคล็ดลับมืออาชีพ:** หากคุณต้องการเพียง PNG เท่านั้น, สามารถข้ามการเรียก `save` ของ PSD และเรียก `save` โดยตรงด้วย `PngOptions`
 
 ## ประโยชน์เชิงปริมาณของ Aspose.PSD สำหรับ Java
 
-Aspose.PSD รองรับ **30+ image formats** และสามารถประมวลผลไฟล์ PSD ขนาดสูงสุด **500 MB** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ด้วยสถาปัตยกรรมสตรีมมิ่ง ในการทดสอบเบนช์มาร์ค การเพิ่มเลเยอร์ปกติสองชั้นใน PSD ขนาด 300 หน้าใช้เวลาน้อยกว่า **0.8 seconds** บน CPU มาตรฐาน 3.2 GHz
+Aspose.PSD รองรับ **รูปภาพกว่า 30 รูปแบบ** และสามารถประมวลผลไฟล์ PSD ขนาดถึง **500 MB** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, ขอบคุณสถาปัตยกรรมสตรีมมิง. ในการทดสอบเบนช์มาร์ค, การเพิ่มเลเยอร์ปกติสองชั้นให้กับ PSD ขนาด 300‑หน้าใช้เวลา **ต่ำกว่า 0.8 วินาที** บน CPU 3.2 GHz มาตรฐาน
 
-## ปัญหาทั่วไปและการแก้ไขข้อผิดพลาด
+## ปัญหาทั่วไปและการแก้ไขปัญหา
 
 | อาการ | สาเหตุที่เป็นไปได้ | วิธีแก้ |
 |---------|--------------|-----|
-| PNG ปรากฏว่าง | เลเยอร์มองไม่เห็นหรือโปร่งใสเต็มที่ | ตรวจสอบว่าคุณตั้งค่าพิกเซลที่ไม่โปร่งใสหรือเรียก `layer.setVisible(true)` |
-| `ArrayIndexOutOfBoundsException` | ขนาดสี่เหลี่ยมไม่ตรงกับความยาวของอาร์เรย์พิกเซล | ตรวจสอบว่า `rect.width * rect.height == dataArray.length` |
-| LicenseException at runtime | ไม่มีไลเซนส์ที่ถูกต้องโหลดอยู่ | โหลดไลเซนส์ชั่วคราวหรือถาวรก่อนเรียกใช้เมธอด API ใด ๆ |
+| PNG ปรากฏเป็นสีขาว | เลเยอร์ไม่มองเห็นหรือโปร่งใสทั้งหมด | ตรวจสอบให้แน่ใจว่าคุณตั้งค่าพิกเซลที่ไม่โปร่งใสหรือเรียก `layer.setVisible(true)` |
+| `ArrayIndexOutOfBoundsException` | ขนาดสี่เหลี่ยมไม่ตรงกับความยาวอาร์เรย์พิกเซล | ยืนยันว่า `rect.width * rect.height == dataArray.length` |
+| LicenseException ที่รันไทม์ | ไม่ได้โหลดใบอนุญาตที่ถูกต้อง | โหลดใบอนุญาตชั่วคราวหรือถาวรก่อนเรียกเมธอด API ใด ๆ |
 
 ## คำถามที่พบบ่อย
 
 **Q: Aspose.PSD รองรับ Java 8 หรือไม่?**  
-A: ใช่, Aspose.PSD รองรับ Java 8 และรุ่นต่อ ๆ ไป
+A: ใช่, Aspose.PSD รองรับ Java 8 และเวอร์ชันต่อไป
 
-**Q: สามารถใช้การแปลง (หมุน, ย่อ/ขยาย) กับเลเยอร์ที่เพิ่มได้หรือไม่?**  
-A: แน่นอน! คลาส `Layer` มีเมธอด `rotate`, `scale`, และ `translate` สำหรับการควบคุมการแปลงทั้งหมด
+**Q: ฉันสามารถใช้การแปลง (หมุน, ย่อ/ขยาย) กับเลเยอร์ที่เพิ่มได้หรือไม่?**  
+A: แน่นอน! คลาส `Layer` มีเมธอด `rotate`, `scale`, และ `translate` สำหรับการควบคุมการแปลงเต็มรูปแบบ
 
-**Q: จะหาเอกสารเพิ่มเติมของ Aspose.PSD ได้จากที่ไหน?**  
-A: เอกสาร API รายละเอียดสามารถเข้าถึงได้ที่ [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/)
+**Q: ฉันจะหาเอกสารเพิ่มเติมของ Aspose.PSD ได้จากที่ไหน?**  
+A: เอกสาร API รายละเอียดพร้อมให้บริการที่ [เอกสารอ้างอิง API ของ Aspose.PSD Java](https://reference.aspose.com/psd/java/)
 
-**Q: จะขอรับไลเซนส์ชั่วคราวสำหรับ Aspose.PSD ได้อย่างไร?**  
-A: เยี่ยมชมหน้าลิขสิทธิ์ชั่วคราว [Aspose temporary license page](https://purchase.aspose.com/temporary-license/)
+**Q: ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.PSD ได้อย่างไร?**  
+A: เยี่ยมชมหน้าการขอใบอนุญาตชั่วคราวที่ [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 
 **Q: มีฟอรั่มชุมชนสำหรับการสนับสนุน Aspose.PSD หรือไม่?**  
-A: ใช่, เข้าร่วมการสนทนาที่ฟอรั่มชุมชน Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34)
+A: มี, เข้าร่วมการสนทนาในฟอรั่มชุมชน Aspose PSD ที่ [ฟอรั่มชุมชน Aspose PSD](https://forum.aspose.com/c/psd/34)
+
+## คำถามเพิ่มเติมที่พบบ่อย
+
+**Q: การแปลง PSD เป็น PNG จะรักษาความโปร่งใสหรือไม่?**  
+A: ใช่, การส่งออก PNG จะคงความโปร่งใสจากเลเยอร์ที่มองเห็นทั้งหมด, ผลลัพธ์เป็นภาพที่รวมแล้วพร้อมแชนแนลอัลฟ่าเมื่อเหมาะสม
+
+**Q: ฉันสามารถประมวลผลหลายไฟล์ PSD พร้อมกันในรอบเดียวได้หรือไม่?**  
+A: แน่นอน. วนลูปผ่านไดเรกทอรี, โหลดแต่ละ PSD ด้วย `PsdImage`, เพิ่มเลเยอร์ที่ต้องการ, แล้วเรียก `save` ด้วย `PngOptions` สำหรับแต่ละไฟล์
+
+**Q: ขนาดภาพสูงสุดที่ Aspose.PSD สามารถจัดการได้คือเท่าไหร่?**  
+A: ไลบรารีสามารถประมวลผลไฟล์ได้ถึง **500 MB** และรองรับมิติที่ใหญ่กว่าขนาดหน้าจอทั่วไป, จำกัดเพียงขนาดหน่วยความจำ heap ที่มี
 
 ## สรุป
 
-คุณตอนนี้รู้ **how to export PSD to PNG** พร้อมกับ **adding new regular layers** ด้วย Aspose.PSD สำหรับ Java แล้ว และคุณได้เห็นว่า **Aspose temporary license** ช่วยให้คุณลองกระบวนการนี้ได้โดยไม่มีข้อจำกัด บทเรียนนี้ครอบคลุมการโหลดไฟล์, การสร้างเลเยอร์, การเติมข้อมูลพิกเซล, การกำหนดตำแหน่งเลเยอร์, และการส่งออกคอมโพสชันสุดท้าย ทดลองใช้ขนาดสี่เหลี่ยม, สี, หรือเอฟเฟกต์ของเลเยอร์ที่ต่างกันเพื่อปรับผลลัพธ์ให้ตรงกับความต้องการของโครงการของคุณ
+คุณได้เรียนรู้ **วิธีแปลง PSD เป็น PNG** พร้อมกับ **การเพิ่มเลเยอร์ปกติใหม่** ด้วย Aspose.PSD สำหรับ Java, และเห็นว่า **ใบอนุญาตชั่วคราวของ Aspose** ทำให้คุณทดลองเวิร์กโฟลว์นี้ได้โดยไม่มีข้อจำกัด. คู่มือนี้ครอบคลุมการโหลดไฟล์, การสร้างเลเยอร์, การเติมข้อมูลพิกเซล, การกำหนดตำแหน่งเลเยอร์, และการส่งออกคอมโพสชันสุดท้าย. ทดลองปรับขนาดสี่เหลี่ยม, สี, หรือเอฟเฟกต์ของเลเยอร์เพื่อให้ผลลัพธ์ตรงกับความต้องการของโครงการของคุณ
 
 ---
 
-**อัปเดตล่าสุด:** 2026-10-18  
-**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
-**ผู้เขียน:** Aspose
+**Last Updated:** 2026-12-23  
+**Tested With:** Aspose.PSD 24.11 for Java  
+**Author:** Aspose
 
-## บทแนะนำที่เกี่ยวข้อง
+## บทเรียนที่เกี่ยวข้อง
 
-- [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD สำหรับ Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-- [ส่งออก PSD เป็น PNG และรวมเลเยอร์โดยใช้ Aspose.PSD สำหรับ Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
+- [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
+- [ส่งออก PSD เป็น PNG & รวมเลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [ส่งออกกลุ่มเลเยอร์ PSD เป็นภาพโดยใช้ Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

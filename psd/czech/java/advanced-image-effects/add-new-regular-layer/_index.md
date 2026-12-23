@@ -1,30 +1,34 @@
 ---
-date: 2026-10-18
-description: Naučte se, jak exportovat PSD do PNG a přidat novou běžnou vrstvu pomocí
-  Aspose.PSD pro Java s dočasnou licencí. Průvodce krok za krokem, umístění vrstev
-  a řešení problémů.
+date: 2026-12-23
+description: Naučte se, jak převést PSD na PNG a přidat novou běžnou vrstvu pomocí
+  Aspose.PSD for Java s dočasnou licencí. Průvodce krok za krokem, tipy na umístění
+  vrstvy a řešení problémů.
+images:
+- /java/advanced-image-effects/add-new-regular-layer/og-image.png
 keywords:
-- how to export psd
+- convert psd to png
 - aspose temporary license
 - set layer position
 - create new psd layer
-lastmod: 2026-10-18
+- transform psd layer
+lastmod: 2026-12-23
 linktitle: Přidat novou běžnou vrstvu do PSD
-og_description: Naučte se, jak exportovat PSD do PNG a přidat novou běžnou vrstvu
-  pomocí Aspose.PSD pro Java s dočasnou licencí. Obsahuje kompletní kroky bez kódu
-  a tipy na umístění vrstev.
+og_description: Naučte se, jak převést PSD na PNG a přidat vrstvu pomocí Aspose.PSD
+  for Java. Obsahuje dočasnou licenci, umístění vrstvy a tipy na export.
 og_image_alt: Screenshot of Java code adding a layer to a PSD and exporting to PNG
-og_title: Jak exportovat PSD do PNG a přidat vrstvu pomocí Aspose.PSD pro Java
+og_title: Jak převést PSD na PNG a přidat vrstvu pomocí Aspose.PSD for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  headline: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+  dateModified: '2026-12-23'
+  description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  headline: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to export PSD to PNG and add a new regular layer using Aspose.PSD
-    for Java with a temporary license. Step‑by‑step guide, layer positioning and troubleshooting.
-  name: How to export PSD to PNG and add a layer with Aspose.PSD for Java
+- description: Learn how to convert PSD to PNG and add a new regular layer using Aspose.PSD
+    for Java with a temporary license. Step‑by‑step guide, layer positioning tips,
+    and troubleshooting.
+  name: How to convert PSD to PNG and add a layer with Aspose.PSD for Java
   steps:
   - name: Load the PSD file
     text: '`PsdImage` is Aspose.PSD''s core class that represents a PSD document in
@@ -62,10 +66,11 @@ schemas:
   type: FAQPage
 second_title: Aspose.PSD Java API
 tags:
-- export psd to png
+- convert psd to png
 - aspose psd
 - java image processing
-title: Jak exportovat PSD do PNG a přidat vrstvu pomocí Aspose.PSD pro Java
+- transform psd layer
+title: Jak převést PSD na PNG a přidat vrstvu pomocí Aspose.PSD for Java
 url: /cs/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
@@ -74,27 +79,27 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak exportovat PSD do PNG a přidat vrstvu pomocí Aspose.PSD pro Java
+# Jak převést PSD na PNG a přidat vrstvu pomocí Aspose.PSD pro Java
 
-V tomto **Aspose.PSD tutoriálu** se naučíte **jak exportovat PSD do PNG** a zároveň **přidat novou běžnou vrstvu** do stejného souboru, vše pomocí **dočasné licence Aspose**. Ať už vytváříte webové miniatury, připravujete aktiva pro designový pipeline, nebo experimentujete s **manipulací obrázků PSD**, tento průvodce ukazuje každý krok – od načtení zdrojového souboru po uložení jak aktualizovaného PSD, tak kopie PNG – takže můžete okamžitě začít pracovat s vrstvami PSD.
+V tomto **Aspose.PSD tutoriálu** se naučíte **jak převést PSD na PNG** a zároveň **přidat novou běžnou vrstvu** do stejného souboru, a to vše pomocí **dočasné licence Aspose**. Ať už vytváříte webové náhledy, připravujete aktiva pro designový pipeline, nebo experimentujete s **manipulací obrázků PSD**, tento průvodce vás provede každým krokem – od načtení zdrojového souboru až po uložení jak aktualizovaného PSD, tak kopie PNG – takže můžete okamžitě začít pracovat s vrstvami PSD.
 
 ## Rychlé odpovědi
-- **Mohu exportovat PSD do PNG jedním voláním?** Ano – po přidání libovolných vrstev jednoduše zavoláte `save` s `PngOptions`.
-- **Potřebuji plnou licenci pro vývoj?** Dočasná licence odstraňuje vodotisk hodnocení a odemyká všechny API; pro produkční použití je vyžadována trvalá licence.
-- **Jaké verze Javy jsou podporovány?** Aspose.PSD funguje s Java 8 a novějšími.
-- **Je umístění vrstvy založeno na pixelech?** Rozhodně; nastavujete souřadnice left, top, right, bottom v pixelech pomocí metod **set layer position**.
-- **Zachová PNG průhlednost vrstvy?** Exportované PNG obsahuje sloučený výsledek všech viditelných vrstev, zachovávající průhlednost, kde je to relevantní.
+- **Mohu exportovat PSD do PNG jedním voláním?** Ano – po přidání libovolných vrstev stačí zavolat `save` s `PngOptions`.
+- **Potřebuji pro vývoj plnou licenci?** Dočasná licence odstraňuje vodotisk hodnocení a odemyká všechna API; pro produkční použití je vyžadována trvalá licence.
+- **Které verze Javy jsou podporovány?** Aspose.PSD funguje s Java 8 a novějšími.
+- **Je umístění vrstvy založeno na pixelech?** Ano; nastavujete souřadnice left, top, right, bottom v pixelech pomocí metod **set layer position**.
+- **Zachová PNG průhlednost vrstvy?** Exportovaný PNG obsahuje sloučený výsledek všech viditelných vrstev a zachovává průhlednost, kde je to relevantní.
 
 ## Proč použít dočasnou licenci Aspose?
 
-Dočasná licence Aspose vám umožní vyzkoušet kompletní sadu funkcí Aspose.PSD bez funkčních omezení. Odstraňuje vodotisk hodnocení, odemyká všechna API – včetně možnosti **vytvářet nové objekty vrstvy PSD** – a umožňuje testovat kód v prostředí podobném produkci před zakoupením trvalé licence.
+Dočasná licence vám umožní vyzkoušet kompletní sadu funkcí Aspose.PSD bez funkčních omezení. Odstraňuje vodotisk hodnocení, odemyká všechna API – včetně možnosti **vytvářet nové PSD vrstvy** – a umožňuje testovat kód v prostředí podobném produkci před zakoupením trvalé licence.
 
 ## Požadavky
 
-Než začnete, ujistěte se, že máte:
+Before you begin, make sure you have:
 
-- **Java vývojové prostředí** – JDK 8+ a **build tool** jako Maven nebo Gradle nainstalované.
-- **Aspose.PSD pro Java** – Stáhněte nejnovější JAR z oficiální stránky [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).
+- **Java Development Environment** – JDK 8+ a nástroj pro sestavení jako Maven nebo Gradle nainstalován.  
+- **Aspose.PSD for Java** – Stáhněte nejnovější JAR z oficiální stránky [Aspose.PSD for Java download page](https://releases.aspose.com/psd/java/).  
 - **Ukázkový soubor PSD** – V příkladech použijeme `OneLayer.psd`.
 
 ## Import balíčků
@@ -113,13 +118,17 @@ import com.aspose.psd.imageoptions.PsdOptions;
 
 ## Co je „set layer position“ a proč je důležité?
 
-Metody **set layer position** definují přesné pixelové souřadnice, kde je vrstva vykreslena na plátně PSD, a řídí tak její horizontální i vertikální umístění. Správné umístění zajišťuje, že grafika bude přesně zarovnaná, což je nezbytné pro skládání UI aktiv, tvorbu tiskových rozvržení nebo generování pixel‑perfektních miniatur.
+Metody **set layer position** definují přesné pixelové souřadnice, kde je vrstva vykreslena na plátně PSD, a řídí její horizontální a vertikální umístění. Správné umístění zajišťuje, že grafika bude přesně zarovnána, což je nezbytné pro skládání UI aktiv, tvorbu tiskových rozvržení nebo generování pixel‑dokonalých náhledů.
 
-## Postup krok za krokem
+## Jak převést PSD na PNG
 
-### Krok 1: Načtěte soubor PSD
+Načtěte svůj PSD, přidejte požadované vrstvy a poté zavolejte `save` s instancí `PngOptions`. Tento dvoukrokový proces převádí dokument a zachovává všechny úpravy vrstev, které jste provedli. Export do PNG sloučí viditelné vrstvy, takže výsledný obrázek odráží přesně vizuální kompozici, kterou jste navrhli.
 
-`PsdImage` je hlavní třída Aspose.PSD, která představuje PSD dokument v paměti. Načtením souboru vytvoříte manipulovatelný objekt, který můžete upravovat.
+## Průvodce krok za krokem
+
+### Krok 1: Načíst soubor PSD
+
+`PsdImage` je základní třída Aspose.PSD, která představuje PSD dokument v paměti. Načtení souboru vytvoří manipulovatelný objekt, který můžete upravovat.
 
 ```java
 String dataDir = "Your Document Directory";
@@ -127,11 +136,9 @@ String sourceFileName = dataDir + "OneLayer.psd";
 PsdImage im = (PsdImage)Image.load(sourceFileName);
 ```
 
-### Krok 2: Připravte pixelová data a obdélníky
+### Krok 2: Připravit pixelová data a obdélníky
 
-Alokujeme dva pixelové buffery (`int[]`) a definujeme obdélníkové oblasti, kde budou nové vrstvy namalovány.
-
-Obdélník (Rectangle) definuje oblast s X, Y, šířkou a výškou, která se používá k umístění pixelů vrstvy.
+Alokujeme dva pixelové buffery (`int[]`) a definujeme obdélníkové oblasti, kde budou nové vrstvy namalovány. Rectangle definuje obdélníkový region s X, Y, šířkou a výškou, který se používá k umístění pixelů vrstvy.
 
 ```java
 int[] data1 = new int[2500];
@@ -140,9 +147,9 @@ Rectangle rect1 = new Rectangle(0, 0, 50, 50);
 Rectangle rect2 = new Rectangle(0, 0, 100, 25);
 ```
 
-### Krok 3: Inicializujte data vrstvy
+### Krok 3: Inicializovat data vrstvy
 
-Vyplníme pixelové buffery výchozí ARGB hodnotou. Hodnota `-10000000` odpovídá poloprůhlednému tmavému odstínu, který nové vrstvě poskytne viditelnou základní barvu.
+Vyplňte pixelové buffery výchozí hodnotou ARGB. Hodnota `-10000000` odpovídá poloprůhlednému tmavému odstínu, který novému vrstvě poskytuje viditelnou základní barvu.
 
 ```java
 for (int i = 0; i < 2500; i++) {
@@ -151,9 +158,9 @@ for (int i = 0; i < 2500; i++) {
 }
 ```
 
-### Krok 4: Přidejte běžné vrstvy (manipulace s vrstvami PSD)
+### Krok 4: Přidat běžné vrstvy (manipulovat vrstvami PSD)
 
-Vrstva (Layer) představuje jednotlivou vrstvu PSD a poskytuje vlastnosti pro pixelová data, viditelnost a pozici.
+Layer představuje jednotlivou vrstvu PSD a poskytuje vlastnosti pro pixelová data, viditelnost a pozici.
 
 ```java
 Layer layer1 = im.addRegularLayer();
@@ -171,11 +178,9 @@ layer2.setBottom(175);
 layer2.saveArgb32Pixels(rect2, data2);
 ```
 
-### Krok 5: Exportujte PSD do PNG a uložte aktualizovaný PSD
+### Krok 5: Exportovat PSD do PNG a uložit aktualizovaný PSD
 
-Po umístění vrstev uložíme upravený dokument. Nejprve exportujeme výsledek do PNG (krok **export PSD to PNG**), poté uložíme PSD s novými vrstvami.
-
-PngOptions konfiguruje nastavení exportu PNG, jako je úroveň komprese a typ barev.
+Po umístění vrstev uložte upravený dokument. Nejprve exportujeme výsledek do PNG (krok **export PSD to PNG**), poté uložíme PSD s novými vrstvami. `PngOptions` konfiguruje nastavení exportu PNG, jako je úroveň komprese a typ barev.
 
 ```java
 String exportPath = dataDir + "Updated.psd";
@@ -185,53 +190,63 @@ im.save(exportPath, new PsdOptions());          // Save the updated PSD
 im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 ```
 
-> **Tip:** Pokud potřebujete jen PNG, můžete vynechat volání `save` pro PSD a přímo zavolat `save` s `PngOptions`.
+> **Tip:** Pokud potřebujete jen PNG, můžete přeskočit volání `save` pro PSD a přímo zavolat `save` s `PngOptions`.
 
-## Měřitelné výhody Aspose.PSD pro Java
+## Kvantifikované výhody Aspose.PSD pro Java
 
-Aspose.PSD podporuje **30+ formátů obrázků** a dokáže zpracovat PSD soubory až do **500 MB** bez načítání celého souboru do paměti, díky své streamovací architektuře. V benchmarkových testech přidání dvou běžných vrstev do 300‑stránkového PSD trvá méně než **0,8 sekundy** na standardním 3,2 GHz procesoru.
+Aspose.PSD podporuje **30+ formátů obrázků** a dokáže zpracovávat PSD soubory až do **500 MB** bez načítání celého souboru do paměti, díky své streamovací architektuře. V benchmarkových testech přidání dvou běžných vrstev do 300‑stránkového PSD trvá méně než **0,8 sekundy** na standardním 3,2 GHz procesoru.
 
 ## Časté problémy a řešení
 
 | Příznak | Pravděpodobná příčina | Řešení |
 |---------|-----------------------|--------|
-| PNG se zobrazuje prázdný | Vrstvy jsou neviditelné nebo plně průhledné | Ujistěte se, že nastavíte neprůhledné pixelové hodnoty nebo zavoláte `layer.setVisible(true)`. |
-| `ArrayIndexOutOfBoundsException` | Neshoda mezi velikostí obdélníku a délkou pole pixelů | Ověřte, že `rect.width * rect.height == dataArray.length`. |
-| LicenseException at runtime | Nebyla načtena platná licence | Načtěte dočasnou nebo trvalou licenci před voláním jakýchkoli metod API. |
+| PNG se zobrazuje prázdný | Vrstvy jsou neviditelné nebo zcela průhledné | Ujistěte se, že nastavíte neprůhledné pixelové hodnoty nebo zavoláte `layer.setVisible(true)`. |
+| `ArrayIndexOutOfBoundsException` | Neshoda mezi velikostí obdélníku a délkou pixelového pole | Ověřte, že `rect.width * rect.height == dataArray.length`. |
+| LicenseException at runtime | Nebyla načtena platná licence | Načtěte dočasnou nebo trvalou licenci před voláním jakýchkoli API metod. |
 
 ## Často kladené otázky
 
-**Q: Je Aspose.PSD kompatibilní s Java 8?**  
+**Q: Je Aspose.PSD kompatibilní s Java 8?**  
 A: Ano, Aspose.PSD podporuje Java 8 a novější verze.
 
-**Q: Mohu na přidané vrstvy aplikovat transformace (rotace, škálování)?**  
-A: Rozhodně! Třída `Layer` poskytuje metody `rotate`, `scale` a `translate` pro plnou kontrolu transformací.
+**Q: Mohu na přidané vrstvy použít transformace (rotace, škálování)?**  
+A: Rozhodně! Třída `Layer` poskytuje metody `rotate`, `scale` a `translate` pro úplnou kontrolu transformací.
 
 **Q: Kde mohu najít další dokumentaci k Aspose.PSD?**  
-A: Podrobná API dokumentace je k dispozici [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
+A: Podrobné API dokumenty jsou k dispozici na [Aspose.PSD Java API reference](https://reference.aspose.com/psd/java/).
 
 **Q: Jak získám dočasnou licenci pro Aspose.PSD?**  
 A: Navštivte stránku dočasné licence [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
 **Q: Existují komunitní fóra pro podporu Aspose.PSD?**  
-A: Ano, připojte se k diskusím na fóru komunity Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+A: Ano, připojte se k diskuzím na fóru komunity Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
+
+## Další často kladené otázky
+
+**Q: Zachovává převod PSD na PNG průhlednost?**  
+A: Ano, export do PNG zachovává průhlednost z jakýchkoli viditelných vrstev a vytváří plně sloučený obrázek s alfa kanálem, pokud je to vhodné.
+
+**Q: Mohu hromadně zpracovat více souborů PSD v jednom běhu?**  
+A: Rozhodně. Procházejte adresář, načtěte každý PSD pomocí `PsdImage`, přidejte požadované vrstvy a pro každý soubor zavolejte `save` s `PngOptions`.
+
+**Q: Jaká je maximální velikost obrázku, kterou Aspose.PSD zvládne?**  
+A: Knihovna efektivně zpracovává soubory až do **500 MB** a podporuje rozměry daleko přesahující typické velikosti obrazovek, omezené pouze dostupnou haldou paměti.
 
 ## Závěr
 
-Nyní víte **jak exportovat PSD do PNG** a **přidat nové běžné vrstvy** pomocí Aspose.PSD pro Java a také jste viděli, jak **dočasná licence Aspose** vám umožní tento workflow vyzkoušet bez omezení. Tento tutoriál pokrýval načtení souboru, vytváření vrstev, naplňování pixelových dat, umisťování vrstev a export finální kompozice. Experimentujte s různými velikostmi obdélníků, barvami nebo efekty vrstev, abyste výstup přizpůsobili potřebám svého projektu.
+Nyní víte **jak převést PSD na PNG** a **přidat nové běžné vrstvy** pomocí Aspose.PSD pro Java a viděli jste, jak **dočasná licence Aspose** vám umožní vyzkoušet tento pracovní postup bez omezení. Tento tutoriál pokrýval načítání souboru, vytváření vrstev, naplňování pixelových dat, umisťování vrstev a export finální kompozice. Experimentujte s různými velikostmi obdélníků, barvami nebo efekty vrstev, abyste výstup přizpůsobili potřebám vašeho projektu.
 
 ---
 
-**Poslední aktualizace:** 2026-10-18  
-**Testováno s:** Aspose.PSD 24.11 pro Java  
+**Poslední aktualizace:** 2026-12-23  
+**Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose
 
 ## Související tutoriály
 
-- [Export PSD do PNG s efekty vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-- [Export PSD do PNG a sloučení vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
-- [Export skupiny vrstev PSD do obrázku pomocí Javy](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
+- [Exportovat PSD do PNG s efekty vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
+- [Exportovat PSD do PNG a sloučit vrstvy pomocí Aspose.PSD pro Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
+- [Exportovat skupinu vrstev PSD do obrázku pomocí Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
