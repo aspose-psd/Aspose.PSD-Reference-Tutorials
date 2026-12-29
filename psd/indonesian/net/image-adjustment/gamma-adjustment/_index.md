@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Penyesuaian Gamma di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -107,9 +103,3 @@ Selamat! Anda telah berhasil menerapkan Penyesuaian Gamma menggunakan Aspose.PSD
 ### Q5: Apakah saya memerlukan lisensi sementara?
 
  A5: Jika diperlukan, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

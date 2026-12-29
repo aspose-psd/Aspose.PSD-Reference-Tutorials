@@ -62,10 +62,6 @@ url: /pl/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć obraz przy użyciu Graphics Path w Javie
 
 ## Wprowadzenie
@@ -202,11 +198,3 @@ Postępując zgodnie z tym przewodnikiem, teraz wiesz **jak tworzyć obrazy** z 
 - [Generowanie obrazu PSD w Javie poprzez ustawienie ścieżki z Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Zmiana rozmiaru obrazu z Aspose.PSD dla Javy – Rysowanie kształtów i podstawowe operacje na obrazie](/psd/java/basic-image-operations/)
 - [Dodawanie podpisu do obrazu – Rysowanie obrazu na płótnie z Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

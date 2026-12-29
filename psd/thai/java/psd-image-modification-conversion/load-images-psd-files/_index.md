@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง JPEG เป็น PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -190,10 +186,3 @@ A: มี, หลังจากสร้าง `Layer` คุณสามาร
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบกับ:** Aspose.PSD 24.11 สำหรับ Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

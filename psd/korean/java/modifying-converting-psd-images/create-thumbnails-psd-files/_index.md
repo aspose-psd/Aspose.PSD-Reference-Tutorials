@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 썸네일 생성 Java – PSD에서 썸네일 생성
 
 ## 소개
@@ -195,13 +191,6 @@ A: Aspose.PSD는 Java 8 이상을 지원합니다. 최신 JDK를 사용하면 
 
 **Q: 라이브러리가 대용량 PSD 파일을 효율적으로 처리하나요?**  
 A: 예, Aspose.PSD는 지연 로딩과 최적화된 메모리 관리를 사용해 힙 공간을 초과하지 않고 대용량 파일을 처리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

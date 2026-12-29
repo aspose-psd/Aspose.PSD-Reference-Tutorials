@@ -7,10 +7,6 @@ weight: 29
 url: /ko/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 효과
 
 ## 소개
@@ -60,9 +56,3 @@ Aspose.PSD를 사용하여 .NET 이미지 조작 기술을 향상하세요. 단�
 이 포괄적인 튜토리얼을 통해 .NET용 Aspose.PSD에서 그림자 효과 불투명도를 조정하는 방법을 알아보세요.
 ### [.NET용 Aspose.PSD에서 블렌드 모드 작업](./working-with-blend-modes/)
 .NET용 Aspose.PSD에서 블렌드 모드의 강력한 기능을 살펴보세요. 이 튜토리얼에서는 단계별 예제를 통해 다양한 블렌드 모드를 적용하는 과정을 안내합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

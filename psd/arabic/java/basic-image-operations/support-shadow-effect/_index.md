@@ -56,10 +56,6 @@ url: /ar/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير لون الظل في Java باستخدام Aspose.PSD for Java
 
 ## المقدمة
@@ -202,15 +198,8 @@ im.save(psdPathAfterChange);
 **تم الاختبار مع:** Aspose.PSD for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [معالجة صور Java - إضافة تأثيرات في وقت التشغيل باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [حفظ PSD كـ PNG وتطبيق ظل إسقاط Rendering في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [تمويه صورة Java باستخدام Aspose.PSD – إضافة تأثير تمويه](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

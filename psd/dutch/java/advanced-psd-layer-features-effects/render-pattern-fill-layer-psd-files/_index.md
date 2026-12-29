@@ -93,10 +93,6 @@ url: /nl/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je pattern fill PSD-bestanden met Java
 
 ## Introductie
@@ -314,11 +310,3 @@ A: Je kunt de huidige `IPatternFillSettings` van een `FillLayer` ophalen en de e
 - [Vullagen toevoegen aan PSD-bestanden in Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Patroonoverlay-effecten toevoegen in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Kleurvullagelaag toevoegen aan PSD-bestanden met Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка эффекта наложения градиента в Aspose.PSD для .NET
 
 ## Введение
@@ -139,9 +135,3 @@ A1: Aspose.PSD для .NET совместим с .NET Framework и .NET Core.
 ### В5: Как я могу получить поддержку Aspose.PSD?
 
  A5: Посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34) для поддержки сообщества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

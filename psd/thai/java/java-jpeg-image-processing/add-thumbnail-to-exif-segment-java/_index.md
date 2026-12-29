@@ -48,10 +48,6 @@ url: /th/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มภาพย่อเมตาดาต้าภาพ java ไปยังส่วน EXIF
 
 ## บทนำ
@@ -151,11 +147,3 @@ A: สำหรับการสนับสนุน, เยี่ยมชม
 - [สร้างเมตาดาต้า XMP ในไฟล์ PSD ด้วย Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปทรงและการดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

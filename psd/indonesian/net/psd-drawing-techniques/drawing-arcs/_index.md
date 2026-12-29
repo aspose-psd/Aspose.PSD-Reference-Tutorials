@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Busur dengan Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -116,10 +112,3 @@ Selamat! Anda telah berhasil mempelajari cara menggambar busur menggunakan Aspos
 ### Q5: Dapatkah saya mencoba Aspose.PSD untuk .NET secara gratis sebelum membeli?
 
  A5: Ya, Anda dapat mengunduh uji coba gratis[Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

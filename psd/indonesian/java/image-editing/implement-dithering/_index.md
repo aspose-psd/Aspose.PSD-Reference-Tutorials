@@ -45,10 +45,6 @@ url: /id/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghilangkan Color Banding Menggunakan Dithering di Aspose.PSD untuk Java
 
 Jika Anda seorang pengembang Java yang ingin **meningkatkan kualitas gambar**, Aspose.PSD menawarkan cara sederhana namun kuat untuk menghilangkan color banding. Dalam tutorial ini kami akan membahas penerapan dithering Floyd‑Steinberg pada gambar raster, yang tidak hanya menghapus banding yang tidak diinginkan tetapi juga **meningkatkan kualitas gambar** untuk aplikasi Java. Pada akhir tutorial Anda akan memiliki contoh kode siap‑jalankan yang menghasilkan gradien lebih halus dan hasil visual yang lebih kaya.
@@ -159,15 +155,8 @@ Dengan memanfaatkan dithering Floyd‑Steinberg bawaan Aspose.PSD, Anda dapat **
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Skala Gambar Berkualitas Tinggi dengan Bicubic Resampler di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Cara Menyesuaikan Kontras Gambar dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Ubah Ukuran Gambar Java - Menggunakan Enumerasi Resize Type di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PSD 파일에 대각선 워터마크 추가
 
 ## 소개
@@ -153,10 +149,3 @@ Aspose.PSD는 Adobe Photoshop 없이도 PSD 파일을 작업하고 할 수 있�
 **최종 업데이트:** 2026-03-04
 **테스트 대상:** Java용 Aspose.PSD 24.12
 **저자:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

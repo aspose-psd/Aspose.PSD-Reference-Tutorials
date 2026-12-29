@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gamma-korrekció megvalósítása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -107,9 +103,3 @@ Gratulálok! Sikeresen megvalósította a Gamma Adjustment funkciót az Aspose.P
 ### 5. kérdés: Szükségem van ideiglenes engedélyre?
 
  V5: Szükség esetén ideiglenes engedélyt szerezhet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /tr/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD ile Basit Yeniden Boyutlandırma – Java Görüntü İşleme Kütüphanesi
 
 ## Giriş
@@ -203,11 +199,3 @@ Bu öğreticide, Aspose.PSD gibi bir **java image manipulation library**'nin **h
 - [Java'da Görüntüyü Yeniden Boyutlandırma - Aspose.PSD for Java'da Resize Type Enumerasyonu Kullanımı](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD for Java'da Bicubic Resampler ile Yüksek Kaliteli Görüntü Ölçekleme](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java ile PSD'yi PNG'ye Dönüştürme ve Orantılı Yeniden Boyutlandırma](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

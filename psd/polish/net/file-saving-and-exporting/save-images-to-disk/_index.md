@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie obrazów na dysku za pomocą Aspose.PSD dla .NET
 
 ## Wstęp
@@ -96,9 +92,3 @@ Odpowiedź 1: Tak, Aspose.PSD obsługuje różne formaty obrazów, zapewniając 
 ### P5: Gdzie mogę kupić Aspose.PSD dla .NET?
 
  A5: Możesz kupić Aspose.PSD dla .NET[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

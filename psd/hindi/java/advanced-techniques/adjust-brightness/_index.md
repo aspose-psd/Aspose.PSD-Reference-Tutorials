@@ -75,10 +75,6 @@ url: /hi/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ छवि की चमक समायोजित करें
 
 ## परिचय
@@ -230,11 +226,3 @@ rasterImage.save(destName, tiffOptions);
 - [Image Processing Java Library: Aspose.PSD के साथ लेयर इनवर्ट करें](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aspose.PSD for Java का उपयोग करके इमेज को ग्रेस्केल में बदलें](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java के साथ विशिष्ट कोण पर इमेज घुमाएँ](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

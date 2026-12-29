@@ -69,10 +69,6 @@ url: /el/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή κατωφλίου Otsu java με Aspose.PSD
 
 ## Εισαγωγή
@@ -156,8 +152,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Κοινά προβλήματα και λύσεις
 
 - **Σφάλματα Memory‑out‑of‑bounds** – Βεβαιωθείτε ότι καλείτε `cache()` σε μεγάλα στρώματα πριν την επεξεργασία· αυτό αναγκάζει το Aspose.PSD να χρησιμοποιήσει προσέγγιση streaming.  
@@ -196,8 +190,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Μετατροπή εικόνας σε γκρι κλίμακα χρησιμοποιώντας Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Μάθημα επεξεργασίας εικόνας Java - Ρύθμιση φωτεινότητας εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Πώς να ρυθμίσετε το Gamma στην επεξεργασία εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

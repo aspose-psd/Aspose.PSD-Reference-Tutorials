@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 JPEG를 PSD로 변환하기
 
 ## 소개
@@ -188,10 +184,3 @@ A: 예, `Layer`를 만든 후 `layer.setOpacity(float opacity)`를 호출하면 
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

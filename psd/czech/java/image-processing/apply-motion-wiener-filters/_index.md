@@ -68,10 +68,6 @@ url: /cs/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití filtrů Motion Wiener pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -207,11 +203,3 @@ A: Vrstvy úprav jsou během načítání rasterizovány, takže filtry pracují
 
 - [Převod PSD na GIF — aplikace filtrů Gaussian a Wiener pro barevné obrázky s Aspose.PSD pro Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Jak převést PSD na GIF pomocí Aspose.PSD pro Java — ztrátový kompresor](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περικοπή εικόνων κατά Shifts στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -111,10 +107,3 @@ A1: Ναι, το Aspose.PSD υποστηρίζει διάφορες μορφές
 ### Ε5: Μπορώ να αγοράσω το Aspose.PSD για .NET απευθείας από τον ιστότοπο;
 
  A5: Ναι, μπορείτε να αγοράσετε τη βιβλιοθήκη με ασφάλεια από το[σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

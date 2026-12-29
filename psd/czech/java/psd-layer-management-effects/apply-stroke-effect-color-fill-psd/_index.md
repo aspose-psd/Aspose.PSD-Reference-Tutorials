@@ -16,10 +16,6 @@ url: /cs/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit PSD jako PNG s efektem obrysu a výplní barvou – Java
 
 ## Úvod
@@ -154,10 +150,3 @@ A: Bezplatná zkušební verze je k dispozici pro vyhodnocení. Plná funkčnost
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

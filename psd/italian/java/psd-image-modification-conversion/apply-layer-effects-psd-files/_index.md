@@ -10,10 +10,6 @@ url: /it/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PSD come PNG con Effetti di Livello usando Java
 
 ## Introduzione
@@ -130,10 +126,3 @@ Ora sai come **salvare PSD come PNG** mantenendo tutti gli effetti artistici di 
 **Ultimo aggiornamento:** 2026-03-23  
 **Testato con:** Aspose.PSD 24.11 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /pl/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj PSD do PNG i scal warstwy przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -128,10 +124,3 @@ psdImage.save(dataDir + "MergePSDlayers_output.png", jpgOptions);
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

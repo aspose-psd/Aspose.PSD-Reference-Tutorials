@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniki binaryzacji w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -110,9 +106,3 @@ Odpowiedź 3: Buforowanie poprawia wydajność poprzez przechowywanie danych obr
 ### P5: Czy dostępna jest wersja próbna Aspose.PSD?
 
  O5: Tak, możesz uzyskać dostęp do[bezpłatna wersja próbna](https://releases.aspose.com/)aby poznać funkcje Aspose.PSD przed dokonaniem zakupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

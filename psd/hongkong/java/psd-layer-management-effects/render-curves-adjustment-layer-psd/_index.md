@@ -12,10 +12,6 @@ url: /zh-hant/java/psd-layer-management-effects/render-curves-adjustment-layer-p
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染曲線圖層 Java – 在 PSD 檔案中調整曲線調整圖層
 
 ## 介紹
@@ -164,10 +160,3 @@ A：當然可以——將載入與修改邏輯包在對檔案清單的迴圈中�
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.PSD for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

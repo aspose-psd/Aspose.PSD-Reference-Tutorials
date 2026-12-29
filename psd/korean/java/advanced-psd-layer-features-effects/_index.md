@@ -13,10 +13,6 @@ url: /ko/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 PSD 레이어 기능 및 효과
 
 ## 소개
@@ -165,10 +161,3 @@ Learn how to use a custom raw data loader in PSD files with Java! This step-by-s
 **마지막 업데이트:** 2026-05-04  
 **테스트 환경:** Aspose.PSD for Java 24.12 (latest)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

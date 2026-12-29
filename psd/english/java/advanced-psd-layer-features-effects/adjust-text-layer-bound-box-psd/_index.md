@@ -54,10 +54,6 @@ schemas:
     answer: Yes! Download a free trial from the [Aspose website](https://releases.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Edit PSD: Adjust Text Layer Bound Box in Java
 
 ## Introduction
@@ -212,14 +208,6 @@ A: Yes! Download a free trial from the [Aspose website](https://releases.aspose.
 
 ## Related Tutorials
 
-- [How to Edit PSD Text Layers with Aspose.PSD for Java]({{< relref "/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/" >}})
-- [Add Text Layer on Runtime in PSD Files using Java]({{< relref "/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/" >}})
-- [Render Rotated Text Layer in PSD Files using Java]({{< relref "/java/psd-layer-management-effects/render-rotated-text-layer-psd/" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Edit PSD Text Layers with Aspose.PSD for Java](../update-text-layer-psd-files/)
+- [Add Text Layer on Runtime in PSD Files using Java](../../modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
+- [Render Rotated Text Layer in PSD Files using Java](../../psd-layer-management-effects/render-rotated-text-layer-psd/)

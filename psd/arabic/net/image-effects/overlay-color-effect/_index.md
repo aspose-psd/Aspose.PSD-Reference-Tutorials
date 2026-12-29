@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تراكب تأثيرات الألوان على الصور في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -104,9 +100,3 @@ A1: نعم، Aspose.PSD for .NET متوافق مع أطر عمل .NET المتن
 ### س5: هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.PSD لـ .NET؟
 
  ج5: نعم، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/) لأغراض التقييم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /cs/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést PSD na PNG – Načíst obrázky ze streamu (Java)
 
 ## Úvod
@@ -168,9 +164,3 @@ A: Navštivte [stránku nákupu](https://purchase.aspose.com/buy) a pořiďte si
 - [Uložit obrázky do streamu s Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Uložit obrázky na disk s Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Převést PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

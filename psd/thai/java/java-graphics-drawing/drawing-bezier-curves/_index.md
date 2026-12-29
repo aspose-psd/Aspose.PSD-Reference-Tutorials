@@ -86,10 +86,6 @@ url: /th/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดเส้นโค้งเบเซียร์ใน Java ด้วยไลบรารี Aspose.PSD
 
 ## บทนำ
@@ -218,11 +214,3 @@ image.save(outpath, saveOptions);
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปทรงและการดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [วาดและบันทึกสี่เหลี่ยมใน PSD ด้วย Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [วิธีเปลี่ยนสีเส้นขอบใน Java ด้วย Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

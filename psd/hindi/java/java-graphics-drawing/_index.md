@@ -49,10 +49,6 @@ url: /hi/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आर्क कैसे बनाएं
 
 ## परिचय
@@ -181,11 +177,3 @@ Learn how to create complex graphics in Java using Aspose.PSD's Graphics Path cl
 - [PSD में रेक्टेंगल ड्रॉ और सेव करें Aspose.PSD for Java का उपयोग करके](/psd/java/basic-image-operations/simple-drawing/)
 - [Java में स्ट्रोक रंग कैसे बदलें Aspose.PSD का उपयोग करके](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Aspose.PSD for Java में रेडियल ग्रेडिएंट इफ़ेक्ट्स कैसे बनाएं](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

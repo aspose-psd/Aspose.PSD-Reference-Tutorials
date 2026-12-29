@@ -52,10 +52,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD gelişmiş görüntü işleme nasıl yapılır
 
 Bu kapsamlı rehberde **Aspose.PSD gelişmiş görüntü işleme**'yi kullanarak Photoshop dosyalarını programlı olarak dönüştürmeyi, düzenlemeyi ve dışa aktarmayı öğreneceksiniz. .NET ya da Java hedefliyor olun, API PSD‑to‑PNG dönüşümü, JPEG dışa aktarımı, parlaklık ayarlamaları, katman‑efekti eklemeleri ve PDF oluşturmayı Photoshop'u hiç başlatmadan otomatikleştirmenizi sağlar.
@@ -87,9 +83,8 @@ Aspose.PSD, orijinal PSD bütünlüğünün %100'ünü korurken .NET ve Java pla
 - **Toplu dönüşüm** – arşivleme veya taşıma projeleri için büyük PSD klasörlerini gece boyunca işler.
 
 ## Aspose.PSD .NET için öğreticiler
-{{% alert color="primary" %}}
-Kısa ve bilgilendirici öğreticilerimizle Aspose.PSD for .NET'in dinamik dünyasını keşfedin. Tüm seviyelerdeki geliştiriciler için tasarlanmış bu öğreticiler, Aspose.PSD'nin .NET uygulamalarınızdaki yeteneklerini kullanmanız için uygulamalı rehberlik sunar. Temel kavramlardan ileri tekniklere, verimli görüntü işleme, manipülasyon ve dönüşüm konularında içgörüler kazanacaksınız. İster deneyimli bir profesyonel, ister yeni başlayan olun, bu öğreticiler Aspose.PSD'yi ustalaşmanız için düzenli bir yol sağlar ve güçlü görüntü düzenleme işlevlerini .NET projelerinize sorunsuz bir şekilde entegre etmenizi mümkün kılar. .NET geliştirmelerinizi Aspose.PSD ile yükseltmek için yolculuğunuza bugün başlayın!
-{{% /alert %}}
+> [!NOTE]
+> Kısa ve bilgilendirici öğreticilerimizle Aspose.PSD for .NET'in dinamik dünyasını keşfedin. Tüm seviyelerdeki geliştiriciler için tasarlanmış bu öğreticiler, Aspose.PSD'nin .NET uygulamalarınızdaki yeteneklerini kullanmanız için uygulamalı rehberlik sunar. Temel kavramlardan ileri tekniklere, verimli görüntü işleme, manipülasyon ve dönüşüm konularında içgörüler kazanacaksınız. İster deneyimli bir profesyonel, ister yeni başlayan olun, bu öğreticiler Aspose.PSD'yi ustalaşmanız için düzenli bir yol sağlar ve güçlü görüntü düzenleme işlevlerini .NET projelerinize sorunsuz bir şekilde entegre etmenizi mümkün kılar. .NET geliştirmelerinizi Aspose.PSD ile yükseltmek için yolculuğunuza bugün başlayın!
 
 İşte bazı faydalı kaynaklara bağlantılar:
  
@@ -129,9 +124,8 @@ Bir `JpegOptions` örneği oluşturun, `Quality` (0‑100) değerini dosya boyut
 `psdImage.Save("output.pdf", new PdfOptions())` çağırın. Dönüşüm, vektör metin katmanlarını korur, ICC profillerini gömer ve orijinal düzeni yansıtan baskıya hazır bir PDF üretir.
 
 ## Aspose.PSD Java için öğreticiler
-{{% alert color="primary" %}}
-Aspose.PSD for Java ile yaratıcı bir yolculuğa çıkın! Kapsamlı öğreticilerimiz, gelişmiş görüntü işleme filtrelerinde ustalaşmaktan PSD dönüşümünün sırlarını ortaya çıkarmaya ve grafik tasarımın inceliklerini keşfetmeye kadar her şeyi kapsar. Görüntü düzenleme büyüsü, ileri düzey manipülasyon ya da temel grafik tasarım işlemlerine adım adım ilerleyerek becerilerinizi geliştirin. Aspose.PSD, yaratıcı vizyonlarınızı hayata geçirmenizi sağlar ve Java görüntü işleme deneyimini heyecan verici ve ödüllendirici bir hâle getirir. Öğreticilerimize dalın, olasılıkları keşfedin ve grafik tasarım ve görüntü işleme dünyasında tam potansiyelinizi ortaya çıkarın!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.PSD for Java ile yaratıcı bir yolculuğa çıkın! Kapsamlı öğreticilerimiz, gelişmiş görüntü işleme filtrelerinde ustalaşmaktan PSD dönüşümünün sırlarını ortaya çıkarmaya ve grafik tasarımın inceliklerini keşfetmeye kadar her şeyi kapsar. Görüntü düzenleme büyüsü, ileri düzey manipülasyon ya da temel grafik tasarım işlemlerine adım adım ilerleyerek becerilerinizi geliştirin. Aspose.PSD, yaratıcı vizyonlarınızı hayata geçirmenizi sağlar ve Java görüntü işleme deneyimini heyecan verici ve ödüllendirici bir hâle getirir. Öğreticilerimize dalın, olasılıkları keşfedin ve grafik tasarım ve görüntü işleme dünyasında tam potansiyelinizi ortaya çıkarın!
 
 These are links to some useful resources:
 
@@ -180,10 +174,3 @@ C: API ayrıca TIFF, BMP, GIF ve WebP'yi de destekler; bu da geniş bir yelpazed
 **Son güncelleme:** 2026-12-23  
 **Test edildiği sürüm:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

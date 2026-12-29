@@ -61,10 +61,6 @@ url: /hu/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép levágása Java-ban eltolásokkal az Aspose.PSD segítségével
 
 ## Bevezetés
@@ -181,8 +177,6 @@ A: Tekintse meg a dokumentációt és a példákat a [Aspose.PSD Java Dokumentá
 **Tesztelve:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Kép levágása téglalappal az Aspose.PSD for Java-ban](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Kép levágása Java - Képek kiterjesztése és levágása az Aspose.PSD for Java-val](/psd/java/image-editing/expand-and-crop-images/)
 - [Kép átméretezése Java - Resize Type enumeráció használata az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

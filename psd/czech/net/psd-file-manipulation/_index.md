@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace se soubory PSD
 
 ## Zavedení
@@ -83,9 +79,3 @@ Naučte se, jak bez námahy oříznout soubory PSD pomocí Aspose.PSD pro .NET. 
 Prozkoumejte umění ořezávání souborů PSD v .NET s Aspose.PSD, všestrannou sadou nástrojů. Zvyšte svou hru manipulace s obrázky bez námahy.
 ### [Export obrázků ve vícevláknovém prostředí s Aspose.PSD pro .NET](./export-images-multi-thread/)
 Vylepšete zpracování obrázků .NET pomocí Aspose.PSD: Exportujte obrázky v prostředí s více vlákny. Zvyšte výkon a efektivitu bez námahy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

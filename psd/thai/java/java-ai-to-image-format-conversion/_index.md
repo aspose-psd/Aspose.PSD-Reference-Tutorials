@@ -49,10 +49,6 @@ url: /th/java/java-ai-to-image-format-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java – แปลง AI เป็นรูปแบบภาพ
 
 ## บทนำ
@@ -166,15 +162,8 @@ A: ตรวจสอบให้ใช้ `PngOptions` พร้อม `ColorTy
 **ทดสอบกับ:** Aspose.PSD for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง Illustrator เป็น PNG ใน Java – คู่มือ Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [แปลง PSD เป็นรูปแบบภาพ Raster ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [วิธีบีบอัดไฟล์ PNG ด้วย Aspose.PSD for Java](/psd/java/optimizing-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc hiển thị văn bản trong tệp PSD với Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET được thiết kế để hoạt 
 ### Câu hỏi 5: Có giấy phép tạm thời cho Aspose.PSD cho .NET không?
 
  Câu trả lời 5: Có, nếu bạn cần giấy phép tạm thời, bạn có thể lấy giấy phép[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

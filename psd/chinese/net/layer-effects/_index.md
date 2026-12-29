@@ -7,10 +7,6 @@ weight: 29
 url: /zh/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图层效果
 
 ## 介绍
@@ -60,9 +56,3 @@ url: /zh/net/layer-effects/
 通过本综合教程学习如何调整 Aspose.PSD for .NET 中的阴影效果不透明度。
 ### [在 Aspose.PSD for .NET 中使用混合模式](./working-with-blend-modes/)
 探索 Aspose.PSD for .NET 中混合模式的强大功能。本教程通过分步示例指导您应用各种混合模式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

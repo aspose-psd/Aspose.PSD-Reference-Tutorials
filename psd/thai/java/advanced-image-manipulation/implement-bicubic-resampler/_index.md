@@ -63,10 +63,6 @@ url: /th/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดภาพ Java – ตัวรีซัมพลเลอร์บิกิวบิกสำหรับการสเกลคุณภาพสูง
 
 ## บทนำ
@@ -177,10 +173,3 @@ A: คุณสามารถซื้อ Aspose.PSD for Java จากหน�
 - [วิธีทำการปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [วิธีแปลง PSD เป็น PNG และปรับขนาดอย่างสัดส่วนด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [วิธีหมุนภาพตามมุมที่กำหนดด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ url: /pl/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikacja Gradient Overlay Java – Modyfikacja efektu Gradient Overlay w PSD przy użyciu Java
 
 ## Wprowadzenie
@@ -195,10 +191,3 @@ A: Darmowa licencja ewaluacyjna wystarczy do testów, ale do wdrożeń produkcyj
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

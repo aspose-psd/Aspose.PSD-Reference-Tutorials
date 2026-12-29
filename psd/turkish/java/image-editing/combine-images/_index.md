@@ -63,10 +63,6 @@ url: /tr/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Görüntüleri Birleştir – Aspose.PSD ile Resimleri Birleştirerek PSD Dosyası Oluştur
 
 ## Giriş
@@ -197,17 +193,11 @@ A: Topluluk desteği için [Aspose.PSD forumunu](https://forum.aspose.com/c/psd/
 **Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PSD for Java'da Yolu Ayarlayarak Görüntü Oluştur](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Java'da Akış Kullanarak Görüntü Oluştur](/psd/java/image-editing/create-image-using-stream/)
 - [Java'da Görüntüyü Yeniden Boyutlandır - Aspose.PSD for Java'da Yeniden Boyutlandırma Türü Enumsiyonu Kullanarak](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

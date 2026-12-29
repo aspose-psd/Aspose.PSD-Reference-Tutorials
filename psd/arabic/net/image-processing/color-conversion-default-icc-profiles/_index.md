@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/image-processing/color-conversion-default-icc-profiles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الألوان باستخدام ملفات التعريف الافتراضية وICC في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -107,9 +103,3 @@ A1: نعم، يسمح Aspose.PSD لـ .NET بتحويل الألوان باست�
 ### س5: أين يمكنني العثور على دعم المجتمع لـ Aspose.PSD لـ .NET؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) لدعم المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

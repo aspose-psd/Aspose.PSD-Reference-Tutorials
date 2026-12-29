@@ -7,10 +7,6 @@ weight: 24
 url: /id/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan untuk Interrupt Monitor dalam File PSD - Java
 
 ## Perkenalan
@@ -133,9 +129,3 @@ Meskipun contoh ini berfokus pada konversi PSD ke PNG, Interrupt Monitor juga da
 ### Apakah ada implikasi kinerja dari penggunaan Interrupt Monitor?
 
  Overhead kinerja penggunaan Interrupt Monitor umumnya minimal. Namun, frekuensi pemeriksaan interupsi dalam`SaveImageWorker` dapat memengaruhi kinerja. Penting untuk mencapai keseimbangan antara daya tanggap dan efisiensi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

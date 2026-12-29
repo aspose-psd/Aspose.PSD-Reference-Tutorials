@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で効果的に線を描く
 
 ## 導入
@@ -121,9 +117,3 @@ Image インスタンスを作成し、背景色を設定して Graphics クラ�
 ### Q5: Aspose.PSD for .NET には一時ライセンスが必要ですか?
 
  A5: 必要に応じて臨時免許を取得できます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên đường dẫn làm việc trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -94,9 +90,3 @@ Chúc mừng! Bạn đã thành thạo cách sử dụng 'WorkingPathResource' t
 ### Q5: Cần giấy phép tạm thời?
 
  A5: Xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

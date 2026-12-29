@@ -71,10 +71,6 @@ url: /hu/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá belső árnyék PSD réteg effektust Java-ban
 
 ## Bevezetés
@@ -213,15 +209,8 @@ Most már látta, hogyan **adjunk hozzá belső árnyék PSD**-t és **alkalmazz
 **Tesztelve:** Aspose.PSD 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PSD mentése PNG-ként és rendereléses vetett árnyék alkalmazása Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Minta átfedés effektusok hozzáadása Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hogyan alkalmazzunk gradient effektusokat Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

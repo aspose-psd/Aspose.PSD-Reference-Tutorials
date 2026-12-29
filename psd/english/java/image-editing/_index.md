@@ -38,10 +38,6 @@ schemas:
       limit the canvas size to keep memory usage below 200 MB for 1,000‑image batches.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Merge Images – Image Editing
 
 ## Introduction 
@@ -140,15 +136,8 @@ A: Use the streaming APIs, dispose of intermediate objects promptly, and limit t
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Apply Overlay Effect in Aspose.PSD for Java](/psd/java/image-editing/color-overlay-effect/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Create XMP Metadata with Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

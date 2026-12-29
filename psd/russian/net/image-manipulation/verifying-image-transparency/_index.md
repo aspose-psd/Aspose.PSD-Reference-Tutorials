@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка прозрачности изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -97,9 +93,3 @@ if (opacity == 0)
 ### В5: Могу ли я бесплатно попробовать Aspose.PSD перед покупкой?
 
 О5: Да, вы можете воспользоваться бесплатной пробной версией.[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

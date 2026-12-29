@@ -88,10 +88,6 @@ url: /hu/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk Bézier-görbéket Java-ban az Aspose.PSD könyvtárral
 
 ## Bevezetés
@@ -226,11 +222,3 @@ A: Látogasd meg a [Aspose.PSD for Java documentation](https://reference.aspose.
 - [Kép átméretezése Aspose.PSD for Java‑val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Téglalap rajzolása és mentése PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Hogyan változtassuk meg a vonal színét Java-ban az Aspose.PSD segítségével](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширение и обрезка изображений в Aspose.PSD для .NET
 
 ## Введение
@@ -104,9 +100,3 @@ rasterImage.Save(destName, new JpegOptions(), destRect);
 ### Вопрос 5: Где я могу приобрести Aspose.PSD для .NET?
 
  A5: Вы можете купить библиотеку на[Страница покупки Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

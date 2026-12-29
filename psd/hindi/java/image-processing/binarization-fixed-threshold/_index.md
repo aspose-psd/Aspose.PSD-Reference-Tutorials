@@ -72,10 +72,6 @@ url: /hi/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थिर‑थ्रेशोल्ड बाइनराइज़ेशन के साथ PSD को JPEG में Java में परिवर्तित करें
 
 ## परिचय
@@ -210,9 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java में Otsu थ्रेशोल्ड के साथ बाइनराइज़ेशन](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Aspose.PSD for Java में PSD को रास्टर इमेज फ़ॉर्मेट में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java के साथ PSD को JPEG में बदलें और RGB कलर का समर्थन करें](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

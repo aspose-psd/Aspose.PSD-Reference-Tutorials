@@ -47,10 +47,6 @@ url: /pl/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose.PSD do dodania warstwy dopasowania odwrócenia w Javie
 
 ## Wprowadzenie
@@ -154,14 +150,6 @@ Dodaj warstwę dopasowania odwrócenia jako najwyższą i zapisz dokument – op
 **Testowano z:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -192,11 +180,3 @@ im.save(outputPath);
 - [Dodaj warstwę dopasowania poziomu do plików PSD przy użyciu Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Jak dodać warstwę dopasowania – Mieszacz kanałów w PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Jak edytować PSD – dodać warstwę dopasowania krzywych przy użyciu Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

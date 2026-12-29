@@ -73,10 +73,6 @@ url: /hu/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD rétegek kinyerése és réteg támogatás hozzáadása PSD fájlokhoz az Aspose.PSD Java használatával
 
 ## Bevezetés
@@ -218,9 +214,3 @@ Most már tudod, hogyan **extract PSD layers**, hogyan engedélyezheted a teljes
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Export PSD to PNG with Layer Mask Support in Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Convert PSD to Image in Java – Apply Adjustment Layers with Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ar/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم التدرج الرمادي لقناة ألفا في PSD - Java
 
 ## المقدمة
@@ -138,13 +134,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

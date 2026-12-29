@@ -9,10 +9,6 @@ url: /de/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen von flachgelegten PSD-Dateien mit Aspose.PSD für Java
 
 ## Einleitung
@@ -117,10 +113,3 @@ Sie wissen jetzt, wie Sie **flachgelegte PSD**‑Dateien mit Aspose.PSD für Jav
 **Zuletzt aktualisiert:** 2026-03-23  
 **Getestet mit:** Aspose.PSD für Java 24.11 (zum Zeitpunkt der Erstellung die neueste)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

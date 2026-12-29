@@ -38,10 +38,6 @@ url: /id/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Persegi Panjang di PSD dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Bentuk Java – Operasi Gambar Dasar](/psd/java/basic-image-operations/)
 - [Pengubahan Ukuran Sederhana dengan Aspose.PSD – Perpustakaan Manipulasi Gambar Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Memotong Gambar dengan Persegi Panjang di Aspose.PSD untuk Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

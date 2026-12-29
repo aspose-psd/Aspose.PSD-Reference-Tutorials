@@ -9,10 +9,6 @@ url: /ar/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور Java: دعم JPEG-LS مع CMYK
 
 ## المقدمة
@@ -146,10 +142,3 @@ JPEG-LS هو معيار ضغط بدون فقد أو شبه بدون فقد لل�
 **آخر تحديث:** 2026-01-27  
 **تم الاختبار مع:** Aspose.PSD for Java (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

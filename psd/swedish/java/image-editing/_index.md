@@ -40,10 +40,6 @@ url: /sv/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man slår ihop bilder – Bildredigering
 
 ## Introduktion
@@ -142,15 +138,8 @@ A: Använd streaming‑API:er, frigör mellanstegobjekt omedelbart och begränsa
 **Testad med:** Aspose.PSD för Java 24.12  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man applicerar överläggseffekt i Aspose.PSD för Java](/psd/java/image-editing/color-overlay-effect/)
 - [Beskär bild med rektangel i Aspose.PSD för Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Skapa XMP-metadata med Aspose.PSD för Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

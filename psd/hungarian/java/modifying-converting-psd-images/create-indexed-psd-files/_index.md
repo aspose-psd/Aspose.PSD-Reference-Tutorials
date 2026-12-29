@@ -10,13 +10,6 @@ url: /hu/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PSD fájlokat az Aspose.PSD for Java használatával
 
 ## Bevezetés
@@ -168,10 +161,3 @@ Most már tudod, **hogyan hozz létre PSD** fájlokat indexelt színmóddal, egy
 **Utolsó frissítés:** 2026-03-15  
 **Tesztelve:** Aspose.PSD for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

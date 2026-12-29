@@ -51,10 +51,6 @@ url: /hi/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को PNG में निर्यात करें – PSD ग्राफ़िक्स ऑब्जेक्ट बनाएं – जावा में अनकम्प्रेस्ड स्ट्रीम
 
 ## परिचय
@@ -221,15 +217,8 @@ Aspose.PSD एक जावा लाइब्रेरी है जो डे�
 **परीक्षण किया गया:** Aspose.PSD for Java (नवीनतम रिलीज़)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java के साथ इमेज को स्ट्रीम में सहेजें](/psd/java/advanced-techniques/save-images-to-stream/)
 - [जावा का उपयोग करके PSD लेयर ग्रुप को इमेज में निर्यात करें](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Aspose.PSD for Java में स्ट्रीम का उपयोग करके इमेज बनाएं](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

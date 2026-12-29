@@ -71,10 +71,6 @@ url: /ko/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JFIF 썸네일 추출 방법
 
 ## 소개
@@ -200,11 +196,3 @@ if (exif != null) {
 - [Java JPEG 이미지 처리](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [Aspose.PSD로 간단한 크기 조정 수행 방법 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

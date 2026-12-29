@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uitbreiden en bijsnijden in Aspose.PSD voor .NET
 
 ## Invoering
@@ -104,9 +100,3 @@ A1: Ja, Aspose.PSD ondersteunt een breed scala aan afbeeldingsformaten, waaronde
 ### V5: Waar kan ik Aspose.PSD voor .NET kopen?
 
  A5: Je kunt de bibliotheek kopen bij de[Aspose.PSD-aankooppagina](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

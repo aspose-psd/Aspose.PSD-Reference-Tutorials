@@ -89,10 +89,6 @@ url: /hi/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ रेडियल ग्रेडिएंट जावा इफ़ेक्ट्स कैसे बनाएं
 
 ## परिचय
@@ -314,9 +310,3 @@ Aspose.PSD **50+** इनपुट और आउटपुट फ़ॉर्म�
 - [Aspose.PSD के साथ Java में ग्रेडिएंट फ़िल PSD बनाएं – ग्रेडिएंट फ़िल लेयर जोड़ें](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट्स जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java में Aspose.PSD के साथ कलर ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

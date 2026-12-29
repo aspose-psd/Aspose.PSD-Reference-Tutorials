@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PSD에서 노출 조정 레이어 관리
 
 ## 소개
@@ -140,10 +136,3 @@ A: 예, 샘플 프로젝트와 문서는 [Aspose.PSD Reference page](https://ref
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.PSD for Java 24.12 (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

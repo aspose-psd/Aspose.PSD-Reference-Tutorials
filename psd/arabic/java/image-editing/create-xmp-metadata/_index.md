@@ -7,10 +7,6 @@ weight: 12
 url: /ar/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بإنشاء بيانات تعريف XMP باستخدام Aspose.PSD لـ Java
 
 ## مقدمة
@@ -161,9 +157,3 @@ image.save("Your Document Directory" + "create_XMP_Metadata.psd");
 ### س5: أين يمكنني طلب الدعم للاستعلامات المتعلقة بـ Aspose.PSD؟
 
  ج5: للحصول على أي مساعدة أو استفسارات، قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

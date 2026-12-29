@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Penyesuaian Kecerahan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -103,9 +99,3 @@ Aspose.PSD untuk .NET menyederhanakan proses penerapan penyesuaian kecerahan dal
 ### Q5: Bagaimana cara mendapatkan lisensi sementara Aspose.PSD untuk .NET?
 
  A5: Anda dapat memperoleh lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Háttérszín-erőforrás támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -95,9 +91,3 @@ Gratulálok! Sikeresen manipulálta a PSD-lemezkép BackgroundColorResource-ját
 ### 5. kérdés: Hogyan lehet ideiglenes engedélyt szerezni?
 
  A5: Kövesse a lépéseket a[ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

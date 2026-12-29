@@ -75,10 +75,6 @@ url: /de/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild um einen bestimmten Winkel mit Aspose.PSD für Java dreht
 
 Wenn Sie **wie man ein Bild dreht** programmgesteuert in einer Java‑Anwendung benötigen, bietet Aspose.PSD für Java eine saubere, hochperformante API, die die schwere Arbeit übernimmt. Egal, ob Sie einen Foto‑Editor bauen, Thumbnails erzeugen oder Assets für einen Web‑Service vorbereiten – ein Bild um einen genauen Winkel zu drehen ist eine gängige Anforderung. In diesem Tutorial führen wir Sie durch den gesamten Prozess – vom Laden einer PSD‑Datei bis zum Speichern des gedrehten Ergebnisses – und zeigen bewährte Praktiken wie Caching und Hintergrundbehandlung.
@@ -216,8 +212,6 @@ A: Ja, besuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34),
 **Getestet mit:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -227,8 +221,3 @@ image.save(destName, new JpegOptions());
 - [Hochqualitative Bildskalierung mit Bikubischem Resampler in Aspose.PSD für Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Bildgröße ändern Java – Verwendung der Resize‑Typ‑Aufzählung in Aspose.PSD für Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Bild verwischen Java mit Aspose.PSD – Weichzeichnungseffekt hinzufügen](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

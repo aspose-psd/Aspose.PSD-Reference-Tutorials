@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητα χρονολογίου εικόνας PSD στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -91,9 +87,3 @@ A1: Ναι, το Aspose.PSD για .NET είναι συμβατό με διάφ�
 ### Ε5: Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.PSD για .NET;
 
  A5: Εξερευνήστε την πλήρη τεκμηρίωση[εδώ](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

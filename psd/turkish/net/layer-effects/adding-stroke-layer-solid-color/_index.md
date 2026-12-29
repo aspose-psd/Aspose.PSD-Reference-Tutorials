@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Düz Renkli Kontur Katmanı Ekleme
 
 ## giriiş
@@ -136,9 +132,3 @@ A2: Kesinlikle! Aspose.PSD for .NET ticari bir üründür, lisans satın alarak 
 ### S5: Aspose.PSD for .NET desteğini nasıl alabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) yardım istemek ve toplulukla bağlantı kurmak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

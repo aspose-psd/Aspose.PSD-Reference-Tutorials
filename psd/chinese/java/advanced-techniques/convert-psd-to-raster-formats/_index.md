@@ -12,10 +12,6 @@ url: /zh/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式
 
 ## 介绍
@@ -168,10 +164,3 @@ A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)获取支持、
 **最后更新：** 2026-05-04  
 **测试环境：** Aspose.PSD for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

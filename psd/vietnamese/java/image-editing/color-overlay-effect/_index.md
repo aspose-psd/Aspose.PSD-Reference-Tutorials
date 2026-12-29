@@ -64,10 +64,6 @@ url: /vi/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Độ Trong Suốt Overlay trong Java với Aspose.PSD
 
 ## Giới thiệu
@@ -208,10 +204,3 @@ A: Có, hãy khám phá phiên bản [free trial](https://releases.aspose.com/) 
 - [Đặt Độ Trong Suốt Lớp và Hỗ Trợ Chế Độ Pha Trộn trong Aspose.PSD cho Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Đặt Độ Trong Suốt Đổ Kín cho Các Lớp PSD với Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Thêm Hiệu Ứng Overlay Mẫu trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

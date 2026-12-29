@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일에서 캐시 재할당 제어
 
 ## 소개
@@ -177,10 +173,3 @@ A: 객체를 해제하지 않으면 메모리 누수가 발생하여 애플리�
 **마지막 업데이트:** 2026-03-13  
 **테스트 환경:** Aspose.PSD for Java (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

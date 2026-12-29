@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszínű vonásréteg hozzáadása az Aspose.PSD for .NET-hez
 
 ## Bevezetés
@@ -136,9 +132,3 @@ A2: Abszolút! Az Aspose.PSD for .NET egy kereskedelmi termék, és licenc megv�
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.PSD for .NET számára?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) segítséget kérni és kapcsolatba lépni a közösséggel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

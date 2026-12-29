@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mentése streamelésre az Aspose.PSD for .NET segítségével
 
 ## Bevezetés
@@ -97,9 +93,3 @@ Gratulálok! Sikeresen megtanulta, hogyan menthet képeket adatfolyamba az Aspos
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD-t?
 
  5. válasz: Megvásárolhatja az Aspose.PSD-t[itt](https://purchase.aspose.com/buy) hogy teljes potenciálját kiaknázza fejlesztési igényeinek kielégítésére.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

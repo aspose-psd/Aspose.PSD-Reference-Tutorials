@@ -37,10 +37,6 @@ url: /zh/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用工作线程将 PSD 保存为 PNG（适用于 Aspose.PSD for Java）
 
 ## 介绍
@@ -183,11 +179,3 @@ A: 要购买 Aspose.PSD for Java，请访问[购买页面](https://purchase.aspo
 - [多线程图像导出教程 - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 将图像保存到磁盘](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

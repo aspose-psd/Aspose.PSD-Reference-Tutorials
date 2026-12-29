@@ -59,10 +59,6 @@ url: /th/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java
 
 ## บทนำ
@@ -203,10 +199,3 @@ A: เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/34
 - [ปรับขนาดภาพ Java - การใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [การสเกลภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [วิธีแปลง PSD เป็น PNG และปรับขนาดอย่างสัดส่วนด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

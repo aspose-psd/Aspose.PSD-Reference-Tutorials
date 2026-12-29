@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中添加带图案的描边层
 
 ## 介绍
@@ -150,9 +146,3 @@ A4：当然，Aspose.PSD for .NET 为批处理提供了强大的支持。
 ### Q5：我可以在哪里寻求帮助或参与社区讨论？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)用于支持和社区互动。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

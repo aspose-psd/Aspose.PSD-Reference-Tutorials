@@ -43,10 +43,6 @@ url: /hi/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java इमेज एडिटिंग लाइब्रेरी: Aspose.PSD के साथ Java में इमेज क्रॉप करें
 
 ## परिचय
@@ -176,8 +172,6 @@ A5: हाँ, आप Aspose.PSD को फ्री ट्रायल के �
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -187,8 +181,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Aspose.PSD के साथ सरल आकार बदलना – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java के साथ इमेज को 270 डिग्री घुमाएँ](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Aspose.PSD के साथ Java इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

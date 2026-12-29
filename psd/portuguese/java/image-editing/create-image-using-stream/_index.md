@@ -43,10 +43,6 @@ url: /pt/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar BMP usando Stream no Aspose.PSD para Java
 
 ## Introdução
@@ -200,11 +196,3 @@ Agora você tem um fluxo de trabalho completo e pronto para produção para **co
 - [Carregando Imagens a partir de Stream com Aspose.PSD para Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Salvar Imagens em Stream com Aspose.PSD para Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Criar Imagem Definindo o Caminho no Aspose.PSD para Java](/psd/java/image-editing/create-image-by-setting-path/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

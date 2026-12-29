@@ -62,10 +62,6 @@ url: /zh-hant/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像縮放 – 高品質雙三次重取樣器
 
 ## 介紹
@@ -177,10 +173,3 @@ A: 您可於 Aspose.PSD 購買頁面購買此產品：[Aspose.PSD purchase page]
 - [如何使用 Aspose.PSD 進行簡單縮放 – Java 圖像操作函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [如何將 PSD 轉換為 PNG 並按比例縮放 – 使用 Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [如何以特定角度旋轉圖像 – 使用 Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

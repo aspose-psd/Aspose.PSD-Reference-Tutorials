@@ -61,10 +61,6 @@ url: /tr/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaydırmalarla Java’da Görüntü Kırpma Aspose.PSD ile
 
 ## Giriş
@@ -181,8 +177,6 @@ A: [Aspose.PSD Java Documentation](https://reference.aspose.com/psd/java/) adres
 **Test Edilen:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java'da Dikdörtgen ile Görüntü Kırpma](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java ile Görüntü Kırpma Java - Genişletme ve Kırpma](/psd/java/image-editing/expand-and-crop-images/)
 - [Aspose.PSD for Java'da Görüntü Yeniden Boyutlandırma Java - Resize Type Enumeration Kullanımı](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

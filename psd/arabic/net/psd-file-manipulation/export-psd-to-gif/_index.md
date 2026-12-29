@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير صور PSD إلى تنسيق GIF في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -74,9 +70,3 @@ A1: نعم، يدعم Aspose.PSD for .NET تصدير ملفات PSD المتحر
 ### س5: أين يمكنني شراء Aspose.PSD لـ .NET؟
 
  ج5: لشراء المكتبة، قم بزيارة[صفحة الشراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

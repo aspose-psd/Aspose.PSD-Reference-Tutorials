@@ -87,10 +87,6 @@ url: /zh-hant/java/advanced-image-manipulation/resizing-with-resize-type-enumera
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Resize Type Enumeration 調整圖像大小
 
 ## 簡介
@@ -222,10 +218,3 @@ A: 雖然可以多次呼叫 `resize`，但計算最終尺寸後一次性調整�
 - [使用 Aspose.PSD 進行簡易調整 – Java 圖像操作函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Aspose.PSD for Java 中使用 Bicubic Resampler 進行高品質圖像縮放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 PNG 並等比例調整大小](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstínění šedi obrázků s Aspose.PSD pro .NET
 
 ## Zavedení
@@ -114,9 +110,3 @@ Odpověď 1: Ano, Aspose.PSD podporuje různé formáty obrázků, včetně PSD,
 ### Q5: Jak mohu zakoupit licenci pro Aspose.PSD pro .NET?
 
  A5: Můžete si koupit licenci od[nákupní stránku](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

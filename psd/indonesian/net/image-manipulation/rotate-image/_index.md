@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Gambar di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -86,9 +82,3 @@ Dalam tutorial ini, kita telah menjelajahi dasar-dasar memutar gambar menggunaka
 ### Q5: Bisakah saya membeli Aspose.PSD untuk penggunaan komersial?
 
  Tentu. Jelajahi[halaman pembelian](https://purchase.aspose.com/buy) untuk memperoleh lisensi yang disesuaikan dengan kebutuhan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

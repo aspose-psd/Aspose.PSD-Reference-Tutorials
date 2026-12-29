@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De dekking van schaduweffecten aanpassen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -111,9 +107,3 @@ A4: Ja, Aspose.PSD voor .NET is compatibel met zowel .NET Framework als .NET Cor
 ### V5: Waar kan ik community-ondersteuning vinden voor Aspose.PSD voor .NET?
 
  A5: Bezoek de[Aspose.PSD-forums](https://forum.aspose.com/c/psd/34) voor gemeenschapsondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

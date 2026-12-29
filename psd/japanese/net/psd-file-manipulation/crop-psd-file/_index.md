@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で PSD ファイルをトリミングする
 
 ## 導入
@@ -78,9 +74,3 @@ A1: はい、Aspose.PSD は最新の .NET フレームワークとの互換性�
 ### Q5: テスト目的で一時ライセンスは必要ですか?
 
  A5: はい、臨時免許証が必要な場合は取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

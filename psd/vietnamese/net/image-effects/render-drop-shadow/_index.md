@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hiệu ứng đổ bóng trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -118,9 +114,3 @@ A2: Chắc chắn rồi! Vui lòng điều chỉnh mã để đáp ứng các y�
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ hoặc tìm kiếm trợ giúp với Aspose.PSD cho .NET?
 
  Câu 5: Truy cập diễn đàn Aspose.PSD[đây](https://forum.aspose.com/c/psd/34) để tham gia với cộng đồng và tìm kiếm lời khuyên của chuyên gia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

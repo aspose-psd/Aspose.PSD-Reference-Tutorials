@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में बाइनरीकरण तकनीकें
 
 ## परिचय
@@ -110,9 +106,3 @@ A3: कैशिंग छवि डेटा को मेमोरी मे�
 ### प्रश्न 5: क्या Aspose.PSD के लिए कोई परीक्षण संस्करण उपलब्ध है?
 
  A5: हां, आप इसका उपयोग कर सकते हैं[मुफ्त परीक्षण](https://releases.aspose.com/)खरीदारी करने से पहले Aspose.PSD की सुविधाओं का पता लगाने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

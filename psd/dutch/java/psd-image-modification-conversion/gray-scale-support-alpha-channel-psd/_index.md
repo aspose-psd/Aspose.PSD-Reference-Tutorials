@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grijswaardenondersteuning voor Alpha‑kanaal in PSD - Java
 
 ## Introductie
@@ -139,13 +135,6 @@ Gefeliciteerd, je hebt succesvol Aspose.PSD voor Java gebruikt om **PNG met tran
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.PSD 24.12 voor Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## FAQ's
 

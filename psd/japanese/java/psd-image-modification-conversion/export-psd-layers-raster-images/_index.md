@@ -9,10 +9,6 @@ url: /ja/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した PSD レイヤーの PNG へのエクスポート
 
 ## Introduction
@@ -122,13 +118,6 @@ Aspose コミュニティでサポートを受けられます。フォーラム�
 
 ### Where can I purchase a license for Aspose.PSD?
 ライセンスは購入ページ [here](https://purchase.aspose.com/buy) から簡単にご購入いただけます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

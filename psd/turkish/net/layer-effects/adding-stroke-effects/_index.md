@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Katmanlara Kontur Efektleri Ekleme
 
 ## giriiş
@@ -115,9 +111,3 @@ Cevap4: Evet, birden fazla PSD dosyası arasında geçiş yapabilir ve benzer bi
 ### S5: Aspose.PSD'yi satın almadan önce deneme sürümünü kullanabilir miyim?
 
  A5: Kesinlikle! Yakala[ücretsiz deneme](https://releases.aspose.com/) satın almadan önce Aspose.PSD'nin yeteneklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /fr/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un calque de remplissage de couleur aux fichiers PSD avec Java
 
 ## Introduction
@@ -148,10 +144,3 @@ Vous savez maintenant **how to add fill** à un document Photoshop de façon pro
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

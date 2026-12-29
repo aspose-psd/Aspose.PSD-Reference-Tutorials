@@ -55,10 +55,6 @@ url: /hu/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása GIF‑be: Gaussi‑ és Wiener‑szűrők alkalmazása színes képekre az Aspose.PSD for Java‑val
 
 ## Bevezetés
@@ -204,10 +200,3 @@ A: Igen – az Aspose.PSD képes akár 10 000 × 10 000 pixeles képeket
 - [Java képfeldolgozási útmutató – Gaussi‑ és Wiener‑szűrők](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [PSD konvertálása raszter képformátumokra az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Képek mentése lemezre az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

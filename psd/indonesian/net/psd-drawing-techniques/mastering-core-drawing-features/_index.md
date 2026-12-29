@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Fitur Menggambar Inti di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -116,9 +112,3 @@ Selamat! Anda telah menguasai fitur gambar inti Aspose.PSD untuk .NET. Tutorial 
 ### Q5: Di mana saya bisa mendapatkan dukungan untuk Aspose.PSD untuk .NET?
 
  A5: Kunjungi forum dukungan[Di Sini](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

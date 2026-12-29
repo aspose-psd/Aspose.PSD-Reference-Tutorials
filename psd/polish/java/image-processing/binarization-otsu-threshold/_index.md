@@ -69,10 +69,6 @@ url: /pl/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosowanie progu Otsu w Javie z Aspose.PSD
 
 ## Wprowadzenie
@@ -156,8 +152,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Typowe problemy i rozwiązania
 
 - **Błędy pamięci poza zakresem** – Upewnij się, że wywołujesz `cache()` na dużych warstwach przed przetwarzaniem; wymusza to użycie podejścia strumieniowego przez Aspose.PSD.  
@@ -196,8 +190,3 @@ Tak, tymczasową licencję możesz uzyskać na stronie tymczasowych licencji Asp
 - [Konwersja obrazu do odcieni szarości przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/grayscale-image/)
 - [Samouczek przetwarzania obrazu w Javie – Regulacja jasności obrazu przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak regulować gamma w przetwarzaniu obrazu w Javie z Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

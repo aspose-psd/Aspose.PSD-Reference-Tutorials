@@ -9,10 +9,6 @@ url: /hi/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD फ़ाइलों में कैश पुनः आवंटन को नियंत्रित करें
 
 ## परिचय
@@ -177,10 +173,3 @@ l2 = Cache.getAllocatedMemoryBytesCount();
 **अंतिम अपडेट:** 2026-03-13  
 **परीक्षित संस्करण:** Aspose.PSD for Java (नवीनतम रिलीज़)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

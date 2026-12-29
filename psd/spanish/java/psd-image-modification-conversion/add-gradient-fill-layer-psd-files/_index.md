@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar capa de relleno de degradado en archivos PSD con Java
 
 ## Introducción
@@ -202,13 +198,6 @@ R: Sí. Itere a través de `image.getLayers()`, verifique cada `FillLayer` para 
 R: Se requiere una licencia válida de Aspose.PSD para implementaciones en producción. Hay una prueba gratuita disponible para propósitos de evaluación.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Última actualización:** 2026-03-23  
 **Probado con:** Aspose.PSD for Java 24.11 (latest)  

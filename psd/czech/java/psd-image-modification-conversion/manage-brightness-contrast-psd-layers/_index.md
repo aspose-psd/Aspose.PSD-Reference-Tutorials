@@ -10,10 +10,6 @@ url: /cs/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit jas PSD Java – Správa jasu a kontrastu
 
 ## Úvod
@@ -158,10 +154,3 @@ A: Podporu pro Aspose.PSD můžete získat na jejich [support forum](https://for
 **Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

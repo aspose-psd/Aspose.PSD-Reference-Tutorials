@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Stream Kullanarak Görüntü Oluşturma
 
 ## giriiş
@@ -117,9 +113,3 @@ A2: Boyutlar özelleştirilebilir; Image.Create yöntemindeki parametreleri buna
 ### S5: Geçici lisanslar mevcut mu?
 
  Cevap5: Evet, geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

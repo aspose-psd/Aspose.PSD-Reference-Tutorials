@@ -7,10 +7,6 @@ weight: 29
 url: /es/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efectos de capa
 
 ## Introducción
@@ -60,9 +56,3 @@ Mejore sus archivos PSD con capas de trazos y patrones usando Aspose.PSD para .N
 Aprenda a ajustar la opacidad del efecto de sombra en Aspose.PSD para .NET con este completo tutorial.
 ### [Trabajar con modos de fusión en Aspose.PSD para .NET](./working-with-blend-modes/)
 Explore el poder de los modos de fusión en Aspose.PSD para .NET. Este tutorial lo guía en la aplicación de varios modos de fusión con ejemplos paso a paso.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

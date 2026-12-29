@@ -89,10 +89,6 @@ url: /id/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat efek gradien radial java dengan Aspose.PSD
 
 ## Pendahuluan
@@ -315,9 +311,3 @@ Aspose.PSD mendukung **50+** format input dan output—termasuk PSD, PSB, TIFF, 
 - [Buat Gradient Fill PSD dengan Java menggunakan Aspose.PSD – Tambahkan Lapisan Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Tambahkan Efek dengan Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Terapkan Color Overlay dan Atur Opasitas di Java dengan Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

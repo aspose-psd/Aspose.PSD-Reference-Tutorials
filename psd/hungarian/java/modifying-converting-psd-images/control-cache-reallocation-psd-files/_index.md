@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cache újraelosztásának vezérlése PSD fájlokban
 
 ## Bevezetés
@@ -177,10 +173,3 @@ A cache újraelosztásának vezérlése a **create PSD image java** alkalmazáso
 **Last Updated:** 2026-03-13  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pt/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Perfis ICC para Conversão de Cor no Aspose.PSD
 
 ## Introdução
@@ -136,13 +132,6 @@ R: Consulte o site do ICC, a página de recursos de cor da Adobe ou bibliotecas 
 R: Eles garantem cor consistente em diferentes dispositivos, simplificam a automação de fluxos de trabalho e reduzem o esforço manual de correspondência de cores.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Última atualização:** 2026-03-21  
 **Testado com:** Aspose.PSD para Java (mais recente)  

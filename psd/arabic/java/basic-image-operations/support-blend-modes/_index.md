@@ -58,10 +58,6 @@ url: /ar/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين شفافية الطبقة ودعم أوضاع الدمج في Aspose.PSD للـ Java
 
 في هذا البرنامج التعليمي ستكتشف **كيفية تعيين شفافية الطبقة** أثناء العمل مع أوضاع الدمج باستخدام Aspose.PSD للـ Java. سواء كنت بحاجة إلى إنشاء تركيبات جذابة بصريًا أو ببساطة تعديل شفافية طبقة، فإن إتقان ميزة `set layer opacity` يتيح لك ضبط كل عنصر بصري في ملفات PSD الخاصة بك بدقة. سنستعرض تحميل ملفات PSD، تطبيق الشفافية، وتصدير النتائج إلى PNG — كل ذلك مع شفرة واضحة جاهزة للإنتاج.
@@ -184,15 +180,8 @@ im.save(pngExportPath50, saveOptions);
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.12 (أحدث نسخة وقت كتابة المقال)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تصدير PSD إلى PNG وإضافة طبقة عادية جديدة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [تعيين شفافية التعبئة لطبقات PSD باستخدام Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [تطبيق تأثيرات الطبقة في ملفات PSD باستخدام Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

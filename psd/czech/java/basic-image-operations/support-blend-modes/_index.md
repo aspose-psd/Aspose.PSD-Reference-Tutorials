@@ -58,10 +58,6 @@ url: /cs/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení neprůhlednosti vrstvy a podpora režimů prolnutí v Aspose.PSD pro Java
 
 V tomto tutoriálu objevíte **how to set layer opacity** při práci s režimy prolnutí pomocí Aspose.PSD pro Java. Ať už potřebujete vytvořit poutavé kompozice nebo jen upravit průhlednost vrstvy, ovládnutí funkce `set layer opacity` vám umožní jemně doladit každý vizuální prvek ve vašich PSD souborech. Provedeme vás načítáním PSD souborů, aplikací neprůhlednosti a exportem výsledků do PNG – vše s jasným, připraveným k produkci kódem.
@@ -184,15 +180,8 @@ Díky tomuto průvodci nyní víte, jak **nastavit neprůhlednost vrstvy**, expo
 **Testováno s:** Aspose.PSD for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Exportovat PSD do PNG a přidat novou běžnou vrstvu pomocí Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Nastavit neprůhlednost výplně pro vrstvy PSD s Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Použít efekty vrstev v PSD souborech pomocí Javy](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

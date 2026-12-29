@@ -11,10 +11,6 @@ url: /id/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Layer Isi Warna ke File PSD menggunakan Java
 
 ## Perkenalan
@@ -145,10 +141,3 @@ Anda kini tahu **cara menambahkan isian** ke dokumen Photoshop secara terprogram
 **Terakhir Diperbarui:** 2026-03-02
 **Diuji Dengan:** Aspose.PSD untuk Java 24.11 (versi terbaru pada saat penulisan)
 **Pengarang:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

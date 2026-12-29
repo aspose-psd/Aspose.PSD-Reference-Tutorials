@@ -34,10 +34,6 @@ url: /zh/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过设置路径使用 Aspose.PSD 创建 PSD 图像 Java
 
 ## 介绍
@@ -225,15 +221,8 @@ image.save();
 **测试于：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.PSD for Java 中使用流创建图像](/psd/java/image-editing/create-image-using-stream/)
 - [使用 Aspose.PSD 简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [使用 Aspose.PSD 验证图像透明度 Java](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

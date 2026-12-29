@@ -68,10 +68,6 @@ url: /ko/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 이미지 조작 – 런타임에 Aspose.PSD로 효과 추가
 
 ## 소개
@@ -189,9 +185,3 @@ A: 예, 무료 체험판은 [여기](https://releases.aspose.com/)에서 확인�
 - [Aspose.PSD for Java에서 그라디언트 효과 적용 방법](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java에서 패턴 오버레이 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD for Java에서 내부 그림자 추가 – 고급 레이어 효과](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

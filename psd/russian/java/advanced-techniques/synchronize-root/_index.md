@@ -35,10 +35,6 @@ url: /ru/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Потокобезопасный поток Java – Синхронизация корня с Aspose.PSD
 
 ## Введение
@@ -167,14 +163,8 @@ A5: Чтобы получить временную лицензию, перей�
 **Тестировано с:** Aspose.PSD for Java (latest release)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Загрузка изображений из потока с Aspose.PSD для Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Сохранение изображений в поток с Aspose.PSD для Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Создание изображения с использованием потока в Aspose.PSD для Java](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek létrehozása Stream használatával az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -117,9 +113,3 @@ A2: A méretek testreszabhatók; állítsa be ennek megfelelően az Image.Create
 ### 5. kérdés: Rendelkezésre állnak ideiglenes licencek?
 
  V5: Igen, beszerezhet ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /hu/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerű átméretezés az Aspose.PSD‑vel – Java képfeldolgozó könyvtár
 
 ## Bevezetés
@@ -205,10 +201,3 @@ Ebben az útmutatóban bemutattuk, hogyan tesz egy **java image manipulation lib
 - [Kép átméretezése Java - Resize Type enumeráció használata az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Magas minőségű képméretezés bicubic resamplerrel az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Hogyan konvertáljunk PSD-t PNG-re és méretezzünk arányosan az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suporte a diferentes tipos de assinatura em Aspose.PSD para .NET
 
 ## Introdução
@@ -85,10 +81,3 @@ Parabéns! Você ofereceu suporte com sucesso a diferentes tipos de assinatura n
 ### Q5: Procurando uma licença temporária?
 
  A5: Obtenha uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

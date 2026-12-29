@@ -72,10 +72,6 @@ url: /hu/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése betűtípusokkal és a betűtípus-gyorsítótár kényszerítése – Aspose.PSD Java
 
 ## Bevezetés
@@ -194,8 +190,6 @@ Most már megtanulta, hogyan **PSD mentése betűtípusokkal** a betűtípus‑g
 **Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -219,11 +213,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Hiányzó betűtípusok cseréje PSD fájlokban az Aspose.PSD for Java használatával](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Hogyan mentsünk PSD-t PNG-ként, és cseréljünk hiányzó betűtípusokat Java-ban az Aspose segítségével](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [PSD kép létrehozása az Aspose.PSD for Java-val – Gyorsítótár újraelosztásának vezérlése](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /cs/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora Lspf Resource v souborech PSD pomocí Java
 
 ## Zavedení
@@ -188,9 +184,3 @@ Pokud změny neověříte, existuje riziko, že nastavení nemusí být aplikov�
 
 ### Mohu po uložení souboru vrátit zpět změny provedené v LspfResource?  
 Jakmile je soubor uložen, nelze změny přímo vrátit zpět. Můžete však znovu načíst původní soubor a znovu použít změny podle potřeby.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

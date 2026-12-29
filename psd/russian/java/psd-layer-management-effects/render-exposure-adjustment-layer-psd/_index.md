@@ -14,10 +14,6 @@ url: /ru/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отрисовка слоя корректировки экспозиции в PSD‑файлах – Java
 
 ## Введение
@@ -180,10 +176,3 @@ A: Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corres
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.PSD for Java 24.10  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

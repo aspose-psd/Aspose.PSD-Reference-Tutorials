@@ -14,10 +14,6 @@ url: /sv/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade PSD-lagerfunktioner och effekter
 
 ## Introduktion
@@ -132,10 +128,3 @@ Effektiv manipulation av PSD-filer är nyckeln till att förbättra ditt arbetsf
 **Senast uppdaterad:** 2026-05-04  
 **Testad med:** Aspose.PSD for Java 24.12 (latest)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

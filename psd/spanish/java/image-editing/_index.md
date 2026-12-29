@@ -40,10 +40,6 @@ url: /es/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar imágenes – Edición de imágenes
 
 ## Introducción
@@ -142,15 +138,8 @@ R: Usa las APIs de streaming, elimina los objetos intermedios rápidamente y lim
 **Probado con:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo aplicar efecto de superposición en Aspose.PSD para Java](/psd/java/image-editing/color-overlay-effect/)
 - [Recortar imagen por rectángulo en Aspose.PSD para Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Crear metadatos XMP con Aspose.PSD para Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /pl/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień przezroczystość warstwy PSD przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -136,10 +132,3 @@ A: Zapoznaj się ze szczegółową dokumentacją [tutaj](https://reference.aspos
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

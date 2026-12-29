@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Gölge Efektlerini Destekleme
 
 ## giriiş
@@ -115,9 +111,3 @@ C2: Evet, Aspose.PSD for .NET, çok çeşitli PSD dosya formatlarını destekley
 ### S5: Satın almadan önce Aspose.PSD for .NET'i ücretsiz deneyebilir miyim?
 
  C5: Evet, ücretsiz deneme sürümünü şuradan indirebilirsiniz:[sürümler sayfası](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /vi/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thumbnail từ PSD trong Java
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ A: Có, Aspose.PSD có thể được sử dụng trong cả dự án cá nhân 
 - [Cách chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Lưu PSD dưới dạng JPEG và hỗ trợ màu RGB với Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình và các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

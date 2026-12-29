@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnost časové osy obrázku PSD v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -91,9 +87,3 @@ Odpověď 1: Ano, Aspose.PSD for .NET je kompatibilní s různými frameworky .N
 ### Q5: Kde najdu podrobnou dokumentaci k Aspose.PSD pro .NET?
 
  A5: Prozkoumejte komplexní dokumentaci[zde](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

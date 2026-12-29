@@ -35,10 +35,6 @@ url: /hu/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szálbiztos Java adatfolyam – Gyökér szinkronizálása az Aspose.PSD-vel
 
 ## Bevezetés
@@ -167,15 +163,8 @@ A5: Ideiglenes licencért látogasson el [ide](https://purchase.aspose.com/tempo
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Képek betöltése adatfolyamból az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Képek mentése adatfolyamba az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Kép létrehozása adatfolyam használatával az Aspose.PSD for Java-ban](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ url: /es/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen PSD en Java estableciendo la ruta con Aspose.PSD
 
 ## Introducción
@@ -226,15 +222,8 @@ Hemos cubierto cada paso necesario para **create psd image java** estableciendo 
 **Probado con:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear imagen usando Stream en Aspose.PSD para Java](/psd/java/image-editing/create-image-using-stream/)
 - [Redimensionamiento simple con Aspose.PSD – Biblioteca de manipulación de imágenes Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Verificar transparencia de imagen Java con Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

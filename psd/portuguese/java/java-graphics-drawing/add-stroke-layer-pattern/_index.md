@@ -82,10 +82,6 @@ url: /pt/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar padrão a uma camada em Java
 
 ## Introdução
@@ -290,10 +286,3 @@ Agora você aprendeu como adicionar um padrão a uma camada em Java usando o Asp
 - [Renderizar Camada de Preenchimento de Padrão de Arquivos PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Sobreposição de Padrão PSD: Adicionar Efeitos com Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Como Alterar a Cor do Traço em Java Usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghapus File Cache Font di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -99,9 +95,3 @@ J2: Jika memungkinkan, disarankan untuk menghapus file cache font untuk mencegah
 ### Q5: Dapatkah saya membeli Aspose.PSD untuk .NET?
 
  A5: Tentu saja! Mengunjungi[Di Sini](https://purchase.aspose.com/buy) untuk menjelajahi opsi pembelian Aspose.PSD untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

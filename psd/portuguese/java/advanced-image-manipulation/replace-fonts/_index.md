@@ -74,10 +74,6 @@ url: /pt/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salvar psd como png – Substituir fontes ausentes em Java
 
 ## Introdução
@@ -213,10 +209,3 @@ Agora você viu um fluxo de trabalho completo de **salvar psd como png** em Java
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

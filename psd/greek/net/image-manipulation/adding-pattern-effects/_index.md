@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εφέ μοτίβων σε εικόνες στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -114,9 +110,3 @@ A4: Οι διαστάσεις του μοτίβου είναι ευέλικτε�
 ### Ε5: Μπορώ να χρησιμοποιήσω το Aspose.PSD για .NET σε εμπορικά έργα;
 
 A5: Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.PSD για .NET σε εμπορικά έργα. Για λεπτομέρειες αδειοδότησης, επισκεφθείτε[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

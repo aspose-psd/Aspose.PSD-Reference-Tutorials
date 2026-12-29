@@ -80,10 +80,6 @@ url: /ja/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでレイヤーにパターンを追加する方法
 
 ## はじめに
@@ -289,10 +285,3 @@ A: JDK がインストールされていることと、開発用の IDE が必�
 - [パターン塗りレイヤー PSD ファイルのレンダリング](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [パターンオーバーレイ PSD: Aspose.PSD for Java でエフェクトを追加](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD を使用した Java でのストロークカラー変更方法](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

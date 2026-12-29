@@ -10,10 +10,6 @@ url: /hu/java/psd-conversion/cropping-psd-converting-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PSD-t PNG-re vágással az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -114,10 +110,3 @@ Természetesen! Fedezze fel a könyvtár funkcióit egy ingyenes próbaverzióva
 **Utoljára frissítve:** 2026-03-21  
 **Tesztelve:** Aspose.PSD for Java 24.12 (a legújabb a megírás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

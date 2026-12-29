@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi các lớp PSD một cách lập trình – Thêm lớp Đổ màu (Java)
 
 Nếu bạn đang muốn **sửa đổi các lớp PSD một cách lập trình**, việc thêm các lớp đổ màu là một trong những cách nhanh nhất để làm phong phú tài liệu Photoshop mà không cần mở Photoshop. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để tạo một PSD mới, chèn các lớp đổ màu, gradient và pattern, và sau đó lưu kết quả — tất cả đều sử dụng Aspose.PSD cho Java.
@@ -154,10 +150,3 @@ Bạn đã học cách **sửa đổi các lớp PSD một cách lập trình** 
 **Cập nhật lần cuối:** 2026-03-04  
 **Đã kiểm tra với:** Aspose.PSD cho Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

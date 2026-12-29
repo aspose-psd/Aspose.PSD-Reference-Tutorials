@@ -9,10 +9,6 @@ url: /tr/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'de CMYK Kanal Mikseri Ayar Katmanı Oluşturma – Java
 
 Photoshop'un Kanal Mikseri, renk dengesini ince ayar yapmak için güçlü bir araçtır, ancak programlı olarak kullanmak göz korkutucu gelebilir. **Aspose.PSD for Java** ile **cmyk channel mixer** ayar katmanlarını doğrudan PSD dosyalarında oluşturabilirsiniz—Photoshop lisansı gerekmez. Bu öğreticide ortamı kurmaktan değiştirilmiş dosyayı kaydetmeye kadar bilmeniz gereken her şeyi adım adım göstereceğiz, böylece Java uygulamalarınızda renk karıştırma görevlerini otomatikleştirebilirsiniz.
@@ -165,10 +161,3 @@ Yardım ve destek için [forumlarından](https://forum.aspose.com/c/psd/34) fayd
 **Son Güncelleme:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.PSD for Java en son sürüm  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

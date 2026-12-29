@@ -14,10 +14,6 @@ keywords:
   - gradient overlay effect
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Gradient Overlay Java – Modify Gradient Overlay Effect in PSD using Java
 
 ## Introduction
@@ -192,10 +188,3 @@ A: A free evaluation license is sufficient for testing, but a purchased license 
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

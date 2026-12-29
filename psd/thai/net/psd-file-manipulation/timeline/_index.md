@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับไทม์ไลน์ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -114,9 +110,3 @@ A2: คลาสไทม์ไลน์ได้รับการออกแ�
 ### คำถามที่ 5: ประโยชน์หลักของการใช้ Aspose.PSD สำหรับ .NET คืออะไร
 
 A5: Aspose.PSD สำหรับ .NET นำเสนอความสามารถในการประมวลผลภาพขั้นสูง การจัดการไฟล์ PSD และการเรนเดอร์ประสิทธิภาพสูง
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Degrade Kaplama Efektini Destekleme
 
 ## giriiş
@@ -139,9 +135,3 @@ Cevap2: Evet, Degrade Kaplama dahil olmak üzere çeşitli efektleri tek bir kat
 ### S5: Aspose.PSD için nasıl destek alabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) topluluk desteği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

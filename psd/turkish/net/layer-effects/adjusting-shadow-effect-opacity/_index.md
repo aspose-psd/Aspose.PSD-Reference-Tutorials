@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Gölge Efekti Opaklığını Ayarlama
 
 ## giriiş
@@ -111,9 +107,3 @@ Cevap4: Evet, Aspose.PSD for .NET, hem .NET Framework hem de .NET Core ile uyuml
 ### S5: Aspose.PSD for .NET için topluluk desteğini nerede bulabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumları](https://forum.aspose.com/c/psd/34) topluluk desteği ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

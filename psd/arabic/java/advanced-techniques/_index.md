@@ -49,10 +49,6 @@ url: /ar/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى تدرج الرمادي في Java – تقنيات متقدمة
 
 ## مقدمة
@@ -176,8 +172,3 @@ Aspose.PSD يدعم **50+** طريقة لمعالجة الصور، يمكنه ا
 - [دروس معالجة الصور في Java - ضبط سطوع الصورة باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [كيفية تحويل PSD إلى TIFF وضبط التباين باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [كيفية ضبط جاما في معالجة الصور في Java باستخدام Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 裁切 PSD 文件
 
 ## 介紹
@@ -78,9 +74,3 @@ A3：是的，您可以透過免費試用來探索 Aspose.PSD。下載它[這裡
 ### Q5：我需要臨時許可證才能進行測試嗎？
 
  A5：是的，如果您需要臨時許可證，您可以獲得一個[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

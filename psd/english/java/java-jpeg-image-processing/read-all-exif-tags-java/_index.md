@@ -7,10 +7,6 @@ weight: 17
 url: /java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read All EXIF Tags in Java
 
 ## Introduction
@@ -71,10 +67,3 @@ Yes, you can get a free trial [here](https://releases.aspose.com/).
 Visit the Aspose.PSD forum [here](https://forum.aspose.com/c/psd/34) for any support queries.
 ### Do I need a license to use Aspose.PSD for Java?
 Yes, you can purchase a license [here](https://purchase.aspose.com/buy) or get a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

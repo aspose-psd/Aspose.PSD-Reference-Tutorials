@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Bir Görüntüyü Döndürme
 
 ## giriiş
@@ -86,9 +82,3 @@ Bu eğitimde Aspose.PSD for .NET kullanarak görüntüleri döndürmenin temelle
 ### S5: Aspose.PSD'yi ticari kullanım için satın alabilir miyim?
 
  Kesinlikle. Keşfedin[satın alma sayfası](https://purchase.aspose.com/buy) İhtiyaçlarınıza uygun bir lisans almak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

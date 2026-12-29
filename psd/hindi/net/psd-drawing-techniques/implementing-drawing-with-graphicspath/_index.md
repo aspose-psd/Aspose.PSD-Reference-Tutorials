@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में GraphicsPath के साथ ड्राइंग को क्रियान्वित करना
 
 ## परिचय
@@ -108,9 +104,3 @@ A4: हां, .NET के लिए Aspose.PSD फ़ोटोशॉप फ़�
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD का दस्तावेज़ कहां पा सकता हूं?
 
  A5: दस्तावेज़ उपलब्ध है[यहाँ](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

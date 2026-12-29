@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中支援外發光效果
 
 ## 介紹
@@ -120,9 +116,3 @@ A1：是的，Aspose.PSD支援廣泛的.NET框架，確保與各種開發環境�
 ### Q5：我可以購買 Aspose.PSD for .NET 嗎？
 
  A5：是的，探索授權選項並進行購買[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

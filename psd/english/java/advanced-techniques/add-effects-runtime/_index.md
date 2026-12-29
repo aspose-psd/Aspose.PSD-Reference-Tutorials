@@ -72,10 +72,6 @@ url: /java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Manipulation – Add Effects at Runtime with Aspose.PSD
 
 ## Introduction
@@ -200,9 +196,3 @@ A: Yes, you can explore the free trial version [here](https://releases.aspose.co
 - [How to Apply Gradient Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Add Pattern Overlay Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [How to Add Inner Shadow PSD Java – Advanced Layer Effects](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /zh/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PSD 中使用 Aspose.PSD for Java 绘制矩形
 
 ## 介绍
@@ -214,18 +210,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中绘制形状 – 基础图像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD 进行简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Aspose.PSD for Java 中按矩形裁剪图像](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

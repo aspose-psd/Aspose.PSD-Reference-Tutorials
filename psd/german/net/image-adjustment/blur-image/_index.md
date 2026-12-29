@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwischen eines Bildes in Aspose.PSD für .NET
 
 ## Einführung
@@ -103,9 +99,3 @@ A4: Absolut! Aspose.PSD bietet einen umfassenden Funktionsumfang, darunter Grö�
 ### F5: Wo kann ich Hilfe suchen oder mich mit der Aspose.PSD-Community verbinden?
 
  A5: Bei Fragen oder Diskussionen wenden Sie sich bitte an die[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

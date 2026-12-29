@@ -54,10 +54,6 @@ url: /pl/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD jako PNG przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -183,11 +179,3 @@ Zapisanie PSD jako PNG przy użyciu Aspose.PSD dla Javy to prosta, a jednocześn
 - [Konwertuj PSD do formatów rastrowych z Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Zapisz obrazy do strumienia z Aspose.PSD dla Javy](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Zapisz PSD jako PNG i zastosuj cień renderowania w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /id/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan pola ke lapisan di Java
 
 ## Pendahuluan
@@ -291,10 +287,3 @@ Anda kini telah mempelajari cara menambahkan pola ke lapisan di Java menggunakan
 - [Render Pattern Fill Layer Psd Files](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Tambahkan Efek dengan Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cara Mengubah Warna Garis Tepi Java Menggunakan Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

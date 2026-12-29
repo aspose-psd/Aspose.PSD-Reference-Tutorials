@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stroke Layer hozzáadása színátmenettel az Aspose.PSD for .NET-hez
 
 ## Bevezetés
@@ -125,9 +121,3 @@ Gratulálok! Sikeresen hozzáadott egy körvonal-réteget színátmenettel az As
 ### 5. kérdés: Hogyan vásárolhatok licencet az Aspose.PSD for .NET számára?
 
  V5: Vásárolhat licencet[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

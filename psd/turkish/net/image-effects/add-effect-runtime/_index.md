@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Çalışma Zamanında Efektler Ekleme
 
 ## giriiş
@@ -102,9 +98,3 @@ Cevap3: Aspose.PSD geniş bir efekt yelpazesi sunar, ancak desteklenen efektlere
 ### S5: Ek desteği ve topluluk tartışmalarını nerede bulabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) Destek ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

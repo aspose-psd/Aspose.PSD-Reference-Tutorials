@@ -71,10 +71,6 @@ url: /zh/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中任意角度旋转图像 – 高级图像处理
 
 ## 介绍
@@ -245,10 +241,3 @@ Aspose.PSD 提供真正的无损旋转，意味着像素数据永不重新编码
 - [如何在 Aspose.PSD for Java 中按特定角度旋转图像](./rotate-image-specific-angle/)
 - [在 Aspose.PSD for Java 中使用双三次重采样器实现高质量图像缩放](./implement-bicubic-resampler/)
 - [Aspose PSD 在 Java 中的字体替换 – 替换缺失字体](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

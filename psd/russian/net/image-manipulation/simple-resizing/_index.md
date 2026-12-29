@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Простое изменение размера изображений в Aspose.PSD для .NET
 
 ## Введение
@@ -95,9 +91,3 @@ image.Save(destName, new JpegOptions());
 ### Вопрос 5: Как я могу получить поддержку или связаться с сообществом Aspose.PSD для .NET?
 
  A5: Посетите[Форум Aspose.PSD для .NET](https://forum.aspose.com/c/psd/34) за поддержку сообщества и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

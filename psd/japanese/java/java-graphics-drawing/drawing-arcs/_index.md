@@ -73,10 +73,6 @@ url: /ja/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでグラフィックスの弧を描く方法
 
 ## はじめに
@@ -187,10 +183,3 @@ A: はい、ストリーミングアーキテクチャにより、最大 2 GB 
 - [Aspose.PSD for Java を使用して PSD に矩形を描画し保存する](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java で画像をリサイズ – 図形描画と基本画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD を使用した Java のストローク色変更方法](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

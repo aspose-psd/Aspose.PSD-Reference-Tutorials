@@ -83,10 +83,6 @@ url: /hi/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ PSD में पैटर्न ओवरले कैसे जोड़ें
 
 यदि आपको Java एप्लिकेशन से Photoshop (PSD) फ़ाइलों में **पैटर्न ओवरले** जोड़ने की आवश्यकता है, तो Aspose.PSD for Java इस कार्य को सरल बनाता है। इस ट्यूटोरियल में आप सीखेंगे कि PSD को कैसे लोड करें, उसके पैटर्न ओवरले सेटिंग्स को संपादित करें, और परिणाम को सहेजें—सभी स्पष्ट, प्रोडक्शन‑रेडी कोड के साथ। अंत तक आप समझेंगे कि पैटर्न ओवरले ब्रांडिंग, टेक्सचर निर्माण, और डायनेमिक इमेज जेनरेशन के लिए क्यों उपयोगी हैं।
@@ -264,11 +260,3 @@ A: हाँ, टेम्पररी लाइसेंस [Aspose टेम�
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD के साथ Java में कलर ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
 - [फ़िल कैसे जोड़ें: Java का उपयोग करके PSD फ़ाइलों में कलर फ़िल लेयर जोड़ें](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

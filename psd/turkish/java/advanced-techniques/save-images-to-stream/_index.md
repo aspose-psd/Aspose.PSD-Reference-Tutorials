@@ -7,10 +7,6 @@ weight: 16
 url: /tr/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile Görüntüleri Yayına Kaydetme
 
 ## giriiş
@@ -103,9 +99,3 @@ Cevap1: Evet, Aspose.PSD, profesyonel Java projelerinde verimli PSD dosyası man
 ### S5: Aspose.PSD for Java'nın tam sürümünü nereden satın alabilirim?
 
  Cevap5: Tam sürümü satın alın[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

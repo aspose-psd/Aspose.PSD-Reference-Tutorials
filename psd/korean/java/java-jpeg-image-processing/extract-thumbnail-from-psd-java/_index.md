@@ -49,10 +49,6 @@ url: /ko/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD에서 썸네일 추출하기 (Java)
 
 ## 소개
@@ -165,10 +161,3 @@ A: 예, Aspose.PSD는 라이선스 조건에 따라 개인 및 상업 프로젝�
 - [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 포맷으로 변환하는 방법](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java로 PSD를 JPEG로 저장하고 RGB 색상 지원](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

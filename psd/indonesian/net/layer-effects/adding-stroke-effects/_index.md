@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Efek Stroke ke Lapisan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -115,9 +111,3 @@ A4: Ya, Anda dapat mengulang beberapa file PSD dan menerapkan efek guratan mengg
 ### Q5: Dapatkah saya menggunakan versi uji coba sebelum membeli Aspose.PSD?
 
  A5: Tentu saja! Ambil itu[uji coba gratis](https://releases.aspose.com/) untuk mengeksplorasi kemampuan Aspose.PSD sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

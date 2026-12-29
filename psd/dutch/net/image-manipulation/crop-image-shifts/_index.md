@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen bijsnijden door verschuivingen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -111,10 +107,3 @@ A1: Ja, Aspose.PSD ondersteunt verschillende afbeeldingsindelingen, waardoor u a
 ### V5: Kan ik Aspose.PSD voor .NET rechtstreeks via de website kopen?
 
  A5: Ja, u kunt de bibliotheek veilig kopen via de[aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

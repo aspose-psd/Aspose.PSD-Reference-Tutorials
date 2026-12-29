@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementazione del disegno con GraphicsPath in Aspose.PSD per .NET
 
 ## Introduzione
@@ -108,9 +104,3 @@ A4: Sì, Aspose.PSD per .NET fornisce funzionalità per lavorare con i livelli n
 ### Q5: dove posso trovare la documentazione per Aspose.PSD per .NET?
 
  A5: La documentazione è disponibile[Qui](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

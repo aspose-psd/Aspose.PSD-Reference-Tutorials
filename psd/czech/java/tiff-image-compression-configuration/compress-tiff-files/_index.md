@@ -7,10 +7,6 @@ weight: 10
 url: /cs/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimujte soubory TIFF pomocí Aspose.PSD pro Java
 
 ## Zavedení
@@ -148,9 +144,3 @@ Aspose.PSD for Java primárně zpracovává soubory PSD, ale poskytuje rozsáhlo
 ### Jak komprese stupňů šedi ovlivňuje kvalitu obrazu?
 
 Komprese stupňů šedi snižuje počet barev v obrázku, což může vést ke snížení vizuálních detailů. U určitých typů obrázků je však tento kompromis minimální a může vést k výraznému zmenšení velikosti souboru.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฟล์และแบบอักษร
 
 ## การแนะนำ
@@ -48,9 +44,3 @@ url: /th/net/file-and-font-handling/
 สำรวจการจัดการแคชแบบอักษรทีละขั้นตอนใน Aspose.PSD สำหรับ .NET รับประกันการเรนเดอร์ที่แม่นยำด้วยไลบรารี .NET อันทรงพลังนี้ 
 ### [การลบไฟล์แคชแบบอักษรใน Aspose.PSD สำหรับ .NET](./remove-font-cache-files/)
 เพิ่มประสิทธิภาพ Aspose.PSD สำหรับ .NET ด้วยการลบไฟล์แคชแบบอักษร ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อการดำเนินการที่ราบรื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

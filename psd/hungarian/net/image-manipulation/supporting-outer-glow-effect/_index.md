@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A külső ragyogás hatásának támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -120,9 +116,3 @@ Gratulálok! Sikeresen implementálta az Outer Glow Effect-et az Aspose.PSD for 
 ### 5. kérdés: Megvásárolhatom az Aspose.PSD-t .NET-hez?
 
  5. válasz: Igen, fedezze fel a licencelési lehetőségeket, és vásároljon[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

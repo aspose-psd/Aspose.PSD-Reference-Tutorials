@@ -69,10 +69,6 @@ url: /hu/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazzon Mozgás Wiener Szűrőket az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -202,10 +198,3 @@ A: Az állítási rétegeket a betöltés során rasterizálják, így a szűrő
 
 - [PSD konvertálása GIF-re – Gaussi és Wiener Szűrők alkalmazása színes képekre az Aspose.PSD for Java segítségével](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Hogyan konvertáljunk PSD-t GIF-re az Aspose.PSD for Java használatával – Veszteséges tömörítő](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

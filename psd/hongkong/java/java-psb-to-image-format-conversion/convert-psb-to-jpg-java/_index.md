@@ -9,10 +9,6 @@ url: /zh-hant/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSB 轉換為 JPG（Java）
 
 ## 簡介
@@ -119,10 +115,3 @@ A：可以，透過在 `JpegOptions` 物件中設定 `Quality` 屬性即可。�
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

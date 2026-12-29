@@ -68,10 +68,6 @@ url: /cs/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit gradientové výplně v Javě s Aspose.PSD pro Java
 
 ## Úvod
@@ -206,11 +202,3 @@ A: Aspose.PSD podporuje export do PNG, JPEG, BMP, GIF a TIFF, což vám umožní
 - [Vytvořit gradientovou výplň PSD s Java pomocí Aspose.PSD – Přidat vrstvu gradientové výplně](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Jak přidat výplň: Přidat vrstvu barevné výplně do souborů PSD pomocí Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Jak přidat stín v PSD pomocí Java – Pokročilé efekty vrstev](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

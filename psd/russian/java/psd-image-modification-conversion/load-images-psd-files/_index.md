@@ -10,10 +10,6 @@ url: /ru/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать JPEG в PSD с помощью Aspose.PSD для Java
 
 ## Введение
@@ -191,10 +187,3 @@ A: Yes, after creating the `Layer` you can adjust `layer.setOpacity(float opacit
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

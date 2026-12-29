@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/manage-layer-creation-datet
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立新 PSD 圖層並管理建立日期時間
 
 ## 簡介
@@ -137,10 +133,3 @@ Aspose.PSD 是一套功能強大的程式庫，可程式化操作 Photoshop (PSD
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

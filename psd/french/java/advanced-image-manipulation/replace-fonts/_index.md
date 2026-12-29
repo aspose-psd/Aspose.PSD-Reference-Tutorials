@@ -75,10 +75,6 @@ url: /fr/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # enregistrer psd en png – Remplacer les polices manquantes en Java
 
 ## Introduction
@@ -216,10 +212,3 @@ Vous avez maintenant découvert un flux complet **enregistrer psd en png** en Ja
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

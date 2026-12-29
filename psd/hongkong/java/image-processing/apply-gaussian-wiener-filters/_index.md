@@ -45,10 +45,6 @@ url: /zh-hant/java/image-processing/apply-gaussian-wiener-filters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像處理教學 – 使用 Aspose.PSD 套用 Gaussian 與 Wiener 濾鏡
 
 ## 介紹
@@ -177,11 +173,3 @@ A5: 請參考 **[documentation](https://reference.aspose.com/psd/java/)** 取得
 - [逐步濾鏡 - 使用 Aspose.PSD for Java 套用 Motion Wiener 濾鏡](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [逐步濾鏡 - 套用 Median 與 Wiener 濾鏡 (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
 - [如何在 Aspose.PSD for Java 中濾鏡 PNG 檔案](/psd/java/optimizing-png-files/apply-filters-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar los efectos de estado de capa en Aspose.PSD para .NET
 
 ## Introducción
@@ -88,9 +84,3 @@ psdImage.Save(outputFile);
 ### P5: ¿Necesita ayuda o tiene preguntas?
 
  A5: Únete a la[Foro de la comunidad Aspose.PSD](https://forum.aspose.com/c/psd/34) para obtener ayuda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

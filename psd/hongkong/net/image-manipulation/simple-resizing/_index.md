@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中簡單調整圖片大小
 
 ## 介紹
@@ -95,9 +91,3 @@ A3：是的，您可以獲得 Aspose.PSD for .NET 的臨時許可證，以便在
 ### 問題 5：如何獲得 Aspose.PSD for .NET 的支援或與社群連結？
 
  A5：訪問[Aspose.PSD for .NET 論壇](https://forum.aspose.com/c/psd/34)以獲得社區支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

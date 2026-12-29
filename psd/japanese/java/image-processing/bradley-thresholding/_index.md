@@ -65,10 +65,6 @@ url: /ja/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでBradleyしきい値処理を使用して画像を二値化する方法
 
 ## はじめに
@@ -190,15 +186,8 @@ A: コミュニティサポートは [Aspose.PSD フォーラム](https://forum.
 **テスト環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java 画像処理チュートリアル - Aspose.PSD for Java で画像の明るさを調整する](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD を使用した Java 画像処理でガンマを調整する方法](/psd/java/advanced-techniques/adjust-gamma/)
 - [画像処理 Java ライブラリ: Aspose.PSD を使用したレイヤーの反転](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

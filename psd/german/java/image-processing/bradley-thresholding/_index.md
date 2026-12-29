@@ -69,10 +69,6 @@ url: /de/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in Java mit Bradley‑Schwellenwertverfahren binarisiert
 
 ## Einleitung
@@ -194,15 +190,8 @@ A: Besuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34) für
 **Getestet mit:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Java-Bildverarbeitungs‑Tutorial – Helligkeit eines Bildes mit Aspose.PSD für Java anpassen](/psd/java/advanced-techniques/adjust-brightness/)
 - [Wie man Gamma in der Java‑Bildverarbeitung mit Aspose.PSD anpasst](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java‑Bildverarbeitungsbibliothek: Ebene invertieren mit Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

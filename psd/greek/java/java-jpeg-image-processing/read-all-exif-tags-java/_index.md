@@ -7,10 +7,6 @@ weight: 17
 url: /el/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε όλες τις ετικέτες EXIF στην Java
 
 ## Εισαγωγή
@@ -71,9 +67,3 @@ for (int i = 0; i < image.getImageResources().length; i++) {
  Επισκεφθείτε το φόρουμ Aspose.PSD[εδώ](https://forum.aspose.com/c/psd/34) για τυχόν απορίες υποστήριξης.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PSD για Java;
  Ναι, μπορείτε να αγοράσετε άδεια[εδώ](https://purchase.aspose.com/buy) ή πάρτε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

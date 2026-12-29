@@ -39,10 +39,6 @@ url: /ar/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج الصور – تحرير الصور
 
 ## مقدمة
@@ -143,15 +139,8 @@ A: استخدم واجهات برمجة التطبيقات المتدفقة، و
 **تم الاختبار باستخدام:** Aspose.PSD for Java 24.12  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تطبيق تأثير التراكب في Aspose.PSD for Java](/psd/java/image-editing/color-overlay-effect/)
 - [اقتصاص الصورة بالمستطيل في Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [إنشاء بيانات XMP باستخدام Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

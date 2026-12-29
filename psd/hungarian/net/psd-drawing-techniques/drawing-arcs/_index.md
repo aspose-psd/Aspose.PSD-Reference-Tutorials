@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ívek rajzolása Aspose.PSD-vel .NET-hez
 
 ## Bevezetés
@@ -116,10 +112,3 @@ Gratulálok! Sikeresen megtanulta, hogyan kell íveket rajzolni az Aspose.PSD fo
 ### 5. kérdés: Kipróbálhatom ingyenesen az Aspose.PSD for .NET fájlt a vásárlás előtt?
 
  5. válasz: Igen, letölthet egy ingyenes próbaverziót[itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

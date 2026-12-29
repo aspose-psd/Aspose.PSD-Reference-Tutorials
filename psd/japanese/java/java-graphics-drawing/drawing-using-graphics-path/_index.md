@@ -58,10 +58,6 @@ url: /ja/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphics Path を使用して Java で画像を作成する方法
 
 ## はじめに
@@ -196,11 +192,3 @@ A: サポートやディスカッションは [Aspose’s forum](https://forum.a
 - [Aspose.PSD を使用してパスを設定し Java で PSD 画像を生成する](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Java で画像をリサイズ – シェイプ描画と基本画像操作](/psd/java/basic-image-operations/)
 - [画像に署名を追加 – Aspose.PSD for Java でキャンバスに画像を描画](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

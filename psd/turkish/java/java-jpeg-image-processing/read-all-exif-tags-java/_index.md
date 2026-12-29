@@ -7,10 +7,6 @@ weight: 17
 url: /tr/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'daki Tüm EXIF Etiketlerini Okuyun
 
 ## giriiş
@@ -71,9 +67,3 @@ Aspose.PSD for Java, PSD dosyalarını programlı olarak işlemek ve değiştirm
  Aspose.PSD forumunu ziyaret edin[Burada](https://forum.aspose.com/c/psd/34) herhangi bir destek sorgusu için.
 ### Aspose.PSD for Java'yı kullanmak için lisansa ihtiyacım var mı?
  Evet, lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy) veya geçici lisans alın[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /tr/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java görüntü işleme öğreticisi: 2‑ ve 7‑bit JPEG'leri destekleme
 
 ## Giriş
@@ -185,11 +181,3 @@ A: Evet, kütüphaneyi satın almadan önce değerlendirmek için bir [ücretsiz
 - [Görüntü İşleme Java – CMYK ile JPEG-LS Desteği](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [PSD'yi JPEG olarak kaydet ve Aspose.PSD Java ile RGB Renk Desteği](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение разрешения PNG java с помощью Aspose.PSD
 
 ## Введение
@@ -134,10 +130,3 @@ A: Aspose.PSD for Java поддерживает JDK 8‑21.
 **Last Updated:** 2026-03-18  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

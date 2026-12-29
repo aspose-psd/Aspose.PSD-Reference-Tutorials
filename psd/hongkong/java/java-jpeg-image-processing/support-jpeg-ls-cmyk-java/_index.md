@@ -8,10 +8,6 @@ url: /zh-hant/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像處理 Java：支援 JPEG‑LS 與 CMYK
 
 ## 介紹
@@ -145,10 +141,3 @@ JPEG-LS 是針對連續色調影像的無損/近無損壓縮標準。
 **Last Updated:** 2026-01-27  
 **Tested With:** Aspose.PSD for Java（最新發行版）  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

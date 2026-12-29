@@ -47,10 +47,6 @@ url: /zh/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 PSD 转换为 BMP 并使用 Java 绘制
 
 ## 介绍
@@ -151,9 +147,3 @@ A: 请浏览 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) 获取社区�
 - [如何在 Aspose.PSD for Java 中创建径向渐变效果](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [使用 Aspose.PSD for Java 在 PSD 中绘制并保存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

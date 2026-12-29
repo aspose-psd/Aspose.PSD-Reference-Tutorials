@@ -78,10 +78,6 @@ url: /pl/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować prostokąt na obrazie przy użyciu Aspose.PSD for Java
 
 ## Wprowadzenie
@@ -214,11 +210,3 @@ Teraz wiesz **how to draw rectangle** na obrazie przy użyciu Aspose.PSD for Jav
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
 - [Add Signature to Image – Draw Image on Canvas with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Crop Image by Rectangle with Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

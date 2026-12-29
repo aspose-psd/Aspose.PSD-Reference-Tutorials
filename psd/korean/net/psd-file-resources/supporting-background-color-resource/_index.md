@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 배경색 리소스 지원
 
 ## 소개
@@ -95,9 +91,3 @@ A2: 예, 상업용 및 비상업적 프로젝트 모두에서 Aspose.PSD를 사�
 ### Q5: 임시면허는 어떻게 취득하나요?
 
  A5: 다음 단계를 따르세요.[임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

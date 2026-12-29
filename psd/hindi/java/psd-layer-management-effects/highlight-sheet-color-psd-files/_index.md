@@ -14,10 +14,6 @@ url: /hi/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java का उपयोग करके PSD फ़ाइलों में शीट रंग को हाइलाइट करें
 
 ## परिचय
@@ -150,10 +146,3 @@ A: बिल्कुल। `im.getLayers()` पर लूप करें औ�
 **अंतिम अद्यतन:** 2026-04-03  
 **परीक्षण किया गया:** Aspose.PSD 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

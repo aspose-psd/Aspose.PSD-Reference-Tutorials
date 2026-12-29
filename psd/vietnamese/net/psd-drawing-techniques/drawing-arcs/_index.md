@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ cung bằng Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -116,10 +112,3 @@ Chúc mừng! Bạn đã học thành công cách vẽ vòng cung bằng Aspose.
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.PSD cho .NET miễn phí trước khi mua không?
 
  Câu trả lời 5: Có, bạn có thể tải xuống bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

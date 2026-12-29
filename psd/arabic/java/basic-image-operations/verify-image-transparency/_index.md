@@ -31,10 +31,6 @@ url: /ar/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من شفافية الصورة Java باستخدام Aspose.PSD
 
 ## المقدمة
@@ -160,15 +156,8 @@ if (opacity == 0) {
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [كيفية رسم الأشكال Java – عمليات الصورة الأساسية](/psd/java/basic-image-operations/)
 - [تغيير الحجم البسيط باستخدام Aspose.PSD – مكتبة معالجة صور Java](/psd/java/basic-image-operations/simple-resizing/)
 - [تغيير حجم الصورة Java - باستخدام تعداد نوع التغيير في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

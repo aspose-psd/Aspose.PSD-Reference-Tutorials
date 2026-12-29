@@ -57,10 +57,6 @@ url: /tr/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile Java'da Gölge Rengini Değiştir
 
 ## Giriş
@@ -203,15 +199,8 @@ C: Herhangi bir destek sorusu için topluluk forumuna [buradan](https://forum.as
 **Test Edilen:** Aspose.PSD for Java 24.10  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java Görüntü İşleme - Aspose.PSD for Java ile Çalışma Zamanında Efekt Ekle](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD'yi PNG olarak kaydet ve Aspose.PSD for Java'da Rendering Drop Shadow uygula](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Java'da Görüntüyü Bulanıklaştır - Aspose.PSD – Blur Efekti Ekle](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

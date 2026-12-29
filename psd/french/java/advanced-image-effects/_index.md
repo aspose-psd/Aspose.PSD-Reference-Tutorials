@@ -69,10 +69,6 @@ url: /fr/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un remplissage de dégradé java avec Aspose.PSD pour Java
 
 ## Introduction
@@ -207,11 +203,3 @@ A : Aspose.PSD prend en charge l'exportation vers PNG, JPEG, BMP, GIF et TIFF,
 - [Créer un remplissage de dégradé PSD avec Java en utilisant Aspose.PSD – Ajouter un calque de remplissage de dégradé](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Comment ajouter un remplissage : Ajouter un calque de remplissage de couleur aux fichiers PSD en utilisant Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Comment ajouter une ombre dans PSD en utilisant Java – Effets avancés de calque](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

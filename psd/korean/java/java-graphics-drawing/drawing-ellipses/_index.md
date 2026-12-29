@@ -48,10 +48,6 @@ url: /ko/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD 라이브러리를 사용하여 Java에서 타원 그리기
 
 ## 소개
@@ -178,11 +174,3 @@ A: 예, 이 라이브러리는 고처리량 서버 환경을 위해 설계되었
 - [Aspose.PSD for Java를 사용하여 PSD에 사각형 그리기 및 저장](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

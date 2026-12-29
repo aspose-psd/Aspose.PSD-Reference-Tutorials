@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة لملف PSD باستخدام Java – إنشاء صور مصغرة من PSD
 
 ## المقدمة
@@ -194,13 +190,6 @@ Aspose.PSD هي مكتبة Java تسمح للمطورين بالعمل مع مل
 
 **س: هل تتعامل المكتبة بفعالية مع ملفات PSD الكبيرة؟**  
 ج: نعم، تستخدم Aspose.PSD التحميل الكسول وإدارة الذاكرة المحسّنة للعمل مع ملفات كبيرة دون استنزاف مساحة الـ heap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

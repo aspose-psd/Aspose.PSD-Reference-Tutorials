@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání efektů tahu do vrstev v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -115,9 +111,3 @@ A4: Ano, můžete procházet více soubory PSD a použít efekt tahu pomocí pod
 ### Q5: Mohu použít zkušební verzi před zakoupením Aspose.PSD?
 
  A5: Určitě! Chyťte se[zkušební verze zdarma](https://releases.aspose.com/) prozkoumat možnosti Aspose.PSD před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /id/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Gambar
 
 ## Perkenalan
@@ -120,9 +116,3 @@ Jelajahi kekuatan Efek Cahaya Luar di Aspose.PSD untuk .NET. Tingkatkan desain g
 Kuasai seni rendering Efek Gradient Overlay di Aspose.PSD untuk .NET. Tingkatkan keterampilan desain grafis Anda dengan tutorial langkah demi langkah ini.
 ### [Mendukung Efek Gradient Overlay di Aspose.PSD untuk .NET](./supporting-gradient-overlay-effect/)
 Tingkatkan grafis di .NET dengan Aspose.PSD. Tutorial ini memandu Anda dalam mendukung Efek Gradient Overlay.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

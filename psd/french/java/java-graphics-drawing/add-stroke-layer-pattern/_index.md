@@ -82,10 +82,6 @@ url: /fr/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un motif à un calque en Java
 
 ## Introduction
@@ -291,10 +287,3 @@ Vous avez maintenant appris comment ajouter un motif à un calque en Java avec A
 - [Rendu du calque de remplissage de motif PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Superposition de motif PSD : ajouter des effets avec Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Comment changer la couleur du contour en Java avec Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

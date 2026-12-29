@@ -7,12 +7,7 @@ weight: 28
 url: /hi/net/psd-drawing-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD ड्राइंग तकनीक
-
 
 ## परिचय
 
@@ -67,9 +62,3 @@ Aspose.PSD के साथ .NET में आयत बनाने की क�
 .NET के लिए Aspose.PSD के साथ अपनी कलात्मक क्षमता को अनलॉक करें! ग्राफिक्स का उपयोग करके रचनात्मक ड्राइंग के लिए हमारे ट्यूटोरियल का पालन करें।
 ### [.NET के लिए Aspose.PSD में GraphicsPath के साथ ड्राइंग को क्रियान्वित करना](./implementing-drawing-with-graphicspath/)
 GraphicsPath के साथ ड्राइंग पर इस चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.PSD की शक्ति का अन्वेषण करें। उन्नत फ़ोटोशॉप फ़ाइल हेरफेर के साथ अपने .NET अनुप्रयोगों को बेहतर बनाएँ।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

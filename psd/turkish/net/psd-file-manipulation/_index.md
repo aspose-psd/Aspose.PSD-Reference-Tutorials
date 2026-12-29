@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Dosyası İşleme
 
 ## giriiş
@@ -83,9 +79,3 @@ Aspose.PSD for .NET'i kullanarak PSD dosyalarını zahmetsizce nasıl kırpacağ
 Çok yönlü bir araç seti olan Aspose.PSD ile .NET'te PSD dosyası kırpma sanatını keşfedin. Görüntü işleme oyununuzu zahmetsizce yükseltin.
 ### [Aspose.PSD for .NET ile Görüntüleri Çok İş parçacıklı Ortamda Dışa Aktarma](./export-images-multi-thread/)
 Aspose.PSD ile .NET görüntü işlemeyi geliştirin: Görüntüleri çok iş parçacıklı bir ortamda dışa aktarın. Performansı ve verimliliği zahmetsizce artırın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

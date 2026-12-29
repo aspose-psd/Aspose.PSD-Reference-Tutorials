@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding opslaan als PSD met Java met Aspose.PSD
 
 ## Hoe een afbeelding opslaan als PSD met Java
@@ -165,10 +161,3 @@ Je weet nu hoe je **save image as PSD** kunt uitvoeren met Java, hoe je **set PS
 **Laatst bijgewerkt:** 2026-03-23  
 **Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

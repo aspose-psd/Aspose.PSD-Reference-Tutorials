@@ -9,10 +9,6 @@ url: /nl/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-laagbeheer en effecten
 
 ## Inleiding
@@ -111,10 +107,3 @@ A: Een proeflicentie werkt voor evaluatie, maar een volledige commerciële licen
 **Laatst bijgewerkt:** 2026-03-31  
 **Getest met:** Aspose.PSD for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

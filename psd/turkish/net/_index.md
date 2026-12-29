@@ -6,10 +6,6 @@ url: /tr/net/
 description: Aspose.PSD for .NET eğitimleriyle görüntü kalitesini zahmetsizce geliştirin. Görüntü işlemede, PSD dosyası işlemede, metin ve yazı tipi işlemede ve daha fazlasında ustalaşın.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile ilgili Kapsamlı Eğitimler ve Örnekler
 
 ## giriiş
@@ -105,9 +101,3 @@ Eğitimlerimizle Aspose.PSD for .NET'in potansiyelini ortaya çıkarın! Temel �
 Aspose.PSD for .NET'te dinamik görüntü iyileştirmelerinde ustalaşın. Çalışma zamanında çarpıcı efektler ekleme, üst üste bindirme ve işleme hakkındaki eğitimlerle görüntü işleme becerilerinizi geliştirin.
 ### [PSD Dosya Kaynakları](./psd-file-resources/)
 Eğitimlerimizle Aspose.PSD for .NET'in tüm potansiyelini ortaya çıkarın. Arka plan rengine, kenarlık bilgilerine, çalışma yoluna ve siyah beyaz kaynaklara sorunsuz bir şekilde hakim olun. 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقة تعديل المستويات في PSD
 
 ## المقدمة
@@ -134,10 +130,3 @@ im.save(psdPathAfterChange);
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.PSD latest version (Java)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

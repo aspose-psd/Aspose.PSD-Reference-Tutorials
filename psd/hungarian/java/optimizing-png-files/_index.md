@@ -10,10 +10,6 @@ url: /hu/java/optimizing-png-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tömörítsük a PNG fájlokat az Aspose.PSD for Java-val
 
 ## Bevezetés
@@ -113,10 +109,3 @@ A: Igen, egy érvényes Aspose.PSD licenc szükséges a kereskedelmi telepítés
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.PSD 2026.1 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

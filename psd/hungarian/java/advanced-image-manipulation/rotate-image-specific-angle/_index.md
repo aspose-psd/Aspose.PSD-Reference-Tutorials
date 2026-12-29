@@ -75,10 +75,6 @@ url: /hu/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan forgassunk képet egy adott szögben az Aspose.PSD for Java segítségével
 
 Ha **hogyan forgassunk képet** programozottan egy Java‑alkalmazásban kell, az Aspose.PSD for Java tiszta, nagy teljesítményű API‑t kínál, amely elvégzi a nehéz munkát. Akár egy fotószerkesztőt épít, miniatűröket generál, vagy webszolgáltatás számára készít eszközöket, a kép pontos fokban történő forgatása gyakori igény. Ebben az oktatóanyagban végigvezetünk a teljes folyamaton – a PSD‑fájl betöltésétől a forgatott eredmény mentéséig – miközben kiemeljük a legjobb gyakorlatokat, például a gyorsítótárazást és a háttérkezelést.
@@ -216,8 +212,6 @@ A: Igen, látogasd meg a [Aspose.PSD fórumot](https://forum.aspose.com/c/psd/34
 **Tesztelve a következővel:** Aspose.PSD for Java 24.11 (legújabb a kiírás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -227,7 +221,3 @@ image.save(destName, new JpegOptions());
 - [Kiváló minőségű képméretezés bicubic resamplerrel az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Kép átméretezése Java‑ban – Resize Type enumeráció használata az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Kép elmosása Java‑ban az Aspose.PSD‑vel – Elmosási effektus hozzáadása](/psd/java/advanced-techniques/blur-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

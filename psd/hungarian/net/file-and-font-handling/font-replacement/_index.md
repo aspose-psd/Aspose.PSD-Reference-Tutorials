@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípuscsere az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -100,9 +96,3 @@ A3: Abszolút! Egyéni betűtípusokat adhat meg a betűkészletcsere folyamata 
 ### 5. kérdés: Támogatja az Aspose.PSD a betűtípusok cseréjét rétegeffektusokkal rendelkező szövegrétegeknél?
 
 5. válasz: Igen, az Aspose.PSD for .NET támogatja a szövegrétegek betűtípus-cseréjét rétegeffektusokkal, így biztosítva az átfogó betűtípuskezelést.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

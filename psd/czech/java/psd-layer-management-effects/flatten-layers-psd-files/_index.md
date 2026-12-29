@@ -13,10 +13,6 @@ url: /cs/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmenšení velikosti souboru PSD zploštěním vrstev – Aspose.PSD Java
 
 ## Úvod
@@ -159,9 +155,3 @@ A: Aspose.PSD umožňuje sloučit libovolné vrstvy bez ohledu na jejich pořad�
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

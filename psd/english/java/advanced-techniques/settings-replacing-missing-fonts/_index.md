@@ -32,10 +32,6 @@ schemas:
     answer: Aspose.PSD for Java supports Java 8 and later.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Replace Fonts in PSD Files with Aspose.PSD for Java
 
 In modern Java development, **how to replace fonts** in a Photoshop (PSD) file is a common challenge that can break the visual layout of your designs. Aspose.PSD for Java offers a robust API that automates font substitution, letting you keep your images looking exactly as intended. This guide walks you through every step—from setting up the environment to saving the final PNG—so you can handle missing fonts in PSD files with confidence.
@@ -160,17 +156,8 @@ A5: Get a temporary license on the [Aspose.PSD temporary license page](https://p
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Convert PSD to PNG with Color Overlay – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

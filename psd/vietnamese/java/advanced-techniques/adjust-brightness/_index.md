@@ -75,10 +75,6 @@ url: /vi/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh độ sáng của hình ảnh với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -228,11 +224,3 @@ Cuối cùng, lưu hình ảnh đã chỉnh sửa bằng `TiffOptions` đã ch�
 - [Thư viện Xử lý Ảnh Java: Đảo ngược Lớp bằng Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Chuyển ảnh sang Đen trắng bằng Aspose.PSD cho Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Cách Xoay ảnh ở góc cụ thể với Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 이미지 확장 및 자르기
 
 ## 소개
@@ -104,9 +100,3 @@ A1: 예, Aspose.PSD는 JPEG, PNG, GIF 등을 포함한 광범위한 이미지 �
 ### Q5: .NET용 Aspose.PSD를 어디서 구입할 수 있나요?
 
  A5: 도서관은 다음에서 구입할 수 있습니다.[Aspose.PSD 구매 페이지](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

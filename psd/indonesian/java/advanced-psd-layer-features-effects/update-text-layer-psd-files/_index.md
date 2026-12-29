@@ -70,10 +70,6 @@ url: /id/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengedit Lapisan Teks PSD Tanpa Photoshop Menggunakan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ A: Anda dapat mengajukan pertanyaan dan mencari dukungan di **[forum Aspose](htt
 - [aspose psd java: Adjust Text Layer Bound Box in PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Render Text with Different Colors in Text Layer using Aspose.PSD for Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Add Text Layer on Runtime in PSD Files using Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

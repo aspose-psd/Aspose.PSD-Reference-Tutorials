@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh độ mờ của hiệu ứng đổ bóng trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -111,9 +107,3 @@ Câu trả lời 4: Có, Aspose.PSD cho .NET tương thích với cả .NET Fram
 ### Câu hỏi 5: Tôi có thể tìm sự hỗ trợ của cộng đồng cho Aspose.PSD dành cho .NET ở đâu?
 
  A5: Tham quan[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) để được cộng đồng hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

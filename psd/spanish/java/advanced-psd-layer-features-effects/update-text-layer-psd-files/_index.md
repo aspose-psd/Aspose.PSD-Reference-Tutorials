@@ -69,10 +69,6 @@ url: /es/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar capas de texto PSD sin Photoshop usando Aspose.PSD para Java
 
 ## Introducción
@@ -211,11 +207,3 @@ R: Puede hacer preguntas y buscar soporte en el **[foro de Aspose](https://forum
 - [aspose psd java: Ajustar el cuadro delimitador de capa de texto en PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Renderizar texto con diferentes colores en capa de texto usando Aspose.PSD para Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Agregar capa de texto en tiempo de ejecución en archivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ko/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PSD 파일에서 Lspf 리소스 지원
 
 ## 소개
@@ -188,9 +184,3 @@ PSD 파일의 LspfResource는 합성, 위치 및 투명도 보호와 같은 레�
 
 ### 파일을 저장한 후 LspfResource에 대한 변경 사항을 취소할 수 있나요?  
 파일이 저장되면 변경 사항을 직접 취소할 수 없습니다. 그러나 원본 파일을 다시 로드하고 필요에 따라 변경 사항을 다시 적용할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

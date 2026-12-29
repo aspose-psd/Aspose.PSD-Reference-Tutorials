@@ -82,10 +82,6 @@ url: /tr/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da katmana desen ekleme
 
 ## Giriş
@@ -291,10 +287,3 @@ Artık Aspose.PSD kullanarak Java'da katmana desen eklemeyi öğrendiniz. Yukar�
 - [Desen Dolgu Katmanını İşleme](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Desen Katmanı PSD: Aspose.PSD for Java ile Efekt Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java'da Stroke Rengini Değiştirme Aspose.PSD Kullanarak](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

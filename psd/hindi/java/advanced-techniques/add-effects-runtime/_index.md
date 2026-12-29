@@ -70,10 +70,6 @@ url: /hi/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java इमेज मैनिपुलेशन – रनटाइम पर प्रभाव जोड़ें Aspose.PSD के साथ
 
 ## परिचय
@@ -198,9 +194,3 @@ A: हाँ, आप फ्री ट्रायल संस्करण [य�
 - [Aspose.PSD for Java में ग्रेडिएंट इफ़ेक्ट कैसे लागू करें](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java में पैटर्न ओवरले इफ़ेक्ट जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD for Java में इंटीर शैडो कैसे जोड़ें – उन्नत लेयर इफ़ेक्ट्स](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

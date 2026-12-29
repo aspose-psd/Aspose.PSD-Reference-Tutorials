@@ -82,10 +82,6 @@ url: /el/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μοτίβο σε στρώση στη Java
 
 ## Εισαγωγή
@@ -290,10 +286,3 @@ A: Χρειάζεστε εγκατεστημένο JDK και IDE για ανά�
 - [Απόδοση στρώσης γεμίσματος μοτίβου αρχείων Psd](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Επικάλυψη μοτίβου PSD: Προσθήκη εφέ με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Πώς να αλλάξετε το χρώμα γραμμής Java χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

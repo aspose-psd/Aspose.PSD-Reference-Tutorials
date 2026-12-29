@@ -63,10 +63,6 @@ url: /vi/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi AI sang PDF trong Java
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 - [Java Image Conversion – Chuyển đổi tệp AI sang nhiều định dạng](/psd/java/java-ai-to-image-format-conversion/)
 - [Convert Illustrator to PNG in Java – Hướng dẫn Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Save PSD as PDF in Java – Chuyển đổi PSB sang PDF bằng Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /de/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blattfarbe hervorheben in PSD-Dateien mit Aspose.PSD Java
 
 ## Einführung
@@ -148,10 +144,3 @@ A: Absolut. Durchlaufen Sie `im.getLayers()` und rufen Sie bei Bedarf `setSheetC
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.PSD 24.11 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

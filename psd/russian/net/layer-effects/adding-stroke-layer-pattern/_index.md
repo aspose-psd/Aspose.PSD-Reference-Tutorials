@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление слоя обводки с узором в Aspose.PSD для .NET
 
 ## Введение
@@ -150,9 +146,3 @@ using (var im = (PsdImage)Image.Load(exportPath, loadOptions))
 ### Вопрос 5. Где я могу обратиться за помощью или принять участие в обсуждениях сообщества?
 
  A5: Посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34) за поддержку и взаимодействие с сообществом.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

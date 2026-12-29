@@ -54,10 +54,6 @@ url: /ar/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى GIF: تطبيق مرشحات Gaussian و Wiener للصور الملونة باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -205,10 +201,3 @@ Aspose.PSD توفر مجموعة من المرشحات، بما في ذلك Medi
 - [دروس معالجة الصور في Java – مرشحات Gaussian و Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [حفظ الصور إلى القرص باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

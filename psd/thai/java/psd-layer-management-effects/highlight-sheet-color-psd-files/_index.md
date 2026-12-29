@@ -13,10 +13,6 @@ url: /th/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไฮไลท์สีแผ่นในไฟล์ PSD ด้วย Aspose.PSD Java
 
 ## บทนำ
@@ -149,10 +145,3 @@ A: แน่นอน. ทำการวนลูปผ่าน `im.getLayers(
 **อัปเดตล่าสุด:** 2026-04-03  
 **ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

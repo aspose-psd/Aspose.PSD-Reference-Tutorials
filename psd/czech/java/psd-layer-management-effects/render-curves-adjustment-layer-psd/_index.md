@@ -14,10 +14,6 @@ url: /cs/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení křivkové vrstvy Java – Úprava vrstvy křivek v souborech PSD
 
 ## Úvod
@@ -168,10 +164,3 @@ A: Rozhodně – zabalte načítací a úpravní logiku do smyčky přes seznam 
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

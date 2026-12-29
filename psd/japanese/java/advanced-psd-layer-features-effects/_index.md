@@ -13,10 +13,6 @@ url: /ja/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度なPSDレイヤー機能とエフェクト
 
 ## はじめに
@@ -129,10 +125,3 @@ PSDファイルの効率的な操作は、ワークフロー改善の鍵です�
 **最終更新日:** 2026-05-04  
 **テスト環境:** Aspose.PSD for Java 24.12 (latest)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /cs/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat PNG s alfa kanálem a překryvem z PSD v Javě
 
 Pokud potřebujete **exportovat PNG s alfa** a přidat dynamický barevný překryv, jste na správném místě. V tomto tutoriálu projdeme celý proces – od načtení souboru PSD, manipulace s jeho vrstvami, až po export PNG s alfa průhledností – pomocí Aspose.PSD pro Java. Na konci budete mít solidní, znovupoužitelný vzor pro **Java image manipulation**, který můžete vložit do jakéhokoli projektu.
@@ -237,11 +233,3 @@ Nyní jste se naučili, jak **exportovat PNG s alfa** a aplikovat efekt barvy po
 - [Exportovat PSD do PNG s efekty vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aplikovat barevný překryv a nastavit průhlednost v Javě s Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Uložit PSD jako PNG a aplikovat stín vržený při renderování v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

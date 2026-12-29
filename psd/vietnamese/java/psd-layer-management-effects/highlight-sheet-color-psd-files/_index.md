@@ -14,10 +14,6 @@ url: /vi/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm nổi bật màu tờ trong tệp PSD bằng Aspose.PSD Java
 
 ## Giới thiệu
@@ -148,10 +144,3 @@ A: Chắc chắn. Lặp qua `im.getLayers()` và gọi `setSheetColorHighlight()
 **Cập nhật lần cuối:** 2026-04-03  
 **Được kiểm tra với:** Aspose.PSD 24.11 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

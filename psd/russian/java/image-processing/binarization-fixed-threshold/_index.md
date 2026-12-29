@@ -72,10 +72,6 @@ url: /ru/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование PSD в JPEG с фиксированным пороговым бинаризацией в Java
 
 ## Введение
@@ -210,9 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Бинаризация с порогом Оцу в Aspose.PSD for Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Преобразование PSD в растровые форматы изображений с Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Преобразование PSD в JPEG и поддержка RGB‑цвета с Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

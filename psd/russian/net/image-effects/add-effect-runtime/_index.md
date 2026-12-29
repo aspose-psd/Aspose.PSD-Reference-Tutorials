@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление эффектов во время выполнения в Aspose.PSD для .NET
 
 ## Введение
@@ -102,9 +98,3 @@ A3: Aspose.PSD предлагает широкий спектр эффектов
 ### Вопрос 5. Где я могу найти дополнительную поддержку и обсуждения в сообществе?
 
  A5: Посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34) за поддержку и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/image-manipulation/rotate-image-specific-angle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การหมุนรูปภาพในมุมเฉพาะใน Aspose.PSD สำหรับ .NET
 
 หากคุณกำลังเจาะลึกโลกแห่งการจัดการภาพด้วย .NET Aspose.PSD มอบโซลูชันที่ทรงพลัง ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดขั้นตอนการหมุนรูปภาพในมุมที่กำหนดโดยใช้ Aspose.PSD ก่อนที่เราจะเจาะลึกขั้นตอนต่างๆ เรามาเริ่มขั้นตอนด้วยการแนะนำกันก่อน
@@ -110,9 +106,3 @@ A2: แน่นอน! Aspose.PSD รองรับรูปแบบที่
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.PSD ก่อนซื้อได้หรือไม่
 
  A5: แน่นอน! คว้าของคุณ[ทดลองใช้ฟรี](https://releases.aspose.com/)เพื่อสำรวจความสามารถของห้องสมุด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 支援 Aspose.PSD for .NET 中的工作路徑資源
 
 ## 介紹
@@ -94,9 +90,3 @@ A4：尋求支持[Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34).
 ### Q5: 需要臨時許可證嗎？
 
  A5：獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /el/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή PSD σε PNG – Δημιουργία αντικειμένου γραφικών PSD – Ασυμπίεστη ροή σε Java
 
 ## Εισαγωγή
@@ -224,15 +220,8 @@ Graphics graphics = new Graphics(psdImage);
 **Δοκιμασμένο με:** Aspose.PSD for Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

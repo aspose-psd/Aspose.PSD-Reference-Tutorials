@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/gray-scale-support-alpha-channel-ps
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gray Scale Support for Alpha Channel in PSD - Java
 
 ## Introduction
@@ -138,13 +134,6 @@ Congratulations, you’ve successfully utilized Aspose.PSD for Java to **create 
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ## FAQ's
 
 ### What is Aspose.PSD?
@@ -161,10 +150,3 @@ Yes, Aspose provides a free trial option available at [Aspose PSD releases page]
 
 ### Where can I find support for Aspose.PSD issues?
 You can seek assistance from the Aspose support forum: [Aspose PSD support](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

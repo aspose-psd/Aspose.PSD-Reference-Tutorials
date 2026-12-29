@@ -66,10 +66,6 @@ url: /zh/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 在 Java 中创建渐变描边
 
 ## 介绍
@@ -275,10 +271,3 @@ Assert.areEqual(4096, transparencyPoint1.getLocation());
 - [使用 Aspose.PSD 的 Java 创建渐变填充 PSD – 添加渐变填充图层](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [如何在 Aspose.PSD for Java 中创建径向渐变效果](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [如何使用 Aspose.PSD 更改 Java 中的描边颜色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

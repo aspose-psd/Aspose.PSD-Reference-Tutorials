@@ -9,10 +9,6 @@ url: /tr/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Küçük Resim Oluşturma Java – PSD'den Küçük Resimler Oluşturma
 
 ## Giriş
@@ -195,13 +191,6 @@ C: Aspose.PSD, Java 8 ve üzerini destekler. Performans ve güvenlik için en 
 
 **S: Kütüphane büyük PSD dosyalarını verimli bir şekilde yönetiyor mu?**  
 C: Evet, Aspose.PSD tembel yükleme ve optimize edilmiş bellek yönetimi kullanarak büyük dosyaları heap alanını tüketmeden işler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

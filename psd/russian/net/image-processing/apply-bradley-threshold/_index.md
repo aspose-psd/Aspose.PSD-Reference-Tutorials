@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение порога Брэдли в Aspose.PSD для .NET
 
 ## Введение
@@ -96,9 +92,3 @@ using (PsdImage image = (PsdImage)Image.Load(sourceFile))
 ### В5: Где я могу приобрести лицензию на Aspose.PSD?
 
  A5: Вы можете купить лицензию[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

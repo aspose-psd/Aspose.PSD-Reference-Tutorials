@@ -87,10 +87,6 @@ url: /th/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอฟเฟ็กต์การไล่สีรัศมีใน Java ด้วย Aspose.PSD
 
 ## บทนำ
@@ -312,9 +308,3 @@ Aspose.PSD รองรับ **50+** ฟอร์แมตเข้าและ
 - [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

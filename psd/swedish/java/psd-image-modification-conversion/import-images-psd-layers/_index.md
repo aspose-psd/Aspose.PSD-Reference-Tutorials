@@ -10,10 +10,6 @@ url: /sv/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man importerar PSD‑bilder till lager med Aspose.PSD Java
 
 ## Introduktion
@@ -151,10 +147,3 @@ A: Du kan köpa en licens genom att besöka [Aspose‑köpsidan](https://purchas
 **Senast uppdaterad:** 2026-03-26  
 **Testat med:** Aspose.PSD för Java (senaste release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

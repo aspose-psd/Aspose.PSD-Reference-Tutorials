@@ -71,10 +71,6 @@ url: /pl/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja obrazami w Javie – Dodawanie efektów w czasie rzeczywistym przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -199,9 +195,3 @@ Gratulacje! Pomyślnie dodałeś efekty w czasie rzeczywistym przy użyciu Aspos
 - [Jak zastosować efekty gradientu w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Dodaj efekty nakładki wzoru w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Jak dodać wewnętrzny cień PSD Java – Zaawansowane efekty warstw](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

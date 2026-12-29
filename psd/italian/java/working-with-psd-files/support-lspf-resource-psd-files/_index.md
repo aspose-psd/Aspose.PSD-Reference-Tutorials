@@ -7,10 +7,6 @@ weight: 14
 url: /it/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporta la risorsa Lspf nei file PSD utilizzando Java
 
 ## Introduzione
@@ -188,9 +184,3 @@ Se non verifichi le modifiche, c'è il rischio che le impostazioni non vengano a
 
 ### Posso annullare le modifiche apportate a LspfResource dopo aver salvato il file?  
 Una volta salvato il file, non è possibile annullare direttamente le modifiche. Tuttavia, puoi ricaricare il file originale e applicare nuovamente le modifiche secondo necessità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ अण्डाकार आकृतियाँ बनाना
 
 ## परिचय
@@ -107,9 +103,3 @@ using (Image image = new PsdImage(100, 100))
 ### प्रश्न 5: क्या मुझे परीक्षण के लिए अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: हां, आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

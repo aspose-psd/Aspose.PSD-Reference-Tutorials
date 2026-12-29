@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementowanie regulacji gamma w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -107,9 +103,3 @@ Gratulacje! Pomyślnie zaimplementowałeś regulację gamma przy użyciu Aspose.
 ### P5: Czy potrzebuję licencji tymczasowej?
 
  Odpowiedź 5: W razie potrzeby możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

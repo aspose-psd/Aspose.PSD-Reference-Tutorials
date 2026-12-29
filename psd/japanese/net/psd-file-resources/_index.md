@@ -7,12 +7,7 @@ weight: 31
 url: /ja/net/psd-file-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD ファイルリソース
-
 
 ## 導入
 
@@ -45,9 +40,3 @@ Aspose.PSD for .NET チュートリアルで、クリエイティブな技巧の
 Aspose.PSD for .NET の「WorkingPathResource」の威力をご覧ください。このステップバイステップ ガイドで画像の精度を高めます。
 ### [Aspose.PSD for .NET での白黒 (Blwh) リソースのサポート](./supporting-black-and-white-blwh-resource/)
 Aspose.PSD for .NET を使用した高度な画像編集を体験してください。画像要素を正確に制御するための白黒調整レイヤーを習得します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

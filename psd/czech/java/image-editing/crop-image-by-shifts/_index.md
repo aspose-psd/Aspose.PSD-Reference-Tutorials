@@ -61,10 +61,6 @@ url: /cs/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oříznutí obrázku v Javě posuny s Aspose.PSD
 
 ## Úvod
@@ -181,8 +177,6 @@ A: Prozkoumejte dokumentaci a příklady na [Aspose.PSD Java Documentation](http
 **Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,8 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Oříznutí obrázku obdélníkem v Aspose.PSD pro Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Oříznutí obrázku v Javě – Rozšíření a oříznutí obrázků s Aspose.PSD pro Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Změna velikosti obrázku v Javě – Použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

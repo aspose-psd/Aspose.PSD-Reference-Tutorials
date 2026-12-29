@@ -79,10 +79,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a soco erőforrást Java-ban és változtassuk meg a szilárd színt
 
 ## Bevezetés
@@ -252,11 +248,3 @@ A: A `finally` blokk a `im.dispose()`-tel biztosítja, hogy minden natív erőfo
 - [IOPA erőforrás hozzáadása PSD fájlokhoz az Aspose PSD for Java használatával](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Clbl erőforrás támogatása PSD fájlokban Java használatával](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Infx erőforrás támogatása PSD fájlokban Java-val](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

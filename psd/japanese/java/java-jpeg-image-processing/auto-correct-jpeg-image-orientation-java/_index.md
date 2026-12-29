@@ -42,10 +42,6 @@ url: /ja/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-jav
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでJPEG画像の向きを自動補正
 
 ## はじめに
@@ -165,11 +161,3 @@ image.save();
 - [Java JPEG 画像処理](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java で PSD を JPEG に変換し 270° 回転](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Aspose.PSD for Java で特定の角度で画像を回転する方法](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

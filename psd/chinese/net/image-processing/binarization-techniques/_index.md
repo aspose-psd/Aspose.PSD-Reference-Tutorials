@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET 中的二值化技术
 
 ## 介绍
@@ -110,9 +106,3 @@ A3：缓存通过将图像数据存储在内存中来提高性能，减少了重
 ### 问题5: Aspose.PSD 有试用版吗？
 
  A5：是的，您可以访问[免费试用](https://releases.aspose.com/)在购买之前探索 Aspose.PSD 的功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

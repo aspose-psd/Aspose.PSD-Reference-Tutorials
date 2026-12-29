@@ -51,10 +51,6 @@ url: /id/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar busur
 
 ## Pendahuluan
@@ -185,11 +181,3 @@ A: Aktifkan fitur logging perpustakaan (`Logger.setLevel(Level.DEBUG)`) untuk me
 - [Menggambar dan Menyimpan Persegi Panjang dalam PSD menggunakan Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Cara Mengubah Warna Stroke Java Menggunakan Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Cara Membuat Efek Gradien Radial dalam Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

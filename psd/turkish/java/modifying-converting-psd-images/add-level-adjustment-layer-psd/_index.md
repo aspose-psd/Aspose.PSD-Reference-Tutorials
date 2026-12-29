@@ -10,10 +10,6 @@ url: /tr/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'de Seviye Ayarlama Katmanı Ekleme
 
 ## Introduction
@@ -135,10 +131,3 @@ A: Geçici lisans başvurusunu [buradan](https://purchase.aspose.com/temporary-l
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.PSD latest version (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع الصور واقتصاصها في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -104,9 +100,3 @@ rasterImage.Save(destName, new JpegOptions(), destRect);
 ### س5: أين يمكنني شراء Aspose.PSD لـ .NET؟
 
  ج5: يمكنك شراء المكتبة من[صفحة شراء Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

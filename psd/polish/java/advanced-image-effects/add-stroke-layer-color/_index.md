@@ -75,10 +75,6 @@ url: /pl/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć warstwę obrysu w Javie przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -245,11 +241,3 @@ A: Uzyskaj [tymczasową licencję](https://purchase.aspose.com/temporary-license
 - [Jak zmienić kolor obrysu w Javie przy użyciu Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Jak dodać cień w PSD przy użyciu Javy – Zaawansowane efekty warstw](/psd/java/advanced-psd-layer-features-effects/)
 - [Nakładka wzoru PSD: Dodaj efekty z Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combining Images in Aspose.PSD for .NET
 
 ## Introduction
@@ -113,10 +109,3 @@ A4: Yes, you can access the free trial [here](https://releases.aspose.com/).
 ### Q5: Can I obtain a temporary license for Aspose.PSD?
 
 A5: Yes, you can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

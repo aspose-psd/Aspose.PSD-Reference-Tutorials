@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eenvoudig het formaat van afbeeldingen wijzigen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -95,9 +91,3 @@ A3: Ja, u kunt een tijdelijke licentie voor Aspose.PSD voor .NET verkrijgen om d
 ### V5: Hoe kan ik ondersteuning krijgen of verbinding maken met de community voor Aspose.PSD voor .NET?
 
  A5: Bezoek de[Aspose.PSD voor .NET Forum](https://forum.aspose.com/c/psd/34) voor gemeenschapsondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

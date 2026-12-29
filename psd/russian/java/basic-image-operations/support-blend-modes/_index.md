@@ -58,10 +58,6 @@ url: /ru/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить непрозрачность слоя и поддерживать режимы наложения в Aspose.PSD для Java
 
 В этом руководстве вы узнаете **как установить непрозрачность слоя** при работе с режимами наложения с помощью Aspose.PSD для Java. Независимо от того, нужно ли вам создавать привлекающие внимание композиции или просто регулировать прозрачность слоя, освоение функции `set layer opacity` позволяет точно настраивать каждый визуальный элемент в ваших PSD‑файлах. Мы пройдём процесс загрузки PSD‑файлов, применения непрозрачности и экспорта результатов в PNG — всё с понятным, готовым к использованию кодом.
@@ -184,15 +180,8 @@ im.save(pngExportPath50, saveOptions);
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

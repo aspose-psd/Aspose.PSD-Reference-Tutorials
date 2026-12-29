@@ -77,10 +77,6 @@ url: /vi/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSD sang Hình ảnh trong Java – Áp dụng các lớp điều chỉnh với Aspose.PSD
 
 ## Giới thiệu
@@ -228,15 +224,8 @@ Chúc mừng! Bạn đã biết cách **convert PSD to image** và **apply adjus
 **Được kiểm tra với:** Aspose.PSD Java API (latest version)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Chuyển đổi PSD sang Định dạng Hình ảnh Raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Kết xuất Lớp Điều chỉnh Phơi sáng trong Tệp PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Áp dụng Hiệu ứng Lớp trong Tệp PSD bằng Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

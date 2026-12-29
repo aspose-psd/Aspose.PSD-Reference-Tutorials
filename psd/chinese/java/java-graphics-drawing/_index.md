@@ -49,10 +49,6 @@ url: /zh/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何绘制弧线
 
 ## 介绍
@@ -183,11 +179,3 @@ Aspose.PSD 支持 **50+ 图像格式**，并且能够在内存使用低于 200�
 - [使用 Aspose.PSD for Java 在 PSD 中绘制并保存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [如何使用 Aspose.PSD 在 Java 中更改描边颜色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [如何在 Aspose.PSD for Java 中创建径向渐变效果](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

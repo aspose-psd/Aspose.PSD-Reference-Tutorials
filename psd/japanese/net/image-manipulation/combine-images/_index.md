@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像を結合する
 
 ## 導入
@@ -113,9 +109,3 @@ A2: はい、Aspose.PSDは個人および商用の目的に使用できます。
 ### Q5: Aspose.PSD の一時ライセンスを取得できますか?
 
 A5: はい、臨時免許証を取得できます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

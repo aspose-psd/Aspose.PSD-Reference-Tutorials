@@ -45,10 +45,6 @@ url: /vi/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ canvas hình ảnh và thêm chữ ký trong Java
 
 ## Giới thiệu
@@ -197,10 +193,3 @@ Bằng cách thực hiện các bước trên, bạn đã học **cách vẽ can
 - [Vẽ và Lưu một Hình chữ nhật trong PSD bằng Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Pattern Overlay PSD: Thêm hiệu ứng với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ru/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose.PSD для добавления слоя корректировки Инвертировать в Java
 
 ## Введение
@@ -156,14 +152,6 @@ A: Запросите временную лицензию [temporary license r
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -194,11 +182,3 @@ im.save(outputPath);
 - [Добавить слой корректировки уровня в PSD файлы с Aspose.PSD для Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Как добавить слой корректировки – Channel Mixer в PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Как редактировать PSD – добавить слой корректировки кривых с помощью Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

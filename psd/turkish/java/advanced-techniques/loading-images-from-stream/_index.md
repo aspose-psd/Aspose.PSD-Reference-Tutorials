@@ -41,10 +41,6 @@ url: /tr/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dönüştür – Akıştan Görüntüleri Yükleme (Java)
 
 ## Giriş
@@ -168,9 +164,3 @@ C: Aspose.PSD for Java'yi edinmek için [satın alma sayfasını](https://purcha
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Save Images to Disk with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

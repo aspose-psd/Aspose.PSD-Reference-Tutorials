@@ -66,10 +66,6 @@ url: /ja/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 画像処理チュートリアル：2 ビットおよび 7 ビット JPEG のサポート
 
 ## はじめに
@@ -179,11 +175,3 @@ A: はい、ライセンス購入前にライブラリを評価できる [無料
 - [Java 画像処理 – CMYK 対応 JPEG-LS のサポート](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [PSD を JPEG として保存し、RGB カラーをサポートする Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Java で PSD をラスタ画像フォーマットに変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

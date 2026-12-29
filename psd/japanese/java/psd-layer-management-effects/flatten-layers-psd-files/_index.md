@@ -13,10 +13,6 @@ url: /ja/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レイヤーをフラット化してPSDファイルサイズを削減 – Aspose.PSD Java
 
 ## はじめに
@@ -159,9 +155,3 @@ A: Aspose.PSDはスタック順に関係なく任意のレイヤーをマージ�
 **最終更新日:** 2026-04-03  
 **テスト環境:** Aspose.PSD 24.11 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

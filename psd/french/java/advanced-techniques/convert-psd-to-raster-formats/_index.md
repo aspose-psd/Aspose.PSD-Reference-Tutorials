@@ -14,10 +14,6 @@ url: /fr/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir les fichiers PSD en formats d'image raster avec Aspose.PSD pour Java
 
 ## Introduction
@@ -170,10 +166,3 @@ A5 : Visitez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour le 
 **Dernière mise à jour :** 2026-05-04  
 **Testé avec :** Aspose.PSD for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

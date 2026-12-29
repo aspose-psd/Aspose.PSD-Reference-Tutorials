@@ -16,10 +16,6 @@ url: /id/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PSD sebagai PNG dengan Efek Garis Luar dan Isi Warna – Java
 
 ## Pendahuluan
@@ -156,10 +152,3 @@ A: Versi percobaan gratis tersedia untuk evaluasi. Fungsi penuh memerlukan lisen
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.PSD 24.12 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

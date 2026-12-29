@@ -9,10 +9,6 @@ url: /ja/java/psd-conversion/cropping-psd-converting-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用して PSD を PNG に変換しながらトリミングする方法
 
 ## はじめに
@@ -114,10 +110,3 @@ image.save(destName, pngOptions);
 **最終更新日:** 2026-03-21  
 **テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **著者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で四角形による画像の切り抜き
 
 ## 導入
@@ -116,9 +112,3 @@ A3: Aspose.PSD for .NET は、さまざまなサイズの画像を処理する�
 ### Q5: 追加のサポートや支援はどこで受けられますか?
 
  A5: 訪問[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34)コミュニティとつながり、サポートを求める。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

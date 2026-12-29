@@ -69,10 +69,6 @@ url: /zh-hant/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 進行固定閾值二值化的 PSD 轉 JPEG
 
 ## 簡介
@@ -207,9 +203,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [在 Aspose.PSD for Java 中使用 Otsu 閾值的二值化](/psd/java/image-processing/binarization-otsu-threshold/)
 - [使用 Aspose.PSD for Java 將 PSD 轉換為光柵影像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD Java 將 PSD 轉 JPEG 並支援 RGB 顏色](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

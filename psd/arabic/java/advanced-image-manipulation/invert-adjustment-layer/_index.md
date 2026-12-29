@@ -46,10 +46,6 @@ url: /ar/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.PSD لإضافة طبقة تعديل عكسية في Java
 
 ## مقدمة
@@ -154,14 +150,6 @@ Aspose.PSD يدعم **200+ PSD features**، يمكنه قراءة وكتابة �
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -192,11 +180,3 @@ im.save(outputPath);
 - [إضافة طبقة تعديل مستوى إلى ملفات PSD باستخدام Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [كيفية إضافة طبقة تعديل – خالط القنوات في PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [كيفية تعديل PSD - إضافة طبقة تعديل المنحنيات باستخدام Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

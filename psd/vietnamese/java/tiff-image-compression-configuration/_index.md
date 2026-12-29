@@ -7,10 +7,6 @@ weight: 25
 url: /vi/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình và nén ảnh TIFF
 
 ## Giới thiệu
@@ -42,9 +38,3 @@ Tìm hiểu cách định cấu hình các tùy chọn TIFF trong Aspose.PSD cho
 Tìm hiểu cách áp dụng tính năng nén Adobe Deflate cho hình ảnh TIFF bằng Aspose.PSD cho Java. Hướng dẫn từng bước để xử lý hình ảnh hiệu quả.
 ### [Áp dụng tính năng nén giảm phát cho tệp TIFF bằng Java](./apply-deflate-compression-tiff-files/)
 Tìm hiểu cách áp dụng tính năng nén giảm phát cho tệp TIFF bằng Aspose.PSD cho Java. Hãy làm theo hướng dẫn từng bước của chúng tôi để giảm kích thước tệp một cách hiệu quả mà không làm giảm chất lượng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

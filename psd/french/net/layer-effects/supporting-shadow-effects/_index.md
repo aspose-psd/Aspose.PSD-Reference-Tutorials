@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des effets d'ombre dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -115,9 +111,3 @@ A2 : Oui, Aspose.PSD pour .NET prend en charge un large éventail de formats de
 ### Q5 : Puis-je essayer Aspose.PSD pour .NET gratuitement avant d’acheter ?
 
  A5 : Oui, vous pouvez télécharger une version d'essai gratuite à partir du[page des versions](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

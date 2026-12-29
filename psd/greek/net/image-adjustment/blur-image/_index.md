@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Θάμπωμα εικόνας στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -103,9 +99,3 @@ A2: Ενώ το Aspose.PSD υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Πού μπορώ να αναζητήσω βοήθεια ή να συνδεθώ με την κοινότητα Aspose.PSD;
 
  A5: Για τυχόν απορίες ή συζητήσεις, κατευθυνθείτε στο[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

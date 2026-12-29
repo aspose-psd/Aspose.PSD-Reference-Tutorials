@@ -11,10 +11,6 @@ url: /id/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Watermark Diagonal – Memodifikasi dan Mengonversi Gambar PSD
 
 ## Pendahuluan
@@ -150,10 +146,3 @@ A: Semua rilis terbaru (2023‑2025) mendukung Java 8+, termasuk Java 11, 17
 **Terakhir Diperbarui:** 2026-03-02  
 **Diuji Dengan:** Aspose.PSD 24.11 for Java  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

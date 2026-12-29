@@ -12,10 +12,6 @@ url: /zh/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD Java 高亮 PSD 文件的工作表颜色
 
 ## 介绍
@@ -149,10 +145,3 @@ A: 当然。遍历 `im.getLayers()` 并根据需要对每个图层调用 `setShe
 **最后更新：** 2026-04-03  
 **已测试：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

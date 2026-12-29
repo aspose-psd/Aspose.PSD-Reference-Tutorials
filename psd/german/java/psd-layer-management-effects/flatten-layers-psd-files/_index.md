@@ -14,10 +14,6 @@ url: /de/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-Dateigröße durch Ebenenflatten reduzieren – Aspose.PSD Java
 
 ## Einführung
@@ -158,9 +154,3 @@ A: Aspose.PSD erlaubt das Zusammenführen beliebiger Ebenen, unabhängig von ihr
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.PSD 24.11 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวาดส่วนโค้งด้วย Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.PSD สำหรับ .NET ฟรีก่อนซื้อได้หรือไม่
 
  A5: ได้ คุณสามารถดาวน์โหลดรุ่นทดลองใช้ฟรีได้[ที่นี่](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

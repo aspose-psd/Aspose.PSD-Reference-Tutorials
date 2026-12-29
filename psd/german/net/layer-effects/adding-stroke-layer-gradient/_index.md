@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen einer Strichebene mit Farbverlauf in Aspose.PSD für .NET
 
 ## Einführung
@@ -125,9 +121,3 @@ A1: Ja, Aspose.PSD für .NET ist mit verschiedenen .NET-Frameworks kompatibel.
 ### F5: Wie erwerbe ich eine Lizenz für Aspose.PSD für .NET?
 
  A5: Sie können eine Lizenz kaufen[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

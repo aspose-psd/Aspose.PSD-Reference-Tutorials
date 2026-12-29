@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntülere Desen Efektleri Ekleme
 
 ## giriiş
@@ -114,9 +110,3 @@ Cevap4: Desen boyutları esnektir ve çeşitli boyutlarda desenler oluşturmanı
 ### S5: Aspose.PSD for .NET'i ticari projelerde kullanabilir miyim?
 
 Cevap5: Evet, Aspose.PSD for .NET'i ticari projelerde kullanabilirsiniz. Lisans ayrıntıları için şu adresi ziyaret edin:[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

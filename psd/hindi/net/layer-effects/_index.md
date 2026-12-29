@@ -7,10 +7,6 @@ weight: 29
 url: /hi/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # परत प्रभाव
 
 ## परिचय
@@ -60,9 +56,3 @@ Aspose.PSD के साथ अपने .NET इमेज मैनिपुल
 इस व्यापक ट्यूटोरियल के साथ .NET के लिए Aspose.PSD में छाया प्रभाव अपारदर्शिता को समायोजित करना सीखें।
 ### [.NET के लिए Aspose.PSD में ब्लेंड मोड्स के साथ कार्य करना](./working-with-blend-modes/)
 .NET के लिए Aspose.PSD में ब्लेंड मोड की शक्ति का अन्वेषण करें। यह ट्यूटोरियल आपको चरण-दर-चरण उदाहरणों के साथ विभिन्न ब्लेंड मोड लागू करने के बारे में मार्गदर्शन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

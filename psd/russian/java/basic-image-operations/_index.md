@@ -57,10 +57,6 @@ url: /ru/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение размера изображения Java – Рисование фигур и базовые операции с изображениями
 
 ## Введение
@@ -136,17 +132,8 @@ A: The official Aspose.PSD documentation and API reference include advanced shap
 **Тестировано с:** Aspose.PSD for Java 24.11  
 **Автор:** Aspose
 
-
-
 ## Связанные учебники
 
 - [Как рисовать фигуры Java – базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Установить непрозрачность слоя и поддержка режимов наложения в Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Проверка прозрачности изображения Java с Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD में अल्फा चैनल के लिए ग्रे स्केल सपोर्ट - जावा
 
 ## परिचय
@@ -139,13 +135,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 **अंतिम अपडेट:** 2026-03-26  
 **टेस्टेड विथ:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

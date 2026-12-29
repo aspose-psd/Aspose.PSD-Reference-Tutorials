@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/export-psd-layers-raster-im
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 匯出 psd 圖層為 png
 
 ## 簡介
@@ -128,13 +124,6 @@ Aspose.PSD for Java 是一套功能強大的函式庫，讓開發人員能在不
 ### 哪裡可以購買 Aspose.PSD 的授權？
 
 你可以輕鬆在他們的購買頁面 [here](https://purchase.aspose.com/buy) 購買 Aspose.PSD 授權。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

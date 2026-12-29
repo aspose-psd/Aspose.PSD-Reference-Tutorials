@@ -50,10 +50,6 @@ url: /sv/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera PSD till PNG – Skapa PSD Graphics-objekt – Okrypterad ström i Java
 
 ## Introduktion
@@ -222,15 +218,8 @@ A: Anropa `psdImage.dispose()` och stäng eventuella strömmar (t.ex. `ms.close(
 **Testat med:** Aspose.PSD för Java (senaste release)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Spara bilder till ström med Aspose.PSD för Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Exportera PSD‑lagergrupp till bild med Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Skapa bild med ström i Aspose.PSD för Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

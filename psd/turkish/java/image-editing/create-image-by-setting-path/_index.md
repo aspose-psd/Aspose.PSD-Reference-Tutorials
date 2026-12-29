@@ -36,10 +36,6 @@ url: /tr/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yol Ayarlayarak Aspose.PSD ile PSD Görüntüsü Java Oluşturma
 
 ## Giriş
@@ -227,15 +223,8 @@ Aspose.PSD ile özel bir çıktı yolu ayarlayarak **create psd image java** iş
 **Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java'da Akış Kullanarak Görüntü Oluşturma](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD ile Basit Yeniden Boyutlandırma – Java Görüntü İşleme Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD ile Java'da Görüntü Şeffaflığını Doğrulama](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

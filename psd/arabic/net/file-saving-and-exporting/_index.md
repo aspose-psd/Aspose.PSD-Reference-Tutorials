@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملفات وتصديرها
 
 ## مقدمة
@@ -38,9 +34,3 @@ url: /ar/net/file-saving-and-exporting/
 اكتشف قوة Aspose.PSD لـ .NET وتعرف على كيفية حفظ الصور في دفق دون عناء. اتبع دليلنا خطوة بخطوة للتكامل السلس.
 ### [العمل مع Save Image Worker في Aspose.PSD لـ .NET](./save-image-worker/)
 تعرّف على كيفية استخدام Aspose.PSD لـ Save Image Worker الخاص بـ .NET لتحويل تنسيق الصور بشكل سلس مع معالجة الانقطاعات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

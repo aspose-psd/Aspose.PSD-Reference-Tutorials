@@ -56,10 +56,6 @@ schemas:
       safely.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PSD as PNG with Interrupt Monitor in Aspose.PSD for Java
 
 ## Introduction
@@ -206,15 +202,8 @@ A: Absolutely; Aspose.PSD preserves embedded ICC profiles and applies them to th
 **Tested With:** Aspose.PSD 23.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Save PSD as PNG and Apply Rendering Drop Shadow in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Support for Interrupt Monitor in PSD Files - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

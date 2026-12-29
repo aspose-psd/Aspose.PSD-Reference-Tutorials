@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 스트리밍에 이미지 저장
 
 ## 소개
@@ -97,9 +93,3 @@ using (Image image = Image.Load(sourceFile))
 ### Q5: Aspose.PSD는 어디서 구입할 수 있나요?
 
  A5: Aspose.PSD를 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy) 개발 요구 사항에 맞게 잠재력을 최대한 발휘할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

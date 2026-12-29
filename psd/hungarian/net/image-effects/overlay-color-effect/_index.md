@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színeffektusok átfedése a képeken az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -104,9 +100,3 @@ V2: Olvassa el a dokumentációt[itt](https://reference.aspose.com/psd/net/) ré
 ### 5. kérdés: Kaphatok ideiglenes licencet az Aspose.PSD for .NET számára?
 
  V5: Igen, beszerezhet ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

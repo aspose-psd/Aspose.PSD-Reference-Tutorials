@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý Dòng thời gian hình ảnh PSD trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -86,9 +82,3 @@ Câu trả lời 1: Không, Aspose.PSD được thiết kế đặc biệt cho c
 ### Câu 5: Cần hỗ trợ hoặc có thắc mắc?
 
  Câu trả lời 5: Truy cập diễn đàn cộng đồng Aspose.PSD[đây](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

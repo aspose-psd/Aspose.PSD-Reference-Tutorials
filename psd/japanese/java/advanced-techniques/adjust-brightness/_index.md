@@ -73,10 +73,6 @@ url: /ja/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した画像の明るさ調整
 
 ## はじめに
@@ -228,11 +224,3 @@ A: もちろんです。明るさを調整した後、同じ `RasterImage` イ�
 - [画像処理 Java ライブラリ: Aspose.PSD を使用したレイヤーの反転](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aspose.PSD for Java を使用した画像のグレースケール変換](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java で特定の角度で画像を回転する方法](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

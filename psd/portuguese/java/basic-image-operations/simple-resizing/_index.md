@@ -60,13 +60,6 @@ url: /pt/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Redimensionamento Simples com Aspose.PSD – Biblioteca Java de Manipulação de Imagens
 
 ## Introdução
@@ -207,10 +200,3 @@ Neste tutorial demonstramos como uma **biblioteca java de manipulação de image
 - [Redimensionar Imagem Java - Usando a Enumeração Resize Type no Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Escalonamento de Imagem de Alta Qualidade com Bicubic Resampler no Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Como Converter PSD para PNG e Redimensionar Proporcionalmente com Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

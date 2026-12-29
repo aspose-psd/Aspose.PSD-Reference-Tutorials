@@ -49,10 +49,6 @@ url: /id/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar elips di Java menggunakan pustaka Aspose.PSD
 
 ## Pendahuluan
@@ -178,11 +174,3 @@ Anda kini memiliki contoh lengkap, end‑to‑end tentang **cara menggambar elip
 - [Gambar dan Simpan Persegi Panjang dalam PSD menggunakan Aspose.PSD untuk Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Ubah Ukuran Gambar dengan Aspose.PSD untuk Java – Gambar Bentuk & Operasi Gambar Dasar](/psd/java/basic-image-operations/)
 - [Tambahkan Tanda Tangan ke Gambar – Gambar pada Kanvas dengan Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

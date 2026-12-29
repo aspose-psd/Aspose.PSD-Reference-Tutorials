@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando imagens usando Stream em Aspose.PSD para .NET
 
 ## Introdução
@@ -117,9 +113,3 @@ A2: As dimensões são personalizáveis; ajuste os parâmetros no método Image.
 ### P5: As licenças temporárias estão disponíveis?
 
  A5: Sim, você pode obter uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

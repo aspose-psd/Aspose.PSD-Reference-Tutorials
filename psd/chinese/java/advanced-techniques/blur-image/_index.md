@@ -70,10 +70,6 @@ url: /zh/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 的 Java 模糊图像 – 添加模糊效果
 
 ## 介绍
@@ -212,11 +208,3 @@ Aspose.PSD for Java 让 **Java 模糊图像** 任务变得轻而易举。无论�
 - [将 PSD 转换为 GIF - 使用 Aspose.PSD for Java 对彩色图像应用 Gaussian 和 Wiener 滤镜](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [逐步过滤器 - 使用 Aspose.PSD for Java 应用运动 Wiener 滤镜](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [如何在 Aspose.PSD for Java 中应用渐变效果](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

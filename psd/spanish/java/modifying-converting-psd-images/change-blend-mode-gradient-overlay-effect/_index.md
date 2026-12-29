@@ -10,10 +10,6 @@ url: /es/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el modo de fusión de capa en el efecto de superposición de degradado
 
 ## Introducción
@@ -135,10 +131,3 @@ Ahora has aprendido cómo **cambiar el modo de fusión de capa** y **agregar el 
 **Última actualización:** 2026-03-07  
 **Probado con:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

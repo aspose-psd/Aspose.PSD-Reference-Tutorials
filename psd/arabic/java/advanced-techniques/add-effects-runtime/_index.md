@@ -70,10 +70,6 @@ url: /ar/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلاعب الصور في Java – إضافة تأثيرات في وقت التشغيل باستخدام Aspose.PSD
 
 ## مقدمة
@@ -198,9 +194,3 @@ im.save(exportPath);
 - [كيفية تطبيق تأثيرات التدرج في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [إضافة تأثيرات تراكب النمط في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [كيفية إضافة ظل داخلي PSD Java – تأثيرات الطبقة المتقدمة](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบังคับใช้แคชแบบอักษรใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ A1: ใช่ Aspose.PSD สำหรับ .NET รองรับไฟล์ 
 ### คำถามที่ 5: ฉันสามารถซื้อ Aspose.PSD สำหรับ .NET ได้โดยตรงหรือไม่
 
  A5: ได้ คุณสามารถซื้อ Aspose.PSD สำหรับ .NET ผ่านทาง[หน้าซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

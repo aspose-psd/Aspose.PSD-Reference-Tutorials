@@ -72,10 +72,6 @@ url: /it/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare i livelli di testo PSD senza Photoshop usando Aspose.PSD per Java
 
 ## Introduzione
@@ -218,11 +214,3 @@ A: Puoi porre domande e cercare supporto nel **[forum Aspose](https://forum.aspo
 - [aspose psd java: Regola il riquadro del livello di testo in PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Renderizza testo con colori diversi nel livello di testo usando Aspose.PSD per Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Aggiungi livello di testo a runtime nei file PSD usando Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

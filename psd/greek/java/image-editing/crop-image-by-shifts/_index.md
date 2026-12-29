@@ -61,10 +61,6 @@ url: /el/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κόψιμο Εικόνας Java με Μετατοπίσεις με Aspose.PSD
 
 ## Εισαγωγή
@@ -181,8 +177,6 @@ A: Εξερευνήστε την τεκμηρίωση και τα παραδεί
 **Δοκιμάστηκε Με:** Aspose.PSD 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Κόψιμο Εικόνας με Ορθογώνιο στο Aspose.PSD για Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Crop Image Java - Επέκταση και Κόψιμο Εικόνων με Aspose.PSD για Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Resize Image Java - Χρήση της Καταμέτρησης Resize Type Enumeration στο Aspose.PSD για Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

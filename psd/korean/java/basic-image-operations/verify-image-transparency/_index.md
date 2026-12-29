@@ -31,10 +31,6 @@ url: /ko/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD와 함께 Java에서 이미지 투명도 확인
 
 ## 소개
@@ -163,14 +159,8 @@ A: 물론입니다. `image.setImageOpacity(newOpacity)`로 새로운 불투명�
 **테스트 환경:** Aspose.PSD 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 도형 그리기 – 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [Aspose.PSD를 사용한 간단한 크기 조정 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Java 이미지 크기 조정 - Aspose.PSD for Java의 Resize Type 열거형 사용](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

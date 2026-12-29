@@ -45,10 +45,6 @@ url: /hu/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP létrehozása stream használatával az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -200,12 +196,3 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal **hogyan ho
 - [Képek betöltése streamből az Aspose.PSD for Java-val](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Képek mentése streambe az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Kép létrehozása útvonal beállításával az Aspose.PSD for Java-ban](/psd/java/image-editing/create-image-by-setting-path/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

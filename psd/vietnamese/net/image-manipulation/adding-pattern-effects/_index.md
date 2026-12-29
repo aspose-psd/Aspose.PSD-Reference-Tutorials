@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hiệu ứng mẫu vào hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -114,9 +110,3 @@ A4: Kích thước mẫu rất linh hoạt, cho phép bạn tạo các mẫu có
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.PSD cho .NET trong các dự án thương mại không?
 
 Câu trả lời 5: Có, bạn có thể sử dụng Aspose.PSD cho .NET trong các dự án thương mại. Để biết chi tiết cấp phép, hãy truy cập[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

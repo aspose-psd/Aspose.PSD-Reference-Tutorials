@@ -71,10 +71,6 @@ url: /tr/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da İç Gölge PSD Katman Efekti Nasıl Eklenir
 
 ## Giriş
@@ -215,15 +211,8 @@ Artık **inner shadow PSD** eklemeyi ve **PSD katman etkisini** Aspose.PSD for J
 **Test Edilen Sürüm:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Save PSD as PNG and Apply Rendering Drop Shadow in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Add Pattern Overlay Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [How to Apply Gradient Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

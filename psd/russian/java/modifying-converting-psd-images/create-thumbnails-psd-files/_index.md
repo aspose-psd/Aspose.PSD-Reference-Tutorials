@@ -9,10 +9,6 @@ url: /ru/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюр PSD в Java – Генерация миниатюр из PSD
 
 ## Введение
@@ -194,13 +190,6 @@ Aspose.PSD — это Java‑библиотека, позволяющая раз
 
 **В: Эффективно ли библиотека работает с большими PSD‑файлами?**  
 О: Да, Aspose.PSD использует ленивую загрузку и оптимизированное управление памятью, позволяя работать с большими файлами без исчерпания кучи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

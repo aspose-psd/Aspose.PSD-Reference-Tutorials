@@ -62,10 +62,6 @@ url: /hu/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre képet a Graphics Path segítségével Java-ban
 
 ## Bevezetés
@@ -200,11 +196,3 @@ Azt a útmutatót követve most már tudja, **hogyan hozzunk létre képet** fá
 - [PSD kép generálása Java-ban a Path beállításával az Aspose.PSD segítségével](/psd/java/image-editing/create-image-by-setting-path/)
 - [Kép átméretezése Aspose.PSD for Java‑val – Alakzatok rajzolása és alap kép műveletek](/psd/java/basic-image-operations/)
 - [Aláírás hozzáadása a képhez – Kép rajzolása vászonra az Aspose.PSD for Java‑val](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

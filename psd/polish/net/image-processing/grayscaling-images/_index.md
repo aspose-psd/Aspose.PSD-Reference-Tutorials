@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skalowanie szarości obrazów za pomocą Aspose.PSD dla .NET
 
 ## Wstęp
@@ -114,9 +110,3 @@ O1: Tak, Aspose.PSD obsługuje różne formaty obrazów, w tym PSD, BMP, PNG i J
 ### P5: Jak kupić licencję na Aspose.PSD dla .NET?
 
  Odpowiedź 5: Możesz kupić licencję w witrynie[strona zakupu](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hiệu ứng chuyển màu vào hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -154,9 +150,3 @@ Câu trả lời 3: Có, bạn có thể khám phá các khả năng của Aspos
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho .NET ở đâu?
 
  Câu trả lời 5: Bạn có thể mua thư viện từ[Aspose.PSD cho trang mua hàng .NET](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /ko/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 PNG로 저장하고 스트로크 효과 및 색상 채우기 적용 – Java
 
 ## 소개
@@ -155,10 +151,3 @@ A: 평가용 무료 체험판이 제공됩니다. 전체 기능을 사용하려�
 **Last Updated:** 2026-04-03  
 **테스트 환경:** Aspose.PSD 24.12 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

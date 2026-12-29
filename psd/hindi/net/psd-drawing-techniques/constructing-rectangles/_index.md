@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में आयतों का निर्माण
 
 ## परिचय
@@ -100,9 +96,3 @@ A4: 32 Bpp का उपयोग करने से रंगों का अ
 ### प्रश्न 5: क्या Aspose.PSD के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 
  A5: हाँ, आप Aspose.PSD को निःशुल्क परीक्षण के साथ देख सकते हैं। इसे डाउनलोड करें[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

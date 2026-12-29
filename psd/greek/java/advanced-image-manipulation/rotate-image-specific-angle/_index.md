@@ -75,10 +75,6 @@ url: /el/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Περιστρέψετε Εικόνα σε Συγκεκριμένη Γωνία με Aspose.PSD για Java
 
 Αν χρειάζεστε **πώς να περιστρέψετε εικόνα** προγραμματιστικά σε μια εφαρμογή Java, το Aspose.PSD για Java προσφέρει ένα καθαρό, υψηλής απόδοσης API που αναλαμβάνει το βαρέως φορτίου κομμάτι. Είτε δημιουργείτε έναν επεξεργαστή φωτογραφιών, παράγετε μικρογραφίες, είτε προετοιμάζετε περιουσιακά στοιχεία για μια web υπηρεσία, η περιστροφή μιας εικόνας κατά ακριβή μοίρες είναι συχνή απαίτηση. Σε αυτό το tutorial θα περάσουμε από τη διαδικασία φόρτωσης ενός αρχείου PSD μέχρι την αποθήκευση του περιστραμμένου αποτελέσματος, επισημαίνοντας βέλτιστες πρακτικές όπως η προσωρινή αποθήκευση (caching) και η διαχείριση στο παρασκήνιο.
@@ -218,8 +214,6 @@ image.rotate(20f, true, Color.getRed());
 **Δοκιμασμένο Με:** Aspose.PSD για Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Υψηλής Ποιότητας Κλιμάκωση Εικόνας με Bicubic Resampler στο Aspose.PSD για Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Αλλαγή Μεγέθους Εικόνας Java - Χρήση της Καταμέτρησης Resize Type Enumeration στο Aspose.PSD για Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Θόλωση Εικόνας Java με Aspose.PSD – Προσθήκη Εφέ Θόλωσης](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

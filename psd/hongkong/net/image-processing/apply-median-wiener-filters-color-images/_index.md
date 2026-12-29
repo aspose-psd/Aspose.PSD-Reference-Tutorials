@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 在彩色影像中套用中位數和維納濾波器
 
 ## 介紹
@@ -101,9 +97,3 @@ A2：您可以實作try-catch區塊來處理使用Aspose.PSD進行影像處理�
 ### Q5：如何取得Aspose.PSD的臨時授權？
 
 A5：您可以從以下地點獲得臨時許可證：[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

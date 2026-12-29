@@ -10,10 +10,6 @@ url: /id/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Lapisan Hue Saturation ke PSD
 
 ## Pendahuluan
@@ -164,13 +160,6 @@ A: Aspose.PSD menawarkan trial gratis, tetapi lisensi diperlukan untuk penggunaa
 Bekerja dengan grafik secara programatis membuka dunia kemungkinan. Menggunakan Aspose.PSD untuk Java untuk **add hue saturation layer** dan **create hue adjustment layer** memberikan fleksibilitas dan efisiensi yang dapat menyederhanakan alur kerja desain Anda. Baik Anda meningkatkan foto untuk sebuah proyek atau membuat konten visual yang menakjubkan, menguasai alat ini dapat sangat meningkatkan hasil Anda.
 
 Jelajahi lebih banyak fungsi Aspose.PSD dengan menyelami [documentation](https://reference.aspose.com/psd/java/) atau pertimbangkan untuk mendapatkan [temporary license](https://purchase.aspose.com/temporary-license/) untuk menguji kekuatan penuh library ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 10
 url: /sv/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimera TIFF-filer med Aspose.PSD för Java
 
 ## Introduktion
@@ -148,9 +144,3 @@ Aspose.PSD för Java hanterar främst PSD-filer, men det ger omfattande stöd f�
 ### Hur påverkar gråskalekomprimering bildkvaliteten?
 
 Gråskalekomprimering minskar antalet färger i bilden, vilket kan leda till en minskning av visuella detaljer. Men för vissa typer av bilder är denna avvägning minimal och kan resultera i betydande minskning av filstorleken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /it/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ridurre le dimensioni del file PSD appiattendo i livelli – Aspose.PSD Java
 
 ## Introduzione
@@ -160,9 +156,3 @@ A: Aspose.PSD consente di unire qualsiasi livello indipendentemente dall'ordine 
 **Ultimo aggiornamento:** 2026-04-03  
 **Testato con:** Aspose.PSD 24.11 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

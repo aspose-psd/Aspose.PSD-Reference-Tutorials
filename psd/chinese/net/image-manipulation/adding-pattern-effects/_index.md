@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中为图像添加图案效果
 
 ## 介绍
@@ -114,9 +110,3 @@ A4：图案尺寸灵活，允许您创建各种尺寸的图案。
 ### Q5:我可以在商业项目中使用 Aspose.PSD for .NET 吗？
 
 A5：是的，您可以在商业项目中使用 Aspose.PSD for .NET。有关许可详细信息，请访问[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

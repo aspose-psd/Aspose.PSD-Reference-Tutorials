@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Dosyalarında Pozlama Ayar Katmanını Oluşturma - Java
 
 ## Giriş
@@ -180,10 +176,3 @@ C: Aspose.PSD, ilgili `*Options` sınıfları aracılığıyla JPEG, BMP, TIFF v
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

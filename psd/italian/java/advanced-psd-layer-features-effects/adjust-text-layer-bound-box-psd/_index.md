@@ -58,10 +58,6 @@ url: /it/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare PSD: Regolare il riquadro di delimitazione del livello di testo in Java
 
 ## Introduzione
@@ -219,11 +215,3 @@ R: Sì! Scarica una prova gratuita dal [sito Aspose](https://releases.aspose.com
 - [Come modificare i livelli di testo PSD con Aspose.PSD per Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Aggiungi livello di testo a runtime nei file PSD usando Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Renderizza livello di testo ruotato nei file PSD usando Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

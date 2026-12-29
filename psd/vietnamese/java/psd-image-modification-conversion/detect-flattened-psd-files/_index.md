@@ -9,10 +9,6 @@ url: /vi/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện PSD đã flatten bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -117,10 +113,3 @@ Bạn đã biết cách **detect flattened PSD** bằng Aspose.PSD cho Java. Ki�
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

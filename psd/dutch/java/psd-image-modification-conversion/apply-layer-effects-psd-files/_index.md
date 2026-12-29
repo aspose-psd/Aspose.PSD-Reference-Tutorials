@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD opslaan als PNG met laag‑effecten met Java
 
 ## Introduction
@@ -131,10 +127,3 @@ Je weet nu hoe je **PSD opslaan als PNG** kunt doen terwijl je alle artistieke l
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

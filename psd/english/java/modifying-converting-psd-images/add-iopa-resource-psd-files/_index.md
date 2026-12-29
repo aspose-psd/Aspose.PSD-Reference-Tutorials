@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-iopa-resource-psd-files/
 date: 2026-03-04
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add IOPA Resource to PSD Files using Aspose PSD for Java
 
 ## Introduction
@@ -155,10 +151,3 @@ A: For support, you can visit their [support forum](https://forum.aspose.com/c/p
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /vi/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa tài nguyên soco java và thay đổi màu nền
 
 ## Giới thiệu
@@ -254,11 +250,3 @@ A: Khối `finally` với `im.dispose()` đã đảm bảo giải phóng mọi t
 - [Add IOPA Resource to PSD Files using Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Support Clbl Resource in PSD Files using Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Support Infx Resource in PSD Files with Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

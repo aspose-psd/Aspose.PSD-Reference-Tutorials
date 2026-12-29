@@ -13,10 +13,6 @@ url: /zh-hant/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過合併圖層減少 PSD 檔案大小 – Aspose.PSD Java
 
 ## 介紹
@@ -155,9 +151,3 @@ A: Aspose.PSD 允許合併任意圖層，不論其在堆疊中的順序；結果
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

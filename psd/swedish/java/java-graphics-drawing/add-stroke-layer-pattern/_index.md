@@ -82,10 +82,6 @@ url: /sv/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till mönster på lager i Java
 
 ## Introduktion
@@ -291,10 +287,3 @@ Du har nu lärt dig hur du lägger till ett mönster på ett lager i Java med hj
 - [Rendera mönsterfyllningslager i PSD‑filer](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Mönsteröverlägg PSD: Lägg till effekter med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hur man ändrar linjefärg i Java med Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

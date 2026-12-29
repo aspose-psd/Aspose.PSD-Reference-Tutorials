@@ -83,10 +83,6 @@ url: /hu/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatunk hozzá mintázat‑átfedést PSD-hez az Aspose.PSD for Java segítségével
 
 Ha **mintázat‑átfedést** szeretnél hozzáadni Photoshop (PSD) fájlokhoz egy Java alkalmazásból, az Aspose.PSD for Java egyszerűvé teszi a feladatot. Ebben az útmutatóban megtanulod, hogyan tölts be egy PSD-t, módosítsd a mintázat‑átfedés beállításait, és mentsd el az eredményt — mindezt tiszta, termelés‑kész kóddal. A végére megérted, miért hasznosak a mintázat‑átfedések a márkaépítéshez, textúra‑készítéshez és dinamikus képgeneráláshoz.
@@ -280,11 +276,3 @@ V: Igen, ideiglenes licenc elérhető az [Aspose ideiglenes licenc oldalán](htt
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [How to Add Fill: Add Color Fill Layer to PSD Files using Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

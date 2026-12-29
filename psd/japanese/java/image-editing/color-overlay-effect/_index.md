@@ -62,10 +62,6 @@ url: /ja/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した Java でのオーバーレイ不透明度の設定方法
 
 ## はじめに
@@ -206,10 +202,3 @@ A: はい、決定前に [free trial](https://releases.aspose.com/) バージョ
 - [Aspose.PSD for Java でレイヤーの不透明度とブレンドモードのサポートを設定する](/psd/java/basic-image-operations/support-blend-modes/)
 - [Aspose.PSD Java で PSD レイヤーの塗りつぶし不透明度を設定する](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Aspose.PSD for Java でパターンオーバーレイ効果を追加する](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

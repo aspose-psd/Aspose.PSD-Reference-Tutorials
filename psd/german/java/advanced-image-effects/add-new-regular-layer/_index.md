@@ -77,10 +77,6 @@ url: /de/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PSD in PNG konvertiert und eine Ebene mit Aspose.PSD für Java hinzufügt
 
 In diesem **Aspose.PSD‑Tutorial** lernen Sie **wie man PSD in PNG konvertiert** und gleichzeitig **eine neue reguläre Ebene** zur selben Datei hinzufügt, alles mit einer **Aspose‑temporären Lizenz**. Egal, ob Sie Web‑Thumbnails erstellen, Assets für eine Design‑Pipeline vorbereiten oder mit **PSD‑Bildmanipulation** experimentieren, führt Sie diese Anleitung durch jeden Schritt – vom Laden der Quelldatei bis zum Speichern sowohl der aktualisierten PSD als auch einer PNG‑Kopie – sodass Sie sofort mit PSD‑Ebenen arbeiten können.
@@ -247,10 +243,3 @@ Sie wissen jetzt **wie man PSD in PNG konvertiert** und dabei **neue reguläre E
 - [Export PSD to PNG mit Layer Effects using Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Export PSD to PNG & Ebenen zusammenführen using Aspose.PSD for Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Export PSD Layer Group zu Bild using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /zh-hant/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.PSD 新增反相調整圖層
 
 ## 介紹
@@ -151,14 +147,6 @@ A: 請申請臨時授權 [temporary license request page](https://purchase.asp
 **測試版本：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -189,11 +177,3 @@ im.save(outputPath);
 - [在 Java 中使用 Aspose.PSD 為 PSD 檔案新增等級調整圖層](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [如何在 PSD 中新增調整圖層 – 通道混合器 (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [如何編輯 PSD - 使用 Java 新增曲線調整圖層](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 그림자 효과 지원
 
 ## 소개
@@ -115,9 +111,3 @@ A2: 예, .NET용 Aspose.PSD는 광범위한 PSD 파일 형식을 지원하여 �
 ### Q5: 구매하기 전에 .NET용 Aspose.PSD를 무료로 사용해 볼 수 있나요?
 
  A5: 예, 다음 사이트에서 무료 평가판을 다운로드할 수 있습니다.[릴리스 페이지](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

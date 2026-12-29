@@ -82,10 +82,6 @@ url: /vi/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm mẫu vào lớp trong Java
 
 ## Giới thiệu
@@ -290,10 +286,3 @@ Bạn đã học cách thêm mẫu vào lớp trong Java bằng Aspose.PSD. Bằ
 - [Kết xuất lớp Đổ mẫu PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Ghi đè mẫu PSD: Thêm hiệu ứng với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cách thay đổi màu nét viền Java bằng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

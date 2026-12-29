@@ -66,10 +66,6 @@ url: /vi/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước hình ảnh và chuyển đổi PSD sang PNG với Aspose.PSD
 
 ## Giới thiệu
@@ -216,10 +212,3 @@ Bây giờ bạn đã biết cách **chuyển đổi PSD sang PNG**, **thay đ�
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Thay đổi kích thước ảnh Java - Sử dụng Enumeration Resize Type trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Thu phóng ảnh chất lượng cao với Bicubic Resampler trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

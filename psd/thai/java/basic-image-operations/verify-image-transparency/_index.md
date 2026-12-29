@@ -31,10 +31,6 @@ url: /th/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบความโปร่งใสของภาพ Java ด้วย Aspose.PSD
 
 ## บทนำ
@@ -157,15 +153,8 @@ A: แน่นอน. คุณสามารถตั้งค่าควา
 **ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดรูปร่าง Java – การดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [ปรับขนาดภาพ Java - การใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

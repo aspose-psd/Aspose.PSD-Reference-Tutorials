@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning van zwart-witbronnen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -95,9 +91,3 @@ A2: Absoluut! Met Aspose.PSD kunt u meerdere aanpassingslagen stapelen, waardoor
 ### Vraag 5: Zijn er voorbeeldafbeeldingen beschikbaar voor het testen van zwart-witaanpassingen?
 
 A5: Ja, u kunt voorbeeldafbeeldingen vinden in de Aspose.PSD-documentatie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

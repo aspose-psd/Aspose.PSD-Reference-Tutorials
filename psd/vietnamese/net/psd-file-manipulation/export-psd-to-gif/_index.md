@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất hình ảnh PSD sang định dạng GIF trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET hỗ trợ xuất PSD động sang 
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho .NET ở đâu?
 
  A5: Để mua thư viện, hãy truy cập[trang mua hàng](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

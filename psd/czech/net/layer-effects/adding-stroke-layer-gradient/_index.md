@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstvy tahu s přechodem v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -125,9 +121,3 @@ A1: Ano, Aspose.PSD pro .NET je kompatibilní s různými .NET frameworky.
 ### Q5: Jak mohu zakoupit licenci pro Aspose.PSD pro .NET?
 
  A5: Můžete si koupit licenci[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

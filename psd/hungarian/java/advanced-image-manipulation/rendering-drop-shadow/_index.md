@@ -78,10 +78,6 @@ url: /hu/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként és renderelési vetésárnyék alkalmazása az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -243,11 +239,3 @@ Most már tudod, hogyan **mentheted a psd‑t png‑ként**, **exportálhatod a 
 - [PSD konvertálása PNG-re színátfedéssel – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Hogyan adjunk hozzá árnyékot PSD-ben Java-val – Haladó réteghatások](/psd/java/advanced-psd-layer-features-effects/)
 - [Hogyan konvertáljunk PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация настройки гаммы в Aspose.PSD для .NET
 
 ## Введение
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### В5: Нужна ли мне временная лицензия?
 
  О5: При необходимости вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

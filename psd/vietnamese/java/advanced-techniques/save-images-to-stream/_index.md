@@ -7,10 +7,6 @@ weight: 16
 url: /vi/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh vào luồng bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -103,9 +99,3 @@ Câu trả lời 1: Có, Aspose.PSD được sử dụng rộng rãi trong các 
 ### Câu hỏi 5: Tôi có thể mua phiên bản đầy đủ của Aspose.PSD cho Java ở đâu?
 
  A5: Mua phiên bản đầy đủ[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

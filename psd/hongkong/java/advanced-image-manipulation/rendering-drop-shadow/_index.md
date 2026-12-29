@@ -74,10 +74,6 @@ url: /zh-hant/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 儲存為 PNG 並在 Aspose.PSD for Java 中套用渲染投影
 
 ## 介紹
@@ -231,11 +227,3 @@ A: 可在 [Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34) 發問，社群
 - [將 PSD 轉換為 PNG 並套用顏色覆蓋 – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [如何在 PSD 中使用 Java 新增陰影 – 進階圖層效果](/psd/java/advanced-psd-layer-features-effects/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

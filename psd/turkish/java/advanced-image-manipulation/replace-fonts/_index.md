@@ -75,10 +75,6 @@ url: /tr/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # psd'yi png olarak kaydet – Java'da Eksik Yazı Tiplerini Değiştir
 
 ## Giriş
@@ -216,10 +212,3 @@ Artık Java'da tam bir **save psd as png** iş akışını gördünüz—doğru 
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

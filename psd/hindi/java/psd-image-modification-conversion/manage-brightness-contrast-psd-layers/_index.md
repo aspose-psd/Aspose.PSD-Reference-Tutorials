@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्राइटनेस समायोजित करें PSD Java – ब्राइटनेस और कंट्रास्ट प्रबंधित करें
 
 ## परिचय
@@ -161,10 +157,3 @@ A: आप उनके [support forum](https://forum.aspose.com/c/psd/34) पर
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षण किया गया:** Aspose.PSD for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

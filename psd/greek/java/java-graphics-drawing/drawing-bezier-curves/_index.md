@@ -87,10 +87,6 @@ url: /el/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε καμπύλες Bezier σε Java με τη βιβλιοθήκη Aspose.PSD
 
 ## Εισαγωγή
@@ -225,11 +221,3 @@ image.save(outpath, saveOptions);
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση Σχημάτων & Βασικές Λειτουργίες Εικόνας](/psd/java/basic-image-operations/)
 - [Σχεδίαση και Αποθήκευση Ορθογωνίου σε PSD χρησιμοποιώντας Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Πώς να Αλλάξετε το Χρώμα Πεντάλας σε Java Χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

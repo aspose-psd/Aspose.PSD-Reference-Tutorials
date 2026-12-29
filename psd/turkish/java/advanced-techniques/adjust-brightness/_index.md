@@ -75,10 +75,6 @@ url: /tr/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Görüntünün Parlaklığını Aspose.PSD for Java ile Ayarlama
 
 ## Giriş
@@ -230,11 +226,3 @@ Son olarak, belirtilen `TiffOptions` ile değiştirilmiş görüntüyü kaydedin
 - [Java Kütüphanesi ile Görüntü İşleme: Aspose.PSD kullanarak Katmanı Ters Çevir](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aspose.PSD for Java ile Görüntüyü Gri Tonlamaya Dönüştür](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java ile Belirli Bir Açıda Görüntüyü Döndürme](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

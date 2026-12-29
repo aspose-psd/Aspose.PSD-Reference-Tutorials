@@ -8,10 +8,6 @@ url: /zh/java/psd-image-modification-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PSD 图层转换为 PNG – 图像修改与转换
 
 ## 介绍
@@ -150,10 +146,3 @@ weight: 22
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

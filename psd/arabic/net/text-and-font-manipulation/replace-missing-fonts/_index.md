@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/text-and-font-manipulation/replace-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد استبدال الخطوط المفقودة في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -81,9 +77,3 @@ A1: نعم، Aspose.PSD يسمح لك باستبدال الخطوط بشكل ا�
 ### س5: أين يمكنني العثور على وثائق شاملة لـ Aspose.PSD؟
 
  ج5: الرجوع إلى التفاصيل[الوثائق](https://reference.aspose.com/psd/net/) للحصول على رؤى متعمقة حول وظائف Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

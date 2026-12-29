@@ -64,10 +64,6 @@ url: /ru/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить AI как PNG в Java
 
 ## Введение
@@ -172,11 +168,3 @@ Aspose.PSD поддерживает **12+ растровых и векторны
 - [Конвертировать слои PSD в PNG с помощью Aspose.PSD for Java – Модификация изображений и конвертация](/psd/java/psd-image-modification-conversion/)
 - [Сохранить PSD как PNG с Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Конвертировать PSD в PNG с наложением цвета – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

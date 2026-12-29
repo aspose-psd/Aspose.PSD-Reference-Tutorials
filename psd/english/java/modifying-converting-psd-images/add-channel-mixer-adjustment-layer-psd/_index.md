@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-ps
 date: 2026-03-02
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Adjustment Layer – Channel Mixer in PSD (Java)
 
 ## Introduction
@@ -191,10 +187,3 @@ A: Yes – you can request one [here](https://purchase.aspose.com/temporary-lice
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

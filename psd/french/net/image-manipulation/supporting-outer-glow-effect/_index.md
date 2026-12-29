@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge de l'effet de lueur externe dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -120,9 +116,3 @@ A1 : Oui, Aspose.PSD prend en charge un large éventail de frameworks .NET, gara
 ### Q5 : Puis-je acheter Aspose.PSD pour .NET ?
 
  A5 : Oui, explorez les options de licence et effectuez votre achat[ici](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

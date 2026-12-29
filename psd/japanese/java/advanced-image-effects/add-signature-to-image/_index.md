@@ -44,10 +44,6 @@ url: /ja/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像キャンバスを描画し、署名を追加する方法
 
 ## はじめに
@@ -195,11 +191,3 @@ A: もちろんです。`PngOptions` を `JpegOptions` に置き換え、希望�
 - [Aspose.PSD for Java を使用して PSD に矩形を描画・保存](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java で画像をリサイズ – 図形描画と基本画像操作](/psd/java/basic-image-operations/)
 - [パターンオーバーレイ PSD: Aspose.PSD for Java でエフェクトを追加](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit obrázek jako PSD pomocí Javy a Aspose.PSD
 
 ## Jak uložit obrázek jako PSD pomocí Javy
@@ -165,10 +161,3 @@ Nyní víte, jak **uložit obrázek jako PSD** pomocí Javy, jak **nastavit PSD 
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.PSD pro Javu 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

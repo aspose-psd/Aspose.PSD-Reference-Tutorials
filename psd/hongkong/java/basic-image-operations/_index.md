@@ -56,10 +56,6 @@ url: /zh-hant/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 調整圖像大小 Java – 繪製形狀與基本圖像操作
 
 ## 簡介
@@ -140,17 +136,8 @@ A: 官方的 Aspose.PSD 文件與 API 參考中包含進階的形狀繪製範例
 **測試環境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose
 
-
-
 ## 相關教學
 
 - [如何在 Java 中繪製形狀 – 基本圖像操作](/psd/java/basic-image-operations/)
 - [在 Aspose.PSD for Java 中設定圖層不透明度與支援混合模式](/psd/java/basic-image-operations/support-blend-modes/)
 - [使用 Aspose.PSD 驗證 Java 圖像透明度](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

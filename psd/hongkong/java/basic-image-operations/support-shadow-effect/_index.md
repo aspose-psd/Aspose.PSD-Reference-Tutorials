@@ -56,10 +56,6 @@ url: /zh-hant/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 更改陰影顏色（Java）
 
 ## 介紹
@@ -202,15 +198,8 @@ im.save(psdPathAfterChange);
 **測試版本：** Aspose.PSD for Java 24.10  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Java 圖像操作 - 使用 Aspose.PSD for Java 在執行時新增效果](/psd/java/advanced-techniques/add-effects-runtime/)
 - [將 PSD 儲存為 PNG 並在 Aspose.PSD for Java 中套用渲染投影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Java 影像模糊 - 使用 Aspose.PSD 添加模糊效果](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

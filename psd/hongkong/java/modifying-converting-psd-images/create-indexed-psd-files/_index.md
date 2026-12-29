@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 建立 PSD 檔案
 
 ## Introduction
@@ -163,10 +159,3 @@ A: You can get support from the Aspose forum **[here](https://forum.aspose.com/c
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

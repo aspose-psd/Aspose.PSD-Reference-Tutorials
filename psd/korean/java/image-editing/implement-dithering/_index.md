@@ -43,10 +43,6 @@ url: /ko/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java에서 디더링을 사용하여 색 밴딩 제거 방법
 
 Java 개발자로서 **이미지 품질을 향상**시키고 싶다면, Aspose.PSD는 색 밴딩을 제거하는 간단하면서도 강력한 방법을 제공합니다. 이 튜토리얼에서는 래스터 이미지에 Floyd‑Steinberg 디더링을 적용하는 과정을 살펴보며, 이는 원치 않는 밴딩을 제거할 뿐만 아니라 Java 애플리케이션의 **이미지 품질을 향상**시킵니다. 마지막까지 진행하면 부드러운 그라디언트와 풍부한 시각적 결과를 생성하는 실행 가능한 코드 샘플을 얻게 됩니다.
@@ -158,14 +154,8 @@ Aspose.PSD의 내장 Floyd‑Steinberg 디더링을 활용하면 **이미지 품
 **테스트 환경:** Aspose.PSD for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java로 이미지 대비 조정하는 방법](/psd/java/advanced-techniques/adjust-contrast/)
 - [Aspose.PSD for Java에서 Resize Type 열거형을 사용한 이미지 리사이즈 Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

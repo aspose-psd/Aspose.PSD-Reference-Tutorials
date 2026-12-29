@@ -7,10 +7,6 @@ weight: 18
 url: /it/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporto dell'effetto di sovrapposizione sfumatura in Aspose.PSD per .NET
 
 ## Introduzione
@@ -139,9 +135,3 @@ R2: Sì, puoi applicare vari effetti, inclusa la sovrapposizione gradiente, a un
 ### Q5: Come posso ottenere supporto per Aspose.PSD?
 
  A5: Visita il[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) per il sostegno della comunità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة طبقة تعديل الفلتر الضوئي في PSD - Java
 
 ## مقدمة
@@ -158,10 +154,3 @@ Aspose.PSD هي مكتبة .NET وJava لإنشاء وتعديل وتحويل م
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

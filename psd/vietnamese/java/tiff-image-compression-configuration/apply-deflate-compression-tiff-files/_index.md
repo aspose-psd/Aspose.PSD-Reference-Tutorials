@@ -7,10 +7,6 @@ weight: 13
 url: /vi/java/tiff-image-compression-configuration/apply-deflate-compression-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng tính năng nén giảm phát cho tệp TIFF bằng Java
 
 ## Giới thiệu
@@ -98,9 +94,3 @@ Mức độ nén phụ thuộc vào độ phức tạp của hình ảnh. Nói c
 
 ### Tôi có cần bất kỳ công cụ đặc biệt nào để sử dụng Aspose.PSD cho Java không?
 Bạn chỉ cần một môi trường phát triển Java và thư viện Aspose.PSD cho Java mà bạn có thể tải xuống từ các liên kết được cung cấp ở trên.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

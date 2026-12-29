@@ -75,10 +75,6 @@ url: /it/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un livello di contorno Java usando Aspose.PSD
 
 ## Introduzione
@@ -247,11 +243,3 @@ A: Ottieni una [licenza temporanea](https://purchase.aspose.com/temporary-licens
 - [Come cambiare il colore del contorno Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Come aggiungere l'ombra in PSD usando Java – Effetti avanzati di livello](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: aggiungi effetti con Aspose.PSD per Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

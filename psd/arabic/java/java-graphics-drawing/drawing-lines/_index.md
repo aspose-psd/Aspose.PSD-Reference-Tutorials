@@ -42,10 +42,6 @@ url: /ar/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم خطوط في جافا
 
 ## المقدمة
@@ -157,10 +153,3 @@ Aspose.PSD for Java هي مكتبة جافا قوية للعمل مع ملفات
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال والعمليات الأساسية على الصورة](/psd/java/basic-image-operations/)
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [إضافة توقيع إلى الصورة – رسم الصورة على لوحة باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

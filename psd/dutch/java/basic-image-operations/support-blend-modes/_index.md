@@ -58,10 +58,6 @@ url: /nl/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laagdoorzichtigheid instellen en blend‑modi ondersteunen in Aspose.PSD voor Java
 
 In deze tutorial ontdek je **hoe je de laagdoorzichtigheid instelt** terwijl je werkt met blend‑modi met Aspose.PSD voor Java. Of je nu opvallende composities wilt maken of simpelweg de transparantie van een laag wilt aanpassen, het beheersen van de `set layer opacity`‑functie stelt je in staat elk visueel element in je PSD‑bestanden fijn af te stemmen. We lopen door het laden van PSD‑bestanden, het toepassen van doorzichtigheid en het exporteren van de resultaten naar PNG — allemaal met duidelijke, productie‑klare code.
@@ -184,15 +180,8 @@ Door deze gids te volgen weet je nu hoe je **laagdoorzichtigheid instelt**, de a
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [PSD exporteren naar PNG & een nieuwe reguliere laag toevoegen met Aspose.PSD voor Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Vuldoorzichtigheid instellen voor PSD‑lagen met Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Laageffecten toepassen in PSD‑bestanden met Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

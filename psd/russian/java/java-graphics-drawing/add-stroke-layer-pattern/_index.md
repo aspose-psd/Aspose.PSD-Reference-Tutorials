@@ -82,10 +82,6 @@ url: /ru/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить узор к слою в Java
 
 ## Введение
@@ -290,10 +286,3 @@ A: Требуется установленный JDK и IDE для разраб�
 - [Отрисовка слоя заполнения узором PSD файлов](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Наложение узора PSD: добавление эффектов с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Как изменить цвет обводки в Java с использованием Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

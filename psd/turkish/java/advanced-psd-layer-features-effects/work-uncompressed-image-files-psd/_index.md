@@ -13,10 +13,6 @@ url: /tr/java/advanced-psd-layer-features-effects/work-uncompressed-image-files-
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak PSD'yi RAW'ye Dönüştürme (Sıkıştırılmamış Görüntü Dosyaları)
 
 ## Giriş
@@ -160,10 +156,3 @@ Daha gelişmiş özellikler ve seçenekler için [belgelere](https://reference.a
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen Sürüm:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

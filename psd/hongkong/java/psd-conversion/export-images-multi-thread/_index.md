@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多執行緒圖像匯出教學 – Aspose.PSD for Java  
 
 您是否想在提升 Java 應用程式於多執行緒環境下的圖像匯出功能的同時 **delete temporary files**？Aspose.PSD for Java 可輕鬆實現 **convert PSD to raster**、使用 **save pixels java**，並保持檔案系統整潔。在本教學中，我們將逐步說明一個完整、可投入生產的範例，展示如何匯出圖像、安全管理執行緒，並自動清除任何遺留檔案。
@@ -138,10 +134,3 @@ Aspose.PSD 相容於 Java 1.7 及以上版本。
 **最後更新：** 2026-03-21  
 **測試版本：** Aspose.PSD for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

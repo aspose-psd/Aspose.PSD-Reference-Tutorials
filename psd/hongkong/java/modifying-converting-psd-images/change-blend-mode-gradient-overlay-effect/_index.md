@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/change-blend-mode-gradient-ov
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在漸層疊加效果中變更圖層混合模式
 
 ## Introduction
@@ -133,10 +129,3 @@ A: 這取決於您想要的視覺效果——`Multiply` 會使畫面變暗，`Sc
 **最後更新：** 2026-03-07  
 **測試環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /zh/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取和修改 Java 中的 JPEG EXIF 标签
 
 ## 介绍
@@ -215,10 +211,3 @@ A: 您可以在 [Aspose PSD support forum](https://forum.aspose.com/c/psd/34/) �
 - [使用 Aspose (asp) 在 Java 中读取特定 EXIF 标签信息](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [使用 Aspose.PSD for Java 在 PSD 文件中创建 XMP 元数据](/psd/java/image-editing/create-xmp-metadata/)
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

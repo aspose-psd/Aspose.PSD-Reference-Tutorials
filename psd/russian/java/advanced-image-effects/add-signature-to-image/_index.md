@@ -47,10 +47,6 @@ url: /ru/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать холст изображения и добавить подпись в Java
 
 ## Введение
@@ -195,11 +191,3 @@ A: Конечно. Замените `PngOptions` на `JpegOptions` и укаж�
 - [Нарисовать и сохранить прямоугольник в PSD с помощью Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Изменить размер изображения с Aspose.PSD for Java — рисовать формы и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Наложение шаблона PSD: добавить эффекты с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

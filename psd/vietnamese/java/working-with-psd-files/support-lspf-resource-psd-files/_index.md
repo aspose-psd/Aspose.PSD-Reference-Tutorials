@@ -7,10 +7,6 @@ weight: 14
 url: /vi/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên Lspf trong tệp PSD bằng Java
 
 ## Giới thiệu
@@ -188,9 +184,3 @@ Nếu bạn không xác minh các thay đổi thì có nguy cơ các cài đặt
 
 ### Tôi có thể hoàn tác các thay đổi được thực hiện đối với LspfResource sau khi lưu tệp không?  
 Sau khi tệp được lưu, bạn không thể hoàn tác các thay đổi trực tiếp. Tuy nhiên, bạn có thể tải lại tệp gốc và áp dụng lại các thay đổi nếu cần.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

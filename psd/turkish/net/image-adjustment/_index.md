@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Ayarı
 
 ## giriiş
@@ -48,9 +44,3 @@ Aspose.PSD for .NET'in gücünü Gama Ayarlamanın uygulanmasına ilişkin adım
 Aspose.PSD for .NET ile görüntüleri zahmetsizce nasıl bulanıklaştıracağınızı öğrenin. C# projelerinizde kusursuz görüntü işleme için adım adım kılavuz.
 ### [Aspose.PSD for .NET'te Renk Dengesi Ayarını Uygulama](./color-balance-adjustment/)
 Aspose.PSD for .NET'in Renk Dengesi Ayarlama özelliği ile PSD görüntü renklerini zahmetsizce geliştirin. Çarpıcı sonuçlar için adım adım kılavuzumuzu izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

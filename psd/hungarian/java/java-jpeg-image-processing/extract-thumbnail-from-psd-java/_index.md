@@ -51,10 +51,6 @@ url: /hu/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-ből bélyegkép kinyerése Java-ban
 
 ## Bevezetés
@@ -165,11 +161,3 @@ A: Igen, az Aspose.PSD személyes és kereskedelmi projektekben egyaránt haszn�
 - [Hogyan konvertáljon PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD mentése JPEG-ként és RGB szín támogatása az Aspose.PSD Java-val](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Kép átméretezése az Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

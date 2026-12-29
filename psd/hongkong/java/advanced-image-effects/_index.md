@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 建立 Java 漸層填充
 
 ## 介紹
@@ -205,11 +201,3 @@ For detailed instructions, see [在 Aspose.PSD for Java 中加入描邊圖層顏
 - [使用 Aspose.PSD 的 Java 建立漸層填充 PSD – 新增漸層填充圖層](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [如何加入填充：使用 Java 為 PSD 檔案新增顏色填充圖層](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [如何在 PSD 中使用 Java 加入陰影 – 進階圖層效果](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PSD 文件中添加渐变填充图层
 
 ## 介绍
@@ -202,13 +198,6 @@ image.save(outputFile, new PsdOptions(image));
 答：在生产部署中需要有效的 Aspose.PSD 许可证。可提供免费试用用于评估。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.PSD for Java 24.11 (latest)  

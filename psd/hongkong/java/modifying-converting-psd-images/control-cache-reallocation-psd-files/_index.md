@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/control-cache-reallocation-ps
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 控制 PSD 檔案的快取重新分配
 
 ## 介紹
@@ -176,10 +172,3 @@ A: 未釋放物件會導致記憶體洩漏，使您的應用程式使用過多�
 **最後更新：** 2026-03-13  
 **測試環境：** Aspose.PSD for Java（最新發行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

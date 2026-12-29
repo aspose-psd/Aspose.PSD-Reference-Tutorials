@@ -73,10 +73,6 @@ url: /java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract thumbnail from JFIF in Java
 
 ## Introduction
@@ -205,11 +201,3 @@ A: The library is pure Java and runs on Windows, macOS, and Linux without native
 - [Java Jpeg Image Processing](/psd/java/java-jpeg-image-processing/)
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
 - [How to Perform Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

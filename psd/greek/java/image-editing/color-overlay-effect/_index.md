@@ -64,10 +64,6 @@ url: /el/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τη διαφάνεια επικάλυψης Java με το Aspose.PSD
 
 ## Εισαγωγή
@@ -210,11 +206,3 @@ A: Ναι, εξερευνήστε την έκδοση [free trial](https://relea
 - [Ορισμός Διαφάνειας Στρώματος και Υποστήριξη Λειτουργιών Ανάμειξης στο Aspose.PSD για Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Ορισμός Διαφάνειας Γέμισης για Στρώματα PSD με Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Προσθήκη Εφέ Επικάλυψης Σχεδίου στο Aspose.PSD για Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

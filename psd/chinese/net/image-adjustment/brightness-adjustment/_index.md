@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中实现亮度调整
 
 ## 介绍
@@ -103,9 +99,3 @@ Aspose.PSD for .NET 简化了在 PSD 文件中实现亮度调整的过程。通�
 ### Q5：如何获取 Aspose.PSD for .NET 的临时许可证？
 
  A5：您可以获得临时驾照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

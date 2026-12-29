@@ -72,10 +72,6 @@ url: /hi/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को फ़ॉन्ट्स के साथ सहेजें और फ़ॉन्ट कैश को फोर्स करें – Aspose.PSD Java
 
 ## परिचय
@@ -198,8 +194,6 @@ A: शॉर्ट‑टर्म लाइसेंस के लिए [tempor
 **Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -223,11 +217,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Replace Missing Fonts in PSD Files Using Aspose.PSD for Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [How to Save PSD as PNG and Replace Missing Fonts in Java with Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Create PSD Image with Aspose.PSD for Java – Control Cache Reallocation](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

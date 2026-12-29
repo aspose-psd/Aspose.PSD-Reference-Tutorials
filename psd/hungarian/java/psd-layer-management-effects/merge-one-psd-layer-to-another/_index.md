@@ -13,10 +13,6 @@ url: /hu/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Egy PSD réteg egyesítése egy másikba
 
 ## Bevezetés
@@ -145,10 +141,3 @@ Ezekkel a lépésekkel megtanultad, hogyan **egyesíts PSD rétegeket aspose psd
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

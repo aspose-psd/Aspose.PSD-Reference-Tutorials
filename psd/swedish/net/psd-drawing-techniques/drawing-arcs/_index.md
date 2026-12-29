@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita bågar med Aspose.PSD för .NET
 
 ## Introduktion
@@ -116,10 +112,3 @@ Grattis! Du har framgångsrikt lärt dig hur man ritar bågar med Aspose.PSD fö
 ### F5: Kan jag prova Aspose.PSD för .NET gratis innan jag köper?
 
  A5: Ja, du kan ladda ner en gratis testversion[här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

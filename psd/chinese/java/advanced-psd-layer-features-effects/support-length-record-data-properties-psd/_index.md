@@ -72,10 +72,6 @@ url: /zh/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 修改 PSD 矢量形状
 
 ## 介绍
@@ -214,10 +210,3 @@ psdImage.dispose();
 - [将 PSD 转换为 PNG 并创建矢量蒙版 Java – PSD 文件中的 Vmsk 资源](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [使用 Aspose.PSD for Java 将 PSD 转换为 PNG 并支持图层蒙版](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [为 PSD 文件添加图层支持](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

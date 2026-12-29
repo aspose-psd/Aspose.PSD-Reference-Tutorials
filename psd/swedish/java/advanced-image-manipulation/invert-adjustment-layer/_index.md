@@ -48,10 +48,6 @@ url: /sv/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.PSD för att lägga till ett inverteringsjusteringslager i Java
 
 ## Introduktion
@@ -157,14 +153,6 @@ A: Begär en tillfällig licens [temporary license request page](https://purch
 **Testad med:** Aspose.PSD 24.12 för Java  
 **Författare:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -195,11 +183,3 @@ im.save(outputPath);
 - [Lägg till nivåjusteringslager till PSD‑filer med Aspose.PSD för Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Hur man lägger till justeringslager – Channel Mixer i PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Hur man redigerar PSD – Lägg till kurvjusteringslager med Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

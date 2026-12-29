@@ -58,10 +58,6 @@ url: /nl/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding grijswaarden met Aspose.PSD voor Java
 
 ## Introductie
@@ -184,13 +180,6 @@ Je hebt nu een volledige, productie‑klare workflow voor **how to grayscale ima
 - [Converteer PSD naar rasterafbeeldingsformaten met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Hoe gamma aanpassen in Java-beeldverwerking met Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Beeldverwerking Java-bibliotheek: Laag inverteren met Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

@@ -58,10 +58,6 @@ url: /de/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ebenen‑Transparenz festlegen und Blend‑Modi in Aspose.PSD für Java unterstützen
 
 In diesem Tutorial entdecken Sie **wie man die Ebenen‑Transparenz festlegt** während Sie mit Blend‑Modi mit Aspose.PSD für Java arbeiten. Egal, ob Sie auffällige Kompositionen erstellen oder einfach die Transparenz einer Ebene anpassen müssen, die Beherrschung der Funktion `set layer opacity` ermöglicht es Ihnen, jedes visuelle Element in Ihren PSD‑Dateien fein abzustimmen. Wir führen Sie durch das Laden von PSD‑Dateien, das Anwenden von Transparenz und das Exportieren der Ergebnisse nach PNG – alles mit klarem, produktionsreifem Code.
@@ -185,15 +181,8 @@ Indem Sie diesem Leitfaden gefolgt sind, wissen Sie jetzt, wie man **die Ebenen�
 **Getestet mit:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [PSD nach PNG exportieren & eine neue reguläre Ebene hinzufügen mit Aspose.PSD für Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Füll‑Transparenz für PSD‑Ebenen mit Aspose.PSD Java festlegen](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Ebenen‑Effekte in PSD‑Dateien mit Java anwenden](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

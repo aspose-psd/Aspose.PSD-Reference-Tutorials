@@ -66,10 +66,6 @@ url: /de/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-Datei in Java mit Aspose.PSD zuschneiden
 
 ## Einleitung
@@ -178,8 +174,6 @@ A4: Besuchen Sie das [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/
 
 A5: Ja, ein voll funktionsfähiger kostenloser Test kann heruntergeladen werden [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -192,8 +186,3 @@ image.save(exportPathPng, options);
 - [Bild nach Rechteck zuschneiden in Aspose.PSD für Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Bild nach Verschiebungen zuschneiden in Aspose.PSD für Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Wie man ein Bild in Java mit Aspose.PSD rotiert](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

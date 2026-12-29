@@ -7,10 +7,6 @@ weight: 23
 url: /nl/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden opslaan en exporteren
 
 ## Invoering
@@ -38,9 +34,3 @@ Leer hoe u afbeeldingen op schijf kunt opslaan met Aspose.PSD voor .NET. Volg de
 Ontdek de kracht van Aspose.PSD voor .NET en leer hoe u moeiteloos afbeeldingen in een stream kunt opslaan. Volg onze stapsgewijze handleiding voor een naadloze integratie.
 ### [Werken met Save Image Worker in Aspose.PSD voor .NET](./save-image-worker/)
 Leer Aspose.PSD gebruiken voor .NET's Save Image Worker voor naadloze conversie van afbeeldingsformaten met afhandeling van onderbrekingen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 將影像儲存到流中
 
 ## 介紹
@@ -97,9 +93,3 @@ using (Image image = Image.Load(sourceFile))
 ### Q5：哪裡可以買到Aspose.PSD？
 
  A5: 您可以購買Aspose.PSD[這裡](https://purchase.aspose.com/buy)充分發揮其潛力以滿足您的發展需求。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

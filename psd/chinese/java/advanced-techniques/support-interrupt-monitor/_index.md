@@ -56,10 +56,6 @@ url: /zh/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 的中断监视器将 PSD 保存为 PNG
 
 ## 介绍
@@ -206,15 +202,8 @@ Aspose.PSD 支持 **30 多种输出格式**，包括 PNG、JPEG、BMP 和 TIFF�
 **测试环境：** Aspose.PSD 23.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.PSD for Java 中将 PSD 保存为 PNG 并应用渲染投影阴影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [使用 Aspose.PSD for Java 将 PSD 导出为 PNG 并添加新常规图层](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Java 中 PSD 文件的中断监视器支持](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

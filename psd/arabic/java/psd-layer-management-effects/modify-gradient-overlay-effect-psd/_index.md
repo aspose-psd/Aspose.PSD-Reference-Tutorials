@@ -15,10 +15,6 @@ url: /ar/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل تراكب التدرج في جافا – تعديل تأثير تراكب التدرج في PSD باستخدام جافا
 
 ## مقدمة
@@ -197,10 +193,3 @@ psdImage.dispose();
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.PSD for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

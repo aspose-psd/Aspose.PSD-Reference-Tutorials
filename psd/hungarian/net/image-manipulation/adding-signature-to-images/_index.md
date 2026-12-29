@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírás hozzáadása a képekhez az Aspose.PSD for .NET segítségével
 
 ## Bevezetés
@@ -109,9 +105,3 @@ V1: Igen, minden további aláírásnál megismételheti a folyamatot.
 ### 5. kérdés: Kipróbálhatom az Aspose.PSD-t vásárlás előtt?
 
  5. válasz: Természetesen ingyenes próbaverzió áll rendelkezésre[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

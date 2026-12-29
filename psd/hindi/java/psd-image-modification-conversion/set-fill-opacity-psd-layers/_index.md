@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ PSD लेयर अपारदर्शिता बदलें
 
 ## परिचय
@@ -136,10 +132,3 @@ im.save(exportPath);
 **अंतिम अपडेट:** 2026-03-31  
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

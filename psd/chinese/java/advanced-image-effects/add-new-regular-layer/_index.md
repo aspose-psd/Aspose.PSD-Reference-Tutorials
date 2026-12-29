@@ -72,10 +72,6 @@ url: /zh/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PSD 转换为 PNG 并使用 Aspose.PSD for Java 添加图层
 
 在本 **Aspose.PSD 教程** 中，您将学习 **如何将 PSD 转换为 PNG**，同时 **向同一文件添加新的普通图层**，全部使用 **Aspose 临时许可证**。无论您是构建网页缩略图、为设计流水线准备资源，还是尝试 **PSD 图像操作**，本指南都会一步步带您完成——从加载源文件到保存更新后的 PSD 和 PNG 副本——让您立即开始使用 PSD 图层。
@@ -244,10 +240,3 @@ A: 该库可高效处理高达 **500 MB** 的文件，并支持远超典型屏
 - [使用 Aspose.PSD for Java 导出带图层效果的 PSD 为 PNG](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [使用 Aspose.PSD for Java 导出 PSD 为 PNG 并合并图层](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [使用 Java 导出 PSD 图层组为图像](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

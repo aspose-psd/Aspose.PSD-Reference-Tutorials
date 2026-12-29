@@ -57,10 +57,6 @@ url: /tr/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Yeniden Boyutlandırma Java – Şekil Çizme ve Temel Görüntü İşlemleri
 
 ## Giriş
@@ -136,17 +132,8 @@ A: Resmi Aspose.PSD dokümantasyonu ve API referansı, gelişmiş şekil‑çizi
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose
 
-
-
 ## İlgili Öğreticiler
 
 - [Java ile Şekil Çizme – Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java’da Katman Opaklığını Ayarlama ve Karışım Modlarını Destekleme](/psd/java/basic-image-operations/support-blend-modes/)
 - [Aspose.PSD ile Java’da Görüntü Şeffaflığını Doğrulama](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

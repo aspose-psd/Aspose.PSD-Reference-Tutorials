@@ -67,10 +67,6 @@ url: /hu/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzen át képet és konvertáljon PSD-t PNG-re az Aspose.PSD-vel
 
 ## Bevezetés
@@ -211,17 +207,8 @@ Most már tudja, hogyan **konvertáljon PSD‑t PNG‑re**, **méretezzen arány
 **Tesztelve a következővel:** Aspose.PSD 24.12 for Java  
 **Szerző:** Aspose
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [Egyszerű méretezés az Aspose.PSD‑vel – Java képmódosító könyvtár](/psd/java/basic-image-operations/simple-resizing/)
 - [Kép méretezése Java‑ban – Resize Type enumeráció használata az Aspose.PSD for Java‑ban](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Magas minőségű képskálázás Bicubic Resamplerrel az Aspose.PSD for Java‑ban](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

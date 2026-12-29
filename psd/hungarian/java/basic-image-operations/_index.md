@@ -57,10 +57,6 @@ url: /hu/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép átméretezése Java – Alakzatok rajzolása és alapvető képműveletek
 
 ## Bevezetés
@@ -136,17 +132,8 @@ A: Az hivatalos Aspose.PSD dokumentáció és API referencia tartalmaz fejlett a
 **Tesztelve ezzel:** Aspose.PSD for Java 24.11  
 **Szerző:** Aspose
 
-
-
 ## Kapcsolódó tutorialok
 
 - [Alakzatok rajzolása Java – Alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Réteg átlátszatlanság beállítása és keverési módok támogatása az Aspose.PSD for Java-ban](/psd/java/basic-image-operations/support-blend-modes/)
 - [Kép átlátszóságának ellenőrzése Java-val az Aspose.PSD segítségével](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

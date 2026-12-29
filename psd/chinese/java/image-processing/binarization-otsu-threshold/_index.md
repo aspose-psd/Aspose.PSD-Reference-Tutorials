@@ -66,10 +66,6 @@ url: /zh/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 在 Java 中应用 Otsu 阈值
 
 ## 简介
@@ -153,8 +149,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 常见问题及解决方案
 
 - **Memory‑out‑of‑bounds errors** – 确保在处理大型图层之前调用 `cache()`；这会强制 Aspose.PSD 使用流式处理方式。  
@@ -193,8 +187,3 @@ Aspose.PSD for Java 是商业库，但您可以通过免费试用来探索其功
 - [使用 Aspose.PSD for Java 将图像灰度化](/psd/java/advanced-techniques/grayscale-image/)
 - [Java 图像处理教程 - 使用 Aspose.PSD for Java 调整图像亮度](/psd/java/advanced-techniques/adjust-brightness/)
 - [如何在 Java 图像处理中使用 Aspose.PSD 调整伽马](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

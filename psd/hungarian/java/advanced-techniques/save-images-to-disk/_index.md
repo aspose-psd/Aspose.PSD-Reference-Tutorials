@@ -54,10 +54,6 @@ url: /hu/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -183,10 +179,3 @@ A PSD PNG‑ként való mentése az Aspose.PSD for Java‑val egyszerű, mégis 
 - [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Képek mentése adatfolyamra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/save-images-to-stream/)
 - [PSD mentése PNG‑ként és renderelt vetés árnyék alkalmazása az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

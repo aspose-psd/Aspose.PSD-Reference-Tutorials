@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi File PSD
 
 ## Perkenalan
@@ -83,9 +79,3 @@ Pelajari cara memotong file PSD dengan mudah menggunakan Aspose.PSD untuk .NET. 
 Jelajahi seni pemotongan file PSD di .NET dengan Aspose.PSD, perangkat serbaguna. Tingkatkan permainan manipulasi gambar Anda dengan mudah.
 ### [Mengekspor Gambar di Lingkungan Multi-Threaded dengan Aspose.PSD untuk .NET](./export-images-multi-thread/)
 Tingkatkan pemrosesan gambar .NET dengan Aspose.PSD: Ekspor gambar dalam lingkungan multi-utas. Tingkatkan kinerja dan efisiensi dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

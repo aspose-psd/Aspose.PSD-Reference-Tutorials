@@ -76,10 +76,6 @@ url: /nl/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD opslaan als PNG en renderende slagschaduw toepassen in Aspose.PSD voor Java
 
 ## Inleiding
@@ -242,11 +238,3 @@ Je weet nu hoe je **psd opslaat als png**, **png met alpha exporteert**, **psd n
 - [PSD naar PNG converteren met kleuroverlay – Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Hoe schaduw toe te voegen in PSD met Java – Geavanceerde laageffecten](/psd/java/advanced-psd-layer-features-effects/)
 - [Hoe PSD te converteren naar rasterafbeeldingsformaten met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

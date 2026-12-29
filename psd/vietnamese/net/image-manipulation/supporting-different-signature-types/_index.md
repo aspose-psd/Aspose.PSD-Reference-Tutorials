@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ các loại chữ ký khác nhau trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -85,10 +81,3 @@ Chúc mừng! Bạn đã hỗ trợ thành công các loại chữ ký khác nha
 ### Câu 5: Đang xin giấy phép tạm thời?
 
  A5: Xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

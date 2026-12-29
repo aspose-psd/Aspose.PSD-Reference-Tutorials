@@ -61,10 +61,6 @@ schemas:
       it easy for newcomers to start converting images quickly.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PSD as JPEG and Support RGB Color with Aspose.PSD Java
 
 ## Introduction
@@ -216,11 +212,3 @@ image.save(outputFilePathJpg, saveOptions);
 - [Save Images to Disk with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Mastering Color Conversion Tutorial - Aspose.PSD for Java](/psd/java/psd-conversion/color-conversion-default-profiles/)
 - [Multi-Threaded Image Export Tutorial - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

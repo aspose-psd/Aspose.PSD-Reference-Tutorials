@@ -69,10 +69,6 @@ url: /zh-hant/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中任意角度旋轉圖像 – 進階圖像操作
 
 ## 簡介
@@ -277,10 +273,3 @@ A: Aspose.PSD for Java 支援 Java 8、11、17 以及更新的 LTS 版本。
 - [在 Aspose.PSD for Java 中以特定角度旋轉圖像](./rotate-image-specific-angle/)
 - [在 Aspose.PSD for Java 中使用雙三次重取樣器的高品質圖像縮放](./implement-bicubic-resampler/)
 - [Aspose PSD 在 Java 中的字型替換 – 替換缺失字型](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

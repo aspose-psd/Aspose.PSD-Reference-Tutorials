@@ -76,10 +76,6 @@ url: /fr/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un arc avec Java graphics en Java
 
 ## Introduction
@@ -191,10 +187,3 @@ R : Oui, elle peut traiter des fichiers jusqu'à 2 Go et rendre des arcs san
 - [Dessiner et enregistrer un rectangle dans un PSD avec Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionner une image avec Aspose.PSD for Java – Dessiner des formes & opérations d'image de base](/psd/java/basic-image-operations/)
 - [Comment changer la couleur du trait Java en utilisant Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

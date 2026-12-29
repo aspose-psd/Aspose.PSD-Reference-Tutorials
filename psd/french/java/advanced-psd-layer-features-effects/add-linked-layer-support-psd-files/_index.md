@@ -73,10 +73,6 @@ url: /fr/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des fichiers PSD à calques liés en Java
 
 ## Introduction
@@ -237,15 +233,8 @@ Vous disposez maintenant d’un flux de travail complet et prêt pour la product
 **Testé avec :** Aspose.PSD 24.12 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Extraire les calques PSD et ajouter la prise en charge des calques pour les fichiers PSD avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Ajouter des calques de remplissage aux fichiers PSD dans Aspose.PSD pour Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Appliquer des calques de réglage Java - Manipuler les fichiers PSD avec Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

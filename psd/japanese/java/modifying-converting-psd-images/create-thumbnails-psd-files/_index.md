@@ -9,11 +9,6 @@ url: /ja/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDサムネイル作成 Java – PSDからサムネイルを生成
 
 ## はじめに
@@ -195,13 +190,6 @@ A: Aspose.PSD は Java 8 以降をサポートしています。最新の JDK 
 
 **Q: 大容量 PSD ファイルでも効率的に処理できるか？**  
 A: はい、Aspose.PSD は遅延ロードと最適化されたメモリ管理を採用しており、ヒープ領域を圧迫せずに大きなファイルを扱えます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

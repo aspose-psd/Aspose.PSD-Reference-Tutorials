@@ -16,10 +16,6 @@ url: /pt/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PSD como PNG com Efeito de Contorno e Preenchimento de Cor – Java
 
 ## Introdução
@@ -156,10 +152,3 @@ A: Um teste gratuito está disponível para avaliação. A funcionalidade comple
 **Última atualização:** 2026-04-03  
 **Testado com:** Aspose.PSD 24.12 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

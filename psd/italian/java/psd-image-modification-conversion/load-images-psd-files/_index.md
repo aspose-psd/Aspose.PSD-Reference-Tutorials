@@ -10,10 +10,6 @@ url: /it/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti JPEG in PSD con Aspose.PSD per Java
 
 ## Introduzione
@@ -191,10 +187,3 @@ A: Sì, dopo aver creato il `Layer` è possibile regolare `layer.setOpacity(floa
 **Ultimo aggiornamento:** 2026-03-26  
 **Testato con:** Aspose.PSD 24.11 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie progu Bradleya w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -96,9 +92,3 @@ Odpowiedź 1: Tak, metoda progowa Bradleya to wszechstronna technika odpowiednia
 ### P5: Gdzie mogę kupić licencję na Aspose.PSD?
 
  Odpowiedź 5: Możesz kupić licencję[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

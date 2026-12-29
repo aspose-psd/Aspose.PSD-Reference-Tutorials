@@ -58,10 +58,6 @@ url: /sv/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in lageropacitet och stöd för blandningslägen i Aspose.PSD för Java
 
 I den här handledningen kommer du att upptäcka **hur man ställer in lageropacitet** när du arbetar med blandningslägen med Aspose.PSD för Java. Oavsett om du behöver skapa iögonfallande sammansättningar eller bara justera ett lagers transparens, gör behärskning av funktionen `set layer opacity` att du kan finjustera varje visuellt element i dina PSD‑filer. Vi går igenom hur du laddar PSD‑filer, applicerar opacitet och exporterar resultaten till PNG — allt med tydlig, produktionsklar kod.
@@ -184,15 +180,8 @@ Genom att följa den här guiden vet du nu hur du **ställer in lageropacitet**,
 **Testad med:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Exportera PSD till PNG & lägg till ett nytt vanligt lager med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Ställ in fyllnadsopacitet för PSD‑lager med Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Applicera lagereffekter i PSD‑filer med Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

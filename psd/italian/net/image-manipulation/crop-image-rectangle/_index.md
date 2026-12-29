@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ritaglio di immagini per rettangolo in Aspose.PSD per .NET
 
 ## Introduzione
@@ -116,9 +112,3 @@ A3: Aspose.PSD per .NET è progettato per gestire immagini di varie dimensioni. 
 ### Q5: Dove posso trovare ulteriore supporto o assistenza?
 
  A5: Visita il[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34)connettersi con la comunità e cercare supporto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

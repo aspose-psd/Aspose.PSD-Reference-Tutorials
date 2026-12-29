@@ -60,10 +60,6 @@ url: /zh/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 PSD 图层 Java – 使用自定义原始数据加载器
 
 在 Java 中处理 Photoshop (PSD) 文件可能让人感到畏惧，尤其是当你需要对像素数据进行细粒度控制时。**Read PSD layers Java** 一旦利用 Aspose.PSD 的可扩展点就变得简单。本教程展示如何 **实现 `IPartialRawDataLoader` 接口**，让你能够拦截原始像素流，仅处理你关心的区域，并在处理大型 PSD 文件时保持低内存使用。阅读完本指南后，你将拥有可重用的加载器、清晰的项目设置以及最佳实践的清理步骤——全部以对话式、逐步的方式说明。
@@ -193,14 +189,8 @@ A: 你可以访问[临时许可证页面](https://purchase.aspose.com/temporary-
 **测试环境：** Aspose.PSD for Java（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PSD Java 提取 PSD 图层并添加图层支持](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [在 Java 中应用调整图层 - 使用 Aspose.PSD 操作 PSD 文件](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [使用 Aspose.PSD Java 扁平化 PSD 文件中的图层](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

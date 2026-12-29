@@ -47,10 +47,6 @@ url: /it/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare una tela di immagine e aggiungere una firma in Java
 
 ## Introduzione
@@ -194,11 +190,3 @@ Seguendo questi passaggi hai imparato **come disegnare una tela di immagine e ag
 - [Disegnare e salvare un rettangolo in un PSD usando Aspose.PSD per Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Ridimensionare l'immagine con Aspose.PSD per Java – Disegnare forme e operazioni di base sull'immagine](/psd/java/basic-image-operations/)
 - [Pattern Overlay PSD: aggiungere effetti con Aspose.PSD per Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

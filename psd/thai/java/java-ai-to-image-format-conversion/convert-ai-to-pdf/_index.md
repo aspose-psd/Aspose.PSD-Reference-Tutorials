@@ -62,10 +62,6 @@ url: /th/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง AI เป็น PDF ใน Java
 
 ## บทนำ
@@ -203,11 +199,3 @@ A: ใช้ `PdfOptions.getMetadata()` เพื่อเพิ่มชื่�
 - [การแปลงภาพ Java – แปลงไฟล์ AI เป็นหลายรูปแบบ](/psd/java/java-ai-to-image-format-conversion/)
 - [แปลง Illustrator เป็น PNG ใน Java – คู่มือ Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [บันทึก PSD เป็น PDF ใน Java – แปลง PSB เป็น PDF ด้วย Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ schemas:
     answer: You can obtain a temporary license for testing purposes [temporary license request page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PSD Image Java by Setting Path with Aspose.PSD
 
 ## Introduction
@@ -225,15 +221,8 @@ We’ve covered every step required to **create psd image java** by setting a cu
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Verify Image Transparency Java with Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

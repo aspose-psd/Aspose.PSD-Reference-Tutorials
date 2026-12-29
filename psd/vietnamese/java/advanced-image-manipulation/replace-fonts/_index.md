@@ -73,10 +73,6 @@ url: /vi/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD thành PNG – Thay thế phông chữ bị thiếu trong Java
 
 ## Giới thiệu
@@ -212,10 +208,3 @@ Bạn đã thấy quy trình **lưu PSD thành PNG** hoàn chỉnh trong Java �
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

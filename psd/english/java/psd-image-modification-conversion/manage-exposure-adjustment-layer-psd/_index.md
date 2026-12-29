@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/manage-exposure-adjustment-layer-ps
 date: 2026-03-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Exposure Adjustment Layer in PSD using Java
 
 ## Introduction
@@ -139,10 +135,3 @@ A: Yes, you can find sample projects and documentation on the [Aspose.PSD Refere
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

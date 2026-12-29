@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong File PSD saat Mengonversi ke PNG di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -83,9 +79,3 @@ A2: Tentu saja! Anda dapat menjelajahi versi uji coba gratis[Di Sini](https://re
 ### Q5: Apakah ada contoh atau tutorial yang tersedia di dokumentasi?
 
  A5: Ya, Anda dapat menemukan dokumentasi dan contoh yang komprehensif[Di Sini](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

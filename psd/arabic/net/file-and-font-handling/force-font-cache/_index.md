@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرض ذاكرة التخزين المؤقت للخط في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -101,9 +97,3 @@ using (PsdImage image = (PsdImage)Image.Load(dataDir + @"sample.psd"))
 ### س5: هل يمكنني شراء Aspose.PSD لـ .NET مباشرة؟
 
  ج5: نعم، يمكنك شراء Aspose.PSD لـ .NET من خلال[صفحة الشراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

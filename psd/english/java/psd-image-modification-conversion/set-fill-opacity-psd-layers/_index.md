@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 date: 2026-03-31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change PSD Layer Opacity with Aspose.PSD for Java
 
 ## Introduction
@@ -134,10 +130,3 @@ A: Refer to the comprehensive documentation [here](https://reference.aspose.com/
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

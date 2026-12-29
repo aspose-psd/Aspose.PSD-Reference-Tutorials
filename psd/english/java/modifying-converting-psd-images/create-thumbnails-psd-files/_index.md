@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/create-thumbnails-psd-files/
 date: 2026-03-13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate PSD Thumbnails with Aspose.PSD for Java
 
 ## Introduction
@@ -194,13 +190,6 @@ A: Aspose.PSD supports Java 8 and later. Using the latest JDK is recommended f
 **Q: Does the library handle large PSD files efficiently?**  
 A: Yes, Aspose.PSD uses lazy loading and optimized memory management to work with large files without exhausting heap space.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-13  
@@ -208,10 +197,3 @@ A: Yes, Aspose.PSD uses lazy loading and optimized memory management to work wit
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

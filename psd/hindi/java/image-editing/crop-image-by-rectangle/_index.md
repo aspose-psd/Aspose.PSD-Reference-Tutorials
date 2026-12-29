@@ -7,10 +7,6 @@ weight: 15
 url: /hi/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.PSD में Rectangle द्वारा छवि क्रॉप करें
 
 ## परिचय
@@ -111,9 +107,3 @@ A1: हां, Aspose.PSD for Java को विभिन्न Java फ्र�
 ### प्रश्न 5: Aspose.PSD for Java में क्रॉपिंग के लिए समर्थित छवि प्रारूप क्या हैं?
 
 A5: Java के लिए Aspose.PSD विभिन्न छवि प्रारूपों का समर्थन करता है, जिसमें PSD, PNG, JPEG, और अधिक शामिल हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /id/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompres File TIFF menggunakan Aspose.PSD untuk Java
 
 ## Perkenalan
@@ -148,9 +144,3 @@ Aspose.PSD untuk Java terutama menangani file PSD, tetapi menyediakan dukungan e
 ### Bagaimana kompresi skala abu-abu mempengaruhi kualitas gambar?
 
 Kompresi skala abu-abu mengurangi jumlah warna pada gambar, yang dapat menyebabkan pengurangan detail visual. Namun, untuk jenis gambar tertentu, pengorbanan ini minimal dan dapat mengakibatkan pengurangan ukuran file secara signifikan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

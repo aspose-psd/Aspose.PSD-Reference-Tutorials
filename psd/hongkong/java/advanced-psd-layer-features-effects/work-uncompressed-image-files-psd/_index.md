@@ -12,10 +12,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/work-uncompressed-image-f
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 轉換為 RAW（使用 Java，未壓縮圖像檔案）
 
 ## 介紹
@@ -159,10 +155,3 @@ A: 相同的做法也適用於 .NET 與 C++ 版的 Aspose.PSD，只需調整語�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.PSD for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

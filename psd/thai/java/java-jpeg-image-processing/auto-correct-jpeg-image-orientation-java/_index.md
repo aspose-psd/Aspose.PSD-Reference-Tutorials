@@ -45,10 +45,6 @@ url: /th/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-jav
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขการหมุนภาพ JPEG อัตโนมัติใน Java
 
 ## บทนำ
@@ -167,11 +163,3 @@ A: วนลูปผ่านไดเรกทอรี, โหลดแต่
 - [การประมวลผลภาพ JPEG ด้วย Java](/psd/java/java-jpeg-image-processing/)
 - [แปลง PSD เป็น JPEG & หมุน 270° ด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [วิธีหมุนภาพตามมุมที่กำหนดด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

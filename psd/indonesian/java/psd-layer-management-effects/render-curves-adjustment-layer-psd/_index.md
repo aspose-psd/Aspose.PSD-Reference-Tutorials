@@ -14,10 +14,6 @@ url: /id/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Curves Layer Java – Sesuaikan Lapisan Penyesuaian Curves dalam File PSD
 
 ## Pendahuluan
@@ -168,10 +164,3 @@ A: Tentu—bungkus logika pemuatan dan modifikasi dalam loop atas daftar file An
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

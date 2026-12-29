@@ -35,10 +35,6 @@ url: /ar/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة PSD باستخدام Java عن طريق تحديد المسار مع Aspose.PSD
 
 ## مقدمة
@@ -226,15 +222,8 @@ image.save();
 **تم الاختبار مع:** Aspose.PSD 24.12 للـ Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء صورة باستخدام الدفق في Aspose.PSD للـ Java](/psd/java/image-editing/create-image-using-stream/)
 - [تغيير حجم بسيط باستخدام Aspose.PSD – مكتبة معالجة صور Java](/psd/java/basic-image-operations/simple-resizing/)
 - [التحقق من شفافية الصورة Java باستخدام Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

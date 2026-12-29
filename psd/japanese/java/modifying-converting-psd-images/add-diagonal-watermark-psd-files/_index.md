@@ -9,10 +9,6 @@ url: /ja/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で PSD ファイルに斜めの透かしを追加する
 
 ## はじめに
@@ -153,10 +149,3 @@ Aspose.PSD は Adobe Photoshop を必要とせずに PSD ファイルの操作�
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

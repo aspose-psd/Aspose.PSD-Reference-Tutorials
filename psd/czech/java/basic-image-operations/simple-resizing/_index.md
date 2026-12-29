@@ -59,10 +59,6 @@ url: /cs/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednoduché změny velikosti s Aspose.PSD – Java Image Manipulation Library
 
 ## Úvod
@@ -201,11 +197,3 @@ V tomto tutoriálu jsme ukázali, jak **java image manipulation library** jako A
 - [Změna velikosti obrázku v Javě – Použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Vysoce kvalitní škálování obrázků s Bicubic Resampler v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Jak převést PSD na PNG a změnit velikost proporcionálně s Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

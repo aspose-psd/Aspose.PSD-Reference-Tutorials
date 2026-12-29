@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에 Bradley 임계값 적용
 
 ## 소개
@@ -96,9 +92,3 @@ A1: 예, Bradley Thresholding은 다양한 이미지 유형에 적합한 다용�
 ### Q5: Aspose.PSD 라이선스는 어디서 구입할 수 있나요?
 
  A5: 라이센스를 구매할 수 있습니다[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

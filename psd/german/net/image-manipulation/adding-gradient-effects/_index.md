@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Farbverlaufseffekten zu Bildern in Aspose.PSD für .NET
 
 ## Einführung
@@ -154,9 +150,3 @@ A3: Ja, Sie können die Funktionen von Aspose.PSD für .NET erkunden, indem Sie 
 ### F5: Wo kann ich Aspose.PSD für .NET kaufen?
 
  A5: Sie können die Bibliothek erwerben bei[Aspose.PSD für .NET-Kaufseite](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

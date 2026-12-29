@@ -37,10 +37,6 @@ url: /th/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมผืนผ้าใน PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -214,18 +210,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดรูปทรง Java – การดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [ตัดภาพด้วยสี่เหลี่ยมใน Aspose.PSD สำหรับ Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

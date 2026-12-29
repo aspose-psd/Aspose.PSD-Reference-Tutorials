@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zuschneiden von Bildern durch Verschiebungen in Aspose.PSD für .NET
 
 ## Einführung
@@ -111,10 +107,3 @@ A1: Ja, Aspose.PSD unterstützt verschiedene Bildformate, sodass Sie Bilder in F
 ### F5: Kann ich Aspose.PSD für .NET direkt von der Website kaufen?
 
  A5: Ja, Sie können die Bibliothek sicher erwerben bei[Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

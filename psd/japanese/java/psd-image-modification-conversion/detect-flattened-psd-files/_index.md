@@ -8,10 +8,6 @@ url: /ja/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用したフラット化された PSD の検出
 
 ## はじめに
@@ -116,10 +112,3 @@ A: もちろんです！[このリンク](https://releases.aspose.com/) から�
 **最終更新日:** 2026-03-23  
 **テスト環境:** Aspose.PSD for Java 24.11（執筆時点での最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

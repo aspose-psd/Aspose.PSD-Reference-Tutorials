@@ -9,10 +9,6 @@ url: /ar/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير طبقات PSD إلى PNG باستخدام Java
 
 ## Introduction
@@ -138,13 +134,6 @@ Aspose.PSD for Java هي مكتبة قوية تمكّن المطورين من إ
 ### أين يمكنني شراء ترخيص لـ Aspose.PSD؟
 
 يمكنك بسهولة شراء ترخيص لـ Aspose.PSD من صفحة الشراء الخاصة بهم [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

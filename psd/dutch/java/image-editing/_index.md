@@ -40,10 +40,6 @@ url: /nl/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen samenvoegen – Afbeeldingsbewerking
 
 ## Introductie
@@ -142,15 +138,8 @@ A: Gebruik de streaming‑API's, ruim tussenliggende objecten direct op, en bepe
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe kleuroverlay‑effect toe te passen in Aspose.PSD voor Java](/psd/java/image-editing/color-overlay-effect/)
 - [Afbeelding bijsnijden met rechthoek in Aspose.PSD voor Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [XMP-metadata maken met Aspose.PSD voor Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

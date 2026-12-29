@@ -7,10 +7,6 @@ weight: 16
 url: /ko/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.PSD를 사용하여 스트리밍에 이미지 저장
 
 ## 소개
@@ -103,9 +99,3 @@ A1: 예, Aspose.PSD는 효율적인 PSD 파일 조작을 위해 전문 Java 프�
 ### Q5: Java용 Aspose.PSD 정식 버전은 어디서 구입할 수 있나요?
 
  A5: 정식 버전을 구입하세요[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

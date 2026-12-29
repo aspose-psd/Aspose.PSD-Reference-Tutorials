@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية إلى ملفات PSD باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -156,10 +152,3 @@ psdImage.save(dataDir + "AddWatermark_output.png", new PngOptions());
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

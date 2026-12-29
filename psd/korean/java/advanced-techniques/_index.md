@@ -49,10 +49,6 @@ url: /ko/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그레이스케일 이미지 Java – 고급 기술
 
 ## 소개
@@ -178,9 +174,3 @@ A: Visit the official Aspose website’s download page or use Maven Central to p
 - [Java Image Processing Tutorial - Adjust Brightness of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [How to Convert PSD to TIFF and Adjust Contrast with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [How to Adjust Gamma in Java Image Processing with Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

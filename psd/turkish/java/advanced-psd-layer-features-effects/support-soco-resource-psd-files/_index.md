@@ -77,10 +77,6 @@ url: /tr/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # soco kaynağını java ile düzenleme ve katı rengi değiştirme
 
 ## Giriş
@@ -251,11 +247,3 @@ C: `finally` bloğunda `im.dispose()` kullanılması, bir istisna oluşsa bile t
 - [Aspose PSD for Java kullanarak PSD Dosyalarına IOPA Kaynağı Ekle](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Java ile PSD Dosyalarında Clbl Kaynağını Destekleme](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Java ile PSD Dosyalarında Infx Kaynağını Destekleme](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

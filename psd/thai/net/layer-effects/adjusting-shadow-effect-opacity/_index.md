@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับความทึบของเอฟเฟกต์เงาใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -111,9 +107,3 @@ A4: ใช่ Aspose.PSD สำหรับ .NET เข้ากันได้�
 ### คำถามที่ 5: ฉันจะหาการสนับสนุนชุมชนสำหรับ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/psd-drawing-techniques/creative-drawing-using-graphics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreatív rajz grafikával az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -124,10 +120,3 @@ Gratulálok! Sikeresen készített egy tetszetős grafikát az Aspose.PSD for .N
 ### 5. kérdés: Szükségem van ideiglenes licencre az Aspose.PSD for .NET számára?
 
  5. válasz: Ha ideiglenes engedélyre van szüksége, azt beszerezheti[itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

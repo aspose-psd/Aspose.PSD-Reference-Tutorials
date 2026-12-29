@@ -74,10 +74,6 @@ url: /vi/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ cung trong Java graphics bằng Java
 
 ## Giới thiệu
@@ -189,10 +185,3 @@ A: Có, nó có thể xử lý các tệp lên tới 2 GB và vẽ cung mà kh
 - [Vẽ và Lưu một Hình Chữ Nhật trong PSD bằng Aspose.PSD cho Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Cách thay đổi màu viền trong Java bằng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 在 Java 中设置叠加不透明度
 
 ## 介绍
@@ -209,11 +205,3 @@ im.save(psdPathAfterChange);
 - [在 Aspose.PSD for Java 中设置图层不透明度并支持混合模式](/psd/java/basic-image-operations/support-blend-modes/)
 - [使用 Aspose.PSD Java 为 PSD 图层设置填充不透明度](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [在 Aspose.PSD for Java 中添加图案叠加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

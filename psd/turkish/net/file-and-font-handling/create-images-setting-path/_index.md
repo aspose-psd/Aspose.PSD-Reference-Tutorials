@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/file-and-font-handling/create-images-setting-path/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Yol Ayarlayarak Görüntü Oluşturma
 
 .NET geliştirme alanında Aspose.PSD, görüntüleri düzenlemek ve oluşturmak için güçlü bir araç olarak öne çıkıyor. Bu eğitimde Aspose.PSD for .NET kullanarak bir yol belirleyerek görüntü oluşturma sürecini derinlemesine inceleyeceğiz. Bu çok yönlü kitaplığın potansiyelini ortaya çıkarmak için bu adım adım talimatları izleyin.
@@ -104,9 +100,3 @@ A2: Kesinlikle! Aspose.PSD, toplu görüntü işleme gerçekleştirmenize olanak
 ### S5: Nasıl destek alabilirim veya yardım isteyebilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) toplulukla bağlantı kurmak ve uzmanlardan yardım istemek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

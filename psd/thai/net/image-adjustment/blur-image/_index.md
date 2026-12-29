@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเบลอภาพใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -103,9 +99,3 @@ A4: แน่นอน! Aspose.PSD นำเสนอชุดคุณสมบ
 ### คำถามที่ 5: ฉันจะขอความช่วยเหลือหรือติดต่อกับชุมชน Aspose.PSD ได้ที่ไหน
 
  A5: หากมีข้อสงสัยหรือข้อหารือใดๆ โปรดไปที่[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

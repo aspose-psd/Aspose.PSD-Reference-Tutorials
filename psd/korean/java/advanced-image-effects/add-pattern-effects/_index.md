@@ -81,10 +81,6 @@ url: /ko/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD에 패턴 오버레이 추가하는 방법
 
 Java 애플리케이션에서 Photoshop(PSD) 파일에 **패턴 오버레이**를 추가해야 하는 경우, Aspose.PSD for Java를 사용하면 작업이 간단합니다. 이 튜토리얼에서는 PSD를 로드하고, 패턴 오버레이 설정을 편집하고, 결과를 저장하는 방법을 명확하고 프로덕션 수준의 코드와 함께 배웁니다. 마지막까지 패턴 오버레이가 브랜드화, 텍스처 생성 및 동적 이미지 생성에 왜 유용한지 이해하게 됩니다.
@@ -278,11 +274,3 @@ A: 예, [Aspose 임시 라이선스 페이지](https://purchase.aspose.com/tempo
 - [Aspose.PSD for Java로 패턴 오버레이 PSD: 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD를 사용한 Java에서 색상 오버레이 적용 및 불투명도 설정](/psd/java/image-editing/color-overlay-effect/)
 - [채우기 추가 방법: Java를 사용해 PSD 파일에 색상 채우기 레이어 추가](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

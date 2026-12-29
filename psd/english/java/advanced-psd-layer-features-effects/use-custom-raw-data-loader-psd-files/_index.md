@@ -59,10 +59,6 @@ schemas:
     answer: You can acquire a temporary license to evaluate all features by visiting the [temporary license page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read PSD Layers with Aspose.PSD for Java – Use Custom Raw Data Loader
 
 Working with Photoshop (PSD) files in Java can feel intimidating, especially when you need fine‑grained control over pixel data. **Read PSD layers Java** becomes simple once you tap into Aspose.PSD’s extensibility points. This tutorial shows you how to **implement the `IPartialRawDataLoader` interface**, giving you the power to intercept raw pixel streams, process only the regions you care about, and keep memory usage low when handling large PSD files. By the end of this guide you’ll have a reusable loader, a clear project setup, and best‑practice cleanup steps—all explained in a conversational, step‑by‑step style.
@@ -196,17 +192,8 @@ A: You can acquire a temporary license to evaluate all features by visiting the 
 **Tested With:** Aspose.PSD for Java (latest version at time of writing)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Extract PSD Layers and Add Layer Support for PSD Files using Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Apply Adjustment Layers Java - Manipulating PSD Files with Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Flatten Layers in PSD Files using Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

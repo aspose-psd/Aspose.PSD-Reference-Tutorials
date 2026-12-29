@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie obrazów przez przesunięcia w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -111,10 +107,3 @@ O1: Tak, Aspose.PSD obsługuje różne formaty obrazów, umożliwiając przycina
 ### P5: Czy mogę kupić Aspose.PSD dla .NET bezpośrednio ze strony internetowej?
 
  Odpowiedź 5: Tak, możesz bezpiecznie kupić bibliotekę w witrynie[strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

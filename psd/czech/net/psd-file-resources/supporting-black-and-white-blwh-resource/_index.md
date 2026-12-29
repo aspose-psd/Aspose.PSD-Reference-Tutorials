@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora Black and White Resource v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -95,9 +91,3 @@ A2: Rozhodně! Aspose.PSD umožňuje skládat více vrstev úprav, což umožňu
 ### Otázka 5: Jsou k dispozici nějaké ukázkové obrázky pro testování úprav černobílé?
 
 A5: Ano, můžete najít ukázkové obrázky v dokumentaci Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

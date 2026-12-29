@@ -7,10 +7,6 @@ weight: 26
 url: /ko/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 조작
 
 ## 소개
@@ -120,9 +116,3 @@ ObAr 및 UnFl 서명을 지원하는 .NET용 Aspose.PSD의 강력한 기능을 �
 .NET용 Aspose.PSD에서 그라데이션 오버레이 효과 렌더링 기술을 마스터하세요. 이 단계별 튜토리얼을 통해 그래픽 디자인 기술을 향상해보세요.
 ### [.NET용 Aspose.PSD에서 그라데이션 오버레이 효과 지원](./supporting-gradient-overlay-effect/)
 Aspose.PSD를 사용하여 .NET의 그래픽을 향상하세요. 이 튜토리얼에서는 그라데이션 오버레이 효과를 지원하는 방법을 안내합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

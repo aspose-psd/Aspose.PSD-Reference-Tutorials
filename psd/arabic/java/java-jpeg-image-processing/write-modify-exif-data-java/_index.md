@@ -7,10 +7,6 @@ weight: 22
 url: /ar/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كتابة وتعديل بيانات EXIF في جافا
 
 ## مقدمة
@@ -90,9 +86,3 @@ image.save(dataDir + "Modified_Zebras_Serengeti.psd");
  يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
 ### هل يمكنني استخدام Aspose.PSD لمعالجة الصور دفعة واحدة؟
 نعم، يمكنك معالجة صور متعددة دفعة واحدة باستخدام ميزات Aspose.PSD القوية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

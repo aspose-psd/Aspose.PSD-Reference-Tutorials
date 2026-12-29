@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoeken construeren in Aspose.PSD voor .NET
 
 ## Invoering
@@ -100,9 +96,3 @@ A4: Het gebruik van 32 Bpp zorgt voor een rijkere kleurweergave, waardoor gedeta
 ### V5: Is er een gratis proefversie beschikbaar voor Aspose.PSD?
 
  A5: Ja, u kunt Aspose.PSD verkennen met een gratis proefperiode. Download het[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

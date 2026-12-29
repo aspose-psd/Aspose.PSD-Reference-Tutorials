@@ -31,10 +31,6 @@ url: /el/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση Διαφάνειας Εικόνας Java με Aspose.PSD
 
 ## Εισαγωγή
@@ -157,15 +153,8 @@ if (opacity == 0) {
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Σχεδιάσετε Σχήματα Java – Βασικές Λειτουργίες Εικόνας](/psd/java/basic-image-operations/)
 - [Απλή Αλλαγή Μεγέθους με Aspose.PSD – Βιβλιοθήκη Επεξεργασίας Εικόνας Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Αλλαγή Μεγέθους Εικόνας Java - Χρήση της Καταμέτρησης Resize Type Enumeration στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

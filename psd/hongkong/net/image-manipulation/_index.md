@@ -7,10 +7,6 @@ weight: 26
 url: /zh-hant/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 影像處理
 
 ## 介紹
@@ -120,9 +116,3 @@ url: /zh-hant/net/image-manipulation/
 掌握在 Aspose.PSD for .NET 中渲染漸層疊加效果的藝術。透過此逐步教學提升您的圖形設計技能。
 ### [Aspose.PSD for .NET 支援漸層疊加效果](./supporting-gradient-overlay-effect/)
 使用 Aspose.PSD 來增強 .NET 中的圖形。本教學將引導您完成支援漸層疊加效果。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

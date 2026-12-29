@@ -76,10 +76,6 @@ url: /it/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica forme vettoriali PSD con Aspose.PSD per Java
 
 ## Introduzione
@@ -218,11 +214,3 @@ A: Le classi `LengthRecord` e `PathOperations` sono disponibili da Aspose.PSD 
 - [Converti PSD in PNG e crea maschera vettoriale Java – Risorsa Vmsk nei file PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Converti PSD in PNG con supporto maschera di livello usando Aspose.PSD per Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aggiungi supporto livello ai file PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

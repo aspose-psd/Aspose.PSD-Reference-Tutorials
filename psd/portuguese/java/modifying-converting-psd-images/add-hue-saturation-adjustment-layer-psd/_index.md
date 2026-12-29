@@ -10,10 +10,6 @@ url: /pt/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Camada de Matiz e Saturação ao PSD
 
 ## Introdução
@@ -164,13 +160,6 @@ A: O Aspose.PSD oferece um teste gratuito, mas uma licença é necessária para 
 Trabalhar com gráficos programaticamente abre um mundo de possibilidades. Usar Aspose.PSD for Java para **add hue saturation layer** e para **create hue adjustment layer** fornece flexibilidade e eficiência que podem otimizar seu fluxo de trabalho de design. Seja aprimorando fotos para um projeto ou criando conteúdo visual impressionante, dominar essas ferramentas pode melhorar significativamente sua produção.
 
 Sinta‑se à vontade para explorar mais funcionalidades do Aspose.PSD mergulhando na [documentation](https://reference.aspose.com/psd/java/) ou considere adquirir uma [temporary license](https://purchase.aspose.com/temporary-license/) para testar todo o poder da biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

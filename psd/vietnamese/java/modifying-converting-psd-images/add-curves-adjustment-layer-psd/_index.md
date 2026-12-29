@@ -7,10 +7,6 @@ weight: 11
 url: /vi/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp điều chỉnh đường cong trong PSD bằng Java
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Không, bạn không cần cài đặt Photoshop trên máy để hoạt động
 Tuyệt đối! Aspose.PSD cho phép thao tác với nhiều loại lớp khác nhau trong tệp PSD.
 ### Tôi có thể tìm thêm tài liệu ở đâu?
  Để có tài liệu chi tiết, hãy truy cập[Aspose.PSD cho tài liệu Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

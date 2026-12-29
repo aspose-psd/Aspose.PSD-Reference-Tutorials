@@ -9,10 +9,6 @@ url: /ar/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة طبقات PSD والتأثيرات
 
 ## مقدمة
@@ -119,10 +115,3 @@ weight: 23
 **آخر تحديث:** 2026-03-31  
 **تم الاختبار مع:** Aspose.PSD for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

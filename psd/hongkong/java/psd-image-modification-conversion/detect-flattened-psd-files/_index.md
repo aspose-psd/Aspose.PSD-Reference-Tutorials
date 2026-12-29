@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢測已平面化的 PSD（使用 Aspose.PSD for Java）
 
 ## 介紹
@@ -119,10 +115,3 @@ A: 當然！您可從 [this link](https://releases.aspose.com/) 下載試用版�
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.PSD for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

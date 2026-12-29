@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Menggambar dengan GraphicsPath di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -108,9 +104,3 @@ A4: Ya, Aspose.PSD untuk .NET menyediakan fungsionalitas untuk bekerja dengan la
 ### Q5: Di mana saya dapat menemukan dokumentasi Aspose.PSD untuk .NET?
 
  A5: Dokumentasi tersedia[Di Sini](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

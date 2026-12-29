@@ -71,10 +71,6 @@ url: /el/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επεξεργαστείτε Στρώματα Κειμένου PSD Χωρίς Photoshop Χρησιμοποιώντας το Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -217,11 +213,3 @@ A: Μπορείτε να θέσετε ερωτήσεις και να ζητήσ�
 - [aspose psd java: Προσαρμογή Πλαισίου Όριο Στρώματος Κειμένου σε PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Απόδοση Κειμένου με Διαφορετικά Χρώματα σε Στρώμα Κειμένου χρησιμοποιώντας Aspose.PSD για Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Προσθήκη Στρώματος Κειμένου σε Χρόνο Εκτέλεσης σε Αρχεία PSD χρησιμοποιώντας Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

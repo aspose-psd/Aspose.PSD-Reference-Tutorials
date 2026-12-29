@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で円弧を描く
 
 ## 導入
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### Q5: 購入前に Aspose.PSD for .NET を無料で試すことはできますか?
 
 A5: はい、無料トライアルをダウンロードできます[ここ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /th/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำแนวทแยง – การแก้ไขและแปลงภาพ PSD
 
 ## บทนำ
@@ -147,10 +143,3 @@ A: ทุกเวอร์ชันล่าสุด (2023‑2025) รอง�
 **อัปเดตล่าสุด:** 2026-03-02  
 **ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

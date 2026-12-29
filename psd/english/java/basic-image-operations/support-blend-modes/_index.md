@@ -57,10 +57,6 @@ schemas:
       customize blend modes according to your specific needs.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Layer Opacity and Support Blend Modes in Aspose.PSD for Java
 
 In this tutorial you’ll discover **how to set layer opacity** while working with blend modes using Aspose.PSD for Java. Whether you need to create eye‑catching composites or simply adjust a layer’s transparency, mastering the `set layer opacity` feature lets you fine‑tune every visual element in your PSD files. We’ll walk through loading PSD files, applying opacity, and exporting the results to PNG—all with clear, production‑ready code.
@@ -183,15 +179,8 @@ By following this guide you now know how to **set layer opacity**, export the mo
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,10 +15,6 @@ url: /el/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση Στρώματος Καμπυλών Java – Προσαρμογή Στρώματος Ρύθμισης Καμπυλών σε Αρχεία PSD
 
 ## Εισαγωγή
@@ -169,10 +165,3 @@ im.save(pngExportPath + ".png", saveOptions);
 **Τελευταία Ενημέρωση:** 2026-04-05  
 **Δοκιμάστηκε με:** Aspose.PSD for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

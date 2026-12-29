@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 이미지에 패턴 효과 추가
 
 ## 소개
@@ -114,9 +110,3 @@ A4: 패턴 치수가 유연하여 다양한 크기의 패턴을 만들 수 있�
 ### Q5: 상용 프로젝트에서 .NET용 Aspose.PSD를 사용할 수 있습니까?
 
 A5: 예, 상업용 프로젝트에서 .NET용 Aspose.PSD를 사용할 수 있습니다. 라이선스에 대한 자세한 내용을 보려면 다음을 방문하세요.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

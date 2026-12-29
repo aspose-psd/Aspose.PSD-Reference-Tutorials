@@ -40,10 +40,6 @@ url: /zh/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PSD 转换为 PNG – 从流加载图像 (Java)
 
 ## 介绍
@@ -167,8 +163,3 @@ A: 请访问[购买页面](https://purchase.aspose.com/buy)获取 Aspose.PSD for
 - [使用 Aspose.PSD for Java 将图像保存到流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Aspose.PSD for Java 将图像保存到磁盘](/psd/java/advanced-techniques/save-images-to-disk/)
 - [使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

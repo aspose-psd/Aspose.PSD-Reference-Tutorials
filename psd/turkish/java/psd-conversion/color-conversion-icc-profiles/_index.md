@@ -10,10 +10,6 @@ url: /tr/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD'de Renk Dönüşümü İçin ICC Profillerinin Nasıl Kullanılacağı
 
 ## Giriş
@@ -137,13 +133,6 @@ C: ICC web sitesine, Adobe’ın renk kaynak sayfasına veya cihaz‑özel profi
 C: Farklı cihazlarda tutarlı renk garantisi verir, iş akışı otomasyonunu basitleştirir ve manuel renk eşleştirme çabasını azaltır.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.PSD for Java (latest)  

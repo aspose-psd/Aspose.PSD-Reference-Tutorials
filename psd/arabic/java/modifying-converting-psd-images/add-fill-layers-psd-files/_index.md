@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل طبقات PSD برمجياً – إضافة طبقات تعبئة (Java)
 
 إذا كنت تبحث عن **تعديل طبقات PSD برمجياً**، فإن إضافة طبقات تعبئة هي واحدة من أسرع الطرق لإثراء مستندات Photoshop دون الحاجة إلى فتح البرنامج نفسه. في هذا الدرس سنستعرض الخطوات الدقيقة التي تحتاجها لإنشاء ملف PSD جديد، وإدراج طبقات تعبئة باللون، التدرج، والنقش، ثم حفظ النتيجة—كل ذلك باستخدام Aspose.PSD for Java.
@@ -153,10 +149,3 @@ psdImage.dispose();
 **آخر تحديث:** 2026-03-04  
 **تم الاختبار مع:** Aspose.PSD for Java (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

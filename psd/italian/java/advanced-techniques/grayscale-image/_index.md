@@ -58,13 +58,6 @@ url: /it/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Come convertire un'immagine in scala di grigi usando Aspose.PSD per Java
 
 ## Introduzione
@@ -188,21 +181,6 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione su **come
 - [Come regolare il gamma nella elaborazione immagini Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Libreria di elaborazione immagini Java: Inverti livello usando Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 
-
-
-
-
-
-
-
-
 ```java
 rasterCachedImage.save(destName, new JpegOptions());
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

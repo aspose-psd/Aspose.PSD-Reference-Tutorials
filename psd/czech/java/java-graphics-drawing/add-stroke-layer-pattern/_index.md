@@ -82,10 +82,6 @@ url: /cs/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vzor do vrstvy v Javě
 
 ## Úvod
@@ -290,10 +286,3 @@ Nyní jste se naučili, jak přidat vzor do vrstvy v Javě pomocí Aspose.PSD. D
 - [Vykreslit vrstvu výplně vzoru v souborech PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Překrytí vzoru PSD: Přidat efekty pomocí Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Jak změnit barvu tahu v Javě pomocí Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

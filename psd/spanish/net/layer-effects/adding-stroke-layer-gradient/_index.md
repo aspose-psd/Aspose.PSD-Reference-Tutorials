@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar capa de trazo con degradado en Aspose.PSD para .NET
 
 ## Introducción
@@ -125,9 +121,3 @@ R1: Sí, Aspose.PSD para .NET es compatible con varios marcos .NET.
 ### P5: ¿Cómo compro una licencia de Aspose.PSD para .NET?
 
  R5: Puedes comprar una licencia[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

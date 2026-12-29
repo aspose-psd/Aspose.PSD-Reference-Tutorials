@@ -73,10 +73,6 @@ url: /ar/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملفات PSD بطبقات مرتبطة باستخدام Java  
 
 ## مقدمة  
@@ -239,15 +235,8 @@ finally {
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [استخراج طبقات PSD وإضافة دعم الطبقة لملفات PSD باستخدام Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [إضافة طبقات تعبئة إلى ملفات PSD في Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [تطبيق طبقات الضبط Java - معالجة ملفات PSD باستخدام Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

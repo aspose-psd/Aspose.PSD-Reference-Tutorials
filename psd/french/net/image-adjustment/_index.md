@@ -7,10 +7,6 @@ weight: 24
 url: /fr/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustement de l'image
 
 ## Introduction
@@ -48,9 +44,3 @@ Explorez la puissance d'Aspose.PSD pour .NET avec notre guide étape par étape 
 Apprenez à flouter des images sans effort avec Aspose.PSD pour .NET. Un guide étape par étape pour une manipulation transparente des images dans vos projets C#.
 ### [Application du réglage de la balance des couleurs dans Aspose.PSD pour .NET](./color-balance-adjustment/)
 Améliorez les couleurs des images PSD sans effort avec la fonction de réglage de la balance des couleurs d'Aspose.PSD pour .NET. Suivez notre guide étape par étape pour des résultats époustouflants.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

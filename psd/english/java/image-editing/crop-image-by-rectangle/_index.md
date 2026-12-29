@@ -12,10 +12,6 @@ keywords:
 - java image cropping library
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Processing Tutorial: Crop Image by Rectangle
 
 ## Introduction
@@ -146,15 +142,8 @@ A: Aspose.PSD for Java supports various formats, including PSD, PNG, JPEG, BMP, 
 **Tested With:** Aspose.PSD for Java 23.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Crop Image Java - Expand and Crop Images with Aspose.PSD for Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Crop Image by Shifts in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

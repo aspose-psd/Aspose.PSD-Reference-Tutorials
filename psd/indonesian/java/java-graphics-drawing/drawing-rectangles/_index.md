@@ -78,10 +78,6 @@ url: /id/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar persegi panjang pada gambar dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ Anda sekarang tahu **cara menggambar persegi panjang** pada gambar menggunakan A
 - [Ubah Ukuran Gambar dengan Aspose.PSD untuk Java – Gambar Bentuk & Operasi Gambar Dasar](/psd/java/basic-image-operations/)
 - [Tambahkan Tanda Tangan ke Gambar – Gambar pada Kanvas dengan Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Potong Gambar dengan Persegi Panjang menggunakan Aspose.PSD untuk Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

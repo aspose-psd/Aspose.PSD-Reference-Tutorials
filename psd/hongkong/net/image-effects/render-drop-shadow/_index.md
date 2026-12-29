@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中渲染投影效果
 
 ## 介紹
@@ -118,9 +114,3 @@ A2：當然！請隨意調整程式碼以滿足您的特定要求並達到所需
 ### 問題 5：我如何獲得 Aspose.PSD for .NET 的支援或尋求協助？
 
  A5：請造訪Aspose.PSD論壇[這裡](https://forum.aspose.com/c/psd/34)與社區互動並尋求專家建議。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

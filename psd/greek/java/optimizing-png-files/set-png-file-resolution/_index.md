@@ -10,10 +10,6 @@ url: /el/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή ανάλυσης PNG java χρησιμοποιώντας το Aspose.PSD
 
 ## Εισαγωγή
@@ -132,10 +128,3 @@ psdImage.save(dataDir + "SettingResolution_output.png", options);
 **Τελευταία ενημέρωση:** 2026-03-18  
 **Δοκιμάστηκε με:** Aspose.PSD for Java 24.10  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

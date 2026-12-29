@@ -77,10 +77,6 @@ url: /de/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SoCo‑Ressource in Java bearbeitet und die Volltonfarbe ändert
 
 ## Einleitung
@@ -251,11 +247,3 @@ A: Der `finally`‑Block mit `im.dispose()` stellt sicher, dass alle nativen Res
 - [IOPA‑Ressource zu PSD-Dateien hinzufügen mit Aspose PSD für Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Clbl‑Ressource in PSD-Dateien unterstützen mit Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Infx‑Ressource in PSD-Dateien unterstützen mit Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

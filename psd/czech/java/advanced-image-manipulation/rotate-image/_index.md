@@ -68,10 +68,6 @@ url: /cs/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otočit obrázek a převést PSD na JPEG pomocí Aspose.PSD
 
 ## Úvod
@@ -195,10 +191,3 @@ A: Pokud potřebujete dočasnou licenci, můžete ji získat na stránce **doča
 - [Převést PSD na rastrové formáty obrázků pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Převést PSD na PNG a otočit vrstvy v souborech PSD pomocí Javy](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [Jak otočit obrázek v Javě pomocí Aspose.PSD](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में PNG में कनवर्ट करते समय PSD फ़ाइलों को क्रॉप करना
 
 ## परिचय
@@ -83,9 +79,3 @@ A2: बिल्कुल! आप इसका निःशुल्क पर�
 ### प्रश्न 5: क्या दस्तावेज़ में कोई उदाहरण या ट्यूटोरियल उपलब्ध हैं?
 
  A5: हां, आप व्यापक दस्तावेज और उदाहरण पा सकते हैं[यहाँ](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

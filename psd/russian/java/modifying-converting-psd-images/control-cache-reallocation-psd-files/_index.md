@@ -10,10 +10,6 @@ url: /ru/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление перераспределением кэша в PSD‑файлах
 
 ## Введение
@@ -178,10 +174,3 @@ A: Неосвобожденные объекты могут привести к 
 **Последнее обновление:** 2026-03-13  
 **Тестировано с:** Aspose.PSD for Java (latest release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /vi/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất nhóm lớp PSD sang hình ảnh bằng Java
 
 ## Giới thiệu
@@ -125,9 +121,3 @@ Có, bạn có thể sửa đổi các lớp, chẳng hạn như áp dụng các
 
 ### Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.PSD cho Java?
  Bạn có thể xin giấy phép tạm thời từ[Trang mua hàng](https://purchase.aspose.com/temporary-license/). Điều này sẽ cho phép bạn kiểm tra đầy đủ chức năng của thư viện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

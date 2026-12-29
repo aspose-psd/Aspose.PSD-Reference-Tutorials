@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で GraphicsPath を使用して描画を実装する
 
 ## 導入
@@ -108,9 +104,3 @@ A4: はい、Aspose.PSD for .NET は Photoshop ファイル内のレイヤーを
 ### Q5: Aspose.PSD for .NET のドキュメントはどこにありますか?
 
  A5: ドキュメントは入手可能です[ここ](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PSD เป็น JPEG และสนับสนุนสี RGB ด้วย Aspose.PSD Java
 
 ## บทนำ
@@ -215,11 +211,3 @@ image.save(outputFilePathJpg, saveOptions);
 - [บันทึกภาพลงดิสก์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [คู่มือการแปลงสีขั้นสูง - Aspose.PSD for Java](/psd/java/psd-conversion/color-conversion-default-profiles/)
 - [คู่มือการส่งออกภาพแบบหลายเธรด - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

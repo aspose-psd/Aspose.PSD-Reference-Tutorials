@@ -14,10 +14,6 @@ url: /pt/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos Avançados de Camada PSD e Efeitos
 
 ## Introdução
@@ -153,10 +149,3 @@ Aprenda como usar um carregador de dados brutos personalizado em arquivos PSD co
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

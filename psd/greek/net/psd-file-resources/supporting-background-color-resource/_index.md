@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη πόρου χρώματος φόντου στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -95,9 +91,3 @@ A2: Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.PSD
 ### Ε5: Πώς να αποκτήσετε μια προσωρινή άδεια;
 
  A5: Ακολουθήστε τα βήματα στο[σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

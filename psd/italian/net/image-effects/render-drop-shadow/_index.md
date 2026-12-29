@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering dell'effetto ombra esterna in Aspose.PSD per .NET
 
 ## Introduzione
@@ -118,9 +114,3 @@ A2: Assolutamente! Sentiti libero di modificare il codice per soddisfare le tue 
 ### Q5: Come posso ottenere supporto o chiedere assistenza con Aspose.PSD per .NET?
 
  R5: Visita il forum Aspose.PSD[Qui](https://forum.aspose.com/c/psd/34) interagire con la comunità e chiedere consulenza a esperti.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

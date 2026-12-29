@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/image-manipulation/rotate-image-specific-angle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotation d'une image selon un angle spécifique dans Aspose.PSD pour .NET
 
 Si vous plongez dans le monde de la manipulation d'images avec .NET, Aspose.PSD fournit une solution puissante. Dans ce didacticiel, nous vous guiderons tout au long du processus de rotation d'une image selon un angle spécifique à l'aide d'Aspose.PSD. Avant de plonger dans les étapes, préparons le terrain avec une introduction.
@@ -110,9 +106,3 @@ A3 : Bien que cela ne soit pas obligatoire, la mise en cache des données peut 
 ### Q5 : Puis-je essayer Aspose.PSD avant d’acheter ?
 
  A5 : Certainement ! Prenez votre[essai gratuit](https://releases.aspose.com/)pour explorer les capacités de la bibliothèque.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

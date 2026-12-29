@@ -49,10 +49,6 @@ url: /hu/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk ellipszist Java-ban az Aspose.PSD könyvtár segítségével
 
 ## Bevezetés
@@ -178,11 +174,3 @@ Most már rendelkezik egy teljes, vég‑től‑végig példával arra, **hogyan
 - [Téglalap rajzolása és mentése PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Kép átméretezése az Aspose.PSD for Java‑val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Aláírás hozzáadása a képhez – Kép rajzolása vászonra az Aspose.PSD for Java‑val](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

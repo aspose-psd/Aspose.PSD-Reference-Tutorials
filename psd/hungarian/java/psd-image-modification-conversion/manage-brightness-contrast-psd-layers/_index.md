@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fényerő beállítása PSD Java – Fényerő és kontraszt kezelése
 
 ## Bevezetés
@@ -159,10 +155,3 @@ A: Támogatást az Aspose.PSD-hez a [support forum](https://forum.aspose.com/c/p
 **Legutóbb frissítve:** 2026-03-28  
 **Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/add-level-adjustment-layer-ps
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 中新增等級調整圖層
 
 ## 介紹
@@ -133,10 +129,3 @@ A: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 申請臨
 **最後更新：** 2026-03-07  
 **測試環境：** Aspose.PSD 最新版 (Java)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

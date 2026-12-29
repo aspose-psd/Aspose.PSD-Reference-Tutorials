@@ -7,12 +7,7 @@ weight: 25
 url: /ar/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأثيرات الصورة
-
 
 ## مقدمة
 
@@ -32,7 +27,6 @@ url: /ar/net/image-effects/
 
 سواء كنت مطورًا يسعى إلى تحسين مهاراتك أو مصممًا يتطلع إلى إضافة هذا الذوق الإضافي إلى العناصر المرئية الخاصة بك، فإن دروس Aspose.PSD الخاصة بـ .NET هي بوابتك لإتقان تأثيرات الصور. انغمس في مشروعاتك واستكشفها وحوّلها باستخدام قوة معالجة الصور الديناميكية.
 
-
 ## دروس تأثيرات الصورة
 ### [إضافة تأثيرات في وقت التشغيل في Aspose.PSD لـ .NET](./add-effect-runtime/)
 اكتشف تحسينات الصورة الديناميكية باستخدام Aspose.PSD لـ .NET. أضف التأثيرات في وقت التشغيل بسهولة.
@@ -40,9 +34,3 @@ url: /ar/net/image-effects/
 اكتشف سحر Aspose.PSD لـ .NET من خلال برنامجنا التعليمي حول تراكب تأثيرات الألوان. ارفع مستوى لعبة معالجة الصور الخاصة بك دون عناء.
 ### [عرض تأثير Drop Shadow في Aspose.PSD لـ .NET](./render-drop-shadow/)
 اكتشف قوة Aspose.PSD لـ .NET في هذا البرنامج التعليمي، وإتقان فن عرض تأثيرات الظل المسقط الجذابة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

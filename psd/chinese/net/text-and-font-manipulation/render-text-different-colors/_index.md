@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 掌握 PSD 文件中的文本渲染
 
 ## 介绍
@@ -82,9 +78,3 @@ A1：是的，Aspose.PSD for .NET 旨在与任何 .NET 应用程序无缝协作�
 ### 问题5：Aspose.PSD for .NET 有临时许可证吗？
 
  A5：是的，如果您需要临时执照，您可以申请一个[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

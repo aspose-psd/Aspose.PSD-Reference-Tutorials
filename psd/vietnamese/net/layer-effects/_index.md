@@ -7,10 +7,6 @@ weight: 29
 url: /vi/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng lớp
 
 ## Giới thiệu
@@ -60,9 +56,3 @@ Nâng cao hình ảnh của bạn với Aspose.PSD cho .NET! Tìm hiểu cách h
 Tìm hiểu cách điều chỉnh độ mờ của hiệu ứng đổ bóng trong Aspose.PSD cho .NET với hướng dẫn toàn diện này.
 ### [Làm việc với Chế độ hòa trộn trong Aspose.PSD cho .NET](./working-with-blend-modes/)
 Khám phá sức mạnh của chế độ hòa trộn trong Aspose.PSD cho .NET. Hướng dẫn này hướng dẫn bạn áp dụng các chế độ hòa trộn khác nhau bằng các ví dụ từng bước.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

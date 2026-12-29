@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Filter Gaussian dan Wiener di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -116,10 +112,3 @@ A2: Ukuran radius menentukan area di mana filter beroperasi, sedangkan nilai keh
 ### Q5: Apakah tersedia versi uji coba gratis Aspose.PSD?
 
  A5: Ya, Anda dapat menjelajahi fitur Aspose.PSD dengan mengunduh[versi percobaan gratis](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

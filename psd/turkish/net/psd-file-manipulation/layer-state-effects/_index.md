@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Katman Durumu Efektlerinde Uzmanlaşma
 
 ## giriiş
@@ -88,9 +84,3 @@ Tebrikler! Aspose.PSD for .NET'te Katman Durumu Efektleriyle başarıyla çalı�
 ### S5: Desteğe mi ihtiyacınız var veya sorularınız mı var?
 
  A5: Katılın[Aspose.PSD topluluk forumu](https://forum.aspose.com/c/psd/34) yardım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

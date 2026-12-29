@@ -7,10 +7,6 @@ weight: 26
 url: /it/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione delle immagini
 
 ## Introduzione
@@ -120,9 +116,3 @@ Esplora la potenza dell'effetto bagliore esterno in Aspose.PSD per .NET. Miglior
 Padroneggia l'arte del rendering dell'effetto di sovrapposizione sfumatura in Aspose.PSD per .NET. Migliora le tue capacità di progettazione grafica con questo tutorial passo passo.
 ### [Supporto dell'effetto di sovrapposizione sfumatura in Aspose.PSD per .NET](./supporting-gradient-overlay-effect/)
 Migliora la grafica in .NET con Aspose.PSD. Questo tutorial ti guida attraverso il supporto degli effetti di sovrapposizione sfumatura.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

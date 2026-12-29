@@ -64,10 +64,6 @@ url: /ko/java/java-ai-to-image-format-conversion/convert-ai-to-gif/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI를 GIF로 변환하기 - Java에서 Aspose PSD Java 변환 사용
 
 ## 소개
@@ -214,8 +210,3 @@ Aspose.PSD for Java는 **java image conversion library**로, 개발자가 Adobe 
 - [Java에서 Illustrator를 PNG로 변환 – Aspose.PSD 가이드](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Aspose.PSD for Java를 사용하여 PSD를 GIF로 변환하는 방법 – 손실 압축기](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

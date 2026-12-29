@@ -68,10 +68,6 @@ url: /zh/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在不使用 Photoshop 的情况下使用 Aspose.PSD for Java 编辑 PSD 文本图层
 
 ## 介绍
@@ -216,11 +212,3 @@ A: 您可以在 **[Aspose 论坛](https://forum.aspose.com/c/psd/34)** 提问并
 - [aspose psd java：在 PSD 中调整文本图层边界框](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [使用 Aspose.PSD for Java 在文本图层中渲染不同颜色的文本](/psd/java/advanced-techniques/render-text-different-colors/)
 - [在运行时使用 Java 向 PSD 文件添加文本图层](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

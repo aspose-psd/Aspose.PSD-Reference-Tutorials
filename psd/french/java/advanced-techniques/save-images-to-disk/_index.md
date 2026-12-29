@@ -55,10 +55,6 @@ url: /fr/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PSD en PNG avec Aspose.PSD pour Java
 
 ## Introduction
@@ -180,10 +176,3 @@ Enregistrer un PSD en PNG avec Aspose.PSD pour Java est une opération simple ma
 - [Convertir PSD en formats d'images raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Enregistrer des images dans un flux avec Aspose.PSD pour Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Enregistrer PSD en PNG et appliquer une ombre portée de rendu dans Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

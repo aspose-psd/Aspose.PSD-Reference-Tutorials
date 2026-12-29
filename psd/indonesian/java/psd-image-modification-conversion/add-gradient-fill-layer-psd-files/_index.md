@@ -10,10 +10,6 @@ url: /id/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Lapisan Isi Gradien dalam File PSD dengan Java
 
 ## Pendahuluan
@@ -200,13 +196,6 @@ J: Ya. Iterasi melalui `image.getLayers()`, periksa setiap `FillLayer` untuk `Fi
 
 **T: Apakah saya memerlukan lisensi komersial untuk penggunaan produksi?**  
 J: Lisensi Aspose.PSD yang valid diperlukan untuk penerapan produksi. Percobaan gratis tersedia untuk tujuan evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Terakhir Diperbarui:** 2026-03-23  
 **Diuji Dengan:** Aspose.PSD for Java 24.11 (latest)  

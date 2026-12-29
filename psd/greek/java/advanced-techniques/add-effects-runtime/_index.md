@@ -70,10 +70,6 @@ url: /el/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Εικόνας Java – Προσθήκη Εφέ σε Χρόνο Εκτέλεσης με Aspose.PSD
 
 ## Εισαγωγή
@@ -196,8 +192,3 @@ A: Ναι, μπορείτε να εξερευνήσετε τη δωρεάν έκ
 - [Πώς να Εφαρμόσετε Εφέ Διαβάθμισης σε Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Προσθήκη Εφέ Επικάλυψης Σχεδίου σε Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Πώς να Προσθέσετε Εσωτερική Σκιά PSD Java – Προηγμένα Εφέ Στρώσεων](/psd/java/advanced-psd-layer-features-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

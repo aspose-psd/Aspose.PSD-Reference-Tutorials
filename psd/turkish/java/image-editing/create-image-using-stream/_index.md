@@ -44,10 +44,6 @@ url: /tr/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP'yi Akış Kullanarak Aspose.PSD for Java ile Nasıl Oluşturulur
 
 ## Giriş
@@ -199,12 +195,3 @@ Artık **BMP nasıl oluşturulur** sorusuna yanıt veren, akışları kullanarak
 - [Akıştan Görüntü Yükleme Aspose.PSD for Java ile](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Görüntüleri Akışa Kaydet Aspose.PSD for Java ile](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Yolu Belirterek Görüntü Oluştur Aspose.PSD for Java ile](/psd/java/image-editing/create-image-by-setting-path/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

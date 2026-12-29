@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт изображений PSD в формат GIF в Aspose.PSD для .NET
 
 ## Введение
@@ -74,9 +70,3 @@ File.Delete(outputGif);
 ### Вопрос 5: Где я могу приобрести Aspose.PSD для .NET?
 
  A5: Чтобы приобрести библиотеку, посетите[страница покупки](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

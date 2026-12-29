@@ -9,10 +9,6 @@ url: /ko/java/optimizing-png-files/change-png-background-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 PNG로 변환 및 배경 색상 변경 – Aspose.PSD Java
 
 ## Introduction
@@ -143,10 +139,3 @@ A: You can reach out to the [Aspose support forum](https://forum.aspose.com/c/ps
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

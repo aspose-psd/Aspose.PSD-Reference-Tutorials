@@ -9,10 +9,6 @@ url: /fr/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter les PSD aplatis à l'aide d'Aspose.PSD pour Java
 
 ## Introduction
@@ -117,10 +113,3 @@ Vous savez maintenant comment **détecter des PSD aplatis** à l’aide d’Aspo
 **Dernière mise à jour :** 2026-03-23  
 **Testé avec :** Aspose.PSD pour Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

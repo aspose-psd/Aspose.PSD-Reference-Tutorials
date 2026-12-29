@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overlappende kleureffecten op afbeeldingen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -104,9 +100,3 @@ A3: Ja, u kunt de mogelijkheden van Aspose.PSD voor .NET verkennen door de grati
 ### V5: Kan ik een tijdelijke licentie verkrijgen voor Aspose.PSD voor .NET?
 
  A5: Ja, u kunt een tijdelijke licentie verkrijgen[hier](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

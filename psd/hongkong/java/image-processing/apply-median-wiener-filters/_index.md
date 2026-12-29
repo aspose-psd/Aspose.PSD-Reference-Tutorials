@@ -64,10 +64,6 @@ url: /zh-hant/java/image-processing/apply-median-wiener-filters/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 PSD 為 GIF：套用中值與 Wiener 濾波器 (Java)
 
 ## 快速解答
@@ -197,18 +193,11 @@ A5：您可於 [here](https://purchase.aspose.com/buy) 購買產品。
 **測試環境：** Aspose.PSD for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [轉換 PSD 為 GIF - 使用 Aspose.PSD for Java 套用高斯與 Wiener 濾波器於彩色影像](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [逐步濾波 - 使用 Aspose.PSD for Java 套用動態 Wiener 濾波器](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [如何使用 Aspose.PSD for Java 轉換 PSD 為 GIF – 有損壓縮器](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String destName = dataDir + "median_test_denoise_out.gif";

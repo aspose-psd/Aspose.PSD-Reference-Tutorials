@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie łuków za pomocą Aspose.PSD dla .NET
 
 ## Wstęp
@@ -116,10 +112,3 @@ Gratulacje! Pomyślnie nauczyłeś się rysować łuki przy użyciu Aspose.PSD d
 ### P5: Czy przed zakupem mogę bezpłatnie wypróbować Aspose.PSD dla .NET?
 
  Odpowiedź 5: Tak, możesz pobrać bezpłatną wersję próbną[Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

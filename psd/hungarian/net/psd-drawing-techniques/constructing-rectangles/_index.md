@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalapok létrehozása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -100,9 +96,3 @@ A4: A 32 Bpp használata gazdagabb színmegjelenítést tesz lehetővé, amely r
 ### 5. kérdés: Elérhető az Aspose.PSD ingyenes próbaverziója?
 
  5. válasz: Igen, felfedezheti az Aspose.PSD-t egy ingyenes próbaverzióval. Töltse le[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

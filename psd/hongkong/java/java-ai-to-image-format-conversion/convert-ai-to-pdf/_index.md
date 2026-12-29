@@ -60,10 +60,6 @@ url: /zh-hant/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 AI 轉換為 PDF（Java）
 
 ## 簡介
@@ -198,11 +194,3 @@ A: 使用 `PdfOptions.getMetadata()` 在呼叫 `save()` 前加入標題、作者
 - [Java 影像轉換 – 將 AI 檔案轉換為多種格式](/psd/java/java-ai-to-image-format-conversion/)
 - [在 Java 中將 Illustrator 轉換為 PNG – Aspose.PSD 指南](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [在 Java 中將 PSD 儲存為 PDF – 使用 Aspose.PSD 將 PSB 轉換為 PDF](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

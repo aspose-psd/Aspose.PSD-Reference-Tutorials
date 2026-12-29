@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Hình Ảnh Dưới Dạng PSD bằng Java sử dụng Aspose.PSD
 
 ## Cách Lưu Hình Ảnh Dưới Dạng PSD bằng Java
@@ -165,10 +161,3 @@ Bây giờ bạn đã biết cách **lưu hình ảnh dưới dạng PSD** bằn
 **Cập nhật lần cuối:** 2026-03-23  
 **Đã kiểm tra với:** Aspose.PSD for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

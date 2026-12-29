@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bogen tekenen met Aspose.PSD voor .NET
 
 ## Invoering
@@ -116,10 +112,3 @@ Gefeliciteerd! Je hebt met succes geleerd hoe je bogen tekent met Aspose.PSD voo
 ### V5: Kan ik Aspose.PSD voor .NET gratis uitproberen voordat ik een aankoop doe?
 
  A5: Ja, u kunt een gratis proefversie downloaden[hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

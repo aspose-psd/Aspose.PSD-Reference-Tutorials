@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Medián és Wiener szűrők alkalmazása színes képeken az Aspose.PSD for .NET segítségével
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Gratulálok! Sikeresen alkalmazta a Median és Wiener szűrőket a színes képe
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.PSD-hez?
 
  5. válasz: Ideiglenes engedélyt kaphat[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件和字體處理
 
 ## 介紹
@@ -48,9 +44,3 @@ url: /zh-hant/net/file-and-font-handling/
 探索 Aspose.PSD for .NET 中的逐步字體快取管理。使用這個強大的 .NET 函式庫確保精確渲染。 
 ### [刪除 Aspose.PSD for .NET 中的字體快取文件](./remove-font-cache-files/)
 透過刪除字體快取檔案來優化 Aspose.PSD 的 .NET 效能。請遵循我們的逐步指南以實現無縫執行。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

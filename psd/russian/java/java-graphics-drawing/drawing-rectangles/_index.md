@@ -78,10 +78,6 @@ url: /ru/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник на изображении с помощью Aspose.PSD для Java
 
 ## Введение
@@ -212,10 +208,3 @@ image.save(outpath, saveOptions);
 - [Изменить размер изображения с помощью Aspose.PSD for Java – Рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Добавить подпись к изображению — рисовать изображение на холсте с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Обрезать изображение прямоугольником с Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

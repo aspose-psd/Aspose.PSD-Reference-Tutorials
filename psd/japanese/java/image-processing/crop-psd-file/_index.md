@@ -64,10 +64,6 @@ url: /ja/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した Java の PSD ファイルのトリミング
 
 ## はじめに
@@ -176,8 +172,6 @@ A4: [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/34) にアクセ�
 
 A5: はい、完全に機能する無料トライアルを [Aspose.PSD free trial download](https://releases.aspose.com/) からダウンロードできます。
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -190,8 +184,3 @@ image.save(exportPathPng, options);
 - [Aspose.PSD for Java で矩形による画像のトリミング](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java でシフトによる画像のトリミング](/psd/java/image-editing/crop-image-by-shifts/)
 - [Aspose.PSD を使用した Java での画像回転方法](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

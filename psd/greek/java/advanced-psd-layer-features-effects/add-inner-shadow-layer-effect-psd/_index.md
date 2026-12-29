@@ -71,10 +71,6 @@ url: /el/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Εφέ Εσωτερικής Σκιάς PSD Στρώματος σε Java
 
 ## Εισαγωγή
@@ -213,15 +209,8 @@ A: Μπορείτε να βρείτε πλήρη τεκμηρίωση για τ�
 **Δοκιμασμένο Με:** Aspose.PSD 24.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Rendering Drop Shadow στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Προσθήκη Εφέ Pattern Overlay στο Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Πώς να Εφαρμόσετε Εφέ Gradient στο Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

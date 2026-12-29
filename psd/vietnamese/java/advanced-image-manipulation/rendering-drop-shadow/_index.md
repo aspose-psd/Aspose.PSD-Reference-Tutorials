@@ -76,10 +76,6 @@ url: /vi/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu psd dưới dạng png và áp dụng bóng đổ khi render trong Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -240,11 +236,3 @@ Bây giờ bạn đã biết cách **save psd as png**, **export png with alpha*
 - [Chuyển đổi PSD sang PNG với lớp phủ màu – Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Cách thêm Shadow trong PSD bằng Java – Hiệu ứng lớp nâng cao](/psd/java/advanced-psd-layer-features-effects/)
 - [Cách chuyển đổi PSD sang định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

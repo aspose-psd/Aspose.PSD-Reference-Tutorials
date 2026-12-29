@@ -58,10 +58,6 @@ url: /th/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความทึบของเลเยอร์และสนับสนุนโหมดผสมใน Aspose.PSD for Java
 
 ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีตั้งค่า layer opacity** ขณะทำงานกับโหมดผสมโดยใช้ Aspose.PSD for Java ไม่ว่าคุณจะต้องการสร้างคอมโพสิตที่ดึงดูดสายตาหรือเพียงปรับความโปร่งใสของเลเยอร์ การเชี่ยวชาญฟีเจอร์ `set layer opacity` จะช่วยให้คุณปรับแต่งองค์ประกอบภาพทุกอย่างในไฟล์ PSD ของคุณได้อย่างละเอียด เราจะเดินผ่านการโหลดไฟล์ PSD, การตั้งค่าความทึบ, และการส่งออกผลลัพธ์เป็น PNG — ทั้งหมดด้วยโค้ดที่ชัดเจนและพร้อมใช้งานในสภาพแวดล้อมการผลิต
@@ -185,15 +181,8 @@ A: แน่นอน! Aspose.PSD for Java มีความยืดหยุ�
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [ตั้งค่าความทึบของการเติมสำหรับเลเยอร์ PSD ด้วย Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [ใช้เอฟเฟกต์เลเยอร์ในไฟล์ PSD ด้วย Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

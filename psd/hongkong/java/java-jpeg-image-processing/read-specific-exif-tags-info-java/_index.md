@@ -64,10 +64,6 @@ url: /zh-hant/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose (asp) 讀取特定 EXIF 標籤資訊
 
 ## 介紹
@@ -184,11 +180,3 @@ Aspose.PSD 支援多種 Adobe Photoshop 格式，包括 PSD、PSB 等，亦提�
 - [讀取與修改 Jpeg Exif 標籤 Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java Jpeg 圖像處理](/psd/java/java-jpeg-image-processing/)
 - [如何使用 Aspose.PSD for Java 以特定角度旋轉圖像](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

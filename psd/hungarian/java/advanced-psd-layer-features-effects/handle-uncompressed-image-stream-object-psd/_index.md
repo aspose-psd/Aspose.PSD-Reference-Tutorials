@@ -52,10 +52,6 @@ url: /hu/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD exportálása PNG-re – PSD grafikus objektum létrehozása – Tömörítetlen adatfolyam Java-ban
 
 ## Bevezetés
@@ -224,14 +220,8 @@ A: Hívja meg a `psdImage.dispose()`‑t és zárja be az összes adatfolyamot (
 **Tesztelve:** Aspose.PSD for Java (legújabb kiadás)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Képek mentése adatfolyamra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-stream/)
 - [PSD rétegcsoport exportálása képre Java használatával](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Kép létrehozása adatfolyam használatával az Aspose.PSD for Java-ban](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

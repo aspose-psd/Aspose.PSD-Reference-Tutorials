@@ -74,10 +74,6 @@ url: /zh/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 在图像上绘制矩形
 
 ## 简介
@@ -210,10 +206,3 @@ A: 是的，它支持 PNG、JPEG、TIFF、GIF，以及超过 30 种其他格式�
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
 - [向图像添加签名 – 使用 Aspose.PSD for Java 在画布上绘制图像](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [使用 Aspose.PSD for Java 通过矩形裁剪图像](/psd/java/image-editing/crop-image-by-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

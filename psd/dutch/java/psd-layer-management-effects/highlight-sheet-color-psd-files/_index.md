@@ -14,10 +14,6 @@ url: /nl/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markeer bladkleur in PSD‑bestanden met Aspose.PSD Java
 
 ## Inleiding
@@ -148,10 +144,3 @@ A: Zeker. Loop door `im.getLayers()` en roep `setSheetColorHighlight()` aan voor
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

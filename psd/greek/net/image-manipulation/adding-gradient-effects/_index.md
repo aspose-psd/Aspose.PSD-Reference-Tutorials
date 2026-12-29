@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εφέ κλίσης σε εικόνες στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -154,9 +150,3 @@ A3: Ναι, μπορείτε να εξερευνήσετε τις δυνατότ
 ### Ε5: Πού μπορώ να αγοράσω το Aspose.PSD για .NET;
 
  A5: Μπορείτε να αγοράσετε τη βιβλιοθήκη από το[Aspose.PSD για Σελίδα αγοράς .NET](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

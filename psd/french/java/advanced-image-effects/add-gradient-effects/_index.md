@@ -89,10 +89,6 @@ url: /fr/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des effets de dégradé radial java avec Aspose.PSD
 
 ## Introduction
@@ -314,9 +310,3 @@ Aspose.PSD prend en charge **plus de 50** formats d’entrée et de sortie — n
 - [Créer un remplissage de dégradé PSD avec Java en utilisant Aspose.PSD – Ajouter un calque de remplissage de dégradé](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)  
 - [Superposition de motif PSD : ajouter des effets avec Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)  
 - [Appliquer une superposition de couleur et définir l’opacité en Java avec Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

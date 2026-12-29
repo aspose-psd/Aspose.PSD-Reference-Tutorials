@@ -71,10 +71,6 @@ url: /hi/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Photoshop के बिना Aspose.PSD for Java का उपयोग करके PSD टेक्स्ट लेयर्स को कैसे संपादित करें
 
 ## परिचय
@@ -211,11 +207,3 @@ A: आप प्रश्न पूछ सकते हैं और समर�
 - [aspose psd java: PSD में टेक्स्ट लेयर बाउंड बॉक्स समायोजित करें](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Aspose.PSD for Java का उपयोग करके टेक्स्ट लेयर में विभिन्न रंगों के साथ टेक्स्ट रेंडर करें](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Java का उपयोग करके PSD फ़ाइलों में रनटाइम पर टेक्स्ट लेयर जोड़ें](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

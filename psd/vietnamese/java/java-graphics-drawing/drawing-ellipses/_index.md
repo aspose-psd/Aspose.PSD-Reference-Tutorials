@@ -49,10 +49,6 @@ url: /vi/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ hình elip trong Java bằng thư viện Aspose.PSD
 
 ## Giới thiệu
@@ -178,10 +174,3 @@ Bây giờ bạn đã có một ví dụ hoàn chỉnh, từ đầu đến cuố
 - [Vẽ và Lưu một Hình Chữ Nhật trong PSD bằng Aspose.PSD cho Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Thêm chữ ký vào ảnh – Vẽ ảnh trên Canvas với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

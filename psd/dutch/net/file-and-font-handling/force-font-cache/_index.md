@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypecache forceren in Aspose.PSD voor .NET
 
 ## Invoering
@@ -101,9 +97,3 @@ A1: Ja, Aspose.PSD voor .NET ondersteunt verschillende PSD-bestandsversies en bi
 ### V5: Kan ik Aspose.PSD voor .NET rechtstreeks kopen?
 
  A5: Ja, u kunt Aspose.PSD voor .NET aanschaffen via de[aankooppagina](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

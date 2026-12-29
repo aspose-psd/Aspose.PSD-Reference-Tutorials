@@ -50,10 +50,6 @@ url: /el/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μικρογραφίας μεταδεδομένων εικόνας java στο τμήμα EXIF
 
 ## Εισαγωγή
@@ -153,11 +149,3 @@ A: Για υποστήριξη, επισκεφθείτε το [Aspose.PSD forum]
 - [Δημιουργία μεταδεδομένων XMP σε αρχεία PSD χρησιμοποιώντας το Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Αλλαγή μεγέθους εικόνας με το Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
 - [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με το Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

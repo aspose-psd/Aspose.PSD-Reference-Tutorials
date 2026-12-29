@@ -51,10 +51,6 @@ url: /tr/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gri Tonlu Görüntü Java – Gelişmiş Teknikler
 
 ## Giriş
@@ -180,8 +176,3 @@ C: Resmi Aspose web sitesinin indirme sayfasını ziyaret edin veya Maven Centra
 - [Java Görüntü İşleme Öğreticisi - Aspose.PSD for Java ile Görüntünün Parlaklığını Ayarlama](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD for Java ile PSD'yi TIFF'e Dönüştürme ve Kontrastı Ayarlama](/psd/java/advanced-techniques/adjust-contrast/)
 - [Aspose.PSD ile Java Görüntü İşlemede Gama Ayarlama](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

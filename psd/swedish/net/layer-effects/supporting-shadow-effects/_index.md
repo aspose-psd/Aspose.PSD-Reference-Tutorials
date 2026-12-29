@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöder skuggeffekter i Aspose.PSD för .NET
 
 ## Introduktion
@@ -115,9 +111,3 @@ S2: Ja, Aspose.PSD för .NET stöder ett brett utbud av PSD-filformat, vilket s�
 ### F5: Kan jag prova Aspose.PSD för .NET gratis innan jag köper?
 
  A5: Ja, du kan ladda ner en gratis testversion från[släpper sida](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

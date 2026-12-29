@@ -38,10 +38,6 @@ url: /pl/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD jako PNG przy użyciu wątków roboczych z Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -184,11 +180,3 @@ public class MainApplication {
 - [Samouczek eksportu obrazów wielowątkowych - Aspose.PSD dla Javy](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Konwertuj PSD do formatów rastrowych z Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Zapisz obrazy na dysku z Aspose.PSD dla Javy](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

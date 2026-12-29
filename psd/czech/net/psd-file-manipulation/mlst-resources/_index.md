@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí MLST Resource Handling v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -92,9 +88,3 @@ A3: Dokumentace je k dispozici[zde](https://reference.aspose.com/psd/net/).
 ### Q5: Jak mohu zakoupit licenci pro Aspose.PSD pro .NET?
 
  A5: Můžete si koupit licenci[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

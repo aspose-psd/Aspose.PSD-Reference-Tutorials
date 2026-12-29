@@ -49,10 +49,6 @@ url: /ko/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 PNG로 내보내기 – PSD 그래픽스 객체 생성 – Java에서 비압축 스트림
 
 ## 소개
@@ -217,15 +213,8 @@ Aspose.PSD는 개발자가 Adobe Photoshop 없이도 프로그래밍 방식으�
 **테스트 환경:** Aspose.PSD for Java (최신 릴리스)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java로 이미지 스트림에 저장하기](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Java를 사용해 PSD 레이어 그룹을 이미지로 내보내기](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Aspose.PSD for Java에서 스트림을 사용해 이미지 만들기](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 支援 Aspose.PSD for .NET 中的黑白資源
 
 ## 介紹
@@ -95,9 +91,3 @@ A2：當然！ Aspose.PSD 可讓您堆疊多個調整圖層，從而實現複雜
 ### Q5：是否有可用於測試黑白調整的範例影像？
 
 A5：是的，您可以在 Aspose.PSD 文件中找到範例圖片。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

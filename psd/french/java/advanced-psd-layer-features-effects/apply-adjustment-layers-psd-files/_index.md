@@ -77,10 +77,6 @@ url: /fr/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD en image en Java – Appliquer des calques d'ajustement avec Aspose.PSD
 
 ## Introduction
@@ -228,15 +224,8 @@ Félicitations ! Vous savez maintenant comment **convert PSD to image** et **a
 **Tested With:** Aspose.PSD Java API (latest version)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Convertir PSD en formats d'image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Rendu du calque d'ajustement d'exposition dans les fichiers PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Appliquer des effets de calque dans les fichiers PSD avec Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

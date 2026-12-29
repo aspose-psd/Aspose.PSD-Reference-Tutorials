@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/manage-photo-filter-adjustm
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 PSD 中的照片濾鏡調整圖層 - Java
 
 ## 簡介
@@ -155,10 +151,3 @@ Aspose.PSD 是一套 .NET 與 Java 函式庫，用於建立、編輯與轉換 PS
 **最後更新：** 2026-03-28  
 **測試環境：** Aspose.PSD for Java 24.11（截至 2026 年的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

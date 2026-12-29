@@ -10,10 +10,6 @@ url: /sv/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PSD som PNG med lagereffekter med Java
 
 ## Introduktion
@@ -131,10 +127,3 @@ Du vet nu hur du **save PSD as PNG** samtidigt som du bevarar alla konstnärliga
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

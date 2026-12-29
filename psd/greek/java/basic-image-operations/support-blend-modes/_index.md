@@ -58,10 +58,6 @@ url: /el/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Αδιαφάνειας Στρώματος και Υποστήριξη Λειτουργιών Ανάμειξης στο Aspose.PSD για Java
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να ορίσετε την αδιαφάνεια ενός στρώματος** ενώ εργάζεστε με λειτουργίες ανάμειξης χρησιμοποιώντας το Aspose.PSD για Java. Είτε χρειάζεστε να δημιουργήσετε εντυπωσιακά composites είτε απλώς να ρυθμίσετε τη διαφάνεια ενός στρώματος, η εξοικείωση με τη λειτουργία `set layer opacity` σας επιτρέπει να ρυθμίσετε με ακρίβεια κάθε οπτικό στοιχείο στα αρχεία PSD. Θα περάσουμε από τη φόρτωση αρχείων PSD, την εφαρμογή αδιαφάνειας και την εξαγωγή των αποτελεσμάτων σε PNG — όλα με σαφή, έτοιμο για παραγωγή κώδικα.
@@ -184,15 +180,8 @@ im.save(pngExportPath50, saveOptions);
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Εξαγωγή PSD σε PNG & Προσθήκη Νέου Κανονικού Στρώματος χρησιμοποιώντας Aspose.PSD για Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Ορισμός Αδιαφάνειας Γέμισης για Στρώματα PSD με Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Εφαρμογή Εφέ Στρωμάτων σε Αρχεία PSD χρησιμοποιώντας Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-bestanden bijsnijden met Aspose.PSD voor .NET
 
 ## Invoering
@@ -78,9 +74,3 @@ A1: Ja, Aspose.PSD wordt regelmatig bijgewerkt om compatibiliteit met de nieuwst
 ### Vraag 5: Heb ik een tijdelijke licentie nodig voor testdoeleinden?
 
  A5: Ja, als u een tijdelijke licentie nodig heeft, kunt u er een verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

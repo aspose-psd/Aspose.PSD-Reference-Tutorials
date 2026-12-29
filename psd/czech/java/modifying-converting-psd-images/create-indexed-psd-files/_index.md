@@ -9,10 +9,6 @@ url: /cs/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubory PSD pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -164,10 +160,3 @@ Právě jste se naučili **jak vytvořit PSD** soubory s indexovaným barevným 
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

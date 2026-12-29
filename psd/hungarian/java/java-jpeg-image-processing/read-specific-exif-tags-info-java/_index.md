@@ -68,10 +68,6 @@ url: /hu/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvassa el a specifikus EXIF címkék információit Java-ban az Aspose (asp) segítségével
 
 ## Bevezetés
@@ -187,11 +183,3 @@ A `JpegExifData` objektum használatával programozottan kinyerhet bármely szü
 - [Read Modify Jpeg Exif Tags Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java Jpeg Image Processing](/psd/java/java-jpeg-image-processing/)
 - [How to Rotate Image on a Specific Angle with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

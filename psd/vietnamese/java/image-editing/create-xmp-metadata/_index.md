@@ -7,10 +7,6 @@ weight: 12
 url: /vi/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo siêu dữ liệu XMP với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -161,9 +157,3 @@ Câu trả lời 3: Aspose.PSD được thiết kế để xử lý các hình �
 ### Câu hỏi 5: Tôi có thể tìm kiếm hỗ trợ cho các truy vấn liên quan đến Aspose.PSD ở đâu?
 
  Câu trả lời 5: Để được hỗ trợ hoặc có thắc mắc, hãy truy cập[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

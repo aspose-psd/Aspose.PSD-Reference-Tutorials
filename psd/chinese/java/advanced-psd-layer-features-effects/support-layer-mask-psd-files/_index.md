@@ -76,10 +76,6 @@ url: /zh/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中导出带图层蒙版支持的 PSD 为 PNG
 
 ## 简介
@@ -214,10 +210,3 @@ A: 访问 [support forum](https://forum.aspose.com/c/psd/34) 获取 Aspose 专�
 - [使用 Aspose.PSD for Java 导出带图层效果的 PSD 为 PNG](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [将 PSD 转换为 PNG 并创建矢量蒙版 Java – PSD 文件中的 Vmsk 资源](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [使用 Aspose.PSD for Java 压缩 PNG 文件](/psd/java/optimizing-png-files/compress-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

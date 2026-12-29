@@ -7,10 +7,6 @@ weight: 27
 url: /ko/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 및 글꼴 처리
 
 ## 소개
@@ -48,9 +44,3 @@ Aspose.PSD를 사용하여 .NET 개발 워크플로를 향상하세요. 단계�
 .NET용 Aspose.PSD에서 단계별 글꼴 캐시 관리를 살펴보세요. 이 강력한 .NET 라이브러리를 사용하여 정확한 렌더링을 보장하세요. 
 ### [.NET용 Aspose.PSD에서 글꼴 캐시 파일 제거](./remove-font-cache-files/)
 글꼴 캐시 파일을 제거하여 .NET 성능을 위해 Aspose.PSD를 최적화합니다. 원활한 실행을 위해 단계별 가이드를 따르세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

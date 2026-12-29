@@ -87,10 +87,6 @@ url: /ko/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용한 방사형 그라디언트 Java 효과 만들기
 
 ## 소개
@@ -312,9 +308,3 @@ Aspose.PSD는 **50개 이상의** 입력 및 출력 형식을 지원합니다—
 - [Java와 Aspose.PSD를 사용하여 그라디언트 채우기 PSD 만들기 – 그라디언트 채우기 레이어 추가](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [패턴 오버레이 PSD: Aspose.PSD for Java로 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java와 Aspose.PSD를 사용하여 색상 오버레이 적용 및 불투명도 설정](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

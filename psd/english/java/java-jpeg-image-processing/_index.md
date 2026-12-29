@@ -50,10 +50,6 @@ url: /java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add EXIF thumbnail in Java with Aspose.PSD
 
 ## Introduction
@@ -177,11 +173,3 @@ A: Yes, you can loop over files in a directory, applying the same thumbnail‑em
 - [Auto Correct Jpeg Image Orientation Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Create XMP Metadata in PSD Files Using Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

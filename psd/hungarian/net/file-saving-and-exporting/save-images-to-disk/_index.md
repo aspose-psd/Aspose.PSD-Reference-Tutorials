@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mentése lemezre az Aspose.PSD for .NET segítségével
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Az Aspose.PSD for .NET leegyszerűsíti a képfeldolgozási feladatokat, így a 
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD-t .NET-hez?
 
  5. válasz: Megvásárolhatja az Aspose.PSD-t .NET-hez[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

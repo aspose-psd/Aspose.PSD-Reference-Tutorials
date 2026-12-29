@@ -9,11 +9,6 @@ url: /ar/java/optimizing-png-files/compress-png-files/
 weight: 12
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات PNG باستخدام Aspose.PSD للغة Java
 
 ## المقدمة
@@ -141,10 +136,3 @@ for (int i = 0; i <= 9; i++) {
 **آخر تحديث:** 2026-03-15  
 **تم الاختبار مع:** Aspose.PSD للغة Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

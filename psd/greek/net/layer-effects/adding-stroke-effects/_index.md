@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εφέ Stroke σε επίπεδα στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -115,9 +111,3 @@ A4: Ναι, μπορείτε να κάνετε επαναφορά σε πολλ�
 ### Ε5: Μπορώ να χρησιμοποιήσω τη δοκιμαστική έκδοση πριν αγοράσω το Aspose.PSD;
 
  Α5: Σίγουρα! Πιάσε το[δωρεάν δοκιμή](https://releases.aspose.com/) για να εξερευνήσετε τις δυνατότητες του Aspose.PSD πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

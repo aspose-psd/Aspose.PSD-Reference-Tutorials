@@ -93,10 +93,6 @@ url: /vi/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp PSD mẫu lấp đầy bằng Java
 
 ## Giới thiệu
@@ -314,11 +310,3 @@ finally {
 - [Thêm lớp Fill vào tệp PSD trong Aspose.PSD cho Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Thêm hiệu ứng Pattern Overlay trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Thêm lớp Color Fill vào tệp PSD bằng Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقة السكتة الدماغية ذات اللون الصلب في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -136,9 +132,3 @@ using (var im = (PsdImage)Image.Load(exportPath, loadOptions))
 ### س5: كيف يمكنني الحصول على دعم Aspose.PSD لـ .NET؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) لطلب المساعدة والتواصل مع المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

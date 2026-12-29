@@ -7,10 +7,6 @@ weight: 20
 url: /zh/java/psd-layer-management-effects/show-conversion-progress-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 文件中显示转换进度 - Java
 
 ## 介绍
@@ -160,9 +156,3 @@ Aspose.PSD 提供异常处理功能。您可以实现 try-catch 块来妥善处�
 
 ### 在哪里可以找到更多高级示例和文档？
 Aspose.PSD 文档 ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)) 提供了全面的信息和代码示例，以探索更多功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /ar/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بالصورة
 
 ## مقدمة
@@ -120,9 +116,3 @@ url: /ar/net/image-manipulation/
 أتقن فن عرض تأثير Gradient Overlay Effect في Aspose.PSD لـ .NET. ارفع مهاراتك في التصميم الجرافيكي من خلال هذا البرنامج التعليمي خطوة بخطوة.
 ### [دعم تأثير تراكب التدرج في Aspose.PSD لـ .NET](./supporting-gradient-overlay-effect/)
 قم بتحسين الرسومات في .NET باستخدام Aspose.PSD. يرشدك هذا البرنامج التعليمي إلى دعم تأثيرات Gradient Overlay.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

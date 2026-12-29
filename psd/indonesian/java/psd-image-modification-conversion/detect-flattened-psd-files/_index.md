@@ -9,10 +9,6 @@ url: /id/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deteksi PSD yang Datar Menggunakan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -117,10 +113,3 @@ Anda kini tahu cara **mendeteksi PSD yang datar** menggunakan Aspose.PSD untuk J
 **Terakhir Diperbarui:** 2026-03-23  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

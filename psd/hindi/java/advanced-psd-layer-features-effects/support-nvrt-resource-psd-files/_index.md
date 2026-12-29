@@ -52,10 +52,6 @@ url: /hi/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके PSD लोड करने और invert adjustment लेयरों से Nvrt रिसोर्स निकालने का तरीका
 
 जब आपको प्रोग्रामेटिकली **how to load PSD** फ़ाइलें लोड करनी हों और **invert adjustment layer** के साथ काम करना हो, तो Java का इकोसिस्टम—विशेष रूप से Aspose.PSD लाइब्रेरी—आपको पूर्ण नियंत्रण देती है। चाहे आप एक ग्राफ़िक्स एडिटर बना रहे हों, डिज़ाइन पाइपलाइन को ऑटोमेट कर रहे हों, या Photoshop दस्तावेज़ों से एसेट्स निकाल रहे हों, PSD हैंडलिंग में महारत आधुनिक इमेज‑प्रोसेसिंग वर्कफ़्लो के लिए आवश्यक है।
@@ -199,11 +195,3 @@ A: आप Aspose फ़ोरम पर प्रश्न पूछ सकत�
 - [इमेज प्रोसेसिंग जावा लाइब्रेरी: Aspose.PSD का उपयोग करके Invert लेयर](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aspose.PSD for Java के साथ PSD फ़ाइलों में लेवल एडजस्टमेंट लेयर जोड़ें](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Aspose.PSD for Java के साथ PSD लेयरें पढ़ें – कस्टम रॉ डेटा लोडर का उपयोग करें](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

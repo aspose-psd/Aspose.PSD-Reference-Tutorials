@@ -7,10 +7,6 @@ weight: 29
 url: /pl/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty warstw
 
 ## Wstęp
@@ -60,9 +56,3 @@ Ulepsz swoje obrazy za pomocą Aspose.PSD dla .NET! Naucz się krok po kroku wsp
 Dowiedz się, jak dostosować krycie efektu cienia w Aspose.PSD dla .NET, korzystając z tego wszechstronnego samouczka.
 ### [Praca z trybami mieszania w Aspose.PSD dla .NET](./working-with-blend-modes/)
 Poznaj moc trybów mieszania w Aspose.PSD dla .NET. W tym samouczku znajdziesz szczegółowe przykłady stosowania różnych trybów mieszania.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

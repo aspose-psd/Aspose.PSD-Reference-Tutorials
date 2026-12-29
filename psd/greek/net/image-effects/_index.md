@@ -7,12 +7,7 @@ weight: 25
 url: /el/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ εικόνας
-
 
 ## Εισαγωγή
 
@@ -32,7 +27,6 @@ url: /el/net/image-effects/
 
 Είτε είστε προγραμματιστής που επιδιώκει να βελτιώσει τις δεξιότητές σας είτε σχεδιαστής που θέλει να προσθέσει αυτή την πρόσθετη αίσθηση στα γραφικά σας, τα εκπαιδευτικά προγράμματα Aspose.PSD για .NET] είναι η πύλη σας για να κατακτήσετε τα εφέ εικόνας. Βουτήξτε, εξερευνήστε και μεταμορφώστε τα έργα σας με τη δύναμη της δυναμικής επεξεργασίας εικόνας.
 
-
 ## Εκμάθηση εφέ εικόνας
 ### [Προσθήκη εφέ στο Runtime στο Aspose.PSD για .NET](./add-effect-runtime/)
 Εξερευνήστε δυναμικές βελτιώσεις εικόνας χρησιμοποιώντας το Aspose.PSD για .NET. Προσθέστε εφέ κατά το χρόνο εκτέλεσης με ευκολία.
@@ -40,9 +34,3 @@ url: /el/net/image-effects/
 Εξερευνήστε τη μαγεία του Aspose.PSD για .NET με το σεμινάριο μας για την επικάλυψη χρωματικών εφέ. Ανεβάστε το παιχνίδι επεξεργασίας εικόνας σας χωρίς κόπο.
 ### [Απόδοση Drop Shadow Effect στο Aspose.PSD για .NET](./render-drop-shadow/)
 Εξερευνήστε τη δύναμη του Aspose.PSD για .NET σε αυτό το σεμινάριο, κατακτώντας την τέχνη της απόδοσης συναρπαστικών εφέ σκιάς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

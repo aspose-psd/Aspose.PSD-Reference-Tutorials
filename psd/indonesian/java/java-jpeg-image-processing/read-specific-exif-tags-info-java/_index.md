@@ -68,10 +68,6 @@ url: /id/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca informasi tag EXIF spesifik di Java dengan Aspose (asp)
 
 ## Pendahuluan
@@ -187,11 +183,3 @@ Dengan menggunakan objek `JpegExifData`, Anda dapat secara programatik mengambil
 - [Baca & Ubah Tag Jpeg Exif Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Pemrosesan Gambar Jpeg Java](/psd/java/java-jpeg-image-processing/)
 - [Cara Memutar Gambar pada Sudut Tertentu dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

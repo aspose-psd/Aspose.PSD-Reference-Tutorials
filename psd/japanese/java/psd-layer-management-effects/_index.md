@@ -8,10 +8,6 @@ url: /ja/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDレイヤー管理とエフェクト
 
 ## はじめに
@@ -116,10 +112,3 @@ A: 評価にはトライアルライセンスで動作しますが、本番環�
 **最終更新日:** 2026-03-31  
 **テスト環境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

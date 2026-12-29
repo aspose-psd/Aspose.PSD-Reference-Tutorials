@@ -51,10 +51,6 @@ url: /id/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor PSD ke PNG – Buat Objek Grafik PSD – Aliran Tidak Terkompresi di Java
 
 ## Pendahuluan
@@ -223,15 +219,8 @@ A: Panggil `psdImage.dispose()` dan tutup semua aliran (misalnya, `ms.close()`) 
 **Diuji Dengan:** Aspose.PSD for Java (rilis terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Simpan Gambar ke Stream dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Ekspor Grup Lapisan PSD ke Gambar menggunakan Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Buat Gambar menggunakan Stream di Aspose.PSD untuk Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

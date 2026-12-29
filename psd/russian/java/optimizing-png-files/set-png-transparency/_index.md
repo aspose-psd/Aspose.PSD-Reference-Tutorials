@@ -9,10 +9,6 @@ url: /ru/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование PSD в PNG и установка прозрачности в Aspose.PSD для Java
 
 ## Введение
@@ -137,10 +133,3 @@ Aspose.PSD для Java — это библиотека, позволяющая �
 **Последнее обновление:** 2026-03-18  
 **Тестировано с:** Aspose.PSD для Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

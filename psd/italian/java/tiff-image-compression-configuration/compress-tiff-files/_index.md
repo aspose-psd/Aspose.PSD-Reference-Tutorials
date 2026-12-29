@@ -7,10 +7,6 @@ weight: 10
 url: /it/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprimi file TIFF utilizzando Aspose.PSD per Java
 
 ## Introduzione
@@ -148,9 +144,3 @@ Aspose.PSD per Java gestisce principalmente file PSD, ma fornisce un ampio suppo
 ### In che modo la compressione della scala di grigi influisce sulla qualità dell'immagine?
 
 La compressione della scala di grigi riduce il numero di colori nell'immagine, il che può portare a una riduzione dei dettagli visivi. Tuttavia, per alcuni tipi di immagini, questo compromesso è minimo e può comportare una significativa riduzione delle dimensioni del file.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

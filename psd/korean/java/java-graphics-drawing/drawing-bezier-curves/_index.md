@@ -86,10 +86,6 @@ url: /ko/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.PSD 라이브러리를 사용한 베지어 곡선 그리기
 
 ## 소개
@@ -224,11 +220,3 @@ A: 포괄적인 가이드와 코드 샘플은 [Aspose.PSD for Java documentation
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java를 사용해 PSD에 사각형 그리기 및 저장](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD를 사용한 Java 스트로크 색상 변경 방법](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

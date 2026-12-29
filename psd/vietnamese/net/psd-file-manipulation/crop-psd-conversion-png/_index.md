@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt tệp PSD khi chuyển đổi sang PNG trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ A2: Chắc chắn rồi! Bạn có thể khám phá phiên bản dùng thử mi�
 ### Câu hỏi 5: Có bất kỳ ví dụ hoặc hướng dẫn nào có sẵn trong tài liệu không?
 
  Câu trả lời 5: Có, bạn có thể tìm thấy tài liệu và ví dụ toàn diện[đây](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /cs/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat PSD do PNG s ořezovou maskou pomocí Aspose.PSD
 
 ## Úvod
@@ -197,11 +193,3 @@ Nyní jste se naučili **jak exportovat PSD do PNG** a zachovat ořezové masky 
 - [Převod PSD na PNG s podporou masky vrstvy pomocí Aspose.PSD pro Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Export PSD do PNG s efekty vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Převod PSD do PNG a vytvoření vektorové masky Java – Vmsk Resource v souborech PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /pl/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić rozmiar obrazu w Javie przy użyciu wyliczenia typu zmiany rozmiaru
 
 ## Wprowadzenie
@@ -216,17 +212,8 @@ O: Choć możesz wywołać `resize` wielokrotnie, wydajniej jest obliczyć ostat
 **Testowano z:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
 
-
-
 ## Powiązane samouczki
 
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

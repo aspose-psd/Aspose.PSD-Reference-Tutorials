@@ -11,10 +11,6 @@ url: /es/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Exportación de Imágenes Multihilo – Aspose.PSD para Java  
 
 ¿Está buscando **eliminar archivos temporales** mientras mejora las capacidades de exportación de imágenes de su aplicación Java en un entorno multihilo? Aspose.PSD para Java facilita **convertir PSD a raster**, trabajar con **save pixels java**, y mantener su sistema de archivos ordenado. En este tutorial le guiaremos a través de un ejemplo completo listo para producción que muestra cómo exportar imágenes, gestionar hilos de forma segura y limpiar automáticamente cualquier archivo residual.
@@ -141,10 +137,3 @@ En este tutorial exploramos cómo **eliminar archivos temporales** mientras expo
 **Última actualización:** 2026-03-21  
 **Probado con:** Aspose.PSD para Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

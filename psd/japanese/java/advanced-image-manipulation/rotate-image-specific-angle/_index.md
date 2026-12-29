@@ -74,10 +74,6 @@ url: /ja/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Javaで特定の角度で画像を回転する方法
 
 If you need to **how to rotate image** programmatically in a Java application, Aspose.PSD for Java offers a clean, high‑performance API that takes care of the heavy lifting. Whether you’re building a photo‑editor, generating thumbnails, or preparing assets for a web service, rotating an image by an exact degree is a common requirement. In this tutorial we’ll walk through the complete process—from loading a PSD file to saving the rotated result—while highlighting best practices such as caching and background handling.
@@ -217,8 +213,6 @@ A: はい、[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34) で�
 **テスト環境:** Aspose.PSD for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -228,8 +222,3 @@ image.save(destName, new JpegOptions());
 - [Aspose.PSD for Javaでのバイキュービックリサンプラーによる高品質画像スケーリング](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for JavaでResize Type列挙体を使用した画像リサイズ](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSDで画像をぼかす – ぼかし効果の追加](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

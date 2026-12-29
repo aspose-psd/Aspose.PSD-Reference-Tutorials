@@ -45,10 +45,6 @@ url: /zh-hant/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中繪製圖像畫布並添加簽名
 
 ## 介紹
@@ -198,11 +194,3 @@ A: 當然可以。將 `PngOptions` 換成 `JpegOptions`，並指定所需的品�
 - [使用 Aspose.PSD for Java 在 PSD 中繪製並儲存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [使用 Aspose.PSD for Java 調整圖像大小 – 繪製形狀與基本圖像操作](/psd/java/basic-image-operations/)
 - [圖樣覆蓋 PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /nl/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding binariseren in Java met Bradley-thresholding
 
 ## Introductie
@@ -196,15 +192,8 @@ Je hebt nu een binarisierte PNG die kan worden ingevoerd in OCR‑engines of and
 **Getest met:** Aspose.PSD 24.12 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Java-afbeeldingsverwerkingstutorial - Helderheid van een afbeelding aanpassen met Aspose.PSD voor Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hoe gamma aanpassen in Java-afbeeldingsverwerking met Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java-afbeeldingsverwerkingsbibliotheek: Laag inverteren met Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

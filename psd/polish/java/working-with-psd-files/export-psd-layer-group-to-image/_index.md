@@ -7,10 +7,6 @@ weight: 10
 url: /pl/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj grupę warstw PSD do obrazu przy użyciu języka Java
 
 ## Wstęp
@@ -125,9 +121,3 @@ Tak, możesz modyfikować warstwy, na przykład stosując przekształcenia lub e
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.PSD dla Java?
  Licencję tymczasową można uzyskać od firmy[Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/). Umożliwi to przetestowanie pełnej funkcjonalności biblioteki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

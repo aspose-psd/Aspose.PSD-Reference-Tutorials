@@ -89,10 +89,6 @@ url: /pl/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć efekty radialnego gradientu w Javie przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -312,9 +308,3 @@ Aspose.PSD obsługuje **50+** formatów wejścia i wyjścia — w tym PSD, PSB, 
 - [Utwórz wypełnienie gradientem PSD w Javie przy użyciu Aspose.PSD – Dodaj warstwę wypełnienia gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Dodaj efekty z Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Zastosuj nakładkę kolorystyczną i ustaw przezroczystość w Javie z Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

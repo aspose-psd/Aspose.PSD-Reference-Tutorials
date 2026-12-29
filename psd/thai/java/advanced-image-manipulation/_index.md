@@ -71,10 +71,6 @@ url: /th/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนภาพที่มุมใดก็ได้ใน Java – การจัดการภาพขั้นสูง
 
 ## บทนำ
@@ -266,10 +262,3 @@ GIF แบบเคลื่อนไหวมักต้องการลด�
 - [วิธีการหมุนภาพบนมุมเฉพาะด้วย Aspose.PSD for Java](./rotate-image-specific-angle/)
 - [การสเกลภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD for Java](./implement-bicubic-resampler/)
 - [Aspose PSD Font Substitution ใน Java – แทนที่ฟอนต์ที่หายไป](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

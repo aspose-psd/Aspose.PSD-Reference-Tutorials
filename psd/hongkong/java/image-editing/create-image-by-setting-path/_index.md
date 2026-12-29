@@ -34,10 +34,6 @@ url: /zh-hant/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 設定路徑建立 PSD 圖像（Java）
 
 ## 簡介
@@ -225,15 +221,8 @@ A: 您可於 [here](https://purchase.aspose.com/temporary-license/) 取得測試
 **測試環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.PSD for Java 中使用串流建立影像](/psd/java/image-editing/create-image-using-stream/)
 - [使用 Aspose.PSD 進行簡易調整大小 – Java 圖像處理函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [使用 Aspose.PSD 驗證影像透明度（Java）](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

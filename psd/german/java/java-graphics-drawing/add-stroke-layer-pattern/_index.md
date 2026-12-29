@@ -82,10 +82,6 @@ url: /de/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Muster zu einer Ebene in Java hinzufügt
 
 ## Einführung
@@ -290,10 +286,3 @@ Sie haben nun gelernt, wie man mit Aspose.PSD ein Muster zu einer Ebene in Java 
 - [Render Pattern Fill Layer PSD-Dateien](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Effekte mit Aspose.PSD für Java hinzufügen](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Wie man die Konturfarbe in Java mit Aspose.PSD ändert](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

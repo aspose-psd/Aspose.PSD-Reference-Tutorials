@@ -68,10 +68,6 @@ url: /ko/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Photoshop 없이 PSD 텍스트 레이어 편집하기 (Aspose.PSD for Java 사용)
 
 ## 소개
@@ -216,11 +212,3 @@ A: **[Aspose 포럼](https://forum.aspose.com/c/psd/34)**에서 질문하고 지
 - [aspose psd java: PSD에서 텍스트 레이어 경계 상자 조정](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Aspose.PSD for Java를 사용하여 텍스트 레이어에서 다양한 색상으로 텍스트 렌더링](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Java를 사용하여 PSD 파일에 런타임 시 텍스트 레이어 추가](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

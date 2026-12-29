@@ -65,10 +65,6 @@ url: /th/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัดไฟล์ PSD ด้วย Java โดยใช้ Aspose.PSD
 
 ## บทนำ
@@ -177,8 +173,6 @@ A4: เยี่ยมชม [Aspose.PSD for Java forum](https://forum.aspose.co
 
 A5: ใช่, คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานเต็มรูปแบบได้ที่ [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -191,8 +185,3 @@ image.save(exportPathPng, options);
 - [ตัดภาพโดยสี่เหลี่ยมใน Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [ตัดภาพโดยการเลื่อนใน Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [วิธีการหมุนภาพใน Java ด้วย Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

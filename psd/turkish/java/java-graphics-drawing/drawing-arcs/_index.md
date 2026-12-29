@@ -75,10 +75,6 @@ url: /tr/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da graphics draw arc nasıl yapılır
 
 ## Giriş
@@ -190,10 +186,3 @@ Bu kod parçacığı yayını tuval üzerine çizer ve BMP dosyası olarak kayde
 - [Aspose.PSD for Java kullanarak bir PSD'de Dikdörtgen Çiz ve Kaydet](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çiz ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD kullanarak Java'da Çizgi Rengini Değiştirme](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

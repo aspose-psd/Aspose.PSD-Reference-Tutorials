@@ -40,10 +40,6 @@ url: /de/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder zusammenführt – Bildbearbeitung
 
 ## Einleitung 
@@ -142,15 +138,8 @@ A: Nutzen Sie die Streaming‑APIs, entsorgen Sie Zwischenobjekte zügig und beg
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Überlagerungseffekt in Aspose.PSD für Java anwendet](/psd/java/image-editing/color-overlay-effect/)
 - [Bild nach Rechteck zuschneiden in Aspose.PSD für Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [XMP-Metadaten mit Aspose.PSD für Java erstellen](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

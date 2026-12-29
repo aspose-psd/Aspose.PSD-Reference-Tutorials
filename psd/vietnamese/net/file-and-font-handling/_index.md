@@ -7,10 +7,6 @@ weight: 27
 url: /vi/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp và phông chữ
 
 ## Giới thiệu
@@ -48,9 +44,3 @@ Nâng cao quy trình phát triển .NET của bạn với Aspose.PSD. Tìm hiể
 Khám phá quản lý bộ đệm phông chữ từng bước trong Aspose.PSD cho .NET. Đảm bảo hiển thị chính xác với thư viện .NET mạnh mẽ này. 
 ### [Xóa tệp bộ đệm phông chữ trong Aspose.PSD cho .NET](./remove-font-cache-files/)
 Tối ưu hóa Aspose.PSD cho hiệu suất .NET bằng cách xóa các tệp bộ đệm phông chữ. Hãy làm theo hướng dẫn từng bước của chúng tôi để thực hiện liền mạch.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

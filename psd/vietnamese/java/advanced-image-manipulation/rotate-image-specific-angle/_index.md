@@ -75,10 +75,6 @@ url: /vi/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xoay Ảnh ở Góc Cụ Thể với Aspose.PSD cho Java
 
 Nếu bạn cần **cách xoay ảnh** một cách lập trình trong ứng dụng Java, Aspose.PSD cho Java cung cấp một API sạch sẽ, hiệu suất cao, lo việc tính toán nặng. Dù bạn đang xây dựng một trình chỉnh sửa ảnh, tạo thumbnail, hay chuẩn bị tài nguyên cho dịch vụ web, việc xoay ảnh theo một góc chính xác là yêu cầu phổ biến. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — từ tải tệp PSD đến lưu kết quả đã xoay — đồng thời nêu bật các thực tiễn tốt như caching và xử lý nền.
@@ -218,8 +214,6 @@ image.rotate(20f, true, Color.getRed());
 **Đã kiểm tra với:** Aspose.PSD cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Blur Image Java with Aspose.PSD – Add Blur Effect](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

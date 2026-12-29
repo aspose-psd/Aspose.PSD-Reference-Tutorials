@@ -66,10 +66,6 @@ url: /ru/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер изображения и конвертировать PSD в PNG с помощью Aspose.PSD
 
 ## Введение
@@ -215,10 +211,3 @@ A: Подробная документация доступна в [Aspose.PSD J
 - [Простое изменение размера с Aspose.PSD – библиотека Java для манипуляций изображениями](/psd/java/basic-image-operations/simple-resizing/)
 - [Изменение размера изображения Java — использование перечисления Resize Type в Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Масштабирование изображений высокого качества с Bicubic Resampler в Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

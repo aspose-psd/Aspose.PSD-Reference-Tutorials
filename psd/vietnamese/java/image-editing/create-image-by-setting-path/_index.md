@@ -36,10 +36,6 @@ url: /vi/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo ảnh PSD Java bằng cách đặt đường dẫn với Aspose.PSD
 
 ## Giới thiệu
@@ -227,15 +223,8 @@ Chúng tôi đã bao phủ mọi bước cần thiết để **create psd image 
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo ảnh bằng Stream trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-using-stream/)
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Xác minh độ trong suốt của ảnh Java với Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

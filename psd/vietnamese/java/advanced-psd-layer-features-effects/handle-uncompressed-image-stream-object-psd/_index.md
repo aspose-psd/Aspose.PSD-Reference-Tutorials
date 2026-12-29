@@ -50,10 +50,6 @@ url: /vi/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất PSD sang PNG – Tạo Đối tượng Đồ họa PSD – Luồng Không Nén trong Java
 
 ## Giới thiệu
@@ -220,15 +216,8 @@ A: Gọi `psdImage.dispose()` và đóng mọi luồng (ví dụ `ms.close()`) �
 **Kiểm tra với:** Aspose.PSD for Java (latest release)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lưu ảnh vào Stream với Aspose.PSD cho Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Xuất Nhóm Lớp PSD sang Ảnh bằng Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Tạo Ảnh bằng Stream trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

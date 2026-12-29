@@ -66,10 +66,6 @@ url: /tr/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da görüntü yeniden boyutlandırma – yüksek kaliteli ölçekleme için bikübik yeniden örnekleyici
 
 ## Giriş
@@ -181,11 +177,3 @@ Artık Aspose.PSD’nin bikübik yeniden örnekleyicisini kullanarak **resize im
 - [Basit Yeniden Boyutlandırma Nasıl Yapılır – Aspose.PSD – Java Görüntü İşleme Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
 - [PSD'yi PNG'ye Dönüştürme ve Orantılı Yeniden Boyutlandırma – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Belirli Bir Açıda Görüntüyü Döndürme – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

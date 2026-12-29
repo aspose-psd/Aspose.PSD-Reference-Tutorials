@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Lớp Đổ Màu vào Tệp PSD bằng Java
 
 ## Giới thiệu
@@ -145,10 +141,3 @@ Bạn giờ đã biết **cách thêm fill** vào tài liệu Photoshop một c�
 **Cập nhật lần cuối:** 2026-03-02  
 **Kiểm tra với:** Aspose.PSD for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

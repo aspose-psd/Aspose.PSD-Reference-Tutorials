@@ -51,10 +51,6 @@ url: /pt/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair miniatura de PSD em Java
 
 ## Introdução
@@ -168,11 +164,3 @@ A: Sim, o Aspose.PSD pode ser usado em projetos pessoais e comerciais de acordo 
 - [Como converter PSD para formatos de imagem raster com Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Salvar PSD como JPEG e suportar cor RGB com Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Redimensionar imagem com Aspose.PSD para Java – desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

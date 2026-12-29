@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 이미지에 색상 효과 오버레이
 
 ## 소개
@@ -104,9 +100,3 @@ A3: 예, 무료 평가판을 다운로드하여 .NET용 Aspose.PSD의 기능을 
 ### Q5: .NET용 Aspose.PSD의 임시 라이선스를 얻을 수 있나요?
 
  A5: 예, 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

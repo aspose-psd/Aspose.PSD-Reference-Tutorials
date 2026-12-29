@@ -7,12 +7,7 @@ weight: 20
 url: /it/net/image-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione delle immagini
-
 
 ## Introduzione
 
@@ -52,9 +47,3 @@ Esplora la conversione del colore in Aspose.PSD per .NET. Impara ad aggiornare i
 Scopri come applicare facilmente effetti in scala di grigi alle immagini utilizzando Aspose.PSD per .NET.
 ### [Applicazione della soglia Bradley in Aspose.PSD per .NET](./apply-bradley-threshold/)
 Migliora la segmentazione delle immagini utilizzando Bradley Threshold in Aspose.PSD per .NET. Una guida passo passo per una binarizzazione efficace.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /tr/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da görüntü tuvali çizme ve imza ekleme
 
 ## Giriş
@@ -192,11 +188,3 @@ Bu adımları izleyerek Aspose.PSD for Java ile **how to draw image canvas and a
 - [Aspose.PSD for Java kullanarak bir PSD'de Dikdörtgen Çiz ve Kaydet](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çiz ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Pattern Overlay PSD: Aspose.PSD for Java ile Efektler Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

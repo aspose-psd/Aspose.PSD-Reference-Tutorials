@@ -66,10 +66,6 @@ url: /ko/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD와 함께 Java에서 그라디언트 스트로크 만들기
 
 ## 소개
@@ -275,10 +271,3 @@ A: 공식 문서는 [Aspose.PSD Java API reference](https://reference.aspose.com
 - [Java와 Aspose.PSD를 사용해 그라디언트 채우기 PSD 만들기 – 그라디언트 채우기 레이어 추가](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Aspose.PSD for Java에서 방사형 그라디언트 효과 만들기](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD를 사용해 Java에서 스트로크 색상 변경하기](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

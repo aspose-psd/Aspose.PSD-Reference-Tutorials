@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปภาพโดยใช้สตรีมใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -117,9 +113,3 @@ A2: มิติข้อมูลสามารถปรับแต่งไ�
 ### คำถามที่ 5: มีใบอนุญาตชั่วคราวหรือไม่
 
  A5: ได้ คุณสามารถขอรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

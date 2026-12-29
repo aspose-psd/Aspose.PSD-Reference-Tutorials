@@ -64,10 +64,6 @@ url: /it/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva AI come PNG in Java
 
 ## Introduzione
@@ -173,11 +169,3 @@ Riferimenti API dettagliati, esempi di codice e guide di migrazione sono disponi
 - [Converti i livelli PSD in PNG usando Aspose.PSD per Java – Modifica e conversione immagine](/psd/java/psd-image-modification-conversion/)
 - [Salva PSD come PNG con Aspose.PSD per Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Converti PSD in PNG con sovrapposizione colore – Aspose.PSD per Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 對影像進行灰階化
 
 ## 介紹
@@ -114,9 +110,3 @@ A1：是的，Aspose.PSD支援各種影像格式，包括PSD、BMP、PNG和JPEG�
 ### Q5：如何購買 Aspose.PSD for .NET 的授權？
 
  A5：您可以從[購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

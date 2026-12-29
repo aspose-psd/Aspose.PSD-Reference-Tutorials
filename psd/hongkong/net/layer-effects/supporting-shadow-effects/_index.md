@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中支援陰影效果
 
 ## 介紹
@@ -115,9 +111,3 @@ A2：是的，Aspose.PSD for .NET 支援多種 PSD 檔案格式，確保與最�
 ### Q5：我可以在購買前免費試用 Aspose.PSD for .NET 嗎？
 
  A5：是的，您可以從以下網站下載免費試用版：[發布頁面](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

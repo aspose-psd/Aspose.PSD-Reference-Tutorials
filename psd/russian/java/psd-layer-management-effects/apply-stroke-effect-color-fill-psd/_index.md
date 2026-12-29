@@ -16,10 +16,6 @@ url: /ru/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PNG с эффектом обводки и заливкой цветом – Java
 
 ## Введение
@@ -156,10 +152,3 @@ PNG сохраняет установленную ранее ярко‑розо
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

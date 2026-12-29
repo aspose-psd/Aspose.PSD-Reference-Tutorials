@@ -9,10 +9,6 @@ url: /cs/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa vrstev PSD a efekty
 
 ## Úvod
@@ -117,10 +113,3 @@ A: Zkušební licence funguje pro evaluaci, ale pro produkční nasazení je vy�
 **Poslední aktualizace:** 2026-03-31  
 **Testováno s:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

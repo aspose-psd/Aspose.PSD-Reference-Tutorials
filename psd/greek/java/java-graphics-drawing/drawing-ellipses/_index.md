@@ -50,10 +50,6 @@ url: /el/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε έλλειψη σε Java χρησιμοποιώντας τη βιβλιοθήκη Aspose.PSD
 
 ## Εισαγωγή
@@ -179,10 +175,3 @@ A: Ναι, η βιβλιοθήκη έχει σχεδιαστεί για περι
 - [Σχεδίαση και αποθήκευση ενός ορθογωνίου σε PSD χρησιμοποιώντας το Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
 - [Προσθήκη υπογραφής σε εικόνα – Σχεδίαση εικόνας σε καμβά με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

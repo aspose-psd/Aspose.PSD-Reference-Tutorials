@@ -69,10 +69,6 @@ url: /ja/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD をフォント付きで保存し、フォントキャッシュを強制的に更新 – Aspose.PSD Java
 
 ## はじめに
@@ -191,8 +187,6 @@ A: 短期ライセンスをリクエストするには [temporary license page](
 **テスト環境:** Aspose.PSD for Java 24.12 (執筆時点での最新バージョン)  
 **作者:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -216,11 +210,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Aspose.PSD for Java を使用して PSD ファイルの欠落フォントを置換](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Aspose を使用して Java で PSD を PNG として保存し、欠落フォントを置換](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Aspose.PSD for Java で PSD 画像を作成 – キャッシュ再割り当ての制御](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

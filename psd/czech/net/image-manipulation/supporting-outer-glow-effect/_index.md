@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora efektu vnější záře v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -120,9 +116,3 @@ A1: Ano, Aspose.PSD podporuje širokou škálu .NET frameworků, což zajišťuj
 ### Q5: Mohu zakoupit Aspose.PSD pro .NET?
 
  A5: Ano, prozkoumejte možnosti licencování a proveďte nákup[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

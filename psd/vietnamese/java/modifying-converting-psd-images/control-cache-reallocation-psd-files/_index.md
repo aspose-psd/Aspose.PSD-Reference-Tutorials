@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát việc phân bổ lại bộ nhớ đệm trong tệp PSD
 
 ## Giới thiệu
@@ -178,10 +174,3 @@ Kiểm soát việc phân bổ lại bộ nhớ đệm khi bạn **create PSD im
 **Last Updated:** 2026-03-13  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

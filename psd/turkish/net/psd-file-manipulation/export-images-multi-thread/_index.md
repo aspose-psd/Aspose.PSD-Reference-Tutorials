@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile Görüntüleri Çok İş parçacıklı Ortamda Dışa Aktarma
 
 .NET geliştirme alanında görüntüleri verimli bir şekilde yönetmek ve değiştirmek çok önemlidir. Aspose.PSD for .NET, geliştiricilere PSD dosyalarını sorunsuz bir şekilde yönetmeleri için güçlü araçlar sağlar. Bu adım adım kılavuzda, Aspose.PSD for .NET kullanarak görüntüleri çok iş parçacıklı bir ortamda dışa aktarma sürecini inceleyeceğiz.
@@ -83,9 +79,3 @@ Cevap1: Evet, Aspose.PSD for .NET, Photoshop dosyalarının çeşitli sürümler
 ### S5: Aspose.PSD for .NET için geçici lisansı nasıl edinebilirim?
 
  A5: Ziyaret edin[bu bağlantı](https://purchase.aspose.com/temporary-license/) Test amacıyla geçici bir lisans almak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

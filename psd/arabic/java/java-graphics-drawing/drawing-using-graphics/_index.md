@@ -51,10 +51,6 @@ url: /ar/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم إهليلج باستخدام الرسومات في Java مع Aspose.PSD
 
 ## مقدمة
@@ -177,11 +173,3 @@ image.save(dataDir + "DrawingUsingGraphics_output.bmp", new BmpOptions());
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال والعمليات الأساسية على الصورة](/psd/java/basic-image-operations/)
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [إضافة توقيع إلى الصورة – رسم الصورة على القماش باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

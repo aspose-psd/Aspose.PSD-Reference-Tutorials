@@ -11,10 +11,6 @@ url: /pt/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Camada de Preenchimento de Cor a Arquivos PSD usando Java
 
 ## Introdução
@@ -146,10 +142,3 @@ Agora você sabe **como adicionar preenchimento** a um documento Photoshop progr
 **Última atualização:** 2026-03-02  
 **Testado com:** Aspose.PSD for Java 24.11 (mais recente no momento da escrita)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

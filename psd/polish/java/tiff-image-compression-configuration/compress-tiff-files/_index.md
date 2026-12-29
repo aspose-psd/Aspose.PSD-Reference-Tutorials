@@ -7,10 +7,6 @@ weight: 10
 url: /pl/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresuj pliki TIFF za pomocą Aspose.PSD dla Java
 
 ## Wstęp
@@ -148,9 +144,3 @@ Aspose.PSD dla Java obsługuje głównie pliki PSD, ale zapewnia szeroką obsłu
 ### Jak kompresja skali szarości wpływa na jakość obrazu?
 
 Kompresja skali szarości zmniejsza liczbę kolorów obrazu, co może prowadzić do zmniejszenia szczegółowości obrazu. Jednak w przypadku niektórych typów obrazów kompromis ten jest minimalny i może skutkować znacznym zmniejszeniem rozmiaru pliku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

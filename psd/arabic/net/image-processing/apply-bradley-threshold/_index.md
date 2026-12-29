@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق عتبة برادلي في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -96,9 +92,3 @@ A1: نعم، تعد تقنية Bradley Thresholding تقنية متعددة ال
 ### س5: أين يمكنني شراء ترخيص Aspose.PSD؟
 
  ج5: يمكنك شراء ترخيص[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

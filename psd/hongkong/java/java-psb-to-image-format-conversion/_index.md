@@ -51,10 +51,6 @@ url: /zh-hant/java/java-psb-to-image-format-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像轉換：PSB 轉 JPG、PDF 或 PSD
 
 ## 介紹
@@ -124,11 +120,3 @@ A: 完全支援 Java 8、11、17 與 21，且向下相容早期的 8 系列執
 - [convert psb jpg java – 使用 Aspose.PSD 將 PSB 轉換為 JPG](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)
 - [Save PSD as PDF in Java – 使用 Aspose.PSD 將 PSB 轉換為 PDF](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
 - [Convert PSB to PSD in Java using a java image conversion library](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

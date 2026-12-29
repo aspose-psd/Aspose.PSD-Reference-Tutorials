@@ -49,10 +49,6 @@ url: /tr/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi BMP'ye Dönüştürme ve Java ile Çizme
 
 ## Giriş
@@ -154,9 +150,3 @@ image.save(outpath, new BmpOptions());
 - [Aspose.PSD for Java'da Radial Degrade Efektleri Oluşturma](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java kullanarak PSD'de Dikdörtgen Çizme ve Kaydetme](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でストリームを使用して画像を作成する
 
 ## 導入
@@ -117,9 +113,3 @@ A2: サイズはカスタマイズ可能です。それに応じて Image.Create
 ### Q5: 一時ライセンスは利用できますか?
 
  A5: はい、臨時免許証を取得することができます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

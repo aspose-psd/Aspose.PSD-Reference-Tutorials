@@ -71,10 +71,6 @@ url: /ru/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение и изменение тегов JPEG EXIF в Java
 
 ## Введение
@@ -218,11 +214,3 @@ A: Вы можете получить поддержку на [форуме по
 - [Чтение информации о конкретных тегах EXIF в Java с Aspose (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [Создание XMP‑метаданных в PSD‑файлах с помощью Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Изменение размера изображения с Aspose.PSD for Java – рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

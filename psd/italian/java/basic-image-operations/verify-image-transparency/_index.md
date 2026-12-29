@@ -31,10 +31,6 @@ url: /it/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifica della Trasparenza dell'Immagine Java con Aspose.PSD
 
 ## Introduzione
@@ -160,15 +156,8 @@ A: Assolutamente. Puoi impostare una nuova opacità con `image.setImageOpacity(n
 **Testato con:** Aspose.PSD 24.12 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Come disegnare forme Java – Operazioni di base sull'immagine](/psd/java/basic-image-operations/)
 - [Ridimensionamento semplice con Aspose.PSD – Libreria di manipolazione immagini Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Ridimensiona immagine Java - Utilizzo dell'enumerazione Resize Type in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

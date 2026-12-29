@@ -17,10 +17,6 @@ url: /ru/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить градиентное наложение Java – изменить эффект градиентного наложения в PSD с помощью Java
 
 ## Введение
@@ -193,10 +189,3 @@ Aspose.PSD for Java позволяет применять различные э�
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.PSD for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

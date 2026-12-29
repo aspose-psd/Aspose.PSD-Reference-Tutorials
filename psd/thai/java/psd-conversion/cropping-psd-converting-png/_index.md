@@ -9,10 +9,6 @@ url: /th/java/psd-conversion/cropping-psd-converting-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PSD เป็น PNG พร้อมการครอปด้วย Aspose.PSD for Java
 
 ## บทนำ
@@ -114,10 +110,3 @@ image.save(destName, pngOptions);
 **อัปเดตล่าสุด:** 2026-03-21  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12 (เวอร์ชันล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

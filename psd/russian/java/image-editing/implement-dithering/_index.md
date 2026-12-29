@@ -44,10 +44,6 @@ url: /ru/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как устранить полосатость цвета с помощью дизеринга в Aspose.PSD для Java
 
 Если вы разработчик Java и хотите **повысить качество изображений**, Aspose.PSD предлагает простой, но мощный способ устранить полосатость цвета. В этом руководстве мы пройдем процесс применения дизеринга Флойда‑Стейнберга к растровым изображениям, что не только удаляет нежелательную полосатость, но и **повышает качество изображений** для Java‑приложений. К концу у вас будет готовый к запуску пример кода, который создает более плавные градиенты и более насыщенные визуальные результаты.
@@ -159,14 +155,8 @@ image.save(destName, new BmpOptions());
 **Тестировано с:** Aspose.PSD for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Масштабирование изображений высокого качества с бикубическим ресемплером в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Как отрегулировать контраст изображения с Aspose.PSD для Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Изменение размера изображения в Java — использование перечисления Resize Type в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

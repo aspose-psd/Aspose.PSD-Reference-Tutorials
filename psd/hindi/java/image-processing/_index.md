@@ -52,10 +52,6 @@ url: /hi/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ बाइनरी इमेज बनाएं
 
 Image processing Aspose.PSD for Java के साथ एक रोमांचक यात्रा बन जाता है, एक टूलकिट जो डेवलपर्स को **बाइनरी इमेज बनाएं** फ़ाइलें बनाने और दृश्य सामग्री को बेहतर बनाने में सक्षम बनाता है। चाहे आपको फ़ोटो को सेगमेंट करना हो, OCR के लिए डेटा तैयार करना हो, या बस फ़ाइल आकार कम करना हो, यह ट्यूटोरियल श्रृंखला आपको सबसे प्रभावी फ़िल्टर और तकनीकों के माध्यम से ले जाती है, जबकि जावा प्लेटफ़ॉर्म पर प्रदर्शन को उच्च रखती है।
@@ -145,10 +141,3 @@ A: लाइब्रेरी Java 8 से लेकर Java 21 तक क
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल – गॉसियन & विंर फ़िल्टर](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [स्टेप बाय स्टेप फ़िल्टर - Aspose.PSD for Java का उपयोग करके मोशन विंर फ़िल्टर लागू करें](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [स्टेप बाय स्टेप फ़िल्टर - मीडियन & विंर फ़िल्टर लागू करें (जावा)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

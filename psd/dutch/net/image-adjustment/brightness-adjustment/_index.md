@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementatie van helderheidsaanpassing in Aspose.PSD voor .NET
 
 ## Invoering
@@ -103,9 +99,3 @@ Aspose.PSD voor .NET vereenvoudigt het proces van het implementeren van helderhe
 ### V5: Hoe verkrijg ik een tijdelijke licentie voor Aspose.PSD voor .NET?
 
  A5: U kunt een tijdelijke licentie aanschaffen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

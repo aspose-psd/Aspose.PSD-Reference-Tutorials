@@ -49,10 +49,6 @@ url: /ar/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم القطع الناقص في Java باستخدام مكتبة Aspose.PSD
 
 ## مقدمة
@@ -178,11 +174,3 @@ image.save(outputPath, saveOptions);
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال وعمليات الصورة الأساسية](/psd/java/basic-image-operations/)
 - [إضافة توقيع إلى الصورة – رسم الصورة على اللوحة باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

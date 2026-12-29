@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 繪製圓弧
 
 ## 介紹
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### Q5：我可以在購買前免費試用 Aspose.PSD for .NET 嗎？
 
 A5：是的，您可以下載免費試用版[這裡](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

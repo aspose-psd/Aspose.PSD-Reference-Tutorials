@@ -9,10 +9,6 @@ url: /ja/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD のアルファチャンネルに対するグレースケールサポート - Java
 
 ## はじめに
@@ -138,13 +134,6 @@ A: 一時的なライセンスを取得すれば評価制限が解除されま�
 **最終更新日:** 2026-03-26  
 **テスト環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## FAQ
 

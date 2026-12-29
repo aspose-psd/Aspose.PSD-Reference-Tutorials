@@ -87,10 +87,6 @@ url: /ko/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Resize Type 열거형을 사용한 이미지 크기 조정 방법
 
 ## 소개
@@ -218,10 +214,3 @@ A: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 �
 - [Aspose.PSD를 사용한 간단한 리사이징 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java로 PSD를 PNG로 변환하고 비례적으로 리사이즈하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

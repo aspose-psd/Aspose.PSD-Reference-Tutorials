@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μεταδεδομένων XMP στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -176,9 +172,3 @@ A4: Ενημερώσεις κυκλοφορούν τακτικά για να δ�
 ### Ε5: Υπάρχει κάποιο φόρουμ κοινότητας για υποστήριξη Aspose.PSD;
 
  Α: Ναι, μπορείτε να βρείτε υποστήριξη και συζητήσεις για το[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

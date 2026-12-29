@@ -66,10 +66,6 @@ url: /vi/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt tệp psd bằng Java sử dụng Aspose.PSD
 
 ## Giới thiệu
@@ -178,8 +174,6 @@ A4: Truy cập [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/34) đ
 
 A5: Có, bạn có thể tải bản dùng thử miễn phí đầy đủ chức năng [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -192,7 +186,3 @@ image.save(exportPathPng, options);
 - [Cắt ảnh bằng hình chữ nhật trong Aspose.PSD cho Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Cắt ảnh bằng dịch chuyển trong Aspose.PSD cho Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Cách xoay ảnh trong Java với Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

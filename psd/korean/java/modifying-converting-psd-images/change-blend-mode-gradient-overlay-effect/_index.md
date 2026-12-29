@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그라디언트 오버레이 효과에서 레이어 블렌드 모드 변경
 
 ## 소개
@@ -134,10 +130,3 @@ A: `Multiply`는 어둡게, `Screen`은 밝게, `Overlay`는 두 효과를 결�
 **마지막 업데이트:** 2026-03-07  
 **테스트 환경:** Aspose.PSD for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขเลเยอร์ PSD อย่างโปรแกรมเมติก – เพิ่มเลเยอร์เติมสี (Java)
 
 หากคุณต้องการ **แก้ไขเลเยอร์ PSD อย่างโปรแกรมเมติก** การเพิ่มเลเยอร์เติมสีเป็นวิธีที่เร็วที่สุดในการเพิ่มคุณค่าให้กับเอกสาร Photoshop ของคุณโดยไม่ต้องเปิด Photoshop เอง ในบทเรียนนี้เราจะอธิบายขั้นตอนที่จำเป็นเพื่อสร้างไฟล์ PSD ใหม่, แทรกเลเยอร์เติมสี, การไล่สี, และลวดลาย, แล้วบันทึกผลลัพธ์—ทั้งหมดโดยใช้ Aspose.PSD สำหรับ Java.
@@ -151,10 +147,3 @@ psdImage.dispose();
 **อัปเดตล่าสุด:** 2026-03-04  
 **ทดสอบด้วย:** Aspose.PSD for Java (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

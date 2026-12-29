@@ -75,10 +75,6 @@ url: /ja/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用して画像に矩形を描画する方法
 
 ## はじめに
@@ -211,10 +207,3 @@ A: はい、PNG、JPEG、TIFF、GIF など、インポートとエクスポー�
 - [Aspose.PSD for Java で画像をリサイズ – 図形描画と基本画像操作](/psd/java/basic-image-operations/)
 - [画像に署名を追加 – Aspose.PSD for Java でキャンバス上に画像を描画](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Aspose.PSD for Java で矩形による画像の切り抜き](/psd/java/image-editing/crop-image-by-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /el/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Δυαδικής Εικόνας με Aspose.PSD για Java
 
 Η επεξεργασία εικόνας γίνεται ένα συναρπαστικό ταξίδι με το Aspose.PSD για Java, ένα σύνολο εργαλείων που δίνει τη δυνατότητα στους προγραμματιστές να **δημιουργούν δυαδικές εικόνες** και να βελτιώνουν το οπτικό περιεχόμενο. Είτε χρειάζεστε να διαχωρίσετε φωτογραφίες, να προετοιμάσετε δεδομένα για OCR, είτε απλώς να μειώσετε το μέγεθος του αρχείου, αυτή η σειρά μαθημάτων σας καθοδηγεί μέσω των πιο αποτελεσματικών φίλτρων και τεχνικών, διατηρώντας ταυτόχρονα υψηλή απόδοση στην πλατφόρμα Java.
@@ -147,10 +143,3 @@ A: Η βιβλιοθήκη υποστηρίζει Java 8 έως Java 21, σ�
 - [Μάθημα Επεξεργασίας Εικόνας Java – Φίλτρα Gaussian & Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Βήμα‑βήμα Φίλτρο - Εφαρμογή Φίλτρων Motion Wiener χρησιμοποιώντας Aspose.PSD για Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Βήμα‑βήμα Φίλτρο - Εφαρμογή Φίλτρων Median & Wiener (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ru/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник в PSD с помощью Aspose.PSD для Java
 
 ## Введение
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как рисовать фигуры Java – базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Простое изменение размера с Aspose.PSD – библиотека манипуляции изображениями Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Обрезка изображения прямоугольником в Aspose.PSD для Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

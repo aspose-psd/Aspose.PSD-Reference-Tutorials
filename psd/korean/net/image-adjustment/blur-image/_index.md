@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 이미지 흐리게 하기
 
 ## 소개
@@ -103,9 +99,3 @@ A4: 물론이죠! Aspose.PSD는 크기 조정, 자르기, 색상 조정을 포�
 ### Q5: 어디서 도움을 구하거나 Aspose.PSD 커뮤니티에 연결할 수 있나요?
 
  A5: 질문이나 토론이 있는 경우[Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

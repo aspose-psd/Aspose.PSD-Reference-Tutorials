@@ -60,10 +60,6 @@ url: /th/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัดรูปภาพ Java ด้วยการเลื่อนด้วย Aspose.PSD
 
 ## บทนำ
@@ -180,8 +176,6 @@ A: สำรวจเอกสารและตัวอย่างได้�
 **ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -192,8 +186,3 @@ rasterImage.save(destName, new JpegOptions());
 - [ตัดรูปภาพโดยสี่เหลี่ยมใน Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Crop Image Java - ขยายและตัดภาพด้วย Aspose.PSD for Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Resize Image Java - การใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

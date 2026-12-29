@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中向图层添加描边效果
 
 ## 介绍
@@ -115,9 +111,3 @@ A4：是的，您可以循环遍历多个 PSD 文件并使用类似的方法应�
 ### Q5: 在购买 Aspose.PSD 之前我可以使用试用版吗？
 
  A5：当然可以！抓住[免费试用](https://releases.aspose.com/)在购买之前探索 Aspose.PSD 的功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /vi/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đơn Giản Thay Đổi Kích Thước với Aspose.PSD – Thư Viện Xử Lý Ảnh Java
 
 ## Giới thiệu
@@ -203,11 +199,3 @@ Trong hướng dẫn này, chúng tôi đã minh họa cách một **java image 
 - [Thay đổi kích thước ảnh Java - Sử dụng Enumeration Resize Type trong Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Phóng to ảnh chất lượng cao với Bicubic Resampler trong Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Cách chuyển đổi PSD sang PNG và thay đổi kích thước tỷ lệ với Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

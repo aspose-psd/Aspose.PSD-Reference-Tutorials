@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 PNG로 변환할 때 PSD 파일 자르기
 
 ## 소개
@@ -83,9 +79,3 @@ A2: 물론이죠! 무료 평가판을 탐색할 수 있습니다.[여기](https:
 ### Q5: 설명서에 사용 가능한 예제나 튜토리얼이 있습니까?
 
  A5: 예, 포괄적인 문서와 예제를 찾을 수 있습니다.[여기](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

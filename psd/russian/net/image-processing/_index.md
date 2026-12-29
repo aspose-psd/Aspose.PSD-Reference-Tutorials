@@ -7,12 +7,7 @@ weight: 20
 url: /ru/net/image-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка изображений
-
 
 ## Введение
 
@@ -52,9 +47,3 @@ Aspose.PSD для .NET дает разработчикам возможност�
 Узнайте, как легко применять эффекты оттенков серого к изображениям с помощью Aspose.PSD для .NET.
 ### [Применение порога Брэдли в Aspose.PSD для .NET](./apply-bradley-threshold/)
 Улучшите сегментацию изображений с помощью Bradley Threshold в Aspose.PSD для .NET. Пошаговое руководство по эффективной бинаризации.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

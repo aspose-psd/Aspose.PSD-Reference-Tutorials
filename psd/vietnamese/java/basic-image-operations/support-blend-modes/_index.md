@@ -58,10 +58,6 @@ url: /vi/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Độ Trong Suốt Lớp và Hỗ Trợ Chế Độ Pha Trộn trong Aspose.PSD cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách đặt độ trong suốt lớp** khi làm việc với các chế độ pha trộn bằng Aspose.PSD cho Java. Dù bạn cần tạo các hợp chất bắt mắt hay chỉ đơn giản điều chỉnh độ trong suốt của một lớp, việc thành thạo tính năng `set layer opacity` cho phép bạn tinh chỉnh mọi yếu tố hình ảnh trong các tệp PSD. Chúng tôi sẽ hướng dẫn cách tải tệp PSD, áp dụng độ trong suốt và xuất kết quả ra PNG — tất cả với mã nguồn sẵn sàng cho môi trường sản xuất.
@@ -184,15 +180,8 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách **đặt đ�
 **Đã kiểm tra với:** Aspose.PSD cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

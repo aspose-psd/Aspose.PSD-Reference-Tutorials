@@ -7,10 +7,6 @@ weight: 16
 url: /net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Timeline in Aspose.PSD for .NET
 
 ## Introduction
@@ -114,10 +110,3 @@ A4: Acquire a temporary license [here](https://purchase.aspose.com/temporary-lic
 ### Q5: What are the key benefits of using Aspose.PSD for .NET?
 
 A5: Aspose.PSD for .NET offers advanced image processing capabilities, PSD file manipulation, and high-performance rendering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

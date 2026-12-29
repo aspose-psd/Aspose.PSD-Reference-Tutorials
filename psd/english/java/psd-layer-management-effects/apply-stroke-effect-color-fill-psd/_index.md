@@ -14,10 +14,6 @@ keywords:
 - customize stroke width
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PSD as PNG with Stroke Effect and Color Fill – Java
 
 ## Introduction
@@ -154,10 +150,3 @@ A: A free trial is available for evaluation. Full functionality requires a purch
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

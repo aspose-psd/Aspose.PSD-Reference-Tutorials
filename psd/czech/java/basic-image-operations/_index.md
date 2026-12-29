@@ -57,10 +57,6 @@ url: /cs/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti obrázku Java – Kreslení tvarů a základní operace s obrázky
 
 ## Úvod
@@ -142,17 +138,8 @@ A: Oficiální dokumentace Aspose.PSD a reference API obsahují pokročilé uká
 **Testováno s:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Související tutoriály
 
 - [Jak kreslit tvary v Java – Základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Nastavení neprůhlednosti vrstvy a podpora režimů prolnutí v Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Ověření průhlednosti obrázku v Java s Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

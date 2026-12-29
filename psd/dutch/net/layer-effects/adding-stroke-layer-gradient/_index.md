@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijnlaag met verloop toevoegen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -125,9 +121,3 @@ A1: Ja, Aspose.PSD voor .NET is compatibel met verschillende .NET-frameworks.
 ### V5: Hoe koop ik een licentie voor Aspose.PSD voor .NET?
 
  A5: U kunt een licentie kopen[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /hu/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Interrupt Monitor támogatása PSD-fájlokban - Java
 
 ## Bevezetés
@@ -133,9 +129,3 @@ Míg a példa a PSD-ből PNG-be konvertálására összpontosít, az Interrupt M
 ### Van-e teljesítménykövetkezménye az Interrupt Monitor használatának?
 
  Az Interrupt Monitor használatának teljesítménye általában minimális. A megszakítási ellenőrzések gyakorisága azonban a`SaveImageWorker` hatással lehet a teljesítményre. Elengedhetetlen egyensúlyt találni a válaszkészség és a hatékonyság között.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

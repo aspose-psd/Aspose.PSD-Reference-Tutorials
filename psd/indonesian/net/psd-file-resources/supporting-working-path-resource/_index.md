@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Sumber Daya Jalur Kerja di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -94,9 +90,3 @@ Selamat! Anda telah berhasil menguasai penggunaan 'WorkingPathResource' di Aspos
 ### Q5: Butuh lisensi sementara?
 
  A5: Dapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

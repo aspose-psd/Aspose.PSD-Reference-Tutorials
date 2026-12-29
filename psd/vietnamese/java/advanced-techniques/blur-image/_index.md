@@ -71,10 +71,6 @@ url: /vi/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm mờ ảnh Java với Aspose.PSD – Thêm hiệu ứng làm mờ
 
 ## Giới thiệu
@@ -208,11 +204,3 @@ Aspose.PSD for Java làm cho các nhiệm vụ **blur image java** trở nên d�
 - [Chuyển đổi PSD sang GIF - Áp dụng bộ lọc Gaussian và Wiener cho ảnh màu với Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Bộ lọc từng bước - Áp dụng bộ lọc Motion Wiener bằng Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Cách áp dụng hiệu ứng Gradient trong Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

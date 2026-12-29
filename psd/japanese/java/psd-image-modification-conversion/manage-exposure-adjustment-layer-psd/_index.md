@@ -8,10 +8,6 @@ url: /ja/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した PSD の露出調整レイヤーの管理
 
 ## はじめに
@@ -139,10 +135,3 @@ A: はい、サンプルプロジェクトとドキュメントは[Aspose.PSD Re
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.PSD for Java 24.12 (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

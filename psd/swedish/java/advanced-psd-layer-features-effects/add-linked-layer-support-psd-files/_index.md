@@ -73,10 +73,6 @@ url: /sv/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du länkade lager PSD-filer med Java  
 
 ## Introduktion  
@@ -237,15 +233,8 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to create linke
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Extrahera PSD‑lager och lägg till lagerstöd för PSD‑filer med Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Lägg till fyllnadslager i PSD‑filer i Aspose.PSD för Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Applicera justeringslager Java – Manipulera PSD‑filer med Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /hu/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk ICC profilokat a színkonverzióhoz az Aspose.PSD-ben
 
 ## Bevezetés
@@ -133,13 +129,6 @@ V: Tekintse meg az ICC weboldalát, az Adobe színforrás oldalát, vagy a gyár
 
 **K: Mik a ICC profilok használatának előnyei a színkonverzióban?**  
 V: Biztosítják a színek konzisztenciáját különböző eszközök között, egyszerűsítik a munkafolyamat automatizálását, és csökkentik a manuális színillesztés munkáját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Utolsó frissítés:** 2026-03-21  
 **Tesztelve a következővel:** Aspose.PSD for Java (latest)  

@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中加入有圖案的描邊圖層
 
 ## 介紹
@@ -150,9 +146,3 @@ A4：當然，Aspose.PSD for .NET 為批次提供了強大的支援。
 ### Q5：我可以在哪裡尋求協助或參與社區討論？
 
  A5：訪問[Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34)用於支持和社區互動。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

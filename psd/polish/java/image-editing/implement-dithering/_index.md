@@ -44,10 +44,6 @@ url: /pl/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeliminować pasma kolorów przy użyciu ditheringu w Aspose.PSD dla Javy
 
 Jeśli jesteś programistą Javy i chcesz **poprawić jakość obrazu**, Aspose.PSD oferuje prosty, a jednocześnie potężny sposób na eliminację pasm kolorów. W tym samouczku przeprowadzimy Cię przez zastosowanie ditheringu Floyd‑Steinberg do obrazów rastrowych, co nie tylko usuwa niepożądane pasma, ale także **poprawia jakość obrazu** w aplikacjach Java. Po zakończeniu będziesz mieć gotowy do uruchomienia przykład kodu, który generuje płynniejsze gradienty i bogatsze wyniki wizualne.
@@ -159,15 +155,8 @@ Korzystając z wbudowanego ditheringu Floyd‑Steinberg w Aspose.PSD, możesz **
 **Testowano z:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Skalowanie obrazu wysokiej jakości przy użyciu interpolatora bikubicznego w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Jak dostosować kontrast obrazu przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/adjust-contrast/)
 - [Zmiana rozmiaru obrazu w Javie – użycie wyliczenia Resize Type w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

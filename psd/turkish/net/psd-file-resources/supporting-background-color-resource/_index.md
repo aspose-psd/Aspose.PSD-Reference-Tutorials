@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Arka Plan Rengi Kaynağını Destekleme
 
 ## giriiş
@@ -95,9 +91,3 @@ Cevap2: Evet, Aspose.PSD'yi hem ticari hem de ticari olmayan projelerde kullanab
 ### S5: Geçici lisans nasıl alınır?
 
  A5: Aşağıdaki adımları izleyin.[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

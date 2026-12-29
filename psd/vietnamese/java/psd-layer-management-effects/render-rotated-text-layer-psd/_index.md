@@ -7,10 +7,6 @@ weight: 18
 url: /vi/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất lớp văn bản xoay trong tệp PSD bằng Java
 
 ## Giới thiệu
@@ -141,9 +137,3 @@ Có, việc xử lý các tệp PSD lớn có thể tốn nhiều tài nguyên. 
 ### Làm cách nào tôi có thể nhận được hỗ trợ cho Aspose.PSD cho Java?
 
 Aspose cung cấp nhiều kênh hỗ trợ khác nhau, bao gồm cả tài liệu của họ ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), diễn đàn trực tuyến ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) và các tùy chọn hỗ trợ dành riêng cho người dùng được cấp phép.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

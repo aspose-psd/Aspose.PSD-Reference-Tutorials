@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fényerő-szabályozás megvalósítása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -103,9 +99,3 @@ Az Aspose.PSD for .NET leegyszerűsíti a fényerő-beállítások végrehajtás
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.PSD for .NET számára?
 
  V5: Kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

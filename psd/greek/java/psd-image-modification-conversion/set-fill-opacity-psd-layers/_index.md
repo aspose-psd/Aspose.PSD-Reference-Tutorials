@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Αδιαφάνειας Στρώματος PSD με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -134,10 +130,3 @@ A: Ανατρέξτε στην πλήρη τεκμηρίωση [εδώ](https://
 **Τελευταία Ενημέρωση:** 2026-03-31  
 **Δοκιμή Με:** Aspose.PSD for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

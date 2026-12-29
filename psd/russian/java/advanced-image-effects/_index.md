@@ -68,10 +68,6 @@ url: /ru/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать градиентную заливку java с Aspose.PSD for Java
 
 ## Введение
@@ -206,10 +202,3 @@ Aspose.PSD for Java — это чисто Java‑библиотека, позв�
 - [Создать градиентную заливку PSD с Java, используя Aspose.PSD – Добавить слой градиентной заливки](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Как добавить заливку: Добавить слой цветовой заливки в PSD‑файлы с помощью Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Как добавить тень в PSD с помощью Java – Расширенные эффекты слоёв](/psd/java/advanced-psd-layer-features-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

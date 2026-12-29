@@ -33,10 +33,6 @@ url: /ar/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استبدال الخطوط في ملفات PSD باستخدام Aspose.PSD للـ Java
 
 في تطوير Java الحديث، **كيفية استبدال الخطوط** في ملف Photoshop (PSD) تُعد تحديًا شائعًا يمكن أن يخل بتصميم العناصر البصرية لتصاميمك. تقدم Aspose.PSD للـ Java واجهة برمجة تطبيقات قوية تقوم بأتمتة استبدال الخطوط، مما يتيح لك الحفاظ على مظهر صورك كما هو مقصود. يرشدك هذا الدليل خلال كل خطوة — من إعداد البيئة إلى حفظ ملف PNG النهائي — لتتمكن من التعامل مع الخطوط المفقودة في ملفات PSD بثقة.
@@ -161,15 +157,8 @@ psdImage.save(destName, options);
 **تم الاختبار مع:** Aspose.PSD 24.12 للـ Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل PSD إلى PNG مع تراكب اللون – Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [كيفية تحويل PSD إلى PNG وتغيير الحجم بنسبة متناسبة مع Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [تحويل PSD إلى صيغ صور نقطية مع Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

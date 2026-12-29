@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET のバイナリ化テクニック
 
 ## 導入
@@ -110,9 +106,3 @@ A3: キャッシュにより、画像データがメモリに保存され、繰�
 ### Q5: Aspose.PSD の試用版はありますか?
 
  A5: はい、アクセスできます。[無料トライアル](https://releases.aspose.com/)購入する前に Aspose.PSD の機能を調べてください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

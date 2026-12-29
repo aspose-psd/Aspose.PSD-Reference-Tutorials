@@ -35,10 +35,6 @@ url: /tr/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Thread Safe Stream – Aspose.PSD ile Kök'ü Senkronize Et
 
 ## Giriş
@@ -163,15 +159,8 @@ C5: Geçici lisans almak için [buraya](https://purchase.aspose.com/temporary-li
 **Test Edilen:** Aspose.PSD for Java (latest release)  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java ile Akıştan Görüntü Yükleme](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Aspose.PSD for Java ile Akışa Görüntü Kaydetme](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java ile Akış Kullanarak Görüntü Oluşturma](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

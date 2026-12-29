@@ -14,10 +14,6 @@ url: /cs/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD do PNG a vykreslení vrstvy úpravy úrovní v Javě
 
 ## Úvod
@@ -178,10 +174,3 @@ Ovládnutím workflow **export PSD to PNG** a naučením se **how to adjust leve
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

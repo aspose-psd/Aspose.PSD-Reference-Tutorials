@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med tidslinje i Aspose.PSD för .NET
 
 ## Introduktion
@@ -114,9 +110,3 @@ S2: Klassen Tidslinje är speciellt utformad för PSD-bilder. För GIF-manipulat
 ### F5: Vilka är de viktigaste fördelarna med att använda Aspose.PSD för .NET?
 
 S5: Aspose.PSD för .NET erbjuder avancerade bildbehandlingsmöjligheter, PSD-filmanipulation och högpresterande rendering.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

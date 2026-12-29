@@ -7,12 +7,7 @@ weight: 28
 url: /th/net/psd-drawing-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการวาดภาพ PSD
-
 
 ## การแนะนำ
 
@@ -67,9 +62,3 @@ Master Aspose.PSD สำหรับฟีเจอร์การวาดห�
 ปลดล็อกศักยภาพทางศิลปะของคุณด้วย Aspose.PSD สำหรับ .NET! ปฏิบัติตามบทช่วยสอนของเราสำหรับการวาดภาพเชิงสร้างสรรค์โดยใช้กราฟิก
 ### [การใช้การวาดภาพด้วย GraphicsPath ใน Aspose.PSD สำหรับ .NET](./implementing-drawing-with-graphicspath/)
 สำรวจพลังของ Aspose.PSD สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนเกี่ยวกับการวาดภาพด้วย GraphicsPath ปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยการจัดการไฟล์ Photoshop ขั้นสูง
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

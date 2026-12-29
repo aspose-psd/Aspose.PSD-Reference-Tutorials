@@ -10,10 +10,6 @@ url: /ru/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PDF в Java – Конвертировать PSB в PDF с помощью Aspose.PSD
 
 ## Introduction
@@ -105,10 +101,3 @@ Aspose.PSD for Java предоставляет комплексные возмо
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

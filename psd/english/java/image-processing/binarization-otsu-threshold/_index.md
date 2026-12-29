@@ -71,10 +71,6 @@ url: /java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply otsu threshold java with Aspose.PSD
 
 ## Introduction
@@ -158,8 +154,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Common issues and solutions
 
 - **Memory‑out‑of‑bounds errors** – Ensure you call `cache()` on large layers before processing; this forces Aspose.PSD to use a streaming approach.  
@@ -198,8 +192,3 @@ Yes, you can obtain a temporary license from the Aspose temporary‑license page
 - [Grayscale an Image using Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Java Image Processing Tutorial - Adjust Brightness of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [How to Adjust Gamma in Java Image Processing with Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

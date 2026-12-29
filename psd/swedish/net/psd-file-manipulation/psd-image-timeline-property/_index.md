@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Image Timeline Property i Aspose.PSD för .NET
 
 ## Introduktion
@@ -91,9 +87,3 @@ S1: Ja, Aspose.PSD för .NET är kompatibel med olika .NET-ramverk, vilket säke
 ### F5: Var kan jag hitta detaljerad dokumentation för Aspose.PSD för .NET?
 
  S5: Utforska den omfattande dokumentationen[här](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

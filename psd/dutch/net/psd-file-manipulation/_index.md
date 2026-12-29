@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulatie van PSD-bestanden
 
 ## Invoering
@@ -83,9 +79,3 @@ Leer hoe u PSD-bestanden moeiteloos kunt bijsnijden met Aspose.PSD voor .NET. Vo
 Ontdek de kunst van het bijsnijden van PSD-bestanden in .NET met Aspose.PSD, een veelzijdige toolkit. Breng uw beeldmanipulatiespel moeiteloos naar een hoger niveau.
 ### [Afbeeldingen exporteren in een multi-threaded omgeving met Aspose.PSD voor .NET](./export-images-multi-thread/)
 Verbeter de .NET-beeldverwerking met Aspose.PSD: exporteer afbeeldingen in een omgeving met meerdere threads. Verbeter moeiteloos de prestaties en efficiëntie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

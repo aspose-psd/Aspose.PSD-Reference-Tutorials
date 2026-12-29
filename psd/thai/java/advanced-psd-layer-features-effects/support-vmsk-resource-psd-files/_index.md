@@ -39,10 +39,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PSD เป็น PNG และสร้าง Vector Mask Java – ทรัพยากร Vmsk ในไฟล์ PSD
 
 ## บทนำ
@@ -240,10 +236,3 @@ A: ลิขสิทธิ์ทดลองฟรีใช้ได้สำ�
 - [ส่งออก PSD เป็น PNG พร้อมการสนับสนุน Layer Mask ใน Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [วิธีแปลง PSD เป็น PNG และปรับขนาดอย่างสัดส่วนด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [แปลง PSD เป็น PNG พร้อมสีโอเวอร์เลย์ – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

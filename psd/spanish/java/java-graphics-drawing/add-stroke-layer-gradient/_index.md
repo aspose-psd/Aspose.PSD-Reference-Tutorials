@@ -67,10 +67,6 @@ url: /es/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear trazo degradado java con Aspose.PSD
 
 ## Introducción
@@ -275,11 +271,3 @@ Ahora tienes una solución completa, de extremo a extremo, para **crear efectos 
 - [Crear capa de relleno degradado PSD con Java usando Aspose.PSD – Añadir capa de relleno degradado](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Cómo crear efectos de degradado radial en Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Cómo cambiar el color del trazo en Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

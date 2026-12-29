@@ -65,10 +65,6 @@ url: /it/java/image-processing/apply-median-wiener-filters/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti PSD in GIF: Applica filtri Median & Wiener (Java)
 
 Se stai cercando un flusso di lavoro **step‑by‑step filter** per pulire immagini rumorose in Java, sei nel posto giusto. Aspose.PSD per Java rende semplice applicare sia i filtri Median che Wiener, e consente anche di **convertire PSD in GIF** dopo l'elaborazione. In questa guida percorreremo ogni fase—dalla configurazione della libreria al salvataggio della GIF finale—così potrai integrare la riduzione del rumore di alta qualità nelle tue applicazioni con fiducia.
@@ -200,18 +196,11 @@ In questa guida abbiamo dimostrato un processo **step‑by‑step filter** per a
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Converti PSD in GIF - Applica filtri Gaussian e Wiener per immagini a colori con Aspose.PSD per Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Filtro step‑by‑step - Applica filtri Motion Wiener usando Aspose.PSD per Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Come convertire PSD in GIF usando Aspose.PSD per Java – Compressore lossy](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String destName = dataDir + "median_test_denoise_out.gif";

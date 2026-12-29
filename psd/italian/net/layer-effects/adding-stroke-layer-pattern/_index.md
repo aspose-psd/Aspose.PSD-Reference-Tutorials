@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta del livello tratto con motivo in Aspose.PSD per .NET
 
 ## Introduzione
@@ -150,9 +146,3 @@ A4: Assolutamente, Aspose.PSD per .NET fornisce un solido supporto per l'elabora
 ### D5: Dove posso chiedere assistenza o partecipare alle discussioni della community?
 
  A5: Visita il[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) per il supporto e le interazioni con la comunità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

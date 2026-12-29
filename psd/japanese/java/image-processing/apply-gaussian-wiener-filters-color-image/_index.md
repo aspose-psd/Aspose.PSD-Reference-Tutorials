@@ -50,10 +50,6 @@ url: /ja/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD を GIF に変換: Aspose.PSD for Java を使用したカラー画像へのガウスおよびウィーナーフィルタの適用
 
 ## はじめに
@@ -203,10 +199,3 @@ A: はい、Aspose.PSD は最大 10,000 × 10,000 ピクセルの画像を�
 - [Java 画像処理チュートリアル – ガウス & ウィーナーフィルタ](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Aspose.PSD for Java で PSD をラスタ画像形式に変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java で画像をディスクに保存](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

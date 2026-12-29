@@ -82,10 +82,6 @@ url: /hu/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon mintát a réteghez Java-ban
 
 ## Bevezetés
@@ -291,10 +287,3 @@ Most már megtanultad, hogyan adj mintát egy réteghez Java‑ban az Aspose.PSD
 - [Minta kitöltés réteg renderelése PSD fájlok](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Minta átfedés PSD: hatások hozzáadása az Aspose.PSD for Java‑val](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hogyan változtassuk meg a vonal színét Java-ban az Aspose.PSD segítségével](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

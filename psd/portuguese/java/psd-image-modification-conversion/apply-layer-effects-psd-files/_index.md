@@ -10,10 +10,6 @@ url: /pt/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PSD como PNG com Efeitos de Camada usando Java
 
 ## Introdução
@@ -130,10 +126,3 @@ Agora você sabe como **salvar PSD como PNG** preservando todos os efeitos artí
 **Última atualização:** 2026-03-23  
 **Testado com:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

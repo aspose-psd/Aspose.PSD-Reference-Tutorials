@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -164,10 +160,3 @@ A: คุณสามารถรับการสนับสนุนจา�
 **อัปเดตล่าสุด:** 2026-03-15  
 **ทดสอบกับ:** Aspose.PSD สำหรับ Java 24.12 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

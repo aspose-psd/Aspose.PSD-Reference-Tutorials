@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar Menggunakan Stream di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -117,9 +113,3 @@ A2: Dimensinya dapat disesuaikan; sesuaikan parameter dalam metode Image.Create.
 ### Q5: Apakah lisensi sementara tersedia?
 
  A5: Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /cs/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit textové vrstvy PSD bez Photoshopu pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -217,11 +213,3 @@ A: Otázky a podporu můžete získat na **[Aspose fóru](https://forum.aspose.c
 - [aspose psd java: Upravit ohraničující rámeček textové vrstvy v PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Vykreslit text s různými barvami v textové vrstvě pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Přidat textovou vrstvu za běhu v souborech PSD pomocí Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

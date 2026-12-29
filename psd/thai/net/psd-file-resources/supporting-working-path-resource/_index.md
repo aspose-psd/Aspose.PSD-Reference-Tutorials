@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สนับสนุนทรัพยากรเส้นทางการทำงานใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -94,9 +90,3 @@ using (var psdImage = (PsdImage)Image.Load(outputFile))
 ### Q5: ต้องการใบอนุญาตชั่วคราวหรือไม่?
 
  A5: รับใบอนุญาตชั่วคราว[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

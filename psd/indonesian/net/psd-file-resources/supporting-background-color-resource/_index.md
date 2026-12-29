@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Sumber Daya Warna Latar Belakang di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -95,9 +91,3 @@ A2: Ya, Anda dapat menggunakan Aspose.PSD di proyek komersial dan non-komersial.
 ### Q5: Bagaimana cara mendapatkan lisensi sementara?
 
  A5: Ikuti langkah-langkah di[halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'opacité d'un calque PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -136,10 +132,3 @@ R : Consultez la documentation complète [ici](https://reference.aspose.com/ps
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.PSD pour Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

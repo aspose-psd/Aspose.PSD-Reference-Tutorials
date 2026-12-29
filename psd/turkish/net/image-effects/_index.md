@@ -7,12 +7,7 @@ weight: 25
 url: /tr/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Efektleri
-
 
 ## giriiş
 
@@ -32,7 +27,6 @@ Size yol göstereceğimiz Aspose.PSD for .NET ile büyülü bir yolculuğa çık
 
 İster becerilerinizi geliştirmek isteyen bir geliştirici, ister görsellerinize ekstra yetenek katmak isteyen bir tasarımcı olun, Aspose.PSD for .NET eğitimlerimiz, görüntü efektlerinde uzmanlaşmaya açılan kapınızdır. Dinamik görüntü işlemenin gücüyle projelerinize dalın, keşfedin ve dönüştürün.
 
-
 ## Görüntü Efektleri Eğitimleri
 ### [Aspose.PSD for .NET'te Çalışma Zamanında Efektler Ekleme](./add-effect-runtime/)
 Aspose.PSD for .NET'i kullanarak dinamik görüntü iyileştirmelerini keşfedin. Çalışma zamanında efektleri kolaylıkla ekleyin.
@@ -40,9 +34,3 @@ Aspose.PSD for .NET'i kullanarak dinamik görüntü iyileştirmelerini keşfedin
 Renk efektlerinin üst üste bindirilmesiyle ilgili eğitimimizle Aspose.PSD for .NET'in büyüsünü keşfedin. Görüntü işleme oyununuzu zahmetsizce yükseltin.
 ### [Aspose.PSD for .NET'te Alt Gölge Efekti Oluşturma](./render-drop-shadow/)
 Bu eğitimde Aspose.PSD for .NET'in gücünü keşfedin ve büyüleyici alt gölge efektleri oluşturma sanatında ustalaşın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

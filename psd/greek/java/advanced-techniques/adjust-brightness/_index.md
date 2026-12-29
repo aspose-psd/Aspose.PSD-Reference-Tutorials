@@ -76,10 +76,6 @@ url: /el/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση φωτεινότητας εικόνας με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -232,10 +228,3 @@ A: Απόλυτα. Μετά τη ρύθμιση της φωτεινότητας,
 - [Βιβλιοθήκη επεξεργασίας εικόνας Java: Αντιστροφή στρώσης με Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Μετατροπή εικόνας σε κλίμακα του γκρι με Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Πώς να περιστρέψετε εικόνα σε συγκεκριμένη γωνία με Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

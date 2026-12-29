@@ -51,10 +51,6 @@ url: /java/advanced-psd-layer-features-effects/handle-uncompressed-image-stream-
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD to PNG – Create PSD Graphics Object – Uncompressed Stream in Java
 
 ## Introduction
@@ -222,17 +218,8 @@ A: Invoke `psdImage.dispose()` and close any streams (e.g., `ms.close()`) to fre
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

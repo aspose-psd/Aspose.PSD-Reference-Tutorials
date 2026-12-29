@@ -7,10 +7,6 @@ weight: 10
 url: /id/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Grup Lapisan PSD ke Gambar menggunakan Java
 
 ## Perkenalan
@@ -125,9 +121,3 @@ Ya, Anda dapat memodifikasi lapisan, seperti menerapkan transformasi atau efek, 
 
 ### Bagaimana saya bisa mendapatkan lisensi sementara untuk Aspose.PSD untuk Java?
  Anda dapat memperoleh lisensi sementara dari[Asumsikan halaman pembelian](https://purchase.aspose.com/temporary-license/). Ini akan memungkinkan Anda menguji fungsionalitas penuh perpustakaan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /hi/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाथ सेट करके Aspose.PSD के साथ PSD इमेज जावा बनाना
 
 ## परिचय
@@ -229,14 +225,8 @@ A: आप परीक्षण उद्देश्यों के लिए 
 **परीक्षण किया गया:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java में स्ट्रीम का उपयोग करके इमेज बनाएं](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – जावा इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD के साथ जावा में इमेज ट्रांसपेरेंसी सत्यापित करें](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

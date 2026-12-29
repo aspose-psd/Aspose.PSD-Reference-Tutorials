@@ -57,10 +57,6 @@ url: /zh-hant/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 進行簡易調整大小 – Java 圖像處理函式庫
 
 ## 介紹
@@ -201,10 +197,3 @@ A: 前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) 提問並與社�
 - [在 Aspose.PSD for Java 中使用 Resize Type 列舉的 Java 圖像調整大小](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [在 Aspose.PSD for Java 中使用雙三次重採樣器的高品質圖像縮放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 PNG 並比例調整大小](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

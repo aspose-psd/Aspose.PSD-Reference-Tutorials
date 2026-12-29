@@ -74,10 +74,6 @@ url: /ko/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD 벡터 모양 수정
 
 ## 소개
@@ -216,10 +212,3 @@ A: `LengthRecord`와 `PathOperations` 클래스는 Aspose.PSD 20.10부터 제�
 - [PSD를 PNG로 변환하고 Java에서 벡터 마스크 만들기 – PSD 파일의 Vmsk 리소스](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java를 사용하여 레이어 마스크 지원으로 PSD를 PNG로 변환](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [PSD 파일에 레이어 지원 추가](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

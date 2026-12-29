@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednoduchá změna velikosti obrázků v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -95,9 +91,3 @@ Odpověď 3: Ano, můžete získat dočasnou licenci pro Aspose.PSD for .NET, ab
 ### Otázka 5: Jak mohu získat podporu nebo se připojit ke komunitě pro Aspose.PSD pro .NET?
 
  A5: Navštivte[Aspose.PSD for .NET Forum](https://forum.aspose.com/c/psd/34) za podporu komunity a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

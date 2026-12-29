@@ -53,10 +53,6 @@ url: /el/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε έλλειψη χρησιμοποιώντας γραφικά σε Java με Aspose.PSD
 
 ## Εισαγωγή
@@ -179,11 +175,3 @@ A: Επικοινωνήστε με την κοινότητα Aspose.PSD στο [
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
 - [Σχεδίαση και αποθήκευση ορθογωνίου σε PSD χρησιμοποιώντας Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Προσθήκη υπογραφής σε εικόνα – Σχεδίαση εικόνας σε καμβά με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

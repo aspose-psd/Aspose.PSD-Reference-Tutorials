@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة ملفات ذاكرة التخزين المؤقت للخط في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -99,9 +95,3 @@ A1: تقوم ملفات ذاكرة التخزين المؤقت للخط بتخز
 ### س5: هل يمكنني شراء Aspose.PSD لـ .NET؟
 
  ج5: بالتأكيد! يزور[هنا](https://purchase.aspose.com/buy) لاستكشاف خيارات الشراء لـ Aspose.PSD لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /zh/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 将图像保存到流中
 
 ## 介绍
@@ -103,9 +99,3 @@ A1：是的，Aspose.PSD 广泛用于专业 Java 项目中，以实现高效的 
 ### Q5: 哪里可以买到 Aspose.PSD for Java 的完整版本？
 
  A5：购买完整版[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

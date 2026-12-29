@@ -87,10 +87,6 @@ url: /ru/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать кривые Безье в Java с библиотекой Aspose.PSD
 
 ## Введение
@@ -224,11 +220,3 @@ A: Посетите [Aspose.PSD for Java documentation](https://reference.aspose
 - [Изменить размер изображения с Aspose.PSD for Java – Рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Нарисовать и сохранить прямоугольник в PSD с помощью Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Как изменить цвет обводки в Java с использованием Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

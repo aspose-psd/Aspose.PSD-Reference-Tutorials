@@ -75,10 +75,6 @@ url: /de/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Strichschicht in Java mit Aspose.PSD erstellt
 
 ## Einführung
@@ -247,11 +243,3 @@ Instanziieren Sie `StrokeEffect newStroke = new StrokeEffect(); newStroke.getCol
 - [Wie man die Strichfarbe in Java mit Aspose.PSD ändert](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Wie man Schatten in PSD mit Java hinzufügt – Erweiterte Ebeneneffekte](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Effekte mit Aspose.PSD für Java hinzufügen](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

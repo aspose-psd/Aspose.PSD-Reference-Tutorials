@@ -60,10 +60,6 @@ url: /zh/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合并图像 Java – 使用 Aspose.PSD 合并图片创建 PSD 文件
 
 ## 介绍
@@ -194,18 +190,11 @@ A: 访问 [Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34) 获取社区支
 **测试环境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.PSD for Java 中通过设置路径创建图像](/psd/java/image-editing/create-image-by-setting-path/)
 - [在 Aspose.PSD for Java 中使用流创建图像](/psd/java/image-editing/create-image-using-stream/)
 - [在 Aspose.PSD for Java 中使用 Resize Type 枚举进行图像大小调整](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

@@ -73,10 +73,6 @@ url: /pl/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć pliki PSD z połączonymi warstwami przy użyciu Javy  
 
 ## Wprowadzenie  
@@ -240,15 +236,8 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **tworzenia plikó
 **Testowano z:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Wyodrębnij warstwy PSD i dodaj obsługę warstw dla plików PSD przy użyciu Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Dodaj warstwy wypełnienia do plików PSD w Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Zastosuj warstwy dopasowań Java – manipulacja plikami PSD przy użyciu Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

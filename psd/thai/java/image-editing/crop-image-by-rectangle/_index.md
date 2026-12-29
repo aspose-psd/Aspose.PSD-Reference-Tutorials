@@ -7,10 +7,6 @@ weight: 15
 url: /th/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ครอบตัดรูปภาพตามสี่เหลี่ยมผืนผ้าใน Aspose.PSD สำหรับ Java
 
 ## การแนะนำ
@@ -111,9 +107,3 @@ rasterImage.save(destName, new JpegOptions());
 ### คำถามที่ 5: รูปแบบรูปภาพที่รองรับสำหรับการครอบตัดใน Aspose.PSD สำหรับ Java คืออะไร
 
 A5: Aspose.PSD สำหรับ Java รองรับรูปแบบรูปภาพที่หลากหลาย รวมถึง PSD, PNG, JPEG และอื่นๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

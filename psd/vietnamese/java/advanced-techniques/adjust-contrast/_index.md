@@ -47,10 +47,6 @@ url: /vi/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi PSD sang TIFF và Điều Chỉnh Độ Tương Phản với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ Bây giờ bạn đã biết **cách chuyển đổi PSD sang TIFF** và thực 
 - [Hướng Dẫn Xử Lý Ảnh Java - Điều Chỉnh Độ Sáng Của Hình Ảnh với Aspose.PSD cho Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cách Điều Chỉnh Gamma trong Xử Lý Ảnh Java với Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Chuyển Đổi PSD sang Định Dạng Ảnh Raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

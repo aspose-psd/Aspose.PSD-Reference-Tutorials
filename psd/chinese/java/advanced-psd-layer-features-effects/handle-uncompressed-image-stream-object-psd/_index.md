@@ -48,10 +48,6 @@ url: /zh/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 PSD 为 PNG – 创建 PSD 图形对象 – Java 中的未压缩流
 
 ## 介绍
@@ -220,15 +216,8 @@ A: 调用 `psdImage.dispose()` 并关闭所有流（例如 `ms.close()`），以
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PSD for Java 将图像保存到流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Java 导出 PSD 图层组为图像](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [在 Aspose.PSD for Java 中使用流创建图像](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

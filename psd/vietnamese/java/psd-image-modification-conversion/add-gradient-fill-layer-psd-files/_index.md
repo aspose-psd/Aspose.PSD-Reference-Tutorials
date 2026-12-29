@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Lớp Đổ Màu Gradient trong Tệp PSD bằng Java
 
 ## Giới thiệu
@@ -202,13 +198,6 @@ A: Có. Duyệt qua `image.getLayers()`, kiểm tra mỗi `FillLayer` có `FillT
 A: Cần một giấy phép Aspose.PSD hợp lệ cho các triển khai trong môi trường sản xuất. Bản dùng thử miễn phí có sẵn để đánh giá.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Cập nhật lần cuối:** 2026-03-23  
 **Kiểm tra với:** Aspose.PSD for Java 24.11 (latest)  

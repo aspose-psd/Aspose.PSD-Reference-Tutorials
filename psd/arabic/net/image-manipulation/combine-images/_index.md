@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الصور في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -113,9 +109,3 @@ image.Save();
 ### س5: هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.PSD؟
 
 ج5: نعم، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

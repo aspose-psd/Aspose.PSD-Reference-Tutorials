@@ -68,10 +68,6 @@ url: /ja/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した画像の反転と PSD の JPEG への変換方法
 
 ## はじめに
@@ -191,10 +187,3 @@ A: 一時ライセンスが必要な場合は、**temporary license** ページ�
 - [Aspose.PSD for Java を使用した PSD のラスタ画像フォーマットへの変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Java を使用した PSD を PNG に変換し、PSD ファイル内のレイヤーを回転](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [Aspose.PSD を使用した Java での画像回転方法](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

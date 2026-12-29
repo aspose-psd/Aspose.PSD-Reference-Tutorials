@@ -59,10 +59,6 @@ url: /el/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε μια εικόνα σε αποχρώσεις του γκρι χρησιμοποιώντας το Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -185,13 +181,6 @@ A: Επισκεφθείτε το φόρουμ Aspose.PSD [here](https://forum.as
 - [Μετατροπή PSD σε Μορφές Raster Εικόνας με Aspose.PSD για Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Πώς να Ρυθμίσετε το Gamma στην Επεξεργασία Εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Βιβλιοθήκη Επεξεργασίας Εικόνας Java: Αντιστροφή Στρώσης με Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

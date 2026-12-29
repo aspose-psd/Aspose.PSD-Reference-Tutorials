@@ -70,10 +70,6 @@ url: /vi/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các lớp PSD và Thêm hỗ trợ lớp cho tệp PSD bằng Aspose.PSD Java
 
 ## Giới thiệu
@@ -215,9 +211,3 @@ Bạn đã học cách **extract PSD layers**, bật hỗ trợ lớp đầy đ�
 - [Xuất PSD sang PNG & Thêm lớp thường mới bằng Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Xuất PSD sang PNG với hỗ trợ mặt nạ lớp trong Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Chuyển đổi PSD sang hình ảnh trong Java – Áp dụng các lớp điều chỉnh với Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

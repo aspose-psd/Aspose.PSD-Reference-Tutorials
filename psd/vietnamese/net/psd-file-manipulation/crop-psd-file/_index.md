@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt tệp PSD bằng Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Câu trả lời 1: Có, Aspose.PSD được cập nhật thường xuyên để
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời cho mục đích thử nghiệm không?
 
  Câu trả lời 5: Có, nếu bạn cần giấy phép tạm thời, bạn có thể lấy giấy phép[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

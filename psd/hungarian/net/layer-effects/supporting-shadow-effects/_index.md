@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyékeffektusok támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -115,9 +111,3 @@ Most már sikeresen támogatta az árnyékeffektusokat a képen az Aspose.PSD fo
 ### 5. kérdés: Kipróbálhatom ingyenesen az Aspose.PSD for .NET fájlt a vásárlás előtt?
 
  5. válasz: Igen, letölthet egy ingyenes próbaverziót a webhelyről[kiadások oldala](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

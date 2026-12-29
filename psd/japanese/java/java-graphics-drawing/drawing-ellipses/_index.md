@@ -48,10 +48,6 @@ url: /ja/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PSDライブラリを使用して楕円を描く方法
 
 ## はじめに
@@ -177,10 +173,3 @@ Aspose.PSD を使用して Java で **楕円の描き方** の完全なエンド
 - [Aspose.PSD for Java を使用して PSD に矩形を描画して保存](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java で画像をリサイズ – 形状描画と基本画像操作](/psd/java/basic-image-operations/)
 - [画像に署名を追加 – Aspose.PSD for Java でキャンバスに画像を描画](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

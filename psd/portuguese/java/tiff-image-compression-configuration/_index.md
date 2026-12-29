@@ -7,10 +7,6 @@ weight: 25
 url: /pt/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compressão e configuração de imagem TIFF
 
 ## Introdução
@@ -42,9 +38,3 @@ Aprenda como configurar opções TIFF em Aspose.PSD para Java com um guia passo 
 Aprenda como aplicar a compactação Adobe Deflate a imagens TIFF usando Aspose.PSD para Java. Guia passo a passo para processamento eficiente de imagens.
 ### [Aplicar compactação Deflate a arquivos TIFF usando Java](./apply-deflate-compression-tiff-files/)
 Aprenda como aplicar compactação deflacionada a arquivos TIFF usando Aspose.PSD para Java. Siga nosso guia passo a passo para reduzir com eficiência o tamanho do arquivo sem perder qualidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

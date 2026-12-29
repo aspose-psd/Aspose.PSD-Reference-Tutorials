@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/psd-drawing-techniques/creative-drawing-using-graphics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 中的图形进行创意绘图
 
 ## 介绍
@@ -124,10 +120,3 @@ A3：提供全面的文档[这里](https://reference.aspose.com/psd/net/).
 ### Q5：我需要 Aspose.PSD for .NET 的临时许可证吗？
 
  A5：如果您需要临时驾照，您可以[这里](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

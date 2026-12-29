@@ -10,10 +10,6 @@ url: /el/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PSD ως PNG με στρώση προσαρμογής Channel Mixer σε Java
 
 ## Εισαγωγή
@@ -182,10 +178,3 @@ A: Ναι. Μια προσωρινή άδεια είναι επαρκής για
 **Τελευταία ενημέρωση:** 2026-03-31  
 **Δοκιμάστηκε με:** Aspose.PSD for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

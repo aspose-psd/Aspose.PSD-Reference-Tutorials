@@ -60,10 +60,6 @@ url: /ar/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصورة في جافا بالإزاحات باستخدام Aspose.PSD
 
 ## مقدمة
@@ -185,8 +181,6 @@ A: استكشف الوثائق والأمثلة في [Aspose.PSD Java Documentat
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -197,9 +191,3 @@ rasterImage.save(destName, new JpegOptions());
 - [قص الصورة بالمستطيل في Aspose.PSD لجافا](/psd/java/image-editing/crop-image-by-rectangle/)
 - [قص الصورة جافا - توسيع وقص الصور باستخدام Aspose.PSD لجافا](/psd/java/image-editing/expand-and-crop-images/)
 - [تغيير حجم الصورة جافا - استخدام تعداد نوع التحجيم في Aspose.PSD لجافا](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

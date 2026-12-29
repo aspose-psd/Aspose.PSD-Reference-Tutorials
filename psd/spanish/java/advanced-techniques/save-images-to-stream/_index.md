@@ -7,10 +7,6 @@ weight: 16
 url: /es/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guarde imágenes para transmitir con Aspose.PSD para Java
 
 ## Introducción
@@ -103,9 +99,3 @@ R1: Sí, Aspose.PSD se usa ampliamente en proyectos Java profesionales para la m
 ### P5: ¿Dónde puedo comprar la versión completa de Aspose.PSD para Java?
 
  A5: compre la versión completa[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

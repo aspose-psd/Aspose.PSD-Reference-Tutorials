@@ -61,10 +61,6 @@ url: /sv/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär bild Java med förskjutningar med Aspose.PSD
 
 ## Introduktion
@@ -181,8 +177,6 @@ A: Utforska dokumentationen och exemplen på [Aspose.PSD Java-dokumentation](htt
 **Testad med:** Aspose.PSD 24.11 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Beskär bild med rektangel i Aspose.PSD för Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Beskär bild Java - Expandera och beskära bilder med Aspose.PSD för Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Ändra storlek på bild Java - Använda Resize Type‑enumeration i Aspose.PSD för Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

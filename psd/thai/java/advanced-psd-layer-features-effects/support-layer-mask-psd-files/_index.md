@@ -78,10 +78,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PSD เป็น PNG พร้อมการสนับสนุนมาสก์เลเยอร์ใน Java
 
 ## บทนำ
@@ -215,11 +211,3 @@ A: เยี่ยมชม [support forum](https://forum.aspose.com/c/psd/34) �
 - [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [แปลง PSD เป็น PNG และสร้าง Vector Mask Java – แหล่ง Vmsk ในไฟล์ PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [วิธีบีบอัดไฟล์ PNG ด้วย Aspose.PSD for Java](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

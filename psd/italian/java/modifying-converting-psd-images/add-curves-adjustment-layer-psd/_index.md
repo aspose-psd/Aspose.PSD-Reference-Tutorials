@@ -7,10 +7,6 @@ weight: 11
 url: /it/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi il livello di regolazione delle curve in PSD utilizzando Java
 
 ## Introduzione
@@ -100,9 +96,3 @@ No, non è necessario che Photoshop sia installato sul tuo computer per funziona
 Assolutamente! Aspose.PSD consente la manipolazione di vari tipi di livelli nei file PSD.
 ### Dove posso trovare ulteriore documentazione?
  Per la documentazione dettagliata, visitare il[Aspose.PSD per documenti Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

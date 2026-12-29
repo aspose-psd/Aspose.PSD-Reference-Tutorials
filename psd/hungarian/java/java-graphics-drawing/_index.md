@@ -51,10 +51,6 @@ url: /hu/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzolj íveket
 
 ## Bevezetés
@@ -185,10 +181,3 @@ A: Engedélyezd a könyvtár naplózási funkcióját (`Logger.setLevel(Level.DE
 - [Téglalap rajzolása és mentése PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Hogyan változtass meg vonal színt Java‑ban az Aspose.PSD használatával](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Hogyan hozz létre radiális gradient hatásokat az Aspose.PSD for Java használatával](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /hu/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a PSD-t PNG-ként a Channel Mixer beállítási réteggel Java-ban
 
 ## Bevezetés
@@ -181,10 +177,3 @@ V: Igen. Ideiglenes licenc elegendő értékeléshez, de a kereskedelmi üzembe 
 **Legutóbb frissítve:** 2026-03-31  
 **Tesztelve ezzel:** Aspose.PSD for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

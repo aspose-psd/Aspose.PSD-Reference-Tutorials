@@ -73,10 +73,6 @@ url: /ko/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 이미지 밝기 조정
 
 ## 소개
@@ -228,11 +224,3 @@ A: 물론 가능합니다. 밝기 조정 후 동일한 `RasterImage` 인스턴�
 - [Java 이미지 처리 라이브러리: Aspose.PSD를 사용한 레이어 반전](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aspose.PSD for Java를 사용한 이미지 그레이스케일 변환](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java를 사용한 특정 각도 이미지 회전](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

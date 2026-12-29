@@ -7,10 +7,6 @@ weight: 24
 url: /nl/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeldaanpassing
 
 ## Invoering
@@ -48,9 +44,3 @@ Ontdek de kracht van Aspose.PSD voor .NET met onze stapsgewijze handleiding voor
 Leer hoe u afbeeldingen moeiteloos kunt vervagen met Aspose.PSD voor .NET. Een stapsgewijze handleiding voor naadloze beeldmanipulatie in uw C#-projecten.
 ### [Kleurbalansaanpassing toepassen in Aspose.PSD voor .NET](./color-balance-adjustment/)
 Verbeter PSD-beeldkleuren moeiteloos met Aspose.PSD voor de functie Kleurbalansaanpassing van .NET. Volg onze stapsgewijze handleiding voor verbluffende resultaten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

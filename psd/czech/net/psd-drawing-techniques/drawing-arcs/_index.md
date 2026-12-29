@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení oblouků pomocí Aspose.PSD pro .NET
 
 ## Zavedení
@@ -116,10 +112,3 @@ Gratuluji! Úspěšně jste se naučili kreslit oblouky pomocí Aspose.PSD pro .
 ### Q5: Mohu si Aspose.PSD for .NET vyzkoušet zdarma před nákupem?
 
  A5: Ano, můžete si stáhnout bezplatnou zkušební verzi[zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

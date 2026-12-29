@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление слоя обводки со сплошным цветом в Aspose.PSD для .NET
 
 ## Введение
@@ -136,9 +132,3 @@ using (var im = (PsdImage)Image.Load(exportPath, loadOptions))
 ### Вопрос 5: Как я могу получить поддержку Aspose.PSD для .NET?
 
  A5: Посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34) искать помощи и общаться с сообществом.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

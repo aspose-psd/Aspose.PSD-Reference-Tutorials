@@ -72,10 +72,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSD sang TIFF – Hình ảnh Đen trắng Java – Hướng dẫn toàn diện & ví dụ với Aspose.PSD
 
 ## Giới thiệu  
@@ -249,11 +245,3 @@ A: Giảm độ sâu bit, áp dụng các bộ lọc nén phù hợp và loại 
 - [Chuyển đổi ảnh sang Đen trắng bằng Aspose.PSD cho Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Cách chuyển đổi PSD sang định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Chuyển đổi các lớp PSD sang PNG bằng Aspose.PSD cho Java – Sửa đổi & Chuyển đổi ảnh](/psd/java/psd-image-modification-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

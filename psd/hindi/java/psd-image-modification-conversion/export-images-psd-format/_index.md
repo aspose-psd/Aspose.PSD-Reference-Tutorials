@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके Aspose.PSD के साथ इमेज को PSD के रूप में कैसे सहेजें
 
 ## जावा के साथ इमेज को PSD के रूप में कैसे सहेजें
@@ -165,10 +161,3 @@ A: सपोर्ट के लिए आप [Aspose फ़ोरम](https://f
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

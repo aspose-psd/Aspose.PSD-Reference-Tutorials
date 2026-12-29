@@ -50,10 +50,6 @@ url: /de/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF-Thumbnail in Java mit Aspose.PSD hinzufügen
 
 ## Einleitung
@@ -175,10 +171,3 @@ A: Ja, Sie können über Dateien in einem Verzeichnis iterieren und die gleiche 
 - [JPEG‑Bildorientierung in Java automatisch korrigieren](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [XMP‑Metadaten in PSD‑Dateien mit Aspose.PSD für Java erstellen](/psd/java/image-editing/create-xmp-metadata/)
 - [Bildgröße mit Aspose.PSD für Java ändern – Formen zeichnen & grundlegende Bildoperationen](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

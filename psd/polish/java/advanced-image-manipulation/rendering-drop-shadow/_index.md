@@ -76,10 +76,6 @@ url: /pl/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD jako PNG i zastosuj cień renderujący w Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -239,11 +235,3 @@ Teraz wiesz, jak **zapiszyć PSD jako PNG**, **wyeksportować PNG z alfą**, **k
 - [Konwertuj PSD na PNG z nakładką koloru – Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Jak dodać cień w PSD przy użyciu Javy – Zaawansowane efekty warstw](/psd/java/advanced-psd-layer-features-effects/)
 - [Jak konwertować PSD na formaty obrazów rastrowych z Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

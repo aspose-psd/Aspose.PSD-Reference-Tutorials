@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání a exportování souborů
 
 ## Zavedení
@@ -38,9 +34,3 @@ Naučte se ukládat obrázky na disk pomocí Aspose.PSD for .NET. Postupujte pod
 Prozkoumejte sílu Aspose.PSD pro .NET a zjistěte, jak bez námahy ukládat obrázky do streamu. Postupujte podle našeho podrobného průvodce pro bezproblémovou integraci.
 ### [Práce s Save Image Worker v Aspose.PSD pro .NET](./save-image-worker/)
 Naučte se používat Aspose.PSD pro .NET Save Image Worker pro bezproblémový převod obrazových formátů se zpracováním přerušení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

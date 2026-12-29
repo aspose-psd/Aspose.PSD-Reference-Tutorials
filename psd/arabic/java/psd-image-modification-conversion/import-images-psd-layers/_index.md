@@ -10,10 +10,6 @@ url: /ar/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استيراد صور PSD إلى طبقات باستخدام Aspose.PSD Java
 
 ## مقدمة
@@ -151,10 +147,3 @@ image.save(dataDir + "ImportImageToPSDLayer_out.psd");
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.PSD for Java (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

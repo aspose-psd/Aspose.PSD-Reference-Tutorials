@@ -9,12 +9,6 @@ url: /nl/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PSD Thumbnail Java – Genereer Thumbnails van PSD
 
 ## Introductie
@@ -196,13 +190,6 @@ A: Aspose.PSD ondersteunt Java 8 en later. Het gebruik van de nieuwste JDK wor
 
 **V: Handelt de bibliotheek grote PSD‑bestanden efficiënt?**  
 A: Ja, Aspose.PSD maakt gebruik van lazy loading en geoptimaliseerd geheugengebruik om met grote bestanden te werken zonder de heap‑ruimte uit te putten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

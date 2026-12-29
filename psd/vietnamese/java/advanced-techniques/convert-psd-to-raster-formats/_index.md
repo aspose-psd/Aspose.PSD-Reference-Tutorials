@@ -13,10 +13,6 @@ url: /vi/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi PSD Sang Định Dạng Hình Ảnh Raster Với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -169,10 +165,3 @@ A5: Truy cập [diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) đ�
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm tra với:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

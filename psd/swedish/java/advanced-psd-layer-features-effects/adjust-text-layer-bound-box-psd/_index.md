@@ -56,10 +56,6 @@ url: /sv/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar PSD: Justera textrikets begränsningsruta i Java
 
 ## Introduktion
@@ -217,11 +213,3 @@ A: Ja! Ladda ner en gratis provversion från [Aspose‑webbplatsen](https://rele
 - [Hur man redigerar PSD‑textlager med Aspose.PSD för Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Lägg till textlager vid körning i PSD‑filer med Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Rendera roterat textlager i PSD‑filer med Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

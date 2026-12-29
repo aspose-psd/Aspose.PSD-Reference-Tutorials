@@ -66,10 +66,6 @@ url: /hu/java/image-processing/apply-median-wiener-filters/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása GIF-re: Medián és Wiener szűrők alkalmazása (Java)
 
 Ha egy **step‑by‑step filter** munkafolyamatot keres a zajos képek tisztításához Java-ban, jó helyen jár. Az Aspose.PSD for Java egyszerűvé teszi a Median és Wiener szűrők alkalmazását, és még **PSD konvertálását GIF-re** is lehetővé teszi a feldolgozás után. Ebben az útmutatóban minden lépést végigvezetünk – a könyvtár beállításától a végső GIF mentéséig – hogy magabiztosan beépíthesse a magas minőségű képszűrést alkalmazásába.
@@ -201,18 +197,11 @@ Ebből az útmutatóból bemutattuk a **step‑by‑step filter** folyamatot a M
 **Tesztelve ezzel:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PSD konvertálása GIF-re – Gaussian és Wiener szűrők alkalmazása színes képeken az Aspose.PSD for Java segítségével](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Lépésről‑lépésre szűrő – Mozgó Wiener szűrők alkalmazása az Aspose.PSD for Java segítségével](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Hogyan konvertáljunk PSD-t GIF-re az Aspose.PSD for Java használatával – Veszteséges tömörítő](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String destName = dataDir + "median_test_denoise_out.gif";

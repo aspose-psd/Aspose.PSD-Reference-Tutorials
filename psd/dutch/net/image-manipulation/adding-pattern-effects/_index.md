@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Patrooneffecten toevoegen aan afbeeldingen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -114,9 +110,3 @@ A4: De patroonafmetingen zijn flexibel, waardoor u patronen van verschillende fo
 ### V5: Kan ik Aspose.PSD voor .NET gebruiken in commerciële projecten?
 
 A5: Ja, u kunt Aspose.PSD voor .NET gebruiken in commerciële projecten. Ga voor licentiegegevens naar[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

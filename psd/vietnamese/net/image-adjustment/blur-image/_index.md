@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm mờ hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -103,9 +99,3 @@ A4: Chắc chắn rồi! Aspose.PSD cung cấp một bộ tính năng toàn di�
 ### Câu hỏi 5: Tôi có thể tìm kiếm trợ giúp hoặc kết nối với cộng đồng Aspose.PSD ở đâu?
 
  Câu trả lời 5: Nếu có bất kỳ thắc mắc hoặc thảo luận nào, hãy truy cập[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

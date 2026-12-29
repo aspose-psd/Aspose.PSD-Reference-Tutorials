@@ -7,10 +7,6 @@ weight: 29
 url: /sv/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lagereffekter
 
 ## Introduktion
@@ -60,9 +56,3 @@ Förbättra dina bilder med Aspose.PSD för .NET! Lär dig att stödja skuggeffe
 Lär dig hur du justerar opaciteten för skuggeffekter i Aspose.PSD för .NET med denna omfattande handledning.
 ### [Arbeta med blandningslägen i Aspose.PSD för .NET](./working-with-blend-modes/)
 Utforska kraften i blandningslägen i Aspose.PSD för .NET. Denna handledning guidar dig genom att tillämpa olika blandningslägen med steg-för-steg-exempel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /th/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PSD เป็นภาพใน Java – ใช้เลเยอร์ปรับแต่งกับ Aspose.PSD
 
 ## บทนำ
@@ -222,15 +218,8 @@ A: แน่นอน — ใส่ตรรกะการโหลด, ผส�
 **ทดสอบด้วย:** Aspose.PSD Java API (เวอร์ชันล่าสุด)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง PSD เป็นรูปแบบภาพเรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [เรนเดอร์เลเยอร์ปรับการเปิดรับแสงในไฟล์ PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [ใช้เอฟเฟกต์เลเยอร์ในไฟล์ PSD ด้วย Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -91,10 +91,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/render-pattern-fill-layer
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 建立圖案填充 PSD 檔案
 
 ## 簡介
@@ -310,11 +306,3 @@ A: 您可以從 `FillLayer` 取得目前的 `IPatternFillSettings`，在套用�
 - [在 Aspose.PSD for Java 中新增填充圖層至 PSD 檔案](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [在 Aspose.PSD for Java 中新增圖案覆疊效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [使用 Java 為 PSD 檔案新增顏色填充圖層](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

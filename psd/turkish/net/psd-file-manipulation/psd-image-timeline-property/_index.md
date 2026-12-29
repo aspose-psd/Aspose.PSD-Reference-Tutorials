@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te PSD Görüntüsü Zaman Çizelgesi Özelliği
 
 ## giriiş
@@ -91,9 +87,3 @@ C1: Evet, Aspose.PSD for .NET çeşitli .NET çerçeveleriyle uyumludur ve geli�
 ### S5: Aspose.PSD for .NET'in ayrıntılı belgelerini nerede bulabilirim?
 
  Cevap5: Kapsamlı belgeleri inceleyin[Burada](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

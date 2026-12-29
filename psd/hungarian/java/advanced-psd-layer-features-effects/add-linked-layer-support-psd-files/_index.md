@@ -74,10 +74,6 @@ url: /hu/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre összekapcsolt rétegeket tartalmazó PSD fájlokat Java-val
 
 ## Bevezetés  
@@ -238,15 +234,8 @@ Most már rendelkezésedre áll egy teljes, termelésre kész munkafolyamat a **
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PSD rétegek kinyerése és réteg támogatás hozzáadása PSD fájlokhoz Aspose.PSD Java használatával](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Kitöltő rétegek hozzáadása PSD fájlokhoz az Aspose.PSD for Java-ban](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Beállítási rétegek alkalmazása Java - PSD fájlok manipulálása az Aspose.PSD-vel](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

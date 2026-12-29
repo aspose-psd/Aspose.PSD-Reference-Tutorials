@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen einer Strichebene mit Volltonfarbe in Aspose.PSD für .NET
 
 ## Einführung
@@ -136,9 +132,3 @@ A2: Auf jeden Fall! Aspose.PSD für .NET ist ein kommerzielles Produkt und Sie k
 ### F5: Wie erhalte ich Support für Aspose.PSD für .NET?
 
  A5: Besuchen Sie die[Aspose.PSD-Forum](https://forum.aspose.com/c/psd/34) um Hilfe zu suchen und Kontakt mit der Community aufzunehmen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

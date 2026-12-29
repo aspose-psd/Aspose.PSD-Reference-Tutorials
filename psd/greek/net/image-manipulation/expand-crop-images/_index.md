@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επέκταση και περικοπή εικόνων στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A1: Ναι, το Aspose.PSD υποστηρίζει ένα ευρύ φάσμα μ
 ### Ε5: Πού μπορώ να αγοράσω το Aspose.PSD για .NET;
 
  A5: Μπορείτε να αγοράσετε τη βιβλιοθήκη στο[Σελίδα αγοράς Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

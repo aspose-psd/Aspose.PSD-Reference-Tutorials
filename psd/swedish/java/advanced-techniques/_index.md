@@ -49,10 +49,6 @@ url: /sv/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gråskala Bild Java – Avancerade Tekniker
 
 ## Introduktion
@@ -176,8 +172,3 @@ A: Besök den officiella Aspose‑webbplatsens nedladdningssida eller använd Ma
 - [Java Bildbehandlingshandledning - Justera bildens ljusstyrka med Aspose.PSD för Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hur man konverterar PSD till TIFF och justerar kontrast med Aspose.PSD för Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Hur man justerar gamma i Java bildbehandling med Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

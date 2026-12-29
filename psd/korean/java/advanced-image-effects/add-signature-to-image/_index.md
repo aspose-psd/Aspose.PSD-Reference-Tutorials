@@ -45,10 +45,6 @@ url: /ko/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 캔버스를 그리고 Java에서 서명을 추가하는 방법
 
 ## 소개
@@ -191,11 +187,3 @@ A: 물론입니다. `PngOptions`를 `JpegOptions`로 교체하고 원하는 품�
 - [Aspose.PSD for Java를 사용하여 PSD에서 사각형 그리기 및 저장](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [패턴 오버레이 PSD: Aspose.PSD for Java로 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

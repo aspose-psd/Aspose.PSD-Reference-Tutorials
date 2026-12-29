@@ -15,10 +15,6 @@ url: /nl/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-bestandsgrootte verkleinen door lagen te flattenen – Aspose.PSD Java
 
 ## Introductie
@@ -161,9 +157,3 @@ A: Aspose.PSD staat het samenvoegen van willekeurige lagen toe, ongeacht hun vol
 **Laatst bijgewerkt:** 2026-04-03  
 **Getest met:** Aspose.PSD 24.11 voor Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

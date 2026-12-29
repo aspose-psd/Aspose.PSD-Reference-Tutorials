@@ -56,10 +56,6 @@ url: /hu/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk PSD-t: Szövegréteg határoló dobozának módosítása Java-ban
 
 ## Bevezetés
@@ -217,10 +213,3 @@ A: Igen! Tölts le egy ingyenes próbaverziót az [Aspose weboldaláról](https:
 - [Hogyan szerkesszünk PSD szövegrétegeket az Aspose.PSD for Java használatával](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Szövegréteg hozzáadása futásidőben PSD fájlokhoz Java használatával](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Forgatott szövegréteg renderelése PSD fájlokban Java használatával](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

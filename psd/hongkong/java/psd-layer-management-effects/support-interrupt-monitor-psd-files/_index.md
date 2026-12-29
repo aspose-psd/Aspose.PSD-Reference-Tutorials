@@ -7,10 +7,6 @@ weight: 24
 url: /zh-hant/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 支援 PSD 檔案中的中斷監視器 - Java
 
 ## 介紹
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### 使用中斷監視器對效能有影響嗎？
 
 使用中斷監視器的效能開銷通常是最小的。然而，中斷檢查的頻率`SaveImageWorker`會影響性能。在反應能力和效率之間取得平衡至關重要。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

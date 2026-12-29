@@ -56,10 +56,6 @@ url: /ja/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PSDを使用した影の色の変更
 
 ## はじめに
@@ -202,15 +198,8 @@ A: サポートに関する質問はコミュニティフォーラム[here](http
 **テスト環境:** Aspose.PSD for Java 24.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java 画像操作 - Aspose.PSD for Java で実行時にエフェクトを追加](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD を PNG として保存し、Aspose.PSD for Java でレンダリングドロップシャドウを適用](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Java で画像をぼかす - Aspose.PSD – ぼかしエフェクトを追加](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,10 +11,6 @@ url: /tr/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Kanal Mikseri Ayar Katmanı ile PSD'yi PNG olarak kaydetme
 
 ## Giriş
@@ -183,10 +179,3 @@ Kaynak CMYK olsa bile, PNG dışa aktarımı otomatik olarak bir RGB tabanlı PN
 **Son Güncelleme:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

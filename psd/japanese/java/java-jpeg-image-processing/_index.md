@@ -47,10 +47,6 @@ url: /ja/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PSDを使用してEXIFサムネイルを追加
 
 ## はじめに
@@ -177,11 +173,3 @@ A: はい、ディレクトリ内のファイルをループし、同じサム�
 - [JavaでJPEG画像の向きを自動補正](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Aspose.PSD for Java を使用した PSD ファイルの XMP メタデータ作成](/psd/java/image-editing/create-xmp-metadata/)
 - [Aspose.PSD for Java で画像をリサイズ – シェイプ描画と基本画像操作](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

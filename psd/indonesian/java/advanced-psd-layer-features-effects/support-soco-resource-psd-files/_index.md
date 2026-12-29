@@ -77,10 +77,6 @@ url: /id/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit soco resource java dan mengubah warna solid
 
 ## Pendahuluan
@@ -254,11 +250,3 @@ A: Blok `finally` dengan `im.dispose()` memastikan semua sumber daya native dibe
 - [Tambahkan Sumber Daya IOPA ke File PSD menggunakan Aspose PSD untuk Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Dukungan Sumber Daya Clbl dalam File PSD menggunakan Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Dukungan Sumber Daya Infx dalam File PSD dengan Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

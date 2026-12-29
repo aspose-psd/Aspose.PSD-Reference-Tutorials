@@ -7,10 +7,6 @@ weight: 11
 url: /el/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη επιπέδου προσαρμογής καμπυλών σε PSD χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -100,9 +96,3 @@ im.save(psdPathAfterChange + Integer.toString(j) + ".psd");
 Απολύτως! Το Aspose.PSD επιτρέπει τον χειρισμό διαφόρων τύπων επιπέδων σε αρχεία PSD.
 ### Πού μπορώ να βρω περισσότερα έγγραφα;
  Για λεπτομερή τεκμηρίωση, επισκεφθείτε το[Aspose.PSD για έγγραφα Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

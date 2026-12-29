@@ -9,10 +9,6 @@ url: /zh-hant/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增對角水印 – 修改與轉換 PSD 圖像
 
 ## 簡介
@@ -165,10 +161,3 @@ A: 所有近期的發行版本（2023‑2025）皆支援 Java 8+，包括 Java
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

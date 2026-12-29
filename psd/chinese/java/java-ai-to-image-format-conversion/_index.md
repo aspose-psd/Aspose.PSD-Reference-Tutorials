@@ -48,10 +48,6 @@ url: /zh/java/java-ai-to-image-format-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java – 将 AI 转换为图像格式
 
 ## 介绍
@@ -165,14 +161,8 @@ A: 确保使用 `PngOptions` 并将 `ColorType = PngColorType.TrueColorWithAlpha
 **测试环境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Java 中将 Illustrator 转换为 PNG – Aspose.PSD 指南](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [使用 Aspose.PSD for Java 将 PSD 转换为栅格图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [如何使用 Aspose.PSD for Java 压缩 PNG 文件](/psd/java/optimizing-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

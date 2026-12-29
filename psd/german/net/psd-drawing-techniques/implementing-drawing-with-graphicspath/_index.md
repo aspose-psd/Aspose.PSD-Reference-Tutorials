@@ -7,10 +7,6 @@ weight: 17
 url: /de/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren des Zeichnens mit GraphicsPath in Aspose.PSD für .NET
 
 ## Einführung
@@ -108,9 +104,3 @@ A4: Ja, Aspose.PSD für .NET bietet Funktionen zum Arbeiten mit Ebenen in Photos
 ### F5: Wo finde ich die Dokumentation für Aspose.PSD für .NET?
 
  A5: Die Dokumentation ist verfügbar[Hier](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

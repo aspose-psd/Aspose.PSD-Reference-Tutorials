@@ -51,10 +51,6 @@ url: /ko/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.PSD를 사용하여 그래픽으로 타원 그리기
 
 ## 소개
@@ -177,11 +173,3 @@ A: [지원 포럼](https://forum.aspose.com/c/psd/34)에서 커뮤니티에 문�
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java를 사용해 PSD에 사각형 그리기 및 저장](/psd/java/basic-image-operations/simple-drawing/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

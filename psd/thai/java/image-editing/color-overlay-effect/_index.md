@@ -63,10 +63,6 @@ url: /th/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าความทึบของ Overlay ใน Java ด้วย Aspose.PSD
 
 ## คำนำ
@@ -205,11 +201,3 @@ A: มี, สำรวจเวอร์ชัน [free trial](https://releases
 - [ตั้งค่าความทึบของเลเยอร์และสนับสนุน Blend Modes ใน Aspose.PSD สำหรับ Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [ตั้งค่าความทึบของ Fill สำหรับเลเยอร์ PSD ด้วย Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [เพิ่มเอฟเฟกต์ Pattern Overlay ใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

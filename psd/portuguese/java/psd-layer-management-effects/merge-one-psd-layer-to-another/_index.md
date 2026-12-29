@@ -13,10 +13,6 @@ url: /pt/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Mesclar uma camada PSD em outra
 
 ## Introdução
@@ -148,10 +144,3 @@ Seguindo estas etapas, você aprendeu como **mesclar camadas PSD usando aspose p
 **Última atualização:** 2026-04-03  
 **Testado com:** Aspose.PSD for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

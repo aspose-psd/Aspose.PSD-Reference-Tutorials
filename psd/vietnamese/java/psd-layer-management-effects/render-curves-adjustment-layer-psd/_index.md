@@ -15,10 +15,6 @@ url: /vi/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Lớp Đường Cong Java – Điều Chỉnh Curves Adjustment Layer trong Tệp PSD
 
 ## Giới thiệu
@@ -167,10 +163,3 @@ A: Chắc chắn—đặt logic tải và chỉnh sửa trong một vòng lặp 
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

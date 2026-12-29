@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile PSD Dosyalarını Kırpma
 
 ## giriiş
@@ -78,9 +74,3 @@ Cevap1: Evet, Aspose.PSD, en yeni .NET çerçeveleriyle uyumluluğun sağlanmas�
 ### S5: Test amacıyla geçici bir lisansa ihtiyacım var mı?
 
  Cevap5: Evet, geçici lisansa ihtiyacınız varsa alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

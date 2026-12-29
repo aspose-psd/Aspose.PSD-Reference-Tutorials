@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.PSD for .NET 中的 MLST 资源处理
 
 ## 介绍
@@ -92,9 +88,3 @@ A3：文档可用[这里](https://reference.aspose.com/psd/net/).
 ### Q5：如何购买 Aspose.PSD for .NET 的许可证？
 
  A5：您可以购买许可证[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /es/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionar imagen java – remuestreador bicúbico para escalado de alta calidad
 
 ## Introducción
@@ -187,11 +183,3 @@ Ahora tienes un patrón completo y listo para producción para **resize image ja
 - [Cómo realizar un redimensionamiento simple con Aspose.PSD – Biblioteca de manipulación de imágenes Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Cómo convertir PSD a PNG y redimensionar proporcionalmente con Aspose.PSD para Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Cómo rotar una imagen en un ángulo específico con Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

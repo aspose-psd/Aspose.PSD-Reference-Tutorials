@@ -81,10 +81,6 @@ url: /de/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von PSD nach PNG mit Ebenenmaskenunterstützung in Java
 
 ## Einführung
@@ -219,11 +215,3 @@ Sie haben nun gelernt, **wie man PSD nach PNG exportiert** und dabei Ebenenmaske
 - [Exportieren von PSD nach PNG mit Ebeneneffekten mit Aspose.PSD für Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD nach PNG konvertieren und Vektor‑Maske in Java erstellen – Vmsk‑Ressource in PSD‑Dateien](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Wie man PNG‑Dateien mit Aspose.PSD für Java komprimiert](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ko/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.PSD로 EXIF 썸네일 추가
 
 ## 소개
@@ -173,11 +169,3 @@ A: 예, 디렉터리의 파일을 순회하면서 동일한 썸네일 삽입 로
 - [Java에서 JPEG 이미지 방향 자동 보정](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Java용 Aspose.PSD를 사용하여 PSD 파일에 XMP 메타데이터 생성](/psd/java/image-editing/create-xmp-metadata/)
 - [Java용 Aspose.PSD로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

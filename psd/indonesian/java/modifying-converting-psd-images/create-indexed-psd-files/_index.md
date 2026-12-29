@@ -10,10 +10,6 @@ url: /id/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat File PSD Menggunakan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -165,10 +161,3 @@ Anda baru saja mempelajari **cara membuat PSD** dengan mode warna terindeks, men
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.PSD untuk Java 24.12 (terbaru)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

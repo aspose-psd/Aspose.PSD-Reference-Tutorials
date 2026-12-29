@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování časové osy obrázků PSD v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -86,9 +82,3 @@ Odpověď 1: Ne, Aspose.PSD je speciálně navržen pro aplikace .NET.
 ### Q5: Potřebujete pomoc nebo máte otázky?
 
  A5: Navštivte fórum komunity Aspose.PSD[zde](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

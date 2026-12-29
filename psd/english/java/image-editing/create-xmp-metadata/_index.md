@@ -12,10 +12,6 @@ keywords:
 - Aspose.PSD Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XMP Metadata with Aspose.PSD for Java
 
 **XMP metadata** is a standardized format for embedding descriptive information directly within image files.
@@ -192,11 +188,3 @@ A: For any assistance or queries, visit the [Aspose.PSD forum](https://forum.asp
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [How to Rotate Image in Java with Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Java Image Manipulation - Add Effects at Runtime with Aspose.PSD for Java](/psd/java/advanced-techniques/add-effects-runtime/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

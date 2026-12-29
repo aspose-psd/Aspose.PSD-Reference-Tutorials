@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/psd-drawing-techniques/utilizing-bezier-curves/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Bézierkurven in Aspose.PSD für .NET
 
 ## Einführung
@@ -112,9 +108,3 @@ A4: Treten Sie der Aspose.PSD-Community bei[dieses Forum](https://forum.aspose.c
 ### F5: Gibt es kostenlose Ressourcen zum Erlernen von Aspose.PSD für .NET?
 
  A5: Erkunden Sie die[Dokumentation](https://reference.aspose.com/psd/net/) für umfassende Anleitungen und Beispiele.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

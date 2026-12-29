@@ -9,10 +9,6 @@ url: /vi/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhập Hình Ảnh PSD vào Các Lớp bằng Aspose.PSD Java
 
 ## Giới thiệu
@@ -150,10 +146,3 @@ A: Bạn có thể mua giấy phép bằng cách truy cập [trang mua Aspose](h
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.PSD cho Java (bản phát hành mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

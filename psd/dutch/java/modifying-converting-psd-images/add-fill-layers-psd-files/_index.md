@@ -10,10 +10,6 @@ url: /nl/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-lagen programmatically wijzigen – Vullagen toevoegen (Java)
 
 Als je **PSD-lagen programmatically wilt wijzigen**, is het toevoegen van vullagen een van de snelste manieren om je Photoshop‑documenten te verrijken zonder Photoshop zelf te openen. In deze tutorial lopen we stap voor stap door de exacte handelingen die je moet uitvoeren om een nieuwe PSD te maken, kleur‑, verloop‑ en patroon‑vullagen in te voegen, en vervolgens het resultaat op te slaan – allemaal met Aspose.PSD for Java.
@@ -154,10 +150,3 @@ Je hebt nu geleerd hoe je **PSD-lagen programmatically kunt wijzigen** door vers
 **Laatst bijgewerkt:** 2026-03-04  
 **Getest met:** Aspose.PSD for Java (latest release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

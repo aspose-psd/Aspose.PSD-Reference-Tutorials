@@ -17,10 +17,6 @@ url: /vi/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa Đổi Lớp Phủ Gradient Java – Thay Đổi Hiệu Ứng Lớp Phủ Gradient trong PSD bằng Java
 
 ## Giới thiệu
@@ -193,10 +189,3 @@ A: Giấy phép đánh giá miễn phí đủ cho việc thử nghiệm, nhưng 
 **Cập nhật lần cuối:** 2026-04-05  
 **Kiểm tra với:** Aspose.PSD for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中有效繪製線條
 
 ## 介紹
@@ -121,9 +117,3 @@ using (Image image = new PsdImage(100, 100))
 ### Q5：我需要 Aspose.PSD for .NET 的臨時授權嗎？
 
  A5：如果需要，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

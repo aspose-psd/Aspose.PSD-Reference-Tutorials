@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में छवियों में पैटर्न प्रभाव जोड़ना
 
 ## परिचय
@@ -114,9 +110,3 @@ A4: पैटर्न के आयाम लचीले हैं, जिस�
 ### प्रश्न 5: क्या मैं व्यावसायिक परियोजनाओं में .NET के लिए Aspose.PSD का उपयोग कर सकता हूँ?
 
 A5: हाँ, आप व्यावसायिक परियोजनाओं में .NET के लिए Aspose.PSD का उपयोग कर सकते हैं। लाइसेंसिंग विवरण के लिए, यहाँ जाएँ[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

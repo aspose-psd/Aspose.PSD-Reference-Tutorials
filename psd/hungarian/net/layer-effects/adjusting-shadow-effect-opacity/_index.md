@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyékhatás átlátszatlanságának beállítása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -111,9 +107,3 @@ Gratulálok! Sikeresen beállította az Aspose.PSD for .NET árnyékhatás átl�
 ### 5. kérdés: Hol találok közösségi támogatást az Aspose.PSD for .NET-hez?
 
  A5: Látogassa meg a[Aspose.PSD fórumok](https://forum.aspose.com/c/psd/34) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

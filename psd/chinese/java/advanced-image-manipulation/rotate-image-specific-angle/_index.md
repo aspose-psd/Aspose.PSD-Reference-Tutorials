@@ -74,10 +74,6 @@ url: /zh/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在特定角度使用 Aspose.PSD for Java 旋转图像
 
 如果您需要在 Java 应用程序中以编程方式 **如何旋转图像**，Aspose.PSD for Java 提供了一个简洁、高性能的 API，帮助您处理繁重的工作。无论您是在构建照片编辑器、生成缩略图，还是为 Web 服务准备资源，按精确角度旋转图像都是常见需求。在本教程中，我们将完整演示整个过程——从加载 PSD 文件到保存旋转后的结果——并强调缓存和背景处理等最佳实践。
@@ -215,8 +211,6 @@ A: 有，访问 [Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34) 提问并
 **测试环境：** Aspose.PSD for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -226,8 +220,3 @@ image.save(destName, new JpegOptions());
 - [在 Aspose.PSD for Java 中使用双三次重采样器进行高质量图像缩放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [在 Aspose.PSD for Java 中使用 Resize Type 枚举进行图像大小调整](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [使用 Aspose.PSD 的 Java 模糊图像 – 添加模糊效果](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

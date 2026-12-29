@@ -7,10 +7,6 @@ weight: 14
 url: /net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grayscaling Images with Aspose.PSD for .NET
 
 ## Introduction
@@ -114,10 +110,3 @@ A4: Yes, you can download the library from the [release page](https://releases.a
 ### Q5: How do I purchase a license for Aspose.PSD for .NET?
 
 A5: You can buy a license from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

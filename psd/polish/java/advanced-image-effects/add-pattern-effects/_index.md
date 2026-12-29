@@ -83,10 +83,6 @@ url: /pl/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać nakładkę wzoru w PSD przy użyciu Aspose.PSD dla Javy
 
 Jeśli potrzebujesz **dodać nakładkę wzoru** do plików Photoshop (PSD) z aplikacji Java, Aspose.PSD dla Javy upraszcza to zadanie. W tym samouczku dowiesz się, jak załadować plik PSD, edytować jego ustawienia nakładki wzoru i zapisać wynik — wszystko przy użyciu przejrzystego, gotowego do produkcji kodu. Na koniec zrozumiesz, dlaczego nakładki wzoru są przydatne w brandingu, tworzeniu tekstur i dynamicznej generacji obrazów.
@@ -280,11 +276,3 @@ A: Tak, tymczasowa licencja jest dostępna na [stronie tymczasowych licencji Asp
 - [Nakładka wzoru PSD: Dodaj efekty przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Zastosuj nakładkę kolorystyczną i ustaw krycie w Javie z Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Jak dodać wypełnienie: Dodaj warstwę wypełnienia kolorem do plików PSD przy użyciu Javy](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

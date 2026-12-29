@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handtekening aan afbeeldingen toevoegen met Aspose.PSD voor .NET
 
 ## Invoering
@@ -109,9 +105,3 @@ A3: U kunt try-catch-blokken implementeren om uitzonderingen netjes af te handel
 ### Vraag 5: Kan ik Aspose.PSD uitproberen voordat ik een aankoop doe?
 
  A5: Er is zeker een gratis proefperiode beschikbaar[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

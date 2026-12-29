@@ -68,10 +68,6 @@ url: /ar/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الصورة إلى ثنائية في Java باستخدام عتبة برادلي
 
 ## المقدمة
@@ -195,14 +191,8 @@ A: Visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) for community
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس معالجة الصور في Java - تعديل سطوع الصورة باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [كيفية تعديل جاما في معالجة الصور في Java باستخدام Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [مكتبة معالجة الصور في Java: عكس الطبقة باستخدام Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

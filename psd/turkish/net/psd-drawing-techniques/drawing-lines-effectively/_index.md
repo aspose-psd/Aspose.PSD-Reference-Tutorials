@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Etkin Şekilde Çizgi Çizme
 
 ## giriiş
@@ -121,9 +117,3 @@ Tebrikler! Aspose.PSD for .NET'i kullanarak etkili bir şekilde çizgi çizmeyi 
 ### S5: Aspose.PSD for .NET için geçici bir lisansa ihtiyacım var mı?
 
  Cevap5: Gerekirse geçici lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

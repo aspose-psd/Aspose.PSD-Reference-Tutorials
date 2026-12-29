@@ -69,10 +69,6 @@ url: /th/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PSD พร้อมฟอนต์และบังคับแคชฟอนต์ – Aspose.PSD Java
 
 ## คำแนะนำ
@@ -218,10 +214,3 @@ image1.save(dataDir + "HasFont.psd");
 - [แทนที่ฟอนต์ที่หายไปในไฟล์ PSD ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [วิธีบันทึก PSD เป็น PNG และแทนที่ฟอนต์ที่หายไปใน Java ด้วย Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [สร้างภาพ PSD ด้วย Aspose.PSD สำหรับ Java – ควบคุมการจัดสรรแคชใหม่](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

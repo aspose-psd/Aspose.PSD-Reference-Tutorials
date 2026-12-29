@@ -8,10 +8,6 @@ url: /zh/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 为 PSD 文件添加颜色填充图层
 
 ## 介绍
@@ -145,10 +141,3 @@ A: 许可证可通过 [Aspose Purchase page](https://purchase.aspose.com/buy) �
 **作者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

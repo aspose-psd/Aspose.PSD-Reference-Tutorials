@@ -10,10 +10,6 @@ url: /fr/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un calque de réglage – Mixeur de canaux dans PSD (Java)
 
 ## Introduction
@@ -193,10 +189,3 @@ R : Oui – vous pouvez en demander une [ici](https://purchase.aspose.com/temp
 **Dernière mise à jour :** 2026-03-02  
 **Testé avec :** Aspose.PSD pour Java 24.12 (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

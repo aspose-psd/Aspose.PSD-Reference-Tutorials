@@ -9,10 +9,6 @@ url: /cs/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit náhled PSD v Javě – Generovat náhledy z PSD
 
 ## Úvod
@@ -194,13 +190,6 @@ A: Aspose.PSD podporuje Java 8 a novější. Doporučuje se používat nejnov�
 
 **Q: Zvládá knihovna velké soubory PSD efektivně?**  
 A: Ano, Aspose.PSD používá lazy loading a optimalizovanou správu paměti, aby pracovala s velkými soubory bez vyčerpání haldy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

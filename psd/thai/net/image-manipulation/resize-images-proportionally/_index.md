@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/image-manipulation/resize-images-proportionally/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับขนาดรูปภาพตามสัดส่วนใน Aspose.PSD สำหรับ .NET
 
 ในขอบเขตของการจัดการรูปภาพ Aspose.PSD สำหรับ .NET มีความโดดเด่นในฐานะชุดเครื่องมืออันทรงพลัง ช่วยให้นักพัฒนาสามารถปรับขนาดรูปภาพตามสัดส่วนได้อย่างง่ายดาย ในคำแนะนำทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดขั้นตอนการปรับขนาดรูปภาพโดยใช้ Aspose.PSD สำหรับ .NET เพื่อให้มั่นใจว่ารูปภาพของคุณจะรักษาสัดส่วนได้อย่างไร้ที่ติ
@@ -106,9 +102,3 @@ A3: ใช่ Aspose.PSD สำหรับ .NET นำเสนอคุณส�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: เยี่ยมชม[Aspose.PSD สำหรับฟอรัม .NET](https://forum.aspose.com/c/psd/34) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

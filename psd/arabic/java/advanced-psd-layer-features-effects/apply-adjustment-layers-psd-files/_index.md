@@ -75,10 +75,6 @@ url: /ar/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى صورة في Java – تطبيق طبقات الضبط باستخدام Aspose.PSD
 
 ## مقدمة
@@ -226,15 +222,8 @@ img.save(exportPath2);
 **Tested With:** Aspose.PSD Java API (latest version)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [عرض طبقة ضبط التعرض في ملفات PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [تطبيق تأثيرات الطبقة في ملفات PSD باستخدام Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

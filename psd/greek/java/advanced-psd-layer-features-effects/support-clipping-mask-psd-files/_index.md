@@ -74,10 +74,6 @@ url: /el/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε PSD σε PNG με μάσκα αποκοπής χρησιμοποιώντας το Aspose.PSD
 
 ## Εισαγωγή
@@ -197,11 +193,3 @@ Image.load(sourceFileName).save(exportPath, new PngOptions(){{
 - [Μετατροπή PSD σε PNG με υποστήριξη μάσκας στρώματος χρησιμοποιώντας Aspose.PSD για Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Εξαγωγή PSD σε PNG με εφέ στρώματος χρησιμοποιώντας Aspose.PSD για Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Μετατροπή PSD σε PNG και δημιουργία διανυσματικής μάσκας Java – Πόρος Vmsk σε αρχεία PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

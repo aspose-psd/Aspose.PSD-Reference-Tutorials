@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrandissement et recadrage d'images dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -104,9 +100,3 @@ R1 : Oui, Aspose.PSD prend en charge un large éventail de formats d'image, not
 ### Q5 : Où puis-je acheter Aspose.PSD pour .NET ?
 
  A5 : Vous pouvez acheter la bibliothèque au[Page d'achat Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

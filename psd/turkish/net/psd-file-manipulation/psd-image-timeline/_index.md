@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te PSD Görüntü Zaman Çizelgesini Kullanma
 
 ## giriiş
@@ -86,9 +82,3 @@ Cevap1: Hayır, Aspose.PSD özellikle .NET uygulamaları için tasarlanmıştır
 ### S5: Yardıma mı ihtiyacınız var veya sorularınız mı var?
 
  Cevap5: Aspose.PSD topluluk forumunu ziyaret edin[Burada](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

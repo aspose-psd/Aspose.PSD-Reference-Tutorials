@@ -54,10 +54,6 @@ url: /vi/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD dưới dạng PNG với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -179,11 +175,3 @@ Lưu PSD dưới dạng PNG với Aspose.PSD cho Java là một thao tác đơn 
 - [Chuyển đổi PSD sang Định dạng Hình ảnh Raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Lưu Hình ảnh vào Stream với Aspose.PSD cho Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Lưu PSD dưới dạng PNG và Áp dụng Đổ bóng Rendering trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

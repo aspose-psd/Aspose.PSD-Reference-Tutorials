@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/file-and-font-handling/create-images-setting-path/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปภาพโดยการตั้งค่าเส้นทางใน Aspose.PSD สำหรับ .NET
 
 ในขอบเขตของการพัฒนา .NET นั้น Aspose.PSD มีความโดดเด่นในฐานะเครื่องมืออันทรงพลังสำหรับจัดการและสร้างรูปภาพ ในบทช่วยสอนนี้ เราจะเจาะลึกกระบวนการสร้างภาพโดยใช้ Aspose.PSD สำหรับ .NET โดยการตั้งค่าเส้นทาง ทำตามคำแนะนำทีละขั้นตอนเหล่านี้เพื่อปลดล็อกศักยภาพของไลบรารีอเนกประสงค์นี้
@@ -104,9 +100,3 @@ A2: แน่นอน! Aspose.PSD ช่วยให้คุณสามาร
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนหรือขอความช่วยเหลือได้อย่างไร
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) เพื่อเชื่อมต่อกับชุมชนและขอความช่วยเหลือจากผู้เชี่ยวชาญ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

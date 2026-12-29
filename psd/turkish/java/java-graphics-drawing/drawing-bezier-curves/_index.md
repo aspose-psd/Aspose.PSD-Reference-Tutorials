@@ -87,10 +87,6 @@ url: /tr/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.PSD kütüphanesi ile bezier eğrileri nasıl çizilir
 
 ## Giriş
@@ -225,11 +221,3 @@ image.save(outpath, saveOptions);
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çizme ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java kullanarak PSD'de Bir Dikdörtgen Çiz ve Kaydet](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD Kullanarak Java'da Çizgi Rengini Değiştirme](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

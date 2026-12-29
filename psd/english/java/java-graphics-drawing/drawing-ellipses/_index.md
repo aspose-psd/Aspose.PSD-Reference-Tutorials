@@ -51,10 +51,6 @@ url: /java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to draw ellipse in Java using Aspose.PSD library
 
 ## Introduction
@@ -145,8 +141,6 @@ saveOptions.setBitsPerPixel(32);
 image.save(outputPath, saveOptions);
 ```
 
-
-
 ## Common issues and solutions
 - **Image appears blank:** Ensure you called `graphics.clear()` with a visible colour before drawing.
 - **Ellipse looks distorted:** Verify that the `Rectangle` dimensions match the image’s aspect ratio.
@@ -183,11 +177,3 @@ You now have a complete, end‑to‑end example of **how to draw ellipse** in Ja
 - [Draw and Save a Rectangle in a PSD using Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
 - [Add Signature to Image – Draw Image on Canvas with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

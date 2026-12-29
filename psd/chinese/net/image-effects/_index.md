@@ -7,12 +7,7 @@ weight: 25
 url: /zh/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像效果
-
 
 ## 介绍
 
@@ -32,7 +27,6 @@ url: /zh/net/image-effects/
 
 无论您是想提高技能的开发人员，还是想为视觉效果增添额外光彩的设计师，我们的 Aspose.PSD for .NET 教程] 都是您掌握图像效果的门户。利用动态图像处理的强大功能深入探索和改造您的项目。
 
-
 ## 图像效果教程
 ### [在 Aspose.PSD for .NET 中运行时添加效果](./add-effect-runtime/)
 探索使用 Aspose.PSD for .NET 进行动态图像增强。轻松在运行时添加效果。
@@ -40,9 +34,3 @@ url: /zh/net/image-effects/
 通过我们的叠加色彩效果教程探索 Aspose.PSD for .NET 的神奇之处。轻松提升您的图像处理能力。
 ### [在 Aspose.PSD for .NET 中渲染阴影效果](./render-drop-shadow/)
 在本教程中探索 Aspose.PSD for .NET 的强大功能，掌握渲染迷人阴影效果的艺术。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

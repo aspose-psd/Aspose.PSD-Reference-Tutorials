@@ -66,10 +66,6 @@ url: /tr/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD ile Java'da PSD dosyasını kırpma
 
 ## Giriş
@@ -178,8 +174,6 @@ A4: Sorular sormak, kod parçacıkları paylaşmak ve topluluktan ve ürün müh
 
 A5: Evet, tam işlevsel ücretsiz deneme sürümünü [Aspose.PSD free trial download](https://releases.aspose.com/) adresinden indirebilirsiniz.
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -192,7 +186,3 @@ image.save(exportPathPng, options);
 - [Aspose.PSD for Java'da Dikdörtgen ile Görüntü Kırpma](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java'da Kaydırmalarla Görüntü Kırpma](/psd/java/image-editing/crop-image-by-shifts/)
 - [Aspose.PSD ile Java'da Görüntüyü Döndürme](/psd/java/advanced-image-manipulation/rotate-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

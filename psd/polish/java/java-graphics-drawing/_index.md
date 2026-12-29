@@ -50,10 +50,6 @@ url: /pl/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rysować łuki
 
 ## Wstęp
@@ -182,11 +178,3 @@ Learn how to create complex graphics in Java using Aspose.PSD's Graphics Path cl
 - [Rysowanie i zapisywanie prostokąta w PSD przy użyciu Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Jak zmienić kolor obrysu w Javie przy użyciu Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Jak stworzyć efekty gradientu radialnego w Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

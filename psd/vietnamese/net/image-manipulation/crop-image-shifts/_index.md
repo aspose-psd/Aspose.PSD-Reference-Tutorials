@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt xén hình ảnh theo ca trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -111,10 +107,3 @@ Câu trả lời 1: Có, Aspose.PSD hỗ trợ nhiều định dạng hình ản
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho .NET trực tiếp từ trang web không?
 
  Câu trả lời 5: Có, bạn có thể mua thư viện một cách an toàn từ[trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

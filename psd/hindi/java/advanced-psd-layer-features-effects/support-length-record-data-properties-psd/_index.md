@@ -76,10 +76,6 @@ url: /hi/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ PSD वेक्टर आकारों को संशोधित करें
 
 ## परिचय
@@ -218,11 +214,3 @@ psdImage.dispose();
 - [PSD को PNG में बदलें और वेक्टर मास्क जावा बनाएं – PSD फ़ाइलों में Vmsk रिसोर्स](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java का उपयोग करके लेयर मास्क सपोर्ट के साथ PSD को PNG में बदलें](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [PSD फ़ाइलों में लेयर सपोर्ट जोड़ें](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

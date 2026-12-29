@@ -39,10 +39,6 @@ url: /cs/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sloučit obrázky – Úprava obrázků
 
 ## Úvod
@@ -141,15 +137,8 @@ A: Používejte streamingové API, okamžitě uvolňujte mezilehlé objekty a om
 **Testováno s:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak použít efekt překrytí v Aspose.PSD pro Java](/psd/java/image-editing/color-overlay-effect/)
 - [Oříznout obrázek obdélníkem v Aspose.PSD pro Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Vytvořit XMP metadata s Aspose.PSD pro Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

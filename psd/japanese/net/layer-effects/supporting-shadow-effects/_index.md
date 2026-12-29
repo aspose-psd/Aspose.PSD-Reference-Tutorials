@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET での影効果のサポート
 
 ## 導入
@@ -115,9 +111,3 @@ A2: はい、Aspose.PSD for .NET は幅広い PSD ファイル形式をサポー
 ### Q5: 購入前に Aspose.PSD for .NET を無料で試すことはできますか?
 
  A5: はい、無料試用版をこちらからダウンロードできます。[リリースページ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

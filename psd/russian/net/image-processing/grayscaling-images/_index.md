@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображений в оттенки серого с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -114,9 +110,3 @@ rasterCachedImage.Save(destName, new JpegOptions());
 ### Вопрос 5: Как приобрести лицензию на Aspose.PSD для .NET?
 
  A5: Вы можете купить лицензию на сайте[страница покупки](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /tr/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JFIF'ten Java'da Küçük Resim Nasıl Çıkarılır
 
 ## Giriş
@@ -204,10 +200,3 @@ C: Kütüphane saf Java'dır ve Windows, macOS ve Linux'ta yerel bağımlılıkl
 - [Java Jpeg Görüntü İşleme](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java ile Görüntü Yeniden Boyutlandırma – Şekil Çizme ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD ile Basit Yeniden Boyutlandırma Nasıl Yapılır – Java Görüntü Manipülasyon Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

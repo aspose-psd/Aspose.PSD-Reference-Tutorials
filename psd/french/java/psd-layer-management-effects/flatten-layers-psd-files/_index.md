@@ -15,10 +15,6 @@ url: /fr/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réduire la taille du fichier PSD en aplatissant les calques – Aspose.PSD Java
 
 ## Introduction
@@ -161,9 +157,3 @@ R : Aspose.PSD permet de fusionner n'importe quels calques, quel que soit leur
 **Dernière mise à jour :** 2026-04-03  
 **Testé avec :** Aspose.PSD 24.11 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

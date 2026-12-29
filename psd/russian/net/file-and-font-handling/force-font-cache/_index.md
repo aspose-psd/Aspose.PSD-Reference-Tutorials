@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Принудительное использование кэша шрифтов в Aspose.PSD для .NET
 
 ## Введение
@@ -101,9 +97,3 @@ using (PsdImage image = (PsdImage)Image.Load(dataDir + @"sample.psd"))
 ### Вопрос 5: Могу ли я приобрести Aspose.PSD для .NET напрямую?
 
  О5: Да, вы можете приобрести Aspose.PSD для .NET через[страница покупки](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

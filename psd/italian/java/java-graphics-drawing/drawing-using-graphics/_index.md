@@ -53,10 +53,6 @@ url: /it/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare un'ellisse usando la grafica in Java con Aspose.PSD
 
 ## Introduzione
@@ -179,11 +175,3 @@ R: Rivolgiti alla community Aspose.PSD sul [forum di supporto](https://forum.asp
 - [Ridimensiona immagine con Aspose.PSD per Java – Disegna forme e operazioni di base sull'immagine](/psd/java/basic-image-operations/)
 - [Disegna e salva un rettangolo in un PSD usando Aspose.PSD per Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Aggiungi firma all'immagine – Disegna immagine su canvas con Aspose.PSD per Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/psd-drawing-techniques/creative-drawing-using-graphics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Творческое рисование с использованием графики в Aspose.PSD для .NET
 
 ## Введение
@@ -124,10 +120,3 @@ image.Save(dataDir + "DrawingUsingGraphics_output.bmp", new BmpOptions());
 ### Вопрос 5: Нужна ли мне временная лицензия на Aspose.PSD для .NET?
 
  О5: Если вам требуется временная лицензия, вы можете получить ее.[здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

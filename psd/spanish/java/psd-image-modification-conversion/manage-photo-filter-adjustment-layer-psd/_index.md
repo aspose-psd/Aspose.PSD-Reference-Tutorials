@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar capa de ajuste de filtro fotográfico en PSD - Java
 
 ## Introducción
@@ -157,10 +153,3 @@ Puedes comprar el software desde [este enlace](https://purchase.aspose.com/buy).
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

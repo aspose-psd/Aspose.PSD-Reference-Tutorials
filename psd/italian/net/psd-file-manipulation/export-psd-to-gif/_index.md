@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione di immagini PSD in formato GIF in Aspose.PSD per .NET
 
 ## Introduzione
@@ -74,9 +70,3 @@ A1: Sì, Aspose.PSD per .NET supporta l'esportazione di PSD animati in vari form
 ### Q5: Dove posso acquistare Aspose.PSD per .NET?
 
  A5: Per acquistare la libreria, visitare il[pagina di acquisto](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

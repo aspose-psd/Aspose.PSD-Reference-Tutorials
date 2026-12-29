@@ -8,10 +8,6 @@ url: /zh/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测使用 Aspose.PSD for Java 的已平面化 PSD
 
 ## 介绍
@@ -116,10 +112,3 @@ A: 当然！您可以通过从 [this link](https://releases.aspose.com/) 下载�
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

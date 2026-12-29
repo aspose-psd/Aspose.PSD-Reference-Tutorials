@@ -75,10 +75,6 @@ url: /pl/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak w Java graphics rysować łuk w Javie
 
 ## Wprowadzenie
@@ -190,11 +186,3 @@ A: Tak, może przetwarzać pliki do 2 GB i renderować łuki bez ładowania ca
 - [Rysowanie i zapisywanie prostokąta w PSD przy użyciu Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Zmiana rozmiaru obrazu za pomocą Aspose.PSD for Java – Rysowanie kształtów i podstawowe operacje na obrazach](/psd/java/basic-image-operations/)
 - [Jak zmienić kolor obrysu w Javie przy użyciu Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

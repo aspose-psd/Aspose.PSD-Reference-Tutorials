@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/file-saving-and-exporting/save-image-worker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でイメージ保存ワーカーを使用する
 
 ## 導入
@@ -111,9 +107,3 @@ A2: ドキュメントは入手可能です[ここ](https://reference.aspose.com
 ### Q5: Aspose.PSD for .NET の一時ライセンスを購入できますか?
 
  A5: はい、臨時免許証を取得することができます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

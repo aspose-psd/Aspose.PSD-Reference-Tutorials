@@ -49,10 +49,6 @@ url: /zh-hant/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PSD 中提取縮圖（Java）
 
 ## 介紹
@@ -166,11 +162,3 @@ A: 可以，Aspose.PSD 可依其授權條款在個人與商業專案中使用。
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD Java 將 PSD 儲存為 JPEG 並支援 RGB 顏色](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [使用 Aspose.PSD for Java 調整影像大小 – 繪製形狀與基本影像操作](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

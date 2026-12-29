@@ -49,10 +49,6 @@ url: /pl/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj miniaturkę EXIF w Javie z Aspose.PSD
 
 ## Wprowadzenie
@@ -176,10 +172,3 @@ O: Tak, możesz iterować po plikach w katalogu, programowo stosując tę samą 
 - [Automatyczna korekcja orientacji obrazu JPEG w Javie](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Tworzenie metadanych XMP w plikach PSD przy użyciu Aspose.PSD dla Javy](/psd/java/image-editing/create-xmp-metadata/)
 - [Zmiana rozmiaru obrazu przy użyciu Aspose.PSD dla Javy – Rysowanie kształtów i podstawowe operacje na obrazach](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

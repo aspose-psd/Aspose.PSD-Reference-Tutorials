@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új PSD réteg létrehozása és a létrehozás dátum‑idő kezelése Java-ban
 
 ## Bevezetés
@@ -139,10 +135,3 @@ Nyugodtan látogasd meg a [támogatási fórumot](https://forum.aspose.com/c/psd
 **Utoljára frissítve:** 2026-03-28  
 **Tesztelve a következővel:** Aspose.PSD for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

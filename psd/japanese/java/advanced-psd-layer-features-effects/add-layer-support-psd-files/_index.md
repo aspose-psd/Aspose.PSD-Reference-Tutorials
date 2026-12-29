@@ -66,10 +66,6 @@ url: /ja/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java を使用して PSD レイヤーを抽出し、PSD ファイルのレイヤーサポートを追加する
 
 ## はじめに
@@ -211,8 +207,3 @@ A: `image.getLayers()` を反復処理し、各レイヤーごとに新しい `B
 - [Aspose.PSD for Java を使用して PSD を PNG にエクスポートし、新しいレギュラーレイヤーを追加する](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Java でレイヤーマスクサポート付き PSD を PNG にエクスポート](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Java で PSD を画像に変換 – Aspose.PSD で調整レイヤーを適用](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un PSD en PNG avec effets de calque en Java
 
 ## Introduction
@@ -130,10 +126,3 @@ Vous savez maintenant comment **enregistrer un PSD en PNG** tout en conservant t
 **Dernière mise à jour :** 2026-03-23  
 **Testé avec :** Aspose.PSD 24.11 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

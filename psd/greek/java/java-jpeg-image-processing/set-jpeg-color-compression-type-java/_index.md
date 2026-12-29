@@ -10,10 +10,6 @@ url: /el/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Λειτουργίας Συμπίεσης JPEG και Τύπου Χρώματος σε Java
 
 ## Εισαγωγή
@@ -107,10 +103,3 @@ A: Yes, Aspose.PSD for Java can be integrated into web applications to handle im
 **Τελευταία ενημέρωση:** 2026-01-27  
 **Δοκιμή με:** Aspose.PSD for Java 24.11  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

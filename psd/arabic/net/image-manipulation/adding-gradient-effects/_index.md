@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تأثيرات متدرجة إلى الصور في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -154,9 +150,3 @@ A1: نعم، يمكنك تطبيق تأثيرات التدرج على طبقات
 ### س5: أين يمكنني شراء Aspose.PSD لـ .NET؟
 
  ج5: يمكنك شراء المكتبة من[Aspose.PSD لصفحة شراء .NET](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

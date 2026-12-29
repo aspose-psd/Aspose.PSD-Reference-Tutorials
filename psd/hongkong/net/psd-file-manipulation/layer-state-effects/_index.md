@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.PSD for .NET 中的圖層狀態效果
 
 ## 介紹
@@ -88,9 +84,3 @@ psdImage.Save(outputFile);
 ### Q5：需要支援或有疑問嗎？
 
  A5：加入[Aspose.PSD 社群論壇](https://forum.aspose.com/c/psd/34)尋求幫助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

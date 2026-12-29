@@ -10,10 +10,6 @@ url: /pl/java/psd-image-modification-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj warstwy PSD na PNG – Modyfikacja i konwersja obrazów
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ A: Odwołaj się do tutorialu Set Fill Opacity for PSD Layers; możesz programow
 **Ostatnia aktualizacja:** 2026-03-23  
 **Testowano z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

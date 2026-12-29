@@ -65,10 +65,6 @@ url: /el/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ρυθμίσετε το Γάμμα στην Επεξεργασία Εικόνας Java με το Aspose.PSD
 
 ## Εισαγωγή
@@ -157,18 +153,11 @@ weight: 23
 **Δοκιμή Με:** Aspose.PSD 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Java Image Processing Tutorial - Adjust Brightness of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [How to Convert PSD to TIFF and Adjust Contrast with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Convert PSD to Image in Java – Apply Adjustment Layers with Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

@@ -55,10 +55,6 @@ url: /el/java/java-jpeg-image-processing/read-all-exif-tag-list-java/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε ετικέτες exif java – εξαγωγή όλων των μεταδεδομένων EXIF από αρχεία PSD
 
 ### Εισαγωγή
@@ -163,11 +159,3 @@ A: For technical assistance, post your questions on the official [Aspose.PSD for
 - [Διαβάστε Πληροφορίες Συγκεκριμένων Ετικετών EXIF σε Java με Aspose (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [Διαβάστε και Τροποποιήστε Ετικέτες JPEG EXIF σε Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Δημιουργία XMP Μεταδεδομένων σε Αρχεία PSD Χρησιμοποιώντας Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

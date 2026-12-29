@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم بسيط للصور في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -95,9 +91,3 @@ A1: نعم، يمكنك الحفاظ على نسبة عرض إلى ارتفاع 
 ### س5: كيف يمكنني الحصول على الدعم أو التواصل مع مجتمع Aspose.PSD لـ .NET؟
 
  ج5: قم بزيارة[Aspose.PSD لمنتدى .NET](https://forum.aspose.com/c/psd/34) لدعم المجتمع والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

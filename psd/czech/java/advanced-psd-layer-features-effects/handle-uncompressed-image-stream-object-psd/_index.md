@@ -52,10 +52,6 @@ url: /cs/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat PSD do PNG – Vytvořit objekt PSD Graphics – Nezkomprimovaný proud v Javě
 
 ## Úvod
@@ -224,15 +220,8 @@ A: Zavolejte `psdImage.dispose()` a zavřete všechny proudy (např. `ms.close()
 **Testováno s:** Aspose.PSD for Java (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Uložit obrázky do proudu pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Exportovat skupinu vrstev PSD do obrázku pomocí Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Vytvořit obrázek pomocí proudu v Aspose.PSD pro Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -75,10 +75,6 @@ url: /vi/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất PNG với alpha và lớp phủ từ PSD trong Java
 
 Nếu bạn cần **export PNG with alpha** trong khi thêm một lớp phủ màu động, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — từ tải tệp PSD, thao tác các lớp, đến xuất PNG với độ trong suốt alpha — bằng cách sử dụng Aspose.PSD cho Java. Khi kết thúc, bạn sẽ có một mẫu vững chắc, có thể tái sử dụng cho **Java image manipulation** mà bạn có thể đưa vào bất kỳ dự án nào.
@@ -237,11 +233,3 @@ Bạn đã học cách **export PNG with alpha** đồng thời áp dụng hiệ
 - [Xuất PSD sang PNG với hiệu ứng lớp sử dụng Aspose.PSD cho Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Áp dụng lớp phủ màu và đặt độ mờ trong Java với Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Lưu PSD dưới dạng PNG và áp dụng bóng đổ hiển thị trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /zh/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PSD 中使用 Aspose.PSD for Java 添加图案叠加
 
 如果您需要在 Java 应用程序中 **添加图案叠加** 到 Photoshop（PSD）文件，Aspose.PSD for Java 可以轻松完成此任务。在本教程中，您将学习如何加载 PSD、编辑其图案叠加设置并保存结果——全部使用清晰、可直接用于生产的代码。完成后，您将了解图案叠加在品牌化、纹理创建和动态图像生成中的实用价值。
@@ -276,11 +272,3 @@ A: 可以，临时许可证可通过 [Aspose 临时许可证页面](https://purc
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [How to Add Fill: Add Color Fill Layer to PSD Files using Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

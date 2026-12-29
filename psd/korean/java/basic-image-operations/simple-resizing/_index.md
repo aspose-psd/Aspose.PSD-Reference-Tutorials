@@ -58,10 +58,6 @@ url: /ko/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용한 간단한 리사이징 – Java 이미지 조작 라이브러리
 
 ## 소개
@@ -202,10 +198,3 @@ A: 질문을 하고 커뮤니티와 경험을 공유하려면 [Aspose.PSD forum]
 - [Java 이미지 리사이즈 - Aspose.PSD for Java의 Resize Type 열거형 사용](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java를 사용하여 PSD를 PNG로 변환하고 비례적으로 리사이즈하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

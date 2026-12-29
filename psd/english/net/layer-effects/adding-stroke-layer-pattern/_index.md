@@ -7,10 +7,6 @@ weight: 13
 url: /net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Stroke Layer with Pattern in Aspose.PSD for .NET
 
 ## Introduction
@@ -150,10 +146,3 @@ A4: Absolutely, Aspose.PSD for .NET provides robust support for batch processing
 ### Q5: Where can I seek assistance or participate in the community discussions?
 
 A5: Visit the [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) for support and community interactions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

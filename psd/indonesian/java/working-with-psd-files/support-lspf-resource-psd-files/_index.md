@@ -7,10 +7,6 @@ weight: 14
 url: /id/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Sumber Daya Lspf dalam File PSD menggunakan Java
 
 ## Perkenalan
@@ -188,9 +184,3 @@ Jika Anda tidak memverifikasi perubahannya, ada risiko bahwa pengaturan tersebut
 
 ### Bisakah saya membatalkan perubahan yang dilakukan pada LspfResource setelah menyimpan file?  
 Setelah file disimpan, membatalkan perubahan secara langsung tidak dapat dilakukan. Namun, Anda dapat memuat ulang file asli dan menerapkan kembali perubahan sesuai kebutuhan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

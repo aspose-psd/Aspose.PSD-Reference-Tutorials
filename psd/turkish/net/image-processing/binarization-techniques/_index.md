@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te İkilileştirme Teknikleri
 
 ## giriiş
@@ -110,9 +106,3 @@ Cevap3: Önbelleğe alma, görüntü verilerini bellekte depolayarak performans�
 ### S5: Aspose.PSD'nin deneme sürümü mevcut mu?
 
  A5: Evet, erişebilirsiniz[ücretsiz deneme](https://releases.aspose.com/)Satın alma işlemi yapmadan önce Aspose.PSD'nin özelliklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

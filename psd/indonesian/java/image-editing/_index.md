@@ -40,10 +40,6 @@ url: /id/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggabungkan Gambar – Pengeditan Gambar
 
 ## Pendahuluan
@@ -142,15 +138,8 @@ A: Gunakan API streaming, segera buang objek menengah, dan batasi ukuran kanvas 
 **Diuji Dengan:** Aspose.PSD for Java 24.12  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menerapkan Efek Overlay di Aspose.PSD untuk Java](/psd/java/image-editing/color-overlay-effect/)
 - [Potong Gambar dengan Persegi Panjang di Aspose.PSD untuk Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Buat Metadata XMP dengan Aspose.PSD untuk Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

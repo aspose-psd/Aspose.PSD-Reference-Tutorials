@@ -39,10 +39,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 轉換為 PNG 並在 Java 中建立向量遮罩 – PSD 檔案中的 Vmsk 資源
 
 ## 簡介
@@ -243,11 +239,3 @@ A: 免費評估授權可用於開發與測試。正式上線時則需購買商�
 - [在 Java 中匯出支援圖層遮罩的 PSD 為 PNG](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 PNG 並等比例調整大小](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [使用顏色覆蓋將 PSD 轉換為 PNG – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

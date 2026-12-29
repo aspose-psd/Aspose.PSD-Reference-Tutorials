@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование дуг с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### Вопрос 5: Могу ли я бесплатно попробовать Aspose.PSD для .NET перед покупкой?
 
  A5: Да, вы можете скачать бесплатную пробную версию.[здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

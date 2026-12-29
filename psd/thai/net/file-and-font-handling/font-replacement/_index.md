@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนแบบอักษรใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -100,9 +96,3 @@ A4: ในขณะที่บทช่วยสอนมุ่งเน้น�
 ### คำถามที่ 5: Aspose.PSD รองรับการเปลี่ยนแบบอักษรสำหรับเลเยอร์ข้อความที่มีเอฟเฟกต์เลเยอร์หรือไม่
 
 A5: ใช่ Aspose.PSD สำหรับ .NET รองรับการแทนที่แบบอักษรสำหรับเลเยอร์ข้อความที่มีเอฟเฟกต์เลเยอร์ ทำให้มั่นใจได้ถึงการจัดการแบบอักษรที่ครอบคลุม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /el/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ομάδας επιπέδων PSD σε εικόνα χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -125,9 +121,3 @@ contentFolder.save(outputDir + "content.png", new PngOptions());
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.PSD για Java;
  Μπορείτε να αποκτήσετε μια προσωρινή άδεια από το[Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/). Αυτό θα σας επιτρέψει να δοκιμάσετε την πλήρη λειτουργικότητα της βιβλιοθήκης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

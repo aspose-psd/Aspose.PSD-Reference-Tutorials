@@ -8,10 +8,6 @@ url: /zh/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 中添加色阶调整图层
 
 ## 介绍
@@ -133,10 +129,3 @@ im.save(psdPathAfterChange);
 **最后更新：** 2026-03-07  
 **测试环境：** Aspose.PSD 最新版本（Java）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/text-and-font-manipulation/replace-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка замены отсутствующих шрифтов в Aspose.PSD для .NET
 
 ## Введение
@@ -81,9 +77,3 @@ using (PsdImage image = (PsdImage)Image.Load(sourceFileName, new PsdLoadOptions(
 ### Вопрос 5: Где я могу найти подробную документацию для Aspose.PSD?
 
  A5: обратитесь к подробному[документация](https://reference.aspose.com/psd/net/) для более глубокого понимания функций Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /es/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un lienzo de imagen y agregar una firma en Java
 
 ## Introducción
@@ -199,11 +195,3 @@ Al seguir estos pasos has aprendido **cómo dibujar un lienzo de imagen y agrega
 - [Dibujar y guardar un rectángulo en un PSD usando Aspose.PSD para Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionar imagen con Aspose.PSD para Java – Dibujar formas y operaciones básicas de imagen](/psd/java/basic-image-operations/)
 - [Patrón de superposición PSD: agregar efectos con Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

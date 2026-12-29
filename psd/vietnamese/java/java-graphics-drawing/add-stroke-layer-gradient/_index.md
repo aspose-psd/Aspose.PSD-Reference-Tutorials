@@ -67,10 +67,6 @@ url: /vi/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo gradient stroke java với Aspose.PSD
 
 ## Giới thiệu
@@ -276,11 +272,3 @@ Bạn giờ đã có một giải pháp hoàn chỉnh, từ đầu đến cuối
 - [Tạo lớp tô màu Gradient PSD với Java sử dụng Aspose.PSD – Thêm lớp Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Cách tạo hiệu ứng Gradient hình tròn trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Cách thay đổi màu đường viền Java bằng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

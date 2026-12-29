@@ -16,10 +16,6 @@ url: /sv/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PSD som PNG med kontureffekt och färgfyllning – Java
 
 ## Introduktion
@@ -158,10 +154,3 @@ A: En gratis provversion finns tillgänglig för utvärdering. Full funktionalit
 **Senast uppdaterad:** 2026-04-03  
 **Testad med:** Aspose.PSD 24.12 för Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

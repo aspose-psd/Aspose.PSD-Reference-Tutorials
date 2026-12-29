@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterst체tzung des Outer-Glow-Effekts in Aspose.PSD f체r .NET
 
 ## Einf체hrung
@@ -120,9 +116,3 @@ A1: Ja, Aspose.PSD unterst체tzt eine breite Palette von .NET-Frameworks und gew�
 ### F5: Kann ich Aspose.PSD f체r .NET kaufen?
 
  A5: Ja, informieren Sie sich 체ber die Lizenzierungsoptionen und t채tigen Sie Ihren Kauf[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

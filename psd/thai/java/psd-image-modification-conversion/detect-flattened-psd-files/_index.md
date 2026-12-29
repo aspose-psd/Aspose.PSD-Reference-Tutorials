@@ -8,10 +8,6 @@ url: /th/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับ PSD ที่ทำให้แบนโดยใช้ Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -116,10 +112,3 @@ System.out.println(psdImage.isFlatten());
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

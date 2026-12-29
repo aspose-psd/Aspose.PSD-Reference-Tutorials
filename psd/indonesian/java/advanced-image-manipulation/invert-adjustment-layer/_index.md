@@ -50,10 +50,6 @@ url: /id/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose.PSD untuk Menambahkan Lapisan Penyesuaian Invert di Java
 
 ## Pendahuluan
@@ -155,11 +151,6 @@ A: Minta lisensi sementara [temporary license request page](https://purchase.a
 **Diuji Dengan:** Aspose.PSD 24.12 for Java  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -190,11 +181,3 @@ im.save(outputPath);
 - [Tambahkan Lapisan Penyesuaian Level ke File PSD dengan Aspose.PSD untuk Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Cara Menambahkan Adjustment Layer – Channel Mixer di PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Cara Mengedit PSD - Tambahkan Curves Adjustment Layer Menggunakan Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

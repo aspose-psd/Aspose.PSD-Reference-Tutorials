@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -113,9 +109,3 @@ Câu trả lời 2: Có, Aspose.PSD có thể được sử dụng cho cả mụ
 ### Câu hỏi 5: Tôi có thể xin giấy phép tạm thời cho Aspose.PSD không?
 
 A5: Có, bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

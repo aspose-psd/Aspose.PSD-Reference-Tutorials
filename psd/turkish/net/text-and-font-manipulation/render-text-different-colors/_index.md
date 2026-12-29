@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile PSD Dosyalarında Metin Oluşturmada Uzmanlaşma
 
 ## giriiş
@@ -82,9 +78,3 @@ C1: Evet, Aspose.PSD for .NET herhangi bir .NET uygulamasıyla sorunsuz çalış
 ### S5: Aspose.PSD for .NET için geçici lisanslar mevcut mu?
 
  Cevap5: Evet, geçici lisansa ihtiyacınız varsa alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

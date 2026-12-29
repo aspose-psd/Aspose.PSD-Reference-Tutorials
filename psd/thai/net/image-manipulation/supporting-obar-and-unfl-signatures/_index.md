@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/image-manipulation/supporting-obar-and-unfl-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับลายเซ็น ObAr และ UnFl ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -125,9 +121,3 @@ Console.WriteLine("SupportOfObArAndUnFlSignatures executed successfully");
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถซื้อ Aspose.PSD ได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

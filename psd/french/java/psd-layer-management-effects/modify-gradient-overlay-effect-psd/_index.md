@@ -17,10 +17,6 @@ url: /fr/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le superposition de dégradé Java – Modifier l'effet de superposition de dégradé dans un PSD avec Java
 
 ## Introduction
@@ -195,10 +191,3 @@ R : Une licence d'évaluation gratuite suffit pour les tests, mais une licence
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.PSD pour Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ru/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте корректирующий слой кривых в PSD с помощью Java
 
 ## Введение
@@ -100,9 +96,3 @@ Aspose.PSD — это библиотека для обработки PSD-фай�
 Абсолютно! Aspose.PSD позволяет манипулировать различными типами слоев в файлах PSD.
 ### Где я могу найти дополнительную документацию?
  Для получения подробной документации посетите[Aspose.PSD для документации Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

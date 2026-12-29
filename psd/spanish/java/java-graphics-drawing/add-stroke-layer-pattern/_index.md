@@ -82,10 +82,6 @@ url: /es/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un patrón a una capa en Java
 
 ## Introducción
@@ -289,10 +285,3 @@ Ahora has aprendido cómo agregar un patrón a una capa en Java usando Aspose.PS
 - [Renderizar capa de relleno de patrón PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Superposición de patrón PSD: agregar efectos con Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cómo cambiar el color del trazo en Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

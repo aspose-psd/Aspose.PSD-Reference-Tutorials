@@ -45,10 +45,6 @@ url: /el/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε BMP χρησιμοποιώντας ροή στο Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -200,12 +196,3 @@ image.save(desName);
 - [Φόρτωση Εικόνων από Ροή με Aspose.PSD για Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Αποθήκευση Εικόνων σε Ροή με Aspose.PSD για Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Δημιουργία Εικόνας ορίζοντας Διαδρομή στο Aspose.PSD για Java](/psd/java/image-editing/create-image-by-setting-path/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

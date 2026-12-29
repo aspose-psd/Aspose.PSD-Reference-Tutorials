@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Gaussian ve Wiener Filtrelerini Uygulama
 
 ## giriiş
@@ -116,10 +112,3 @@ A2: Yarıçap boyutu, filtrenin üzerinde çalışacağı alanı belirlerken, d�
 ### S5: Aspose.PSD'nin ücretsiz deneme sürümü mevcut mu?
 
  Cevap5: Evet, Aspose.PSD'nin özelliklerini aşağıdaki dosyayı indirerek keşfedebilirsiniz.[ücretsiz deneme sürümü](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /ru/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PSD‑изображения Java с указанием пути с Aspose.PSD
 
 ## Введение
@@ -226,15 +222,8 @@ A: Вы можете получить временную лицензию для
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать изображение с использованием потока в Aspose.PSD для Java](/psd/java/image-editing/create-image-using-stream/)
 - [Простое изменение размера с Aspose.PSD – библиотека Java для обработки изображений](/psd/java/basic-image-operations/simple-resizing/)
 - [Проверка прозрачности изображения Java с Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

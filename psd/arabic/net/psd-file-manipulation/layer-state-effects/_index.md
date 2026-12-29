@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تأثيرات حالة الطبقة في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -88,9 +84,3 @@ psdImage.Save(outputFile);
 ### س5: هل تحتاج إلى دعم أو لديك أسئلة؟
 
  ج5: انضم إلى[منتدى المجتمع Aspose.PSD](https://forum.aspose.com/c/psd/34) للحصول على المساعدة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

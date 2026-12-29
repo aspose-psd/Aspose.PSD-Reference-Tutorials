@@ -67,10 +67,6 @@ url: /ar/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق مرشحات موشن وينر باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -204,11 +200,3 @@ image.save(destName, new GifOptions());
 
 - [تحويل PSD إلى GIF - تطبيق مرشحات Gaussian و Wiener للصور الملونة باستخدام Aspose.PSD للـ Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [كيفية تحويل PSD إلى GIF باستخدام Aspose.PSD للـ Java – ضغط فقدان الجودة](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

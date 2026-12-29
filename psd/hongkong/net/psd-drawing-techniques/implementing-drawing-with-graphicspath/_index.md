@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用 GraphicsPath 實作繪圖
 
 ## 介紹
@@ -108,9 +104,3 @@ A4：是的，Aspose.PSD for .NET 提供了處理 Photoshop 檔案中的圖層�
 ### Q5：在哪裡可以找到 Aspose.PSD for .NET 的文件？
 
  A5：文件可用[這裡](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

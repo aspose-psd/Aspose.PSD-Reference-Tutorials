@@ -55,10 +55,6 @@ url: /ru/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование PSD в GIF: применение гауссовых и винеровских фильтров для цветных изображений с Aspose.PSD для Java
 
 ## Введение
@@ -208,11 +204,3 @@ A: Посетите [форум Aspose.PSD](https://forum.aspose.com/c/psd/34) �
 - [Java Image Processing Tutorial – Gaussian & Wiener Filters](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Save Images to Disk with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

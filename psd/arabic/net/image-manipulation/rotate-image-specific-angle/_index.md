@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/image-manipulation/rotate-image-specific-angle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير صورة بزاوية محددة في Aspose.PSD لـ .NET
 
 إذا كنت تتعمق في عالم معالجة الصور باستخدام .NET، فإن Aspose.PSD يوفر حلاً قويًا. في هذا البرنامج التعليمي، سنرشدك خلال عملية تدوير الصورة بزاوية معينة باستخدام Aspose.PSD. قبل أن نتعمق في الخطوات، دعونا نهيئ المسرح بمقدمة.
@@ -110,9 +106,3 @@ A3: على الرغم من أن التخزين المؤقت للبيانات ل�
 ### س5: هل يمكنني تجربة Aspose.PSD قبل الشراء؟
 
  ج5: بالتأكيد! الاستيلاء على الخاص بك[تجربة مجانية](https://releases.aspose.com/)لاستكشاف إمكانيات المكتبة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

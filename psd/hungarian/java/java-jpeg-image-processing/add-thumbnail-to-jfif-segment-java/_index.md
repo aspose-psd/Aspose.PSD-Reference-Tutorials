@@ -73,10 +73,6 @@ url: /hu/java/java-jpeg-image-processing/add-thumbnail-to-jfif-segment-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá bélyegképet a JFIF szegmenshez Java-ban
 
 ## Bevezetés
@@ -209,10 +205,3 @@ A: Támogatásért látogassa meg az [Aspose.PSD fórumot](https://forum.aspose.
 - [IOPA erőforrás hozzáadása PSD fájlokhoz az Aspose PSD for Java használatával](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Aláírás hozzáadása képekhez – Kép rajzolása vászonra az Aspose.PSD for Java-val](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Kép forgatása meghatározott szögben az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

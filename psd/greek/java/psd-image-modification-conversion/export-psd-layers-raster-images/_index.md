@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή στρωμάτων PSD σε PNG χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -123,13 +119,6 @@ for (int i = 0; i < psdImage.getLayers().length; i++) {
 
 ### Πού μπορώ να αγοράσω άδεια για το Aspose.PSD;
 Μπορείτε εύκολα να αγοράσετε άδεια για το Aspose.PSD από τη σελίδα αγοράς [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

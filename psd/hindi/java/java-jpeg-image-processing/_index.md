@@ -49,10 +49,6 @@ url: /hi/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.PSD के साथ EXIF थंबनेल जोड़ें
 
 ## परिचय
@@ -169,11 +165,3 @@ A: हां, आप प्रोग्रामेटिक रूप से �
 - [Java में JPEG इमेज अभिविन्यास ऑटो‑करेक्ट करें](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में XMP मेटाडेटा बनाएं](/psd/java/image-editing/create-xmp-metadata/)
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शेप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

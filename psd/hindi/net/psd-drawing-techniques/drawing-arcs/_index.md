@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ आर्क्स बनाना
 
 ## परिचय
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### प्रश्न 5: क्या मैं खरीदने से पहले .NET के लिए Aspose.PSD को निःशुल्क आज़मा सकता हूँ?
 
  A5: हाँ, आप एक निःशुल्क परीक्षण डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

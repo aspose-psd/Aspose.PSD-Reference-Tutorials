@@ -7,10 +7,6 @@ weight: 17
 url: /pt/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leia todas as tags EXIF em Java
 
 ## Introdução
@@ -71,9 +67,3 @@ Aspose.PSD para Java é uma biblioteca Java usada para processar e manipular arq
  Visite o fórum Aspose.PSD[aqui](https://forum.aspose.com/c/psd/34) para qualquer dúvida de suporte.
 ### Preciso de uma licença para usar Aspose.PSD para Java?
  Sim, você pode comprar uma licença[aqui](https://purchase.aspose.com/buy) ou obtenha uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

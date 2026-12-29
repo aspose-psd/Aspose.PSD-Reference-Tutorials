@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนโหมดการผสมเลเยอร์ในเอฟเฟกต์ Gradient Overlay
 
 ## บทนำ
@@ -134,10 +130,3 @@ A: ขึ้นอยู่กับเอฟเฟกต์ที่ต้อ�
 **อัปเดตล่าสุด:** 2026-03-07  
 **ทดสอบกับ:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

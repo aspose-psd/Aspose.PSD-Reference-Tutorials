@@ -38,10 +38,6 @@ url: /pt/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar retângulo em PSD com Aspose.PSD para Java
 
 ## Introdução
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais relacionados
 
 - [Como desenhar formas Java – Operações básicas de imagem](/psd/java/basic-image-operations/)
 - [Redimensionamento simples com Aspose.PSD – Biblioteca de manipulação de imagens Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Recortar imagem por retângulo no Aspose.PSD para Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

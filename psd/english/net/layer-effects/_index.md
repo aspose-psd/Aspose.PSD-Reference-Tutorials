@@ -7,10 +7,6 @@ weight: 29
 url: /net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layer Effects
 
 ## Introduction
@@ -60,9 +56,3 @@ Enhance your images with Aspose.PSD for .NET! Learn to support shadow effects st
 Learn how to adjust shadow effect opacity in Aspose.PSD for .NET with this comprehensive tutorial.
 ### [Working with Blend Modes in Aspose.PSD for .NET](./working-with-blend-modes/)
 Explore the power of blend modes in Aspose.PSD for .NET. This tutorial guides you through applying various blend modes with step-by-step examples.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

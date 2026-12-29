@@ -69,10 +69,6 @@ url: /ru/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение порога Отсу на Java с Aspose.PSD
 
 ## Введение
@@ -156,8 +152,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Распространённые проблемы и решения
 
 - **Memory‑out‑of‑bounds errors** – Убедитесь, что вызываете `cache()` для больших слоёв перед обработкой; это заставляет Aspose.PSD использовать потоковый подход.  
@@ -196,8 +190,3 @@ Aspose.PSD for Java — коммерческая библиотека, но вы
 - [Приведение изображения к градации серого с помощью Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Учебник по обработке изображений на Java — Регулировка яркости изображения с Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Как корректировать гамму в обработке изображений на Java с Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

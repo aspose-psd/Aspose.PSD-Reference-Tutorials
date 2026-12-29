@@ -55,10 +55,6 @@ url: /ja/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDの編集方法: Javaでテキストレイヤーのバウンドボックスを調整
 
 ## はじめに
@@ -211,10 +207,3 @@ A: はい！無料トライアルは [Aspose website](https://releases.aspose.co
 - [Aspose.PSD for Java を使用した PSD テキストレイヤーの編集方法](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Java を使用して PSD ファイルにランタイムでテキストレイヤーを追加する方法](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Java を使用して PSD ファイルで回転テキストレイヤーをレンダリングする方法](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

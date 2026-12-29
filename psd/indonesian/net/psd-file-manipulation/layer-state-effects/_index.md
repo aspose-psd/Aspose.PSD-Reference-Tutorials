@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Efek Status Lapisan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -88,9 +84,3 @@ Selamat! Anda telah berhasil bekerja dengan Layer State Effects di Aspose.PSD un
 ### Q5: Butuh dukungan atau punya pertanyaan?
 
  A5: Bergabunglah dengan[Forum komunitas Aspose.PSD](https://forum.aspose.com/c/psd/34) untuk bantuan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

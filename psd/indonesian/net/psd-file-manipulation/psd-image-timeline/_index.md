@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Garis Waktu Gambar PSD di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -86,9 +82,3 @@ A1: Tidak, Aspose.PSD dirancang khusus untuk aplikasi .NET.
 ### Q5: Butuh bantuan atau punya pertanyaan?
 
  A5: Kunjungi forum komunitas Aspose.PSD[Di Sini](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

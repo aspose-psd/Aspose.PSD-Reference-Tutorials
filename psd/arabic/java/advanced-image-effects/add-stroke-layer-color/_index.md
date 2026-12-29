@@ -73,10 +73,6 @@ url: /ar/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء طبقة حد Java باستخدام Aspose.PSD
 
 ## مقدمة
@@ -247,11 +243,3 @@ im.save(exportPath);
 - [كيفية تغيير لون الحد Java باستخدام Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [كيفية إضافة ظل في PSD باستخدام Java – تأثيرات الطبقة المتقدمة](/psd/java/advanced-psd-layer-features-effects/)
 - [تراكب نمط PSD: إضافة تأثيرات مع Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

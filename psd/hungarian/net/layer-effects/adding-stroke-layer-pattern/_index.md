@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körvonalas réteg hozzáadása mintával az Aspose.PSD for .NET-hez
 
 ## Bevezetés
@@ -150,9 +146,3 @@ Gratulálok! Sikeresen megtanulta, hogyan adhat hozzá mintázatú körvonalrét
 ### 5. kérdés: Hol kérhetek segítséget vagy vehetek részt a közösségi megbeszéléseken?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) támogatásért és közösségi interakciókért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

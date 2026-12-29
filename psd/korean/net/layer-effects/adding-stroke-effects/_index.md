@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 레이어에 획 효과 추가
 
 ## 소개
@@ -115,9 +111,3 @@ A4: 예, 여러 PSD 파일을 반복하고 유사한 접근 방식을 사용하�
 ### Q5: Aspose.PSD를 구매하기 전에 평가판을 사용할 수 있나요?
 
  A5: 물론이죠! 잡아[무료 평가판](https://releases.aspose.com/) 구매하기 전에 Aspose.PSD의 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

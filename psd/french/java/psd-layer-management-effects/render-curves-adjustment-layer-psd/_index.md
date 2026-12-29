@@ -15,10 +15,6 @@ url: /fr/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu du calque de courbes Java – Ajuster le calque de réglage des courbes dans les fichiers PSD
 
 ## Introduction
@@ -169,10 +165,3 @@ R : Absolument — encapsulez la logique de chargement et de modification dans
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.PSD pour Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

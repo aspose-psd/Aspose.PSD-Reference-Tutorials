@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern des Schlagschatteneffekts in Aspose.PSD für .NET
 
 ## Einführung
@@ -118,9 +114,3 @@ A2: Auf jeden Fall! Passen Sie den Code gerne an Ihre spezifischen Anforderungen
 ### F5: Wie kann ich Support oder Hilfe zu Aspose.PSD für .NET erhalten?
 
  A5: Besuchen Sie das Aspose.PSD-Forum[Hier](https://forum.aspose.com/c/psd/34) um mit der Community in Kontakt zu treten und Expertenrat einzuholen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

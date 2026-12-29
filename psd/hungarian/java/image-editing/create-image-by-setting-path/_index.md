@@ -36,10 +36,6 @@ url: /hu/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD kép létrehozása Java-ban útvonal beállításával az Aspose.PSD segítségével
 
 ## Bevezetés
@@ -227,14 +223,8 @@ A: Ideiglenes licencet a tesztelési célokra szerezhet [itt](https://purchase.a
 **Tesztelve ezzel:** Aspose.PSD 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Kép létrehozása stream használatával az Aspose.PSD for Java-ban](/psd/java/image-editing/create-image-using-stream/)
 - [Egyszerű átméretezés az Aspose.PSD‑vel – Java képmódosító könyvtár](/psd/java/basic-image-operations/simple-resizing/)
 - [Kép átlátszóságának ellenőrzése Java-ban az Aspose.PSD segítségével](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

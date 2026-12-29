@@ -41,10 +41,6 @@ url: /el/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PSD σε PNG – Φόρτωση Εικόνων από Ροή (Java)
 
 ## Εισαγωγή
@@ -168,9 +164,3 @@ A: Επισκεφθείτε τη [σελίδα αγοράς](https://purchase.as
 - [Αποθήκευση Εικόνων σε Ροή με Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Αποθήκευση Εικόνων σε Δίσκο με Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Μετατροπή PSD σε Μορφές Ραστερ Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

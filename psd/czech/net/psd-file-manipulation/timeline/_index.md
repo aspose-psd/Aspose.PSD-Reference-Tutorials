@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s časovou osou v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -114,9 +110,3 @@ A2: Třída Timeline je speciálně navržena pro obrázky PSD. Informace o mani
 ### Q5: Jaké jsou hlavní výhody používání Aspose.PSD pro .NET?
 
 Odpověď 5: Aspose.PSD for .NET nabízí pokročilé možnosti zpracování obrazu, manipulaci se soubory PSD a vysoce výkonné vykreslování.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

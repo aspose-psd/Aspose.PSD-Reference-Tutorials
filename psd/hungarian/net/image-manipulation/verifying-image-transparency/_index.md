@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A kép átlátszóságának ellenőrzése az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -97,9 +93,3 @@ Gratulálok! Sikeresen megtanulta, hogyan ellenőrizheti a kép átlátszóság�
 ### 5. kérdés: Kipróbálhatom ingyenesen az Aspose.PSD-t a vásárlás előtt?
 
 5. válasz: Igen, felfedezheti az ingyenes próbaverziót[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng hồ sơ ICC để chuyển đổi màu trong Aspose.PSD
 
 ## Introduction
@@ -134,13 +130,6 @@ A: Xem trang web ICC, trang tài nguyên màu của Adobe, hoặc các thư vi�
 
 **Q: Lợi ích của việc sử dụng hồ sơ ICC trong chuyển đổi màu là gì?**  
 A: Chúng đảm bảo màu sắc nhất quán trên các thiết bị khác nhau, đơn giản hoá tự động hoá quy trình làm việc, và giảm công sức khớp màu thủ công.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm tra với:** Aspose.PSD for Java (latest)  

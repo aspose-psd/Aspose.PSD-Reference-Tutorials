@@ -7,10 +7,6 @@ weight: 15
 url: /ar/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصورة حسب المستطيل في Aspose.PSD لـ Java
 
 ## مقدمة
@@ -111,9 +107,3 @@ rasterImage.save(destName, new JpegOptions());
 ### س5: ما هي تنسيقات الصور المدعومة للاقتصاص في Aspose.PSD لـ Java؟
 
 ج5: يدعم Aspose.PSD for Java تنسيقات صور متنوعة، بما في ذلك PSD وPNG وJPEG والمزيد.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

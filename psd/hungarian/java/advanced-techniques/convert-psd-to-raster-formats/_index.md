@@ -15,10 +15,6 @@ url: /hu/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -171,10 +167,3 @@ A5: Látogassa meg az [Aspose.PSD fórumot](https://forum.aspose.com/c/psd/34) t
 **Legutóbb frissítve:** 2026-05-04  
 **Tesztelt verzió:** Aspose.PSD for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

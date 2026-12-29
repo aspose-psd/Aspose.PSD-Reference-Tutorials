@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de fichiers PSD
 
 ## Introduction
@@ -83,9 +79,3 @@ Apprenez à recadrer des fichiers PSD sans effort à l'aide d'Aspose.PSD pour .N
 Explorez l'art du recadrage de fichiers PSD dans .NET avec Aspose.PSD, une boîte à outils polyvalente. Élevez votre jeu de manipulation d’images sans effort.
 ### [Exportation d'images dans un environnement multithread avec Aspose.PSD pour .NET](./export-images-multi-thread/)
 Améliorez le traitement des images .NET avec Aspose.PSD : exportez des images dans un environnement multithread. Améliorez les performances et l’efficacité sans effort.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

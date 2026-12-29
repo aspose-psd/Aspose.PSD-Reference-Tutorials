@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中轉換為 PNG 時裁剪 PSD 文件
 
 ## 介紹
@@ -83,9 +79,3 @@ A4：如果您需要臨時許可證，您可以獲得一個[這裡](https://purc
 ### Q5：文件中有可用的範例或教學嗎？
 
  A5：是的，您可以找到全面的文件和範例[這裡](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

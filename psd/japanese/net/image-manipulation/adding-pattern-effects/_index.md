@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像にパターン効果を追加する
 
 ## 導入
@@ -114,9 +110,3 @@ A4: パターンの寸法は柔軟なので、さまざまなサイズのパタ�
 ### Q5: Aspose.PSD for .NET を商用プロジェクトで使用できますか?
 
 A5: はい、Aspose.PSD for .NETは商用プロジェクトでも使用できます。ライセンスの詳細については、[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

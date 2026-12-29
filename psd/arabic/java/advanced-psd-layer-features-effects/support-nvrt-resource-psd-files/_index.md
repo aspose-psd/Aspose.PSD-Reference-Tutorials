@@ -52,10 +52,6 @@ url: /ar/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف PSD واستخراج مورد Nvrt من طبقات تعديل الانعكاس باستخدام Java
 
 ## إجابات سريعة
@@ -195,11 +191,3 @@ Assert.isNotNull(nvrtResource);
 - [مكتبة معالجة الصور Java: طبقة الانعكاس باستخدام Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [إضافة طبقة تعديل المستوى إلى ملفات PSD باستخدام Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [قراءة طبقات PSD مع Aspose.PSD for Java – استخدام محمل بيانات خام مخصص](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

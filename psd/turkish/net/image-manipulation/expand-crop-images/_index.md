@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntüleri Genişletme ve Kırpma
 
 ## giriiş
@@ -104,9 +100,3 @@ Cevap1: Evet, Aspose.PSD, JPEG, PNG, GIF ve daha fazlasını içeren çok çeşi
 ### S5: Aspose.PSD for .NET'i nereden satın alabilirim?
 
  Cevap5: Kütüphaneyi şu adresten satın alabilirsiniz:[Aspose.PSD Satın Alma Sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

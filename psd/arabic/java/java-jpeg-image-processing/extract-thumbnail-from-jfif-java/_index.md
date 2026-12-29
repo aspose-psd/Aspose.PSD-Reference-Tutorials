@@ -71,10 +71,6 @@ url: /ar/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الصورة المصغرة من JFIF في Java
 
 ## مقدمة
@@ -202,11 +198,3 @@ if (exif != null) {
 - [معالجة صور JPEG في Java](/psd/java/java-jpeg-image-processing/)
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال والعمليات الأساسية على الصور](/psd/java/basic-image-operations/)
 - [كيفية إجراء تغيير حجم بسيط باستخدام Aspose.PSD – مكتبة معالجة الصور في Java](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

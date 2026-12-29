@@ -75,10 +75,6 @@ url: /nl/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helderheid van een afbeelding aanpassen met Aspose.PSD voor Java
 
 ## Introductie
@@ -232,11 +228,3 @@ A: Zeker. Na het aanpassen van de helderheid kun je `adjustContrast`, `adjustSat
 - [Afbeeldingsverwerking Java Bibliotheek: Laag inverteren met Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Afbeelding converteren naar grijswaarden met Aspose.PSD voor Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Hoe een afbeelding draaien op een specifieke hoek met Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

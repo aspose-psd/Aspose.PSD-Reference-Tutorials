@@ -57,10 +57,6 @@ url: /cs/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna barvy stínu v Javě s Aspose.PSD pro Java
 
 ## Úvod
@@ -203,15 +199,8 @@ A: Připojte se k komunitnímu fóru [zde](https://forum.aspose.com/c/psd/34) pr
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Java Image Manipulation - Add Effects at Runtime with Aspose.PSD for Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Save PSD as PNG and Apply Rendering Drop Shadow in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Blur Image Java with Aspose.PSD – Add Blur Effect](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

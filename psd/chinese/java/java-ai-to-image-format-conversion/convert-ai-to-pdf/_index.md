@@ -60,10 +60,6 @@ url: /zh/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 AI 转换为 PDF（Java）
 
 ## 介绍
@@ -198,10 +194,3 @@ A: 在调用 `save()` 之前使用 `PdfOptions.getMetadata()` 添加标题、作
 - [Java 图像转换 – 将 AI 文件转换为多种格式](/psd/java/java-ai-to-image-format-conversion/)
 - [在 Java 中将 Illustrator 转换为 PNG – Aspose.PSD 指南](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [在 Java 中将 PSD 保存为 PDF – 使用 Aspose.PSD 将 PSB 转换为 PDF](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

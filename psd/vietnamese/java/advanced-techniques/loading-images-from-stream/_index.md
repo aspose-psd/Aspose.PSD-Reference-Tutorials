@@ -41,10 +41,6 @@ url: /vi/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSD sang PNG – Tải hình ảnh từ luồng (Java)
 
 ## Giới thiệu
@@ -168,9 +164,3 @@ A: Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để mua Aspos
 - [Lưu hình ảnh vào luồng với Aspose.PSD cho Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Lưu hình ảnh vào đĩa với Aspose.PSD cho Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

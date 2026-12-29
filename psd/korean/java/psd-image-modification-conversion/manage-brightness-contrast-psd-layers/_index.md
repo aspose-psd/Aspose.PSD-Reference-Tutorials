@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 밝기 조정 PSD Java – 밝기 및 대비 관리
 
 ## 소개
@@ -157,10 +153,3 @@ A: 그들의 [support forum](https://forum.aspose.com/c/psd/34)에서 Aspose.PSD
 **마지막 업데이트:** 2026-03-28  
 **테스트 대상:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

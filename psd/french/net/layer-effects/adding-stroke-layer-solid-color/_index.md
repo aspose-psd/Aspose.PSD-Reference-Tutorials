@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un calque de trait avec une couleur unie dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -136,9 +132,3 @@ A2 : Absolument ! Aspose.PSD pour .NET est un produit commercial et vous pouvez 
 ### Q5 : Comment puis-je obtenir une assistance pour Aspose.PSD pour .NET ?
 
  A5 : Visitez le[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour demander de l'aide et entrer en contact avec la communauté.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

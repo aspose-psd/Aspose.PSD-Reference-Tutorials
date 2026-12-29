@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Efek Bayangan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -115,9 +111,3 @@ A2: Ya, Aspose.PSD untuk .NET mendukung berbagai format file PSD, memastikan kom
 ### Q5: Dapatkah saya mencoba Aspose.PSD untuk .NET secara gratis sebelum membeli?
 
  A5: Ya, Anda dapat mengunduh versi uji coba gratis dari[halaman rilis](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

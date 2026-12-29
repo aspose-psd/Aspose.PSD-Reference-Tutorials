@@ -7,10 +7,6 @@ weight: 15
 url: /id/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pangkas Gambar dengan Rectangle di Aspose.PSD untuk Java
 
 ## Perkenalan
@@ -111,9 +107,3 @@ A1: Ya, Aspose.PSD untuk Java dapat diintegrasikan dengan berbagai kerangka kerj
 ### Q5: Apa saja format gambar yang didukung untuk dipotong di Aspose.PSD untuk Java?
 
 A5: Aspose.PSD untuk Java mendukung berbagai format gambar, termasuk PSD, PNG, JPEG, dan lainnya.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

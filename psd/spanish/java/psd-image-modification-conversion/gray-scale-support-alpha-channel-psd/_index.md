@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Soporte de escala de grises para el canal alfa en PSD - Java
 
 ## Introducción
@@ -139,13 +135,6 @@ R: Una licencia temporal elimina los límites de evaluación; de lo contrario, l
 **Última actualización:** 2026-03-26  
 **Probado con:** Aspose.PSD 24.12 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Preguntas frecuentes
 

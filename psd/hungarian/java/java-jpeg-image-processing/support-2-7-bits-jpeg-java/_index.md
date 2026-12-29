@@ -68,10 +68,6 @@ url: /hu/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képfeldolgozási útmutató: 2‑ és 7‑bit JPEG támogatás
 
 ## Bevezetés
@@ -183,11 +179,3 @@ A: Igen, letölthet egy [ingyenes próbát](https://releases.aspose.com/), hogy 
 - [Képfeldolgozás Java – JPEG-LS támogatás CMYK‑kel](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [PSD mentése JPEG‑ként és RGB szín támogatása az Aspose.PSD Java‑val](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Hogyan konvertáljunk PSD‑t raszter képformátumokra az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

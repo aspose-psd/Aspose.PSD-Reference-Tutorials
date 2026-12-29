@@ -31,10 +31,6 @@ url: /hi/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ जावा में इमेज ट्रांसपेरेंसी सत्यापित करें
 
 ## परिचय
@@ -162,15 +158,8 @@ Aspose.PSD के साथ जावा में इमेज ट्रां�
 **टेस्टेड विथ:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [जावा में शैप्स ड्रॉ कैसे करें – बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – जावा इमेज मैनीपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [जावा में इमेज रिसाइज़ – Aspose.PSD for Java में Resize Type Enumeration का उपयोग](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

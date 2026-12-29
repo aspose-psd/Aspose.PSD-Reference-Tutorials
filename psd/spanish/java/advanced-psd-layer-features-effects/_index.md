@@ -14,10 +14,6 @@ url: /es/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funciones y Efectos Avanzados de Capas PSD
 
 ## Introducción
@@ -147,10 +143,3 @@ La manipulación eficiente de archivos PSD es clave para mejorar tu flujo de tra
 **Última actualización:** 2026-05-04  
 **Probado con:** Aspose.PSD for Java 24.12 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

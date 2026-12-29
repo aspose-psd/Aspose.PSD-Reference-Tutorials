@@ -13,10 +13,6 @@ url: /ar/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقليل حجم ملف PSD عن طريق تسوية الطبقات – Aspose.PSD Java
 
 ## مقدمة
@@ -159,9 +155,3 @@ img.save(exportPath);
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.PSD 24.11 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

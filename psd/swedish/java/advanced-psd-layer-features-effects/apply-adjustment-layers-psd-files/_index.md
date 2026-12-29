@@ -76,10 +76,6 @@ url: /sv/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PSD till bild i Java – Tillämpa justeringslager med Aspose.PSD
 
 ## Introduktion
@@ -227,15 +223,8 @@ Grattis! Du vet nu hur du **convert PSD to image** och **apply adjustment layers
 **Tested With:** Aspose.PSD Java API (latest version)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Konvertera PSD till rasterbildformat med Aspose.PSD för Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Rendera exponeringjusteringslager i PSD‑filer – Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Tillämpa lager‑effekter i PSD‑filer med Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /vi/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD dưới dạng PNG với Interrupt Monitor trong Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -206,15 +202,8 @@ A: Chắc chắn; Aspose.PSD giữ lại các hồ sơ ICC được nhúng và �
 **Được kiểm tra với:** Aspose.PSD 23.12 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lưu PSD dưới dạng PNG và áp dụng Rendering Drop Shadow trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Xuất PSD sang PNG & Thêm lớp Regular mới bằng Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Hỗ trợ Interrupt Monitor trong tệp PSD - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

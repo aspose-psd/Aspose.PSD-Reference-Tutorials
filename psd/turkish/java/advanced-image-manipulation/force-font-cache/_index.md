@@ -72,10 +72,6 @@ url: /tr/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi Yazı Tipleriyle Kaydet ve Yazı Tipi Önbelleğini Zorla – Aspose.PSD Java
 
 ## Giriş
@@ -198,8 +194,6 @@ Artık **PSD'yi yazı tipleriyle kaydet** işlemini, yazı tipi önbelleğini zo
 **Test Edilen:** Aspose.PSD for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -223,11 +217,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Aspose.PSD for Java Kullanarak PSD Dosyalarındaki Eksik Yazı Tiplerini Değiştirme](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Java'da Aspose ile PSD'yi PNG Olarak Kaydetme ve Eksik Yazı Tiplerini Değiştirme](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Aspose.PSD for Java ile PSD Görüntüsü Oluşturma – Önbellek Yeniden Tahsisini Kontrol Etme](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /th/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สตรีม Java ปลอดภัยต่อเธรด – ซิงโครไนซ์รูทกับ Aspose.PSD
 
 ## บทนำ
@@ -150,13 +146,7 @@ A5: เพื่อรับไลเซนส์ชั่วคราว โป
 **ทดสอบกับ:** Aspose.PSD for Java (latest release)  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 - [โหลดภาพจากสตรีมด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [บันทึกภาพไปยังสตรีมด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [สร้างภาพโดยใช้สตรีมใน Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

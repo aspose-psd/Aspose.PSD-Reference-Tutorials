@@ -70,10 +70,6 @@ url: /tr/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Bradley Eşikleme Kullanarak Görüntüyü İkili Hale Getirme
 
 ## Giriş
@@ -197,15 +193,8 @@ C: Topluluk yardımı için [Aspose.PSD forumunu](https://forum.aspose.com/c/psd
 **Test edildi:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java Görüntü İşleme Eğitimi - Aspose.PSD for Java ile Bir Görüntünün Parlaklığını Ayarlama](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD ile Java Görüntü İşlemede Gamma Ayarlama](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java Görüntü İşleme Kütüphanesi: Aspose.PSD ile Katmanı Ters Çevirme](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

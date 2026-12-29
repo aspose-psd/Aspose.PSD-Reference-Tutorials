@@ -7,10 +7,6 @@ weight: 21
 url: /de/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-Dateibearbeitung
 
 ## Einführung
@@ -83,9 +79,3 @@ Erfahren Sie, wie Sie PSD-Dateien mit Aspose.PSD für .NET mühelos zuschneiden.
 Entdecken Sie die Kunst des Zuschneidens von PSD-Dateien in .NET mit Aspose.PSD, einem vielseitigen Toolkit. Verbessern Sie Ihre Bildbearbeitung mühelos.
 ### [Exportieren von Bildern in einer Multithread-Umgebung mit Aspose.PSD für .NET](./export-images-multi-thread/)
 Verbessern Sie die .NET-Bildverarbeitung mit Aspose.PSD: Exportieren Sie Bilder in einer Multithread-Umgebung. Steigern Sie mühelos Leistung und Effizienz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

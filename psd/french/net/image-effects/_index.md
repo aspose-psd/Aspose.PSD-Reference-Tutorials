@@ -7,12 +7,7 @@ weight: 25
 url: /fr/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effets d'image
-
 
 ## Introduction
 
@@ -32,7 +27,6 @@ Embarquez pour un voyage magique avec Aspose.PSD pour .NET pendant que nous vous
 
 Que vous soyez un développeur cherchant à améliorer vos compétences ou un concepteur cherchant à ajouter une touche supplémentaire à vos visuels, nos didacticiels Aspose.PSD pour .NET] sont votre passerelle vers la maîtrise des effets d'image. Plongez, explorez et transformez vos projets grâce à la puissance du traitement d’image dynamique.
 
-
 ## Tutoriels sur les effets d'image
 ### [Ajout d'effets au moment de l'exécution dans Aspose.PSD pour .NET](./add-effect-runtime/)
 Explorez les améliorations d'images dynamiques à l'aide d'Aspose.PSD pour .NET. Ajoutez facilement des effets au moment de l’exécution.
@@ -40,9 +34,3 @@ Explorez les améliorations d'images dynamiques à l'aide d'Aspose.PSD pour .NET
 Explorez la magie d'Aspose.PSD pour .NET avec notre tutoriel sur la superposition des effets de couleurs. Élevez votre jeu de traitement d’image sans effort.
 ### [Rendu de l'effet d'ombre portée dans Aspose.PSD pour .NET](./render-drop-shadow/)
 Explorez la puissance d'Aspose.PSD pour .NET dans ce didacticiel et maîtrisez l'art du rendu d'effets d'ombre portées captivants.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

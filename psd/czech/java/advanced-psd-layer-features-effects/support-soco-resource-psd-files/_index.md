@@ -77,10 +77,6 @@ url: /cs/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit SoCo zdroj v Javě a změnit plnou barvu
 
 ## Úvod
@@ -254,11 +250,3 @@ A: Blok `finally` s `im.dispose()` zajišťuje uvolnění všech nativních zdro
 - [Přidat IOPA zdroj do PSD souborů pomocí Aspose PSD pro Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Podpora Clbl zdroje v PSD souborech pomocí Javy](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Podpora Infx zdroje v PSD souborech s Javou](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

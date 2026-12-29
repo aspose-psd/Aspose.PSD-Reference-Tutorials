@@ -13,10 +13,6 @@ url: /pl/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Połącz jedną warstwę PSD z drugą
 
 ## Wprowadzenie
@@ -136,10 +132,3 @@ Postępując zgodnie z tymi krokami, nauczyłeś się **łączyć warstwy PSD pr
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowano z:** Aspose.PSD for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

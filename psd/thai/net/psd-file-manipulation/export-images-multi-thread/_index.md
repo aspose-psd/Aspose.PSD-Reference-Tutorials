@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกรูปภาพในสภาพแวดล้อมแบบมัลติเธรดด้วย Aspose.PSD สำหรับ .NET
 
 ในขอบเขตของการพัฒนา .NET การจัดการและจัดการอิมเมจอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ Aspose.PSD สำหรับ .NET ช่วยให้นักพัฒนามีเครื่องมือที่มีประสิทธิภาพในการจัดการไฟล์ PSD ได้อย่างราบรื่น ในคำแนะนำทีละขั้นตอนนี้ เราจะสำรวจกระบวนการส่งออกรูปภาพในสภาพแวดล้อมแบบมัลติเธรดโดยใช้ Aspose.PSD สำหรับ .NET
@@ -83,9 +79,3 @@ finally
 ### คำถามที่ 5: ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.PSD สำหรับ .NET ได้อย่างไร
 
  A5: เยี่ยมเลย[ลิงค์นี้](https://purchase.aspose.com/temporary-license/) เพื่อรับใบอนุญาตชั่วคราวเพื่อการทดสอบ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

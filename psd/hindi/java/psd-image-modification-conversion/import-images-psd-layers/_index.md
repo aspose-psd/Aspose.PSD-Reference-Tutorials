@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java का उपयोग करके लेयर्स में PSD इमेज इम्पोर्ट कैसे करें
 
 ## परिचय
@@ -151,10 +147,3 @@ image.save(dataDir + "ImportImageToPSDLayer_out.psd");
 **अंतिम अपडेट:** 2026-03-26  
 **टेस्टेड विद:** Aspose.PSD for Java (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

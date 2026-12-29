@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中支持边框信息资源
 
 ## 介绍
@@ -95,9 +91,3 @@ A1：是的，Aspose.PSD for .NET 与各种.NET 框架兼容。
 ### Q5：有临时执照吗？
 
  A5：是的，你可以获得临时执照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

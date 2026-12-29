@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 이미지 그레이스케일링
 
 ## 소개
@@ -114,9 +110,3 @@ A1: 예, Aspose.PSD는 PSD, BMP, PNG 및 JPEG를 포함한 다양한 이미지 �
 ### Q5: .NET용 Aspose.PSD 라이선스를 어떻게 구매하나요?
 
  A5: 다음에서 라이센스를 구입할 수 있습니다.[구매 페이지](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

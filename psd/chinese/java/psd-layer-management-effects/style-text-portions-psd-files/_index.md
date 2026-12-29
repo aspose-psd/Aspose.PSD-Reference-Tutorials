@@ -7,10 +7,6 @@ weight: 22
 url: /zh/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 为 PSD 文件中的文本部分设置样式
 
 ## 介绍
@@ -183,9 +179,3 @@ psdImage.save(outPsdFilePath);
 
 ### 可处理的文本部分或字符的数量是否有限制？
 实际限制取决于系统资源和 PSD 文件的复杂性。但是，Aspose.PSD for Java 旨在高效处理大型 PSD 文件。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

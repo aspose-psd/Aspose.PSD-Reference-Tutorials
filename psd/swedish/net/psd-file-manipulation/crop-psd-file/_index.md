@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär PSD-filer med Aspose.PSD för .NET
 
 ## Introduktion
@@ -78,9 +74,3 @@ S1: Ja, Aspose.PSD uppdateras regelbundet för att säkerställa kompatibilitet 
 ### F5: Behöver jag en tillfällig licens för teständamål?
 
  A5: Ja, om du behöver en tillfällig licens kan du få en[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

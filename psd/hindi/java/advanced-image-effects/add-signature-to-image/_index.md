@@ -47,10 +47,6 @@ url: /hi/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में इमेज कैनवास कैसे ड्रॉ करें और सिग्नेचर जोड़ें
 
 ## परिचय
@@ -192,11 +188,3 @@ A: बिल्कुल। `PngOptions` को `JpegOptions` से बदल�
 - [Aspose.PSD for Java का उपयोग करके PSD में एक आयत बनाएं और सहेजें](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शेप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट्स जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

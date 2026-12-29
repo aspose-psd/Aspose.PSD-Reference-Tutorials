@@ -7,10 +7,6 @@ weight: 13
 url: /hu/java/tiff-image-compression-configuration/apply-deflate-compression-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazzon deflate tömörítést a TIFF-fájlokra Java használatával
 
 ## Bevezetés
@@ -98,9 +94,3 @@ A tömörítés mértéke a kép összetettségétől függ. Általában jelent�
 
 ### Szükségem van valamilyen speciális eszközre az Aspose.PSD for Java használatához?
 Csak egy Java fejlesztői környezetre és az Aspose.PSD for Java könyvtárra van szüksége, amelyet a fenti hivatkozásokról tölthet le.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

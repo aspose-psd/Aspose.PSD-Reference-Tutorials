@@ -74,10 +74,6 @@ url: /el/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PSD με γραμματοσειρές και εξαναγκασμός προσωρινής μνήμης γραμματοσειρών – Aspose.PSD Java
 
 ## Εισαγωγή
@@ -200,8 +196,6 @@ A: Επισκεφθείτε τη [σελίδα προσωρινής άδειας
 **Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -225,11 +219,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Αντικατάσταση Ελλειπουσών Γραμματοσειρών σε Αρχεία PSD με τη χρήση Aspose.PSD for Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Πώς να Αποθηκεύσετε PSD ως PNG και να Αντικαταστήσετε Ελλειπούσες Γραμματοσειρές σε Java με το Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Δημιουργία Εικόνας PSD με Aspose.PSD for Java – Έλεγχος Επανακατανομής Μνήμης](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

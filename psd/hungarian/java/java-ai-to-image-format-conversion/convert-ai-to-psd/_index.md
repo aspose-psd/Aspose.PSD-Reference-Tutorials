@@ -79,10 +79,6 @@ url: /hu/java/java-ai-to-image-format-conversion/convert-ai-to-psd/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk AI-t PSD-re Java-ban
 
 ## Bevezetés
@@ -202,11 +198,3 @@ Most már egy teljes, termelésre kész megoldással rendelkezel a **how to conv
 - [PSD rétegek konvertálása PNG-re Aspose.PSD for Java használatával – Kép módosítás és konverzió](/psd/java/psd-image-modification-conversion/)
 - [Hogyan konvertáljunk PSD-t raszteres képformátumokra Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Kép exportálása PSD formátumba Java-val az Aspose.PSD használatával](/psd/java/psd-image-modification-conversion/export-images-psd-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Core Drawing Features in Aspose.PSD for .NET
 
 ## Introduction
@@ -116,10 +112,3 @@ A4: Yes, you can get a free trial [here](https://releases.aspose.com/).
 ### Q5: Where can I get support for Aspose.PSD for .NET?
 
 A5: Visit the support forum [here](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

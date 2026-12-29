@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Đánh Dấu Nước Đường Chéo – Chỉnh Sửa và Chuyển Đổi Hình Ảnh PSD
 
 ## Giới thiệu
@@ -164,10 +160,3 @@ A: Tất cả các bản phát hành gần đây (2023‑2025) hỗ trợ Java�
 **Cập nhật lần cuối:** 2026-03-02  
 **Được kiểm tra với:** Aspose.PSD 24.11 for Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

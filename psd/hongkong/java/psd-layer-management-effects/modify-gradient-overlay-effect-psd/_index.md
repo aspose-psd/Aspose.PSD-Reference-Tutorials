@@ -15,10 +15,6 @@ url: /zh-hant/java/psd-layer-management-effects/modify-gradient-overlay-effect-p
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改 Gradient Overlay Java – 使用 Java 修改 PSD 中的 Gradient Overlay 效果
 
 ## 介紹
@@ -197,10 +193,3 @@ A: 測試時免費評估授權即可，但正式部署需購買授權。
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

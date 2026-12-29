@@ -72,10 +72,6 @@ url: /ja/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用してクリッピングマスク付きで PSD を PNG にエクスポートする方法
 
 ## はじめに
@@ -195,11 +191,3 @@ A: 質問や問題がある場合は、[Aspose PSD forum](https://forum.aspose.c
 - [Aspose.PSD for Java を使用したレイヤーマスクサポートで PSD を PNG に変換](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aspose.PSD for Java を使用したレイヤー効果で PSD を PNG にエクスポート](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java で PSD を PNG に変換し、ベクターマスク（Vmsk リソース）を作成](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Kecerahan PSD Java – Kelola Kecerahan & Kontras
 
 ## Pendahuluan
@@ -161,10 +157,3 @@ A: Anda dapat mendapatkan dukungan untuk Aspose.PSD di [support forum](https://f
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji dengan:** Aspose.PSD for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

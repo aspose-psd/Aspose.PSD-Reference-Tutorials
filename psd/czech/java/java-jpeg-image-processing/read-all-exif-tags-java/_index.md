@@ -7,10 +7,6 @@ weight: 17
 url: /cs/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečtěte si všechny značky EXIF v Javě
 
 ## Zavedení
@@ -71,9 +67,3 @@ Aspose.PSD for Java je knihovna Java používaná pro programové zpracování a
  Navštivte fórum Aspose.PSD[zde](https://forum.aspose.com/c/psd/34) pro případné dotazy na podporu.
 ### Potřebuji licenci k používání Aspose.PSD pro Javu?
  Ano, můžete si zakoupit licenci[zde](https://purchase.aspose.com/buy) nebo získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

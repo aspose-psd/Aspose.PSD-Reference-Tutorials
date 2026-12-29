@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buộc bộ đệm phông chữ trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 1: Có, Aspose.PSD for .NET hỗ trợ nhiều phiên bản t�
 ### Câu hỏi 5: Tôi có thể mua trực tiếp Aspose.PSD cho .NET không?
 
  Câu trả lời 5: Có, bạn có thể mua Aspose.PSD cho .NET thông qua[trang mua hàng](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

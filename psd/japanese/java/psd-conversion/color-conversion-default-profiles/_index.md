@@ -7,10 +7,6 @@ url: /ja/java/psd-conversion/color-conversion-default-profiles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rgb to cmyk java: カラ―変換チュートリアルのマスター - Aspose.PSD for Java
 
 ## Introduction
@@ -132,10 +128,3 @@ A: Yes, you can obtain a free temporary license from the Aspose website to explo
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

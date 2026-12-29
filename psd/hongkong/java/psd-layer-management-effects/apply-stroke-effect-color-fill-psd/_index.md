@@ -15,10 +15,6 @@ url: /zh-hant/java/psd-layer-management-effects/apply-stroke-effect-color-fill-p
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 儲存為 PNG 並套用描邊效果與顏色填充 – Java
 
 ## 簡介
@@ -155,10 +151,3 @@ A: 提供免費試用版供評估。完整功能需購買授權。詳情請參�
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

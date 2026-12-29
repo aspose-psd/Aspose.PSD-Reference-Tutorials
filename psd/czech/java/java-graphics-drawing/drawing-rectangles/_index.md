@@ -78,10 +78,6 @@ url: /cs/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit obdélník na obrázku pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -214,11 +210,3 @@ Nyní víte **jak nakreslit obdélník** na obrázku pomocí Aspose.PSD pro Java
 - [Změna velikosti obrázku pomocí Aspose.PSD pro Java – Kreslení tvarů a základní operace s obrázkem](/psd/java/basic-image-operations/)
 - [Přidání podpisu k obrázku – Kreslení obrázku na plátno s Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Oříznutí obrázku obdélníkem s Aspose.PSD pro Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

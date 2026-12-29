@@ -44,10 +44,6 @@ url: /pl/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie linii w Javie
 
 ## Wprowadzenie
@@ -160,11 +156,3 @@ Tymczasową licencję możesz uzyskać na portalu zakupowym Aspose [Aspose tempo
 - [Zmień rozmiar obrazu przy użyciu Aspose.PSD for Java – Rysowanie kształtów i podstawowe operacje na obrazie](/psd/java/basic-image-operations/)
 - [Rysowanie i zapisywanie prostokąta w PSD przy użyciu Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Dodaj podpis do obrazu – Rysowanie obrazu na płótnie przy użyciu Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

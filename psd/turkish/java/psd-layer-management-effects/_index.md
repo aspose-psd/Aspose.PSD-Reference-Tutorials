@@ -10,10 +10,6 @@ url: /tr/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Katman Yönetimi ve Efektler
 
 ## Giriş
@@ -116,10 +112,3 @@ A: Deneme lisansı değerlendirme için çalışır, ancak üretim dağıtımlar
 **Son Güncelleme:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ja/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose（asp）を使用して特定のEXIFタグ情報を読み取る
 
 ## はじめに
@@ -184,11 +180,3 @@ By using the `JpegExifData` object, you can programmatically pull out any EXIF t
 - [JavaでJpeg Exifタグを読み取り・変更](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java Jpeg画像処理](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Javaで特定の角度で画像を回転する方法](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

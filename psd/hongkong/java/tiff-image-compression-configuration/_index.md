@@ -7,10 +7,6 @@ weight: 25
 url: /zh-hant/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF 影像壓縮和配置
 
 ## 介紹
@@ -42,9 +38,3 @@ TIFF 檔案以其高品質而聞名，但可能會很大。為了解決這個問
 了解如何使用 Aspose.PSD for Java 將 Adobe Deflate 壓縮套用至 TIFF 影像。高效影像處理的分步指南。
 ### [使用 Java 對 TIFF 檔案套用 Deflate 壓縮](./apply-deflate-compression-tiff-files/)
 了解如何使用 Aspose.PSD for Java 對 TIFF 檔案套用 deflate 壓縮。按照我們的逐步指南有效減小檔案大小而不損失品質。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

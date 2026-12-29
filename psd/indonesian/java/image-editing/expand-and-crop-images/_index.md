@@ -44,10 +44,6 @@ url: /id/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perpustakaan Pengeditan Gambar Java: Memotong Gambar Java dengan Aspose.PSD
 
 ## Pendahuluan
@@ -182,8 +178,6 @@ A5: Ya, Anda dapat menjelajahi Aspose.PSD dengan versi percobaan gratis. Unduh d
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -193,8 +187,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Pengubahan Ukuran Sederhana dengan Aspose.PSD – Perpustakaan Manipulasi Gambar Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Cara Memutar Gambar 270 Derajat dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Cara Menyesuaikan Gamma dalam Pemrosesan Gambar Java dengan Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

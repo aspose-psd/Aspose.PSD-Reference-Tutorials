@@ -15,10 +15,6 @@ url: /el/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισήμανση Χρώματος Φύλλου σε Αρχεία PSD χρησιμοποιώντας το Aspose.PSD Java
 
 ## Εισαγωγή
@@ -149,10 +145,3 @@ A: Απόλυτα. Επανάληψη μέσω του `im.getLayers()` και κ
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή Με:** Aspose.PSD 24.11 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

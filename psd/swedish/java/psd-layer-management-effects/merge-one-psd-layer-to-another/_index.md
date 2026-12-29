@@ -13,10 +13,6 @@ url: /sv/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Slå samman ett PSD‑lager med ett annat
 
 ## Introduktion
@@ -145,10 +141,3 @@ Genom att följa dessa steg har du lärt dig hur du **slår samman PSD‑lager m
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

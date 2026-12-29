@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär PSD-filer vid konvertering till PNG i Aspose.PSD för .NET
 
 ## Introduktion
@@ -83,9 +79,3 @@ A2: Absolut! Du kan utforska en gratis testversion[här](https://releases.aspose
 ### F5: Finns det några exempel eller tutorials tillgängliga i dokumentationen?
 
  S5: Ja, du kan hitta omfattande dokumentation och exempel[här](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Level Adjustment Layer trong PSD
 
 ## Giới thiệu
@@ -133,10 +129,3 @@ A: Bạn có thể đăng ký giấy phép tạm thời [tại đây](https://pu
 **Cập nhật lần cuối:** 2026-03-07  
 **Kiểm tra với:** Phiên bản mới nhất của Aspose.PSD (Java)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

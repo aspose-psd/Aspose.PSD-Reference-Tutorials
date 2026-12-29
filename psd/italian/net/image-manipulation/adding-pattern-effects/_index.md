@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di effetti pattern alle immagini in Aspose.PSD per .NET
 
 ## Introduzione
@@ -114,9 +110,3 @@ A4: Le dimensioni del modello sono flessibili e consentono di creare modelli di 
 ### Q5: posso utilizzare Aspose.PSD per .NET in progetti commerciali?
 
 A5: Sì, puoi utilizzare Aspose.PSD per .NET in progetti commerciali. Per i dettagli sulla licenza, visitare[Qui](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

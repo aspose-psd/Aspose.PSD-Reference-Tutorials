@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till mönstereffekter till bilder i Aspose.PSD för .NET
 
 ## Introduktion
@@ -114,9 +110,3 @@ A4: Mönsterdimensionerna är flexibla, så att du kan skapa mönster i olika st
 ### F5: Kan jag använda Aspose.PSD för .NET i kommersiella projekt?
 
 S5: Ja, du kan använda Aspose.PSD för .NET i kommersiella projekt. För licensinformation, besök[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /fr/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment tracer des arcs
 
 ## Introduction
@@ -186,10 +182,3 @@ R : Activez la fonction de journalisation de la bibliothèque (`Logger.setLeve
 - [Dessiner et enregistrer un rectangle dans un PSD avec Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Comment changer la couleur du contour Java en utilisant Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Comment créer des effets de dégradé radial dans Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ru/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить непрозрачность наложения Java с Aspose.PSD
 
 ## Введение
@@ -208,11 +204,3 @@ A: Да, изучите [бесплатную пробную версию](https
 - [Установить непрозрачность слоя и поддерживать режимы наложения в Aspose.PSD для Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Установить непрозрачность заливки для слоёв PSD с Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Добавить эффекты узорного наложения в Aspose.PSD для Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

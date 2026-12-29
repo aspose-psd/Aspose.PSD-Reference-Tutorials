@@ -47,10 +47,6 @@ url: /pt/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar canvas de imagem e adicionar uma assinatura em Java
 
 ## Introdução
@@ -199,11 +195,3 @@ Seguindo estas etapas, você aprendeu **how to draw image canvas and add a signa
 - [Desenhar e salvar um retângulo em um PSD usando Aspose.PSD para Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionar imagem com Aspose.PSD para Java – Desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
 - [Sobreposição de padrão PSD: adicionar efeitos com Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

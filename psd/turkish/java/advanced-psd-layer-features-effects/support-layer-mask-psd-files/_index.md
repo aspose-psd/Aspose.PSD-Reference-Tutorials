@@ -79,10 +79,6 @@ url: /tr/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Katman Maskesi Desteğiyle PSD'yi PNG'ye Dışa Aktarma
 
 ## Giriş
@@ -217,11 +213,3 @@ Artık **Aspose.PSD Java API** kullanarak katman maskelerini koruyarak **PSD'yi 
 - [Katman Efektleriyle PSD'yi PNG'ye Dışa Aktarma using Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD'yi PNG'ye Dönüştür ve Vmsk Kaynağını Java’da Oluştur – PSD Dosyalarındaki Vmsk Kaynağı](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java kullanarak PNG dosyalarını sıkıştırma](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

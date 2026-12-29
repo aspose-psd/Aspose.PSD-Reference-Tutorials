@@ -33,10 +33,6 @@ url: /vi/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thay Thế Phông Chữ trong Tệp PSD bằng Aspose.PSD cho Java
 
 Trong phát triển Java hiện đại, **cách thay thế phông chữ** trong tệp Photoshop (PSD) là một thách thức phổ biến có thể làm hỏng bố cục hình ảnh của thiết kế. Aspose.PSD cho Java cung cấp một API mạnh mẽ tự động thay thế phông chữ, cho phép bạn giữ hình ảnh luôn hiển thị đúng như mong muốn. Hướng dẫn này sẽ dẫn bạn qua từng bước — từ thiết lập môi trường đến lưu PNG cuối cùng — để bạn có thể xử lý các phông chữ thiếu trong tệp PSD một cách tự tin.
@@ -147,15 +143,8 @@ A5: Nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/t
 **Được kiểm tra với:** Aspose.PSD 24.12 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi PSD sang PNG với lớp phủ màu – Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Cách chuyển đổi PSD sang PNG và thay đổi kích thước tỷ lệ với Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

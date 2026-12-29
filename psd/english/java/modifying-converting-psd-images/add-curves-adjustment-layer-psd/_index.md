@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 date: 2026-03-04
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Edit PSD: Add Curves Adjustment Layer Using Java
 
 ## Introduction
@@ -153,10 +149,3 @@ A: For detailed documentation, visit the [Aspose.PSD for Java docs](https://refe
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

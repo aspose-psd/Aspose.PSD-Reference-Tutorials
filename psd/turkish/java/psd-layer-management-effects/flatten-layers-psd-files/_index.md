@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Dosya Boyutunu Katmanları Düzleştirerek Azaltma – Aspose.PSD Java
 
 ## Giriş
@@ -158,9 +154,3 @@ C: Aspose.PSD, yığındaki konumlarından bağımsız olarak herhangi bir katma
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

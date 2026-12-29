@@ -56,10 +56,6 @@ url: /hi/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में शैडो रंग बदलें Aspose.PSD for Java के साथ
 
 ## परिचय
@@ -202,14 +198,8 @@ im.save(psdPathAfterChange);
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.10  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java इमेज मैनिपुलेशन - रनटाइम में इफ़ेक्ट्स जोड़ें Aspose.PSD for Java के साथ](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD को PNG के रूप में सहेजें और Aspose.PSD for Java में रेंडरिंग ड्रॉप शैडो लागू करें](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Java में इमेज ब्लर करें Aspose.PSD – ब्लर इफ़ेक्ट जोड़ें](/psd/java/advanced-techniques/blur-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

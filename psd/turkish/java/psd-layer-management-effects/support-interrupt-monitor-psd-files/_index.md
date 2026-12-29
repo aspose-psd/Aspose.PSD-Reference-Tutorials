@@ -7,10 +7,6 @@ weight: 24
 url: /tr/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Dosyalarında Kesinti Monitörü Desteği - Java
 
 ## giriiş
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### Interrupt Monitor'ü kullanmanın herhangi bir performans etkisi var mı?
 
  Kesinti Monitörü'nü kullanmanın performans yükü genellikle minimum düzeydedir. Ancak, kesinti kontrollerinin sıklığı`SaveImageWorker` performansı etkileyebilir. Hızlı yanıt verme ve verimlilik arasında bir denge kurmak önemlidir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

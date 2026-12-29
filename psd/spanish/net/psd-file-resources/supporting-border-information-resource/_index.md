@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recurso de información de bordes de soporte en Aspose.PSD para .NET
 
 ## Introducción
@@ -95,9 +91,3 @@ R1: Sí, Aspose.PSD para .NET es compatible con varios marcos .NET.
 ### P5: ¿Hay licencias temporales disponibles?
 
  R5: Sí, puedes obtener licencias temporales[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

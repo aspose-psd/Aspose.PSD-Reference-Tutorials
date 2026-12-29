@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で四角形を作成する
 
 ## 導入
@@ -100,9 +96,3 @@ A4: 32 Bpp を使用すると、より豊かな色彩表現が可能になり、
 ### Q5: Aspose.PSD の無料試用版はありますか?
 
  A5: はい、Aspose.PSDを無料トライアルで試すことができます。ダウンロードしてください。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

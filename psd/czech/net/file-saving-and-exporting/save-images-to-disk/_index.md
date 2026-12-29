@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání obrazů na disk pomocí Aspose.PSD pro .NET
 
 ## Zavedení
@@ -96,9 +92,3 @@ Odpověď 1: Ano, Aspose.PSD podporuje různé formáty obrázků, což zajišť
 ### Q5: Kde mohu zakoupit Aspose.PSD pro .NET?
 
  A5: Můžete si koupit Aspose.PSD pro .NET[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

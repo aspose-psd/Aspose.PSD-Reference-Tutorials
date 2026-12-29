@@ -50,10 +50,6 @@ url: /it/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagine in scala di grigi Java – Tecniche avanzate
 
 ## Introduzione
@@ -179,9 +175,3 @@ A: Visita la pagina di download del sito ufficiale Aspose o usa Maven Central pe
 - [Tutorial di elaborazione immagini Java - Regolare la luminosità di un'immagine con Aspose.PSD per Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Come convertire PSD in TIFF e regolare il contrasto con Aspose.PSD per Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Come regolare la gamma nell'elaborazione immagini Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

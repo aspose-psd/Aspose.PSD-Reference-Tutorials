@@ -7,10 +7,6 @@ weight: 23
 url: /sv/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filspara och exportera
 
 ## Introduktion
@@ -38,9 +34,3 @@ Lär dig hur du sparar bilder på disk med Aspose.PSD för .NET. Följ denna ste
 Utforska kraften i Aspose.PSD för .NET och lär dig hur du sparar bilder till en stream utan ansträngning. Följ vår steg-för-steg-guide för sömlös integration.
 ### [Arbeta med Save Image Worker i Aspose.PSD för .NET](./save-image-worker/)
 Lär dig att använda Aspose.PSD för .NET:s Save Image Worker för sömlös bildformatskonvertering med avbrottshantering.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

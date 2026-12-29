@@ -47,10 +47,6 @@ url: /hi/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ PSD को TIFF में बदलना और कंट्रास्ट समायोजित करना
 
 ## परिचय
@@ -186,11 +182,3 @@ A5: हाँ, आप Aspose.PSD [here](https://purchase.aspose.com/buy) से 
 - [Java इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.PSD for Java के साथ छवि की चमक समायोजित करना](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD के साथ Java इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मैट्स में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

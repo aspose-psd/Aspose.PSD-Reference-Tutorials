@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка черно-белого ресурса в Aspose.PSD для .NET
 
 ## Введение
@@ -95,9 +91,3 @@ Aspose.PSD для .NET предоставляет надежную платфо�
 ### Вопрос 5. Есть ли образцы изображений для проверки черно-белых настроек?
 
 О5: Да, вы можете найти примеры изображений в документации Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

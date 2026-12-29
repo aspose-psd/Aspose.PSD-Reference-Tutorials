@@ -52,10 +52,6 @@ url: /hi/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.PSD के साथ ग्राफ़िक्स का उपयोग करके एलिप्स कैसे बनाएं
 
 ## परिचय
@@ -178,11 +174,3 @@ A: Aspose.PSD समुदाय से [support forum](https://forum.aspose.com
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – आकार ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java का उपयोग करके PSD में एक रेक्टैंगल ड्रॉ करें और सहेजें](/psd/java/basic-image-operations/simple-drawing/)
 - [इमेज में सिग्नेचर जोड़ें – Aspose.PSD for Java के साथ कैनवास पर इमेज ड्रॉ करें](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

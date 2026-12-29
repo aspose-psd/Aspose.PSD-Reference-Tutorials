@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 타원형 모양 만들기
 
 ## 소개
@@ -107,9 +103,3 @@ using (Image image = new PsdImage(100, 100))
 ### Q5: 테스트하려면 임시 라이센스가 필요합니까?
 
  A5: 예, 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

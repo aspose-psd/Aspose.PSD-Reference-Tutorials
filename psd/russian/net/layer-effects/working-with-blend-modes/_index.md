@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с режимами наложения в Aspose.PSD для .NET
 
 ## Введение
@@ -108,9 +104,3 @@ A2. Обеспечьте правильную обработку ошибок, �
 ### Вопрос 5: Существует ли форум сообщества для поддержки Aspose.PSD?
 
  О5: Да, вы можете найти поддержку и связаться с другими пользователями на[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

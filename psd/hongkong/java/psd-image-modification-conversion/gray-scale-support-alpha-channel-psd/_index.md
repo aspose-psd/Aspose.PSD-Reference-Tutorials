@@ -9,10 +9,6 @@ url: /zh-hant/java/psd-image-modification-conversion/gray-scale-support-alpha-ch
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 中支援灰階 Alpha 通道 - Java
 
 ## 介紹
@@ -134,13 +130,6 @@ A: 臨時授權可移除評估限制；若未使用授權，免費試用仍可�
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

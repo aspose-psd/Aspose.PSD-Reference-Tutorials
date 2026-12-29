@@ -51,10 +51,6 @@ url: /el/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή μικρογραφίας από PSD σε Java
 
 ## Εισαγωγή
@@ -167,11 +163,3 @@ A: Ναι, το Aspose.PSD μπορεί να χρησιμοποιηθεί τόσ
 - [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Αποθήκευση PSD ως JPEG και υποστήριξη χρώματος RGB με Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

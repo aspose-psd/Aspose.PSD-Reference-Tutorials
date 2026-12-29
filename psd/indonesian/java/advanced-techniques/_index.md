@@ -51,10 +51,6 @@ url: /id/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grayscale Image Java – Teknik Lanjutan
 
 ## Pendahuluan
@@ -180,8 +176,3 @@ A: Kunjungi halaman unduhan resmi situs web Aspose atau gunakan Maven Central un
 - [Tutorial Pemrosesan Gambar Java - Sesuaikan Kecerahan Gambar dengan Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cara Mengonversi PSD ke TIFF dan Sesuaikan Kontras dengan Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Cara Menyesuaikan Gamma dalam Pemrosesan Gambar Java dengan Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

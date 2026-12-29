@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET を使用してカラー画像にメディアン フィルターとウィーナー フィルターを適用する
 
 ## 導入
@@ -101,9 +97,3 @@ A2: Aspose.PSD を使用して画像処理中に発生する可能性のある�
 ### Q5: Aspose.PSD の一時ライセンスを取得するにはどうすればよいですか?
 
 A5: 臨時免許証は[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

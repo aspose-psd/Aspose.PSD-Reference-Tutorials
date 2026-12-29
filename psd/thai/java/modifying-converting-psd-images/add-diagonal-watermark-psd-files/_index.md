@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำแนวทแยงมุมในไฟล์ PSD ด้วย Java
 
 ## การแนะนำ
@@ -153,10 +149,3 @@ Aspose.PSD เป็นไลบรารี Java ที่ทำหน้าท
 **อัปเดตล่าสุด:** 2026-03-04
 **ทดสอบด้วย:** Aspose.PSD 24.12 สำหรับ Java
 **ผู้เขียน:** สมมติ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

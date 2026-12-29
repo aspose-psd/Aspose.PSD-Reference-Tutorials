@@ -53,10 +53,6 @@ url: /vi/java/java-jpeg-image-processing/read-all-exif-tag-list-java/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc thẻ exif java – trích xuất tất cả siêu dữ liệu EXIF từ tệp PSD
 
 ### Giới thiệu
@@ -161,11 +157,3 @@ A: Để được hỗ trợ kỹ thuật, đăng câu hỏi của bạn trên [
 - [Đọc thông tin các thẻ EXIF cụ thể trong Java với Aspose (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [Đọc và sửa đổi thẻ EXIF JPEG trong Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Tạo siêu dữ liệu XMP trong tệp PSD bằng Aspose.PSD cho Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

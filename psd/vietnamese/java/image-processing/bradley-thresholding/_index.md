@@ -69,10 +69,6 @@ url: /vi/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhị phân hoá ảnh trong Java bằng ngưỡng Bradley
 
 ## Giới thiệu
@@ -196,14 +192,8 @@ A: Truy cập [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) để nhận
 **Kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Hướng dẫn xử lý ảnh Java - Điều chỉnh độ sáng của ảnh với Aspose.PSD cho Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cách điều chỉnh Gamma trong xử lý ảnh Java với Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Thư viện xử lý ảnh Java: Đảo ngược lớp bằng Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

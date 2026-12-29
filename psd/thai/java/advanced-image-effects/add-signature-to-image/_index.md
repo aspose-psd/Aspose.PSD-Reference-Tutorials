@@ -45,10 +45,6 @@ url: /th/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดแคนวาสภาพและเพิ่มลายเซ็นใน Java
 
 ## บทนำ
@@ -192,11 +188,3 @@ A: แน่นอน. แทนที่ `PngOptions` ด้วย `JpegOptions
 - [วาดและบันทึกสี่เหลี่ยมใน PSD ด้วย Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปและการดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [Pattern Overlay PSD: เพิ่มเอฟเฟกต์ด้วย Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

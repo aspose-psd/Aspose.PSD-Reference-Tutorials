@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でガウス フィルターとウィーナー フィルターを適用する
 
 ## 導入
@@ -116,10 +112,3 @@ A2: 半径のサイズはフィルターが作用する領域を決定し、ス�
 ### Q5: Aspose.PSD の無料試用版はありますか?
 
  A5: はい、Aspose.PSDをダウンロードすることで、その機能を試すことができます。[無料試用版](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

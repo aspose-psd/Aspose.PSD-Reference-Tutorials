@@ -53,10 +53,6 @@ url: /cs/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit elipsu pomocí grafiky v Javě s Aspose.PSD
 
 ## Úvod
@@ -179,11 +175,3 @@ A: Kontaktujte komunitu Aspose.PSD na [fóru podpory](https://forum.aspose.com/c
 - [Změna velikosti obrázku pomocí Aspose.PSD pro Java – Kreslení tvarů a základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Kreslení a uložení obdélníku v PSD pomocí Aspose.PSD pro Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Přidání podpisu k obrázku – Kreslení obrázku na plátno s Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

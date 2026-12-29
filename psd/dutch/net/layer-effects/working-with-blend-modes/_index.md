@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met overvloeimodi in Aspose.PSD voor .NET
 
 ## Invoering
@@ -108,9 +104,3 @@ A4: Absoluut! Overvloeimodi kunnen worden gecombineerd met andere Aspose.PSD-fun
 ### Vraag 5: Is er een communityforum voor Aspose.PSD-ondersteuning?
 
  A5: Ja, u kunt ondersteuning vinden en contact maken met andere gebruikers op de[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

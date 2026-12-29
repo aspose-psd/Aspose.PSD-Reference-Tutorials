@@ -51,10 +51,6 @@ url: /tr/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da PSD'den Küçük Resim Çıkarma
 
 ## Giriş
@@ -167,10 +163,3 @@ C: Evet, Aspose.PSD lisans koşulları kapsamında hem kişisel hem de ticari pr
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java ile PSD'yi JPEG Olarak Kaydet ve RGB Renk Desteği](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çizme ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

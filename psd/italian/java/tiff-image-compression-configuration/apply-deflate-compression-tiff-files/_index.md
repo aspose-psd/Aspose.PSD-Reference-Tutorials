@@ -7,10 +7,6 @@ weight: 13
 url: /it/java/tiff-image-compression-configuration/apply-deflate-compression-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica la compressione Deflate ai file TIFF utilizzando Java
 
 ## Introduzione
@@ -98,9 +94,3 @@ La quantità di compressione dipende dalla complessità dell'immagine. In genera
 
 ### Ho bisogno di strumenti speciali per utilizzare Aspose.PSD per Java?
 Hai solo bisogno di un ambiente di sviluppo Java e della libreria Aspose.PSD per Java, che puoi scaricare dai link forniti sopra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

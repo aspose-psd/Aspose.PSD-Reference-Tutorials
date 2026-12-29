@@ -78,10 +78,6 @@ url: /hu/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot egy képre az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -212,11 +208,3 @@ Most már tudod, **how to draw rectangle** egy képre az Aspose.PSD for Java seg
 - [Kép átméretezése az Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Aláírás hozzáadása a képhez – Kép rajzolása a vászonra az Aspose.PSD for Java-val](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Kép vágása téglalappal az Aspose.PSD for Java-val](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

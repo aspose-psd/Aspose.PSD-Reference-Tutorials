@@ -83,10 +83,6 @@ url: /ru/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить наложение узора в PSD с помощью Aspose.PSD для Java
 
 Если вам нужно **add pattern overlay** в файлы Photoshop (PSD) из Java‑приложения, Aspose.PSD for Java делает задачу простой. В этом руководстве вы узнаете, как загрузить PSD, изменить настройки наложения узора и сохранить результат — все с понятным, готовым к продакшну кодом. К концу вы поймёте, почему наложения узоров полезны для брендинга, создания текстур и динамической генерации изображений.
@@ -278,10 +274,3 @@ A: Да, временная лицензия доступна через стр�
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [How to Add Fill: Add Color Fill Layer to PSD Files using Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

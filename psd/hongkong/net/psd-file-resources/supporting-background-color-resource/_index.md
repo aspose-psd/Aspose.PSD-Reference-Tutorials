@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 支援 Aspose.PSD for .NET 中的背景顏色資源
 
 ## 介紹
@@ -95,9 +91,3 @@ A2：是的，您可以在商業和非商業項目中使用Aspose.PSD。檢查[�
 ### Q5：如何取得臨時駕照？
 
  A5：按照上面的步驟操作[臨時許可證頁面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

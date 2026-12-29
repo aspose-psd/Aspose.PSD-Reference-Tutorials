@@ -75,10 +75,6 @@ url: /ru/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать PSD в PNG и добавить слой с Aspose.PSD для Java
 
 В этом **Aspose.PSD tutorial** вы узнаете, **как конвертировать PSD в PNG**, одновременно **добавляя новый обычный слой** в тот же файл, используя **временную лицензию Aspose**. Независимо от того, создаёте ли вы веб‑миниатюры, готовите ресурсы для конвейера дизайна или экспериментируете с **PSD image manipulation**, это руководство проведёт вас через каждый шаг — от загрузки исходного файла до сохранения как обновлённого PSD, так и копии PNG — чтобы вы могли сразу начать работать со слоями PSD.
@@ -238,10 +234,3 @@ A: Библиотека эффективно обрабатывает файлы
 - [Экспорт PSD в PNG с эффектами слоёв с использованием Aspose.PSD для Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Экспорт PSD в PNG и объединение слоёв с использованием Aspose.PSD для Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Экспорт группы слоёв PSD в изображение с использованием Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

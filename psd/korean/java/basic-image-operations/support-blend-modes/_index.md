@@ -58,10 +58,6 @@ url: /ko/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java에서 레이어 불투명도 설정 및 블렌드 모드 지원
 
 이 튜토리얼에서는 Aspose.PSD for Java를 사용하여 블렌드 모드와 함께 **레이어 불투명도 설정 방법**을 알아봅니다. 눈에 띄는 합성을 만들든 단순히 레이어의 투명도를 조정하든, `set layer opacity` 기능을 마스터하면 PSD 파일의 모든 시각 요소를 정밀하게 조정할 수 있습니다. PSD 파일을 로드하고, 불투명도를 적용하며, 결과를 PNG로 내보내는 과정을 명확하고 프로덕션 준비된 코드와 함께 안내합니다.
@@ -183,14 +179,8 @@ A: 물론입니다! Aspose.PSD for Java는 유연성을 제공하여 특정 요�
 **테스트 환경:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용하여 PSD를 PNG로 내보내고 새 일반 레이어 추가](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Aspose.PSD Java로 PSD 레이어의 채우기 불투명도 설정](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Java를 사용하여 PSD 파일에 레이어 효과 적용](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

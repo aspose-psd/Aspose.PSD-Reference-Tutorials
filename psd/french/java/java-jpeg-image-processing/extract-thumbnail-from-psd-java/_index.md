@@ -51,10 +51,6 @@ url: /fr/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire une vignette d'un PSD en Java
 
 ## Introduction
@@ -168,10 +164,3 @@ R : Oui, Aspose.PSD peut être utilisé dans des projets personnels et commercia
 - [Comment convertir un PSD en formats d'image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Enregistrer un PSD en JPEG et prendre en charge la couleur RVB avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Redimensionner une image avec Aspose.PSD pour Java – Dessiner des formes et opérations d'image de base](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

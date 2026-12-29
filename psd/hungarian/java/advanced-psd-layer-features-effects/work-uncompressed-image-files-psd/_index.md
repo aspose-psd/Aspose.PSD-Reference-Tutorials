@@ -14,10 +14,6 @@ url: /hu/java/advanced-psd-layer-features-effects/work-uncompressed-image-files-
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása RAW formátumba Java használatával (tömörítetlen képfájlok)
 
 ## Bevezetés
@@ -161,10 +157,3 @@ Ne felejtsd el megnézni a [dokumentációt](https://reference.aspose.com/psd/ja
 **Utolsó frissítés:** 2026-04-12  
 **Tesztelve ezzel:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

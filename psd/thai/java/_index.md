@@ -70,10 +70,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PSD เป็น TIFF – ภาพระดับสีเทา Java – บทเรียนและตัวอย่างครบถ้วนกับ Aspose.PSD
 
 ## บทนำ  
@@ -245,10 +241,3 @@ A: ลดบิต‑เดพธ์, ใช้ฟิลเตอร์การ
 - [แปลงภาพเป็นระดับสีเทาโดยใช้ Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/grayscale-image/)
 - [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [แปลงเลเยอร์ PSD เป็น PNG ด้วย Aspose.PSD สำหรับ Java – การแก้ไขและแปลงภาพ](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

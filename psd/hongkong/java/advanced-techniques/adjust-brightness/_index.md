@@ -73,10 +73,6 @@ url: /zh-hant/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 調整影像亮度
 
 ## 簡介
@@ -230,11 +226,3 @@ A: 當然可以。調整亮度後，您可以在同一個 `RasterImage` 實例�
 - [Image Processing Java Library：使用 Aspose.PSD 反轉圖層](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [使用 Aspose.PSD for Java 將影像轉為灰階](/psd/java/advanced-techniques/grayscale-image/)
 - [使用 Aspose.PSD for Java 以特定角度旋轉影像](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

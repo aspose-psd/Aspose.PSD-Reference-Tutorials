@@ -7,10 +7,6 @@ weight: 24
 url: /el/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη για την οθόνη διακοπής σε αρχεία PSD - Java
 
 ## Εισαγωγή
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### Υπάρχουν επιπτώσεις στην απόδοση από τη χρήση της οθόνης διακοπής;
 
  Τα γενικά έξοδα απόδοσης από τη χρήση της οθόνης διακοπής είναι γενικά ελάχιστα. Ωστόσο, η συχνότητα των ελέγχων διακοπής εντός του`SaveImageWorker` μπορεί να επηρεάσει την απόδοση. Είναι σημαντικό να βρεθεί μια ισορροπία μεταξύ ανταπόκρισης και αποτελεσματικότητας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

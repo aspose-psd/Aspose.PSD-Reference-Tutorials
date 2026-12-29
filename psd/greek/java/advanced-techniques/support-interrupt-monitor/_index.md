@@ -58,10 +58,6 @@ url: /el/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PSD ως PNG με Interrupt Monitor στο Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -208,15 +204,8 @@ A: Απόλυτα· το Aspose.PSD διατηρεί τα ενσωματωμέν
 **Δοκιμή με:** Aspose.PSD 23.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Rendering Drop Shadow στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Εξαγωγή PSD σε PNG & Προσθήκη Νέας Κανονικής Στρώσης χρησιμοποιώντας Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Υποστήριξη Interrupt Monitor σε Αρχεία PSD - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

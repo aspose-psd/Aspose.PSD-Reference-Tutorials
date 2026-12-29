@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Chế Độ Hòa Trộn Lớp trong Hiệu Ứng Gradient Overlay
 
 ## Introduction
@@ -135,10 +131,3 @@ Bạn đã học cách **change layer blend mode** và **add gradient overlay ef
 **Cập nhật lần cuối:** 2026-03-07  
 **Kiểm tra với:** Aspose.PSD for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

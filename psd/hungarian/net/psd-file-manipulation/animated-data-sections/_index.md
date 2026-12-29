@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/psd-file-manipulation/animated-data-sections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fő animált PSD-kezelés az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -113,9 +109,3 @@ Gratulálok! Sikeresen megtanulta az animált adatrészek kezelését az Aspose.
 ### 5. kérdés: Hogyan kérhetek további támogatást vagy segítséget?
 
  A5: Látogass el hozzánk[fórum](https://forum.aspose.com/c/psd/34) közösségi támogatásért vagy hivatkozzon a[dokumentáció](https://reference.aspose.com/psd/net/) részletes információkért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

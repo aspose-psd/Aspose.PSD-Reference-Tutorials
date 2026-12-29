@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일 조작
 
 ## 소개
@@ -83,9 +79,3 @@ Aspose.PSD를 사용하여 .NET에서 PSD 이미지를 GIF 형식으로 내보�
 다목적 툴킷인 Aspose.PSD를 사용하여 .NET에서 PSD 파일 자르기 기술을 살펴보세요. 이미지 조작 게임을 쉽게 향상시켜 보세요.
 ### [.NET용 Aspose.PSD를 사용하여 멀티스레드 환경에서 이미지 내보내기](./export-images-multi-thread/)
 Aspose.PSD를 사용하여 .NET 이미지 처리 향상: 멀티스레드 환경에서 이미지를 내보냅니다. 손쉽게 성능과 효율성을 향상하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

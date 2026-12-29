@@ -71,10 +71,6 @@ url: /ar/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى JPEG مع ثنائي عتبة ثابتة في Java
 
 ## مقدمة
@@ -209,9 +205,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [التثنائي بعتبة Otsu في Aspose.PSD for Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [تحويل PSD إلى JPEG ودعم اللون RGB مع Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

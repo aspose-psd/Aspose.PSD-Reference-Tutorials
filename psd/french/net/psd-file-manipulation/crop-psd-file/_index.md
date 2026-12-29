@@ -7,10 +7,6 @@ weight: 19
 url: /fr/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recadrage de fichiers PSD avec Aspose.PSD pour .NET
 
 ## Introduction
@@ -78,9 +74,3 @@ A1 : Oui, Aspose.PSD est régulièrement mis à jour pour garantir la compatibil
 ### Q5 : Ai-je besoin d’une licence temporaire à des fins de test ?
 
  A5 : Oui, si vous avez besoin d'un permis temporaire, vous pouvez en obtenir un[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка непрозрачности эффекта тени в Aspose.PSD для .NET
 
 ## Введение
@@ -111,9 +107,3 @@ File.Delete(outputImage200);
 ### Вопрос 5: Где я могу найти поддержку сообщества для Aspose.PSD для .NET?
 
  A5: Посетите[Форумы Aspose.PSD](https://forum.aspose.com/c/psd/34) за поддержку сообщества и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

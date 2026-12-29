@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -86,9 +82,3 @@ using (Image image = Image.Load(sourceFile))
 ### В5: Могу ли я приобрести Aspose.PSD для коммерческого использования?
 
  Конечно. Исследуйте[страница покупки](https://purchase.aspose.com/buy) приобрести лицензию, соответствующую вашим потребностям.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

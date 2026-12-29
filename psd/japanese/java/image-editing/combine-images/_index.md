@@ -60,10 +60,6 @@ url: /ja/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像を結合 Java – Aspose.PSDで画像をマージしてPSDファイルを作成
 
 ## はじめに
@@ -193,18 +189,11 @@ A: [Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34) でコミュ�
 **テスト環境:** Aspose.PSD 24.11 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Javaでパスを指定して画像を作成](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Javaでストリームを使用して画像を作成](/psd/java/image-editing/create-image-using-stream/)
 - [Resize Image Java - Aspose.PSD for Java のリサイズタイプ列挙体を使用](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

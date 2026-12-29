@@ -69,10 +69,6 @@ url: /ar/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحرير طبقات نص PSD دون Photoshop باستخدام Aspose.PSD for Java
 
 ## مقدمة
@@ -209,11 +205,3 @@ psdImage.save(dataDir + "UpdateTextLayerInPSDFile_out.psd");
 - [aspose psd java: تعديل حدود طبقة النص في PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Render Text with Different Colors in Text Layer using Aspose.PSD for Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Add Text Layer on Runtime in PSD Files using Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

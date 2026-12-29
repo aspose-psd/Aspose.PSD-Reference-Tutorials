@@ -69,10 +69,6 @@ url: /el/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δυαδικοποιήσετε μια εικόνα σε Java χρησιμοποιώντας το κατώφλι Bradley
 
 ## Εισαγωγή
@@ -196,14 +192,8 @@ A: Επισκεφθείτε το [Aspose.PSD forum](https://forum.aspose.com/c/p
 **Δοκιμή με:** Aspose.PSD 24.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Java Image Processing Tutorial - Ρύθμιση Φωτεινότητας Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Πώς να Ρυθμίσετε το Gamma στην Επεξεργασία Εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Βιβλιοθήκη Επεξεργασίας Εικόνας Java: Αντιστροφή Στρώματος με Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

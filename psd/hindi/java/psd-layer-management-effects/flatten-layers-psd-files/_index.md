@@ -14,10 +14,6 @@ url: /hi/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD फ़ाइल आकार को लेयर फ़्लैटेनिंग द्वारा कम करें – Aspose.PSD Java
 
 ## परिचय
@@ -160,9 +156,3 @@ img.save(exportPath);
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षण किया गया:** Aspose.PSD 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ar/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل جاما في معالجة الصور بجافا باستخدام Aspose.PSD
 
 ## مقدمة
@@ -156,18 +152,11 @@ Aspose.PSD هي **java image processing library** التي تبسط تعقيدا
 **تم الاختبار باستخدام:** Aspose.PSD 24.11 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس معالجة الصور بجافا - تعديل السطوع في صورة باستخدام Aspose.PSD لجافا](/psd/java/advanced-techniques/adjust-brightness/)
 - [كيفية تحويل PSD إلى TIFF وتعديل التباين باستخدام Aspose.PSD لجافا](/psd/java/advanced-techniques/adjust-contrast/)
 - [تحويل PSD إلى صورة في جافا – تطبيق طبقات الضبط باستخدام Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

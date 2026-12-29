@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中組合影像
 
 ## 介紹
@@ -113,9 +109,3 @@ A2：是的，Aspose.PSD 可用於個人和商業目的。檢查許可詳細信�
 ### Q5：我可以獲得 Aspose.PSD 的臨時授權嗎？
 
 A5：是的，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

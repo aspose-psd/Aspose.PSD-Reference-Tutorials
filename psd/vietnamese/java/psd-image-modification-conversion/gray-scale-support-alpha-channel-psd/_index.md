@@ -9,10 +9,6 @@ url: /vi/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ Độ xám cho Kênh Alpha trong PSD - Java
 
 ## Giới thiệu
@@ -138,13 +134,6 @@ Chúc mừng, bạn đã thành công sử dụng Aspose.PSD cho Java để **t�
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.PSD 24.12 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Câu hỏi thường gặp
 

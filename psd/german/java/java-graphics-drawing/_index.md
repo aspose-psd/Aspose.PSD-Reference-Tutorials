@@ -51,10 +51,6 @@ url: /de/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bögen zeichnen
 
 ## Einführung
@@ -185,11 +181,3 @@ A: Aktivieren Sie die Protokollierungsfunktion der Bibliothek (`Logger.setLevel(
 - [Rechteck in einem PSD zeichnen und speichern mit Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Wie man die Strichfarbe in Java mit Aspose.PSD ändert](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Wie man radiale Gradient‑Effekte in Aspose.PSD for Java erstellt](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

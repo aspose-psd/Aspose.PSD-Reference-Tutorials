@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη Γκρι Κλίμακας για το Κανάλι Άλφα σε PSD - Java
 
 ## Εισαγωγή
@@ -139,13 +135,6 @@ A: Μια προσωρινή άδεια αφαιρεί τους περιορισ
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Συχνές Ερωτήσεις
 

@@ -7,10 +7,6 @@ weight: 24
 url: /ar/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل الصورة
 
 ## مقدمة
@@ -48,9 +44,3 @@ url: /ar/net/image-adjustment/
 تعرف على كيفية تعتيم الصور بسهولة باستخدام Aspose.PSD لـ .NET. دليل خطوة بخطوة لمعالجة الصور بسلاسة في مشاريع C# الخاصة بك.
 ### [تطبيق ضبط توازن اللون في Aspose.PSD لـ .NET](./color-balance-adjustment/)
 قم بتحسين ألوان صور PSD بسهولة باستخدام Aspose.PSD لميزة ضبط توازن الألوان الخاصة بـ .NET. اتبع دليلنا خطوة بخطوة للحصول على نتائج مذهلة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

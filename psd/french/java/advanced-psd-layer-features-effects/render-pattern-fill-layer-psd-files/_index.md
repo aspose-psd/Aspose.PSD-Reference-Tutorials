@@ -95,10 +95,6 @@ url: /fr/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des fichiers PSD à remplissage de motif avec Java
 
 ## Introduction
@@ -315,11 +311,3 @@ A : Vous pouvez récupérer le `IPatternFillSettings` actuel d'un `FillLayer` 
 - [Ajouter des calques de remplissage aux fichiers PSD avec Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Ajouter des effets de superposition de motif avec Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Ajouter un calque de remplissage de couleur aux fichiers PSD avec Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

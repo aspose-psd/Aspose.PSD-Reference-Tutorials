@@ -70,10 +70,6 @@ url: /nl/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD opslaan met lettertypen en lettertypecache forceren – Aspose.PSD Java
 
 ## Inleiding
@@ -197,8 +193,6 @@ Je hebt nu geleerd hoe je **PSD met lettertypen opslaat** na het forceren van de
 **Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -222,11 +216,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Ontbrekende lettertypen vervangen in PSD‑bestanden met Aspose.PSD voor Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Hoe PSD opslaan als PNG en ontbrekende lettertypen vervangen in Java met Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [PSD‑afbeelding maken met Aspose.PSD voor Java – Cache‑herallocatie beheren](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

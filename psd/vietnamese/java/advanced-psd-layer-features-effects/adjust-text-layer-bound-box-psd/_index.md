@@ -56,10 +56,6 @@ url: /vi/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa PSD: Điều chỉnh khung giới hạn lớp văn bản trong Java
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ A: Có! Tải bản dùng thử miễn phí từ [trang web Aspose](https://rele
 - [Cách chỉnh sửa lớp văn bản PSD với Aspose.PSD cho Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Thêm lớp văn bản tại thời gian chạy trong tệp PSD bằng Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Kết xuất lớp văn bản xoay trong tệp PSD bằng Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

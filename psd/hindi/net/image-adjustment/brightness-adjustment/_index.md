@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में चमक समायोजन लागू करना
 
 ## परिचय
@@ -103,9 +99,3 @@ rasterImage.Save(destName, tiffOptions);
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD का अस्थायी लाइसेंस कैसे प्राप्त करूं?
 
  A5: आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

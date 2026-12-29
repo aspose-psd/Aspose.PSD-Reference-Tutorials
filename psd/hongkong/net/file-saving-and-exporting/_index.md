@@ -7,10 +7,6 @@ weight: 23
 url: /zh-hant/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件保存和匯出
 
 ## 介紹
@@ -38,9 +34,3 @@ url: /zh-hant/net/file-saving-and-exporting/
 探索 Aspose.PSD for .NET 的強大功能，並了解如何輕鬆地將影像儲存到串流中。請按照我們的逐步指南進行無縫整合。
 ### [在 Aspose.PSD for .NET 中使用 Save Image Worker](./save-image-worker/)
 了解如何使用 Aspose.PSD for .NET 的 Save Image Worker 進行無縫影像格式轉換和中斷處理。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

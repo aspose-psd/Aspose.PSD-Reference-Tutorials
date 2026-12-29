@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar Brillo PSD Java – Gestionar Brillo y Contraste
 
 ## Introducción
@@ -158,10 +154,3 @@ A: You can get support for Aspose.PSD on their [support forum](https://forum.asp
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

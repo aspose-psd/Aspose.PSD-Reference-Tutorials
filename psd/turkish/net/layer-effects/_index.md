@@ -7,10 +7,6 @@ weight: 29
 url: /tr/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katman Efektleri
 
 ## giriiş
@@ -60,9 +56,3 @@ Aspose.PSD for .NET ile görsellerinizi geliştirin! Gölge efektlerini adım ad
 Bu kapsamlı eğitimle Aspose.PSD for .NET'te gölge efekti opaklığını nasıl ayarlayacağınızı öğrenin.
 ### [Aspose.PSD for .NET'te Karışım Modlarıyla Çalışmak](./working-with-blend-modes/)
 Aspose.PSD for .NET'te karışım modlarının gücünü keşfedin. Bu eğitim, adım adım örneklerle çeşitli karışım modlarının uygulanmasında size yol gösterir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

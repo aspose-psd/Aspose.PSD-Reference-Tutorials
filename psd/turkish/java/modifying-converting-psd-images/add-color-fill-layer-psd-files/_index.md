@@ -10,10 +10,6 @@ url: /tr/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PSD Dosyalarına Renk Doldurma Katmanı Ekleme
 
 ## Giriş
@@ -145,10 +141,3 @@ Artık Java ile bir Photoshop belgesine programlı olarak **doldurma nasıl ekle
 **Son Güncelleme:** 2026-03-02  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disegnare archi con Aspose.PSD per .NET
 
 ## Introduzione
@@ -116,10 +112,3 @@ Congratulazioni! Hai imparato con successo come disegnare archi utilizzando Aspo
 ### Q5: Posso provare Aspose.PSD per .NET gratuitamente prima dell'acquisto?
 
  R5: Sì, puoi scaricare una versione di prova gratuita[Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

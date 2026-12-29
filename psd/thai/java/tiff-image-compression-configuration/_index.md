@@ -7,10 +7,6 @@ weight: 25
 url: /th/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบีบอัดภาพ TIFF และการกำหนดค่า
 
 ## การแนะนำ
@@ -42,9 +38,3 @@ url: /th/java/tiff-image-compression-configuration/
 เรียนรู้วิธีใช้การบีบอัด Adobe Deflate กับอิมเมจ TIFF โดยใช้ Aspose.PSD สำหรับ Java คำแนะนำทีละขั้นตอนเพื่อการประมวลผลภาพที่มีประสิทธิภาพ
 ### [ใช้การบีบอัด Deflate กับไฟล์ TIFF โดยใช้ Java](./apply-deflate-compression-tiff-files/)
 เรียนรู้วิธีใช้การบีบอัดแบบยุบกับไฟล์ TIFF โดยใช้ Aspose.PSD สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อลดขนาดไฟล์อย่างมีประสิทธิภาพโดยไม่สูญเสียคุณภาพ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

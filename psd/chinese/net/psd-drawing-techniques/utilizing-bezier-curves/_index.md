@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/psd-drawing-techniques/utilizing-bezier-curves/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用贝塞尔曲线
 
 ## 介绍
@@ -112,9 +108,3 @@ A4: 加入 Aspose.PSD 社区[本论坛](https://forum.aspose.com/c/psd/34)进行
 ### Q5：有没有免费的资源可以学习Aspose.PSD for .NET？
 
  A5：探索[文档](https://reference.aspose.com/psd/net/)以获得全面的指南和示例。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

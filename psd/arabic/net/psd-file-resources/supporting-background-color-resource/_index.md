@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم موارد لون الخلفية في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -95,9 +91,3 @@ Console.WriteLine("SupportOfBackgroundColorResource executed successfully");
 ### س5: كيف يتم الحصول على ترخيص مؤقت؟
 
  ج5: اتبع الخطوات الموجودة على[صفحة الترخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

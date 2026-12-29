@@ -12,10 +12,6 @@ keywords:
   - merge psd layers java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Merge One PSD Layer to Another
 
 ## Introduction
@@ -144,10 +140,3 @@ By following these steps you’ve learned how to **merge PSD layers using aspose
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

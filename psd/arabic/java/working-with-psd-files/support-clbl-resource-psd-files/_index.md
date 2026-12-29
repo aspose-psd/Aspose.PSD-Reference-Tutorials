@@ -7,10 +7,6 @@ weight: 12
 url: /ar/java/working-with-psd-files/support-clbl-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم موارد Clbl في ملفات PSD باستخدام Java
 
 ## مقدمة
@@ -162,9 +158,3 @@ private static ClblResource getClblResource(PsdImage im) throws Exception {
 
 ### كيف أتعامل مع ملفات PSD الكبيرة؟  
 تم تصميم Aspose.PSD for Java للتعامل بكفاءة مع ملفات PSD الكبيرة، ولكن يجب عليك التأكد من أن نظامك لديه ذاكرة كافية وقوة معالجة كافية لتحقيق الأداء الأمثل.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /tr/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG Olarak Kaydet, Çizgi Efekti ve Renk Doldurması – Java
 
 ## Giriş
@@ -156,10 +152,3 @@ C: Değerlendirme için ücretsiz bir deneme sürümü mevcuttur. Tam işlevsell
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

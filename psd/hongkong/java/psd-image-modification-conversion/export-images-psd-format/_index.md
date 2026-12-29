@@ -9,10 +9,6 @@ url: /zh-hant/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 的 Java 將圖像儲存為 PSD
 
 ## 使用 Java 保存圖像為 PSD
@@ -164,10 +160,3 @@ A: 您可前往[Aspose 論壇](https://forum.aspose.com/c/psd/34)取得協助。
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.PSD for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

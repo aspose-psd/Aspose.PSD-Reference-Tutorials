@@ -10,10 +10,6 @@ url: /es/java/psd-conversion/cropping-psd-converting-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir psd a png mientras recortas con Aspose.PSD para Java
 
 ## Introducción
@@ -115,10 +111,3 @@ Visita el [foro de Aspose.PSD](https://forum.aspose.com/c/psd/34) para solicitar
 **Última actualización:** 2026-03-21  
 **Probado con:** Aspose.PSD para Java 24.12 (última disponible al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

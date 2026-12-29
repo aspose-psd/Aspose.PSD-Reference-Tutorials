@@ -7,10 +7,6 @@ weight: 10
 url: /hu/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportálja a PSD rétegcsoportot képbe Java használatával
 
 ## Bevezetés
@@ -125,9 +121,3 @@ Igen, módosíthatja a rétegeket, például átalakításokat vagy effektusokat
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PSD for Java számára?
  Ideiglenes engedélyt szerezhet a[Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/). Ez lehetővé teszi a könyvtár teljes funkcionalitásának tesztelését.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

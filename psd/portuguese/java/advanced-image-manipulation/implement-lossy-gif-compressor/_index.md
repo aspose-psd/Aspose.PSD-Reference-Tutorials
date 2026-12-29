@@ -72,10 +72,6 @@ url: /pt/java/advanced-image-manipulation/implement-lossy-gif-compressor/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar GIF animado a partir de PSD com Aspose.PSD para Java
 
 ## Introdução
@@ -201,11 +197,3 @@ Seguindo este guia passo a passo, você pode **reduzir drasticamente o tamanho d
 - [Como Converter PSD para Formatos de Imagem Raster com Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Como Realizar Redimensionamento Simples com Aspose.PSD – Biblioteca de Manipulação de Imagens Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Como Rotacionar Imagem em um Ângulo Específico com Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

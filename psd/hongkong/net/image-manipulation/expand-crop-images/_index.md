@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中擴充和裁切影像
 
 ## 介紹
@@ -104,9 +100,3 @@ A4：您可以從以下地點獲得臨時許可證：[Aspose.PSD臨時許可證]
 ### Q5：哪裡可以購買 Aspose.PSD for .NET？
 
  A5：您可以在以下位置購買圖書館：[Aspose.PSD 購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

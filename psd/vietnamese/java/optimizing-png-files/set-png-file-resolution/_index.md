@@ -10,10 +10,6 @@ url: /vi/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi độ phân giải PNG java bằng Aspose.PSD
 
 ## Giới thiệu
@@ -134,10 +130,3 @@ Có, nó được thiết kế để xử lý các tệp lớn một cách hiệ
 **Cập nhật lần cuối:** 2026-03-18  
 **Đã kiểm thử với:** Aspose.PSD for Java 24.10  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

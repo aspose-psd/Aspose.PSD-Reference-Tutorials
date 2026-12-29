@@ -76,10 +76,6 @@ url: /ar/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل أشكال PSD المتجهة باستخدام Aspose.PSD للـ Java
 
 ## المقدمة
@@ -218,11 +214,3 @@ psdImage.dispose();
 - [تحويل PSD إلى PNG وإنشاء قناع متجه Java – مورد Vmsk في ملفات PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [تحويل PSD إلى PNG مع دعم قناع الطبقة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [إضافة دعم الطبقة لملفات PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

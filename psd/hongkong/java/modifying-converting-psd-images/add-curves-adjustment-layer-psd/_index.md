@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PSD 中新增曲線調整圖層
 
 ## 介紹
@@ -100,9 +96,3 @@ Aspose.PSD 是一個用於處理各種程式語言（包括 Java）的 Photoshop
 絕對地！ Aspose.PSD 允許操作 PSD 檔案中的各種圖層類型。
 ### 在哪裡可以找到更多文件？
 有關詳細文檔，請訪問[Aspose.PSD for Java 文檔](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

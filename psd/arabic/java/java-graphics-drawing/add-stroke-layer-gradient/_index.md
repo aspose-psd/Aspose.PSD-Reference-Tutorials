@@ -67,10 +67,6 @@ url: /ar/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء حد تدرج لوني Java باستخدام Aspose.PSD
 
 ## مقدمة
@@ -276,11 +272,3 @@ Assert.areEqual(4096, transparencyPoint1.getLocation());
 - [إنشاء تعبئة تدرجية PSD باستخدام Java و Aspose.PSD – إضافة طبقة تعبئة تدرجية](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [كيفية إنشاء تأثيرات تدرج دائرية في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [كيفية تغيير لون الحد Java باستخدام Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

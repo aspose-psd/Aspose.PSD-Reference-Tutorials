@@ -76,10 +76,6 @@ url: /pl/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować PSD na PNG i dodać warstwę przy użyciu Aspose.PSD dla Javy
 
 W tym **tutorialu Aspose.PSD** dowiesz się **jak przekonwertować PSD na PNG**, jednocześnie **dodając nową zwykłą warstwę** do tego samego pliku, używając **tymczasowej licencji Aspose**. Niezależnie od tego, czy tworzysz miniatury internetowe, przygotowujesz zasoby do pipeline'u projektowego, czy eksperymentujesz z **manipulacją obrazami PSD**, ten przewodnik przeprowadzi Cię przez każdy krok — od wczytania pliku źródłowego po zapisanie zarówno zaktualizowanego PSD, jak i kopii PNG — abyś od razu mógł pracować z warstwami PSD.
@@ -248,10 +244,3 @@ Teraz wiesz **jak przekonwertować PSD na PNG** jednocześnie **dodając nowe zw
 - [Eksportuj PSD do PNG z efektami warstw przy użyciu Aspose.PSD dla Javy](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Eksportuj PSD do PNG i scal warstwy przy użyciu Aspose.PSD dla Javy](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Eksportuj grupę warstw PSD do obrazu przy użyciu Javy](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

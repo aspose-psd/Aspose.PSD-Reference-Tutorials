@@ -69,10 +69,6 @@ url: /es/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar umbral Otsu en Java con Aspose.PSD
 
 ## Introducción
@@ -156,8 +152,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Problemas comunes y soluciones
 
 - **Errores de memoria fuera de límites** – Asegúrate de llamar a `cache()` en capas grandes antes de procesarlas; esto obliga a Aspose.PSD a usar un enfoque de transmisión.  
@@ -196,7 +190,3 @@ Sí, puedes obtener una licencia temporal en la página de licencia temporal de 
 - [Escalar a gris una imagen usando Aspose.PSD para Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Tutorial de procesamiento de imágenes Java - Ajustar brillo de una imagen con Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cómo ajustar gamma en el procesamiento de imágenes Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

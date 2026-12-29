@@ -72,10 +72,6 @@ url: /es/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer capas PSD y agregar soporte de capas para archivos PSD usando Aspose.PSD Java
 
 ## Introducción
@@ -217,9 +213,3 @@ Ahora has aprendido cómo **extract PSD layers**, habilitar el soporte completo 
 - [Exportar PSD a PNG y agregar una nueva capa regular usando Aspose.PSD para Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Exportar PSD a PNG con soporte de máscara de capa en Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Convertir PSD a imagen en Java – Aplicar capas de ajuste con Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

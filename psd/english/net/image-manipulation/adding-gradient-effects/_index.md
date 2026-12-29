@@ -7,10 +7,6 @@ weight: 11
 url: /net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Gradient Effects to Images in Aspose.PSD for .NET
 
 ## Introduction
@@ -154,10 +150,3 @@ A4: For any assistance or queries, visit the [Aspose.PSD for .NET Support Forum]
 ### Q5: Where can I purchase Aspose.PSD for .NET?
 
 A5: You can purchase the library from the [Aspose.PSD for .NET Purchase Page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

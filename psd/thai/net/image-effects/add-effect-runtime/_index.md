@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเอฟเฟกต์ที่รันไทม์ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -102,9 +98,3 @@ A2: แน่นอน! คุณสามารถเชื่อมโยง�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนเพิ่มเติมและการสนทนาในชุมชนได้จากที่ไหน
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) สำหรับการสนับสนุนและการอภิปราย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

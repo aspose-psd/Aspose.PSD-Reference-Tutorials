@@ -57,10 +57,6 @@ url: /ar/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PSD كـ PNG باستخدام مراقب المقاطعة في Aspose.PSD للـ Java
 
 ## مقدمة
@@ -205,15 +201,8 @@ A: بالطبع؛ يحافظ Aspose.PSD على ملفات ICC المدمجة و�
 **تم الاختبار مع:** Aspose.PSD 23.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [حفظ PSD كـ PNG وتطبيق ظل الإظهار في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [تصدير PSD إلى PNG وإضافة طبقة عادية جديدة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [دعم مراقب المقاطعة في ملفات PSD - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

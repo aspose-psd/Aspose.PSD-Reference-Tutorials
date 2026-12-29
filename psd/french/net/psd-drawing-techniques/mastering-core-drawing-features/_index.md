@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les fonctionnalités de dessin de base dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -116,9 +112,3 @@ Félicitations! Vous maîtrisez les fonctionnalités de dessin de base d'Aspose.
 ### Q5 : Où puis-je obtenir de l'assistance pour Aspose.PSD pour .NET ?
 
  A5 : Visitez le forum d'assistance[ici](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

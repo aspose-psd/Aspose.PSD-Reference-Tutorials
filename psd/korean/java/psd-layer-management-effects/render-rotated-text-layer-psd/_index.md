@@ -7,10 +7,6 @@ weight: 18
 url: /ko/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PSD 파일에서 회전된 텍스트 레이어 렌더링
 
 ## 소개
@@ -141,9 +137,3 @@ Java용 Aspose.PSD는 직접적인 텍스트 편집 기능을 제공하지 않�
 ### Java용 Aspose.PSD에 대한 지원을 어떻게 받을 수 있나요?
 
 Aspose는 문서([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), 온라인 포럼([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) 및 라이센스 사용자를 위한 전용 지원 옵션이 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

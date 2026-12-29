@@ -67,10 +67,6 @@ url: /hi/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ ग्रेडिएंट स्ट्रोक जावा कैसे बनाएं
 
 ## परिचय
@@ -276,10 +272,3 @@ A: आधिकारिक दस्तावेज़ीकरण [Aspose.PSD 
 - [Aspose.PSD का उपयोग करके जावा के साथ ग्रेडिएंट फ़िल PSD बनाएं – ग्रेडिएंट फ़िल लेयर जोड़ें](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Aspose.PSD for Java में रेडियल ग्रेडिएंट इफ़ेक्ट्स कैसे बनाएं](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD का उपयोग करके जावा में स्ट्रोक रंग कैसे बदलें](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.PSD 添加 EXIF 缩略图
 
 ## 介绍
@@ -173,10 +169,3 @@ EXIF 数据对于理解和管理图像元数据至关重要。我们的教程将
 - [在 Java 中自动校正 JPEG 图像方向](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [使用 Aspose.PSD for Java 在 PSD 文件中创建 XMP 元数据](/psd/java/image-editing/create-xmp-metadata/)
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

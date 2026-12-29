@@ -63,10 +63,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése JPEG-ként és RGB szín támogatása az Aspose.PSD Java-val
 
 ## Bevezetés
@@ -218,11 +214,3 @@ image.save(outputFilePathJpg, saveOptions);
 - [Képek mentése lemezre az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Színkonverzió mesterfogása – Aspose.PSD for Java](/psd/java/psd-conversion/color-conversion-default-profiles/)
 - [Többszálú képexportálás oktatóanyag – Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

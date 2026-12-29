@@ -53,10 +53,6 @@ url: /hu/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsuk végre az Aspose.PSD fejlett képmódosítást
 
 Ebben az átfogó útmutatóban megtudja, hogyan használja a **Aspose.PSD advanced image manipulation**-t Photoshop fájlok programozott konvertálására, szerkesztésére és exportálására. Akár .NET, akár Java platformra céloz, az API lehetővé teszi a PSD‑to‑PNG konvertálás, JPEG export, fényerő finomhangolás, réteg‑effekt hozzáadások és PDF generálás automatizálását anélkül, hogy a Photoshopot elindítaná.
@@ -88,9 +84,8 @@ Az Aspose.PSD 100 % -ban megőrzi az eredeti PSD hűségét, miközben egyetle
 - **Kötegelt konvertálás** – nagy PSD mappák éjszakai feldolgozása archiválás vagy migrációs projektekhez.
 
 ## Aspose.PSD .NET tutorialok
-{{% alert color="primary" %}}
-Fedezze fel az Aspose.PSD dinamikus világát .NET környezetben tömör és informatív tutorialjaink segítségével. A fejlesztők minden szintjének szóló anyagok gyakorlati útmutatást nyújtanak az Aspose.PSD képességeinek kiaknázásához .NET alkalmazásaiban. Az alapfogalmaktól a fejlett technikákig betekintést kap a hatékony képfeldolgozásba, manipulációba és konvertálásba. Legyen Ön tapasztalt szakember vagy újonc, ezek a tutorialok strukturált útvonalat biztosítanak az Aspose.PSD elsajátításához, lehetővé téve, hogy erőteljes képszerkesztő funkciókat integráljon .NET projektjeibe. Kezdje el ma, és emelje .NET fejlesztését az Aspose.PSD segítségével!
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel az Aspose.PSD dinamikus világát .NET környezetben tömör és informatív tutorialjaink segítségével. A fejlesztők minden szintjének szóló anyagok gyakorlati útmutatást nyújtanak az Aspose.PSD képességeinek kiaknázásához .NET alkalmazásaiban. Az alapfogalmaktól a fejlett technikákig betekintést kap a hatékony képfeldolgozásba, manipulációba és konvertálásba. Legyen Ön tapasztalt szakember vagy újonc, ezek a tutorialok strukturált útvonalat biztosítanak az Aspose.PSD elsajátításához, lehetővé téve, hogy erőteljes képszerkesztő funkciókat integráljon .NET projektjeibe. Kezdje el ma, és emelje .NET fejlesztését az Aspose.PSD segítségével!
 
 Ezek hasznos forrásokra mutató linkek:
 
@@ -130,9 +125,8 @@ A `PdfOptions` PDF‑specifikus export beállításokat definiál, beleértve a 
 Hívja meg a `psdImage.Save("output.pdf", new PdfOptions())` metódust. A konvertálás megőrzi a vektoros szövegrétegeket, beágyazza az ICC profilokat, és nyomtatásra kész PDF-et hoz létre, amely tükrözi az eredeti elrendezést.
 
 ## Aspose.PSD Java tutorialok
-{{% alert color="primary" %}}
-Induljon el egy kreatív úton az Aspose.PSD Java-val! Átfogó tutorialjaink mindent lefednek a fejlett képfeldolgozó szűrők elsajátításától a PSD konvertálás titkainak feltárásáig, egészen a grafikai tervezés részleteiig. Lépésről lépésre fejlesztheti képességeit, legyen szó képszerkesztő varázslatról, fejlett manipulációról vagy alapvető grafikai tervezési műveletekről. Az Aspose.PSD lehetővé teszi, hogy kreatív elképzeléseit életre keltse, izgalmassá és jutalmazóvá téve a Java képfeldolgozást. Merüljön el tutorialjainkban, fedezze fel a lehetőségeket, és szabadítsa fel teljes potenciálját a grafikai tervezés és képmódosítás világában!
-{{% /alert %}}
+> [!NOTE]
+> Induljon el egy kreatív úton az Aspose.PSD Java-val! Átfogó tutorialjaink mindent lefednek a fejlett képfeldolgozó szűrők elsajátításától a PSD konvertálás titkainak feltárásáig, egészen a grafikai tervezés részleteiig. Lépésről lépésre fejlesztheti képességeit, legyen szó képszerkesztő varázslatról, fejlett manipulációról vagy alapvető grafikai tervezési műveletekről. Az Aspose.PSD lehetővé teszi, hogy kreatív elképzeléseit életre keltse, izgalmassá és jutalmazóvá téve a Java képfeldolgozást. Merüljön el tutorialjainkban, fedezze fel a lehetőségeket, és szabadítsa fel teljes potenciálját a grafikai tervezés és képmódosítás világában!
 
 Ezek hasznos forrásokra mutató linkek:
 
@@ -181,10 +175,3 @@ A: Az API támogatja a TIFF, BMP, GIF és WebP formátumokat is, így széles k�
 **Legutóbb frissítve:** 2026-12-23  
 **Tesztelve a következőkkel:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

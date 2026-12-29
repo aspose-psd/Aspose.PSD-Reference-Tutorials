@@ -76,10 +76,6 @@ url: /tr/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG olarak kaydet ve Aspose.PSD for Java'da renderleme gölge ekle
 
 ## Giriş
@@ -239,11 +235,3 @@ Artık Aspose.PSD for Java kullanarak **save psd as png**, **export png with alp
 - [Renk Katmanı ile PSD'yi PNG'ye Dönüştür – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Java Kullanarak PSD'ye Gölge Ekleme – Gelişmiş Katman Efektleri](/psd/java/advanced-psd-layer-features-effects/)
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

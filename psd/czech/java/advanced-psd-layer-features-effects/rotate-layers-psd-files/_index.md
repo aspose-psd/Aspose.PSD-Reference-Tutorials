@@ -88,20 +88,11 @@ url: /cs/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Související tutoriály
 
 - [Uložit PSD jako PNG a použít stínování při vykreslování v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Jak komprimovat PNG soubory pomocí Aspose.PSD pro Java](/psd/java/optimizing-png-files/compress-png-files/)
 - [Jak otočit obrázek v Javě s Aspose.PSD](/psd/java/advanced-image-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
 
 # Uložit PSD jako PNG a otáčet vrstvy v Javě pomocí Aspose.PSD
 
@@ -244,8 +235,3 @@ Využitím Aspose.PSD pro Java můžete **uložit PSD jako PNG**, **zachovat pr�
 **Last Updated:** 2026-07-22  
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

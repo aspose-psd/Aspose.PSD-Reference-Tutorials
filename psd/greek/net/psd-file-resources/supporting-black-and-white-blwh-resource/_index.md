@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη ασπρόμαυρου πόρου στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -95,9 +91,3 @@ A1: Ναι, το Aspose.PSD υποστηρίζει ένα ευρύ φάσμα μ
 ### Ε5: Υπάρχουν διαθέσιμα δείγματα εικόνων για δοκιμή ασπρόμαυρων προσαρμογών;
 
 A5: Ναι, μπορείτε να βρείτε δείγματα εικόνων στην τεκμηρίωση Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

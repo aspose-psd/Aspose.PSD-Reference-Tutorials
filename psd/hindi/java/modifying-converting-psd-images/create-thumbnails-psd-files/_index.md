@@ -9,13 +9,6 @@ url: /hi/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD थंबनेल जावा बनाएं – PSD से थंबनेल उत्पन्न करें
 
 ## परिचय
@@ -197,13 +190,6 @@ A: Aspose.PSD Java 8 और उसके बाद के संस्कर�
 
 **Q: Does the library handle large PSD files efficiently?**  
 A: हाँ, Aspose.PSD लेज़ी लोडिंग और ऑप्टिमाइज़्ड मेमोरी मैनेजमेंट का उपयोग करता है ताकि बड़े फ़ाइलों को हीप स्पेस खत्म किए बिना प्रोसेस किया जा सके.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -83,10 +83,6 @@ url: /fr/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un motif de superposition dans PSD avec Aspose.PSD pour Java
 
 Si vous devez **ajouter une superposition de motif** aux fichiers Photoshop (PSD) depuis une application Java, Aspose.PSD pour Java rend la tâche simple. Dans ce tutoriel, vous apprendrez comment charger un PSD, modifier ses paramètres de superposition de motif, et enregistrer le résultat — le tout avec du code clair, prêt pour la production. À la fin, vous comprendrez pourquoi les superpositions de motif sont utiles pour le branding, la création de textures et la génération dynamique d'images.
@@ -276,11 +272,3 @@ La boucle de **l’étape 4** montre comment créer un motif personnalisé de 
 - [Superposition de motif PSD : Ajouter des effets avec Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Appliquer une superposition de couleur et définir l'opacité en Java avec Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Comment ajouter un remplissage : Ajouter un calque de remplissage de couleur aux fichiers PSD avec Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

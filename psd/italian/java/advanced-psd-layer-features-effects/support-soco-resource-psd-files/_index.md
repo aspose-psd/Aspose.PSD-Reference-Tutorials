@@ -77,10 +77,6 @@ url: /it/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare la risorsa soco java e cambiare il colore solido
 
 ## Introduzione
@@ -254,11 +250,3 @@ Per **modificare in batch i file PSD**, avvolgi semplicemente l'intero blocco pa
 - [Aggiungi risorsa IOPA ai file PSD usando Aspose PSD per Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Supporta risorsa Clbl nei file PSD usando Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Supporta risorsa Infx nei file PSD con Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

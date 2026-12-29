@@ -76,10 +76,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk PSD-t PNG-re vágómaszk használatával az Aspose.PSD segítségével
 
 ## Bevezetés
@@ -199,11 +195,3 @@ Most már megtanultad, **hogyan exportáljunk PSD‑t PNG‑re** a vágómaszkok
 - [PSD konvertálása PNG‑re rétegmaszk támogatással az Aspose.PSD for Java használatával](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [PSD exportálása PNG‑re réteghatásokkal az Aspose.PSD for Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD konvertálása PNG‑re és vektormaszk létrehozása Java‑ban – Vmsk erőforrás a PSD fájlokban](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

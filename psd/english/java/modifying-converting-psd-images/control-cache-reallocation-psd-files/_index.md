@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/control-cache-reallocation-psd-files/
 date: 2026-03-13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control Cache Reallocation in PSD Files
 
 ## Introduction
@@ -176,10 +172,3 @@ Controlling cache reallocation while you **create PSD image java** applications 
 **Last Updated:** 2026-03-13  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

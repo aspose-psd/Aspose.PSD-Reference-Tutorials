@@ -14,10 +14,6 @@ url: /hu/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expozíció állítás réteg renderelése PSD fájlokban – Java
 
 ## Bevezetés
@@ -178,10 +174,3 @@ A: Az Aspose.PSD támogatja a JPEG, BMP, TIFF és több más formátumot a megfe
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve a következővel:** Aspose.PSD for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

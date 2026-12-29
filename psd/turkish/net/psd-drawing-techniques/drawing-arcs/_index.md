@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile Yay Çizimi
 
 ## giriiş
@@ -116,10 +112,3 @@ Tebrikler! Aspose.PSD for .NET kullanarak yay çizmeyi başarıyla öğrendiniz.
 ### S5: Satın almadan önce Aspose.PSD for .NET'i ücretsiz deneyebilir miyim?
 
  A5: Evet, ücretsiz deneme sürümünü indirebilirsiniz[Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

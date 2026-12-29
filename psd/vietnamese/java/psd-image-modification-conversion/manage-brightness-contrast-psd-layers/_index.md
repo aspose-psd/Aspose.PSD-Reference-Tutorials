@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh Độ sáng PSD Java – Quản lý Độ sáng & Độ tương phản
 
 ## Giới thiệu
@@ -161,10 +157,3 @@ A: Bạn có thể nhận hỗ trợ cho Aspose.PSD trên [support forum](https:
 **Cập nhật lần cuối:** 2026-03-28  
 **Được kiểm tra với:** Aspose.PSD for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

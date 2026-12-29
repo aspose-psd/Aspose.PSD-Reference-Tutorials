@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh để phát trực tuyến bằng Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Chúc mừng! Bạn đã học thành công cách lưu hình ảnh vào luồng 
 ### Câu 5: Tôi có thể mua Aspose.PSD ở đâu?
 
  Câu trả lời 5: Bạn có thể mua Aspose.PSD[đây](https://purchase.aspose.com/buy) để khai thác toàn bộ tiềm năng của nó cho nhu cầu phát triển của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

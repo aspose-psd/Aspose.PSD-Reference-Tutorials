@@ -49,10 +49,6 @@ url: /cs/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést PSD na BMP a kreslit pomocí Javy
 
 ## Úvod
@@ -154,10 +150,3 @@ A: Prozkoumejte [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pro podpor
 - [Jak vytvořit radiální efekty přechodu v Aspose.PSD pro Javu](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Kreslit a uložit obdélník v PSD pomocí Aspose.PSD pro Javu](/psd/java/basic-image-operations/simple-drawing/)
 - [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD pro Javu](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

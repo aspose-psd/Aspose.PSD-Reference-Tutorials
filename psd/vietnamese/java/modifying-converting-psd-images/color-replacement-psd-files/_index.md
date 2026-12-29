@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế màu sắc trong tệp PSD bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -134,10 +130,3 @@ A: Smart objects được coi là các lớp riêng biệt; bạn vẫn có th�
 **Cập nhật lần cuối:** 2026-03-13  
 **Kiểm tra với:** Aspose.PSD cho Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

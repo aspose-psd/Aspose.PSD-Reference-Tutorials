@@ -72,10 +72,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PSD σε TIFF – Εικόνα Γκρι Κλίμακας Java – Πλήρη μαθήματα & παραδείγματα με Aspose.PSD
 
 ## Εισαγωγή  
@@ -249,10 +245,3 @@ A: Μειώστε το βάθος bit, εφαρμόστε κατάλληλα φ�
 - [Μετατροπή εικόνας σε γκρι κλίμακα χρησιμοποιώντας Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Μετατροπή στρωμάτων PSD σε PNG χρησιμοποιώντας Aspose.PSD for Java – Τροποποίηση & Μετατροπή εικόνας](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

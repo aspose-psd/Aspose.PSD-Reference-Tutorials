@@ -69,10 +69,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-color
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PSD เป็น PNG ด้วยโหมดสีเทา 16‑บิตใน Java
 
 ## บทนำ
@@ -265,11 +261,3 @@ A: คุณสามารถซื้อไลเซนส์ได้โด�
 - [แปลง PSD เป็น PNG ด้วยความลึกบิตที่กำหนดโดยใช้ Aspose.PSD for Java](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [บันทึก PSD เป็น JPEG และสนับสนุนสี RGB ด้วย Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

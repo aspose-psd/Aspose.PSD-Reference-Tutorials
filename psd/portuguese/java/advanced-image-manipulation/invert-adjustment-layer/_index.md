@@ -48,10 +48,6 @@ url: /pt/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar Aspose.PSD para adicionar uma camada de ajuste Inverter em Java
 
 ## Introdução
@@ -157,14 +153,6 @@ R: Solicite uma licença temporária [temporary license request page](https://
 **Testado com:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -195,11 +183,3 @@ im.save(outputPath);
 - [Adicionar Camada de Ajuste de Nível a Arquivos PSD com Aspose.PSD para Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Como Adicionar Camada de Ajuste – Misturador de Canal em PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Como Editar PSD - Adicionar Camada de Ajuste de Curvas Usando Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

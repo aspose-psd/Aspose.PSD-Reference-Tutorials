@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie obrazów w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -113,9 +109,3 @@ Odpowiedź 2: Tak, Aspose.PSD może być używany zarówno do celów osobistych,
 ### P5: Czy mogę uzyskać tymczasową licencję na Aspose.PSD?
 
 Odpowiedź 5: Tak, możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

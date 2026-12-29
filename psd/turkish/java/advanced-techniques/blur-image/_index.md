@@ -72,10 +72,6 @@ url: /tr/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD ile Java'da Blur Görüntüsü – Blur Efekti Ekle
 
 ## Giriş
@@ -211,12 +207,3 @@ Aspose.PSD for Java, **blur image java** görevlerini zahmetsizce halleder. **ga
 - [PSD'yi GIF'e Dönüştür - Aspose.PSD for Java ile Renkli Görüntüler için Gaussian ve Wiener Filtrelerini Uygula](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Adım Adım Filtre - Aspose.PSD for Java kullanarak Motion Wiener Filtrelerini Uygula](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Aspose.PSD for Java'da Gradient Efektlerini Nasıl Uygularsınız](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

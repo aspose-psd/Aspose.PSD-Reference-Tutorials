@@ -61,10 +61,6 @@ url: /ko/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 레이어 읽기 Java – 사용자 정의 원시 데이터 로더 사용
 
 Java에서 Photoshop (PSD) 파일을 다루는 것은 특히 픽셀 데이터를 세밀하게 제어해야 할 때 위협적으로 느껴질 수 있습니다. **Read PSD layers Java**는 Aspose.PSD의 확장 지점을 활용하면 간단해집니다. 이 튜토리얼에서는 **`IPartialRawDataLoader` 인터페이스**를 구현하는 방법을 보여주며, 원시 픽셀 스트림을 가로채고, 필요한 영역만 처리하며, 대용량 PSD 파일을 다룰 때 메모리 사용량을 낮출 수 있는 권한을 제공합니다. 가이드를 끝까지 따라가면 재사용 가능한 로더, 명확한 프로젝트 설정, 그리고 모범 사례 정리 단계들을 대화형 단계별 스타일로 설명합니다.
@@ -197,14 +193,8 @@ A: 모든 기능을 평가하기 위한 임시 라이선스는 [temporary licens
 **테스트 환경:** Aspose.PSD for Java (latest version at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD Java를 사용하여 PSD 레이어 추출 및 레이어 지원 추가](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [조정 레이어 적용 Java - Aspose.PSD로 PSD 파일 조작](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Aspose.PSD Java를 사용하여 PSD 파일 레이어 평탄화](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

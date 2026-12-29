@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中应用色彩平衡调整
 
 ## 介绍
@@ -103,10 +99,3 @@ A2：当然！Aspose.PSD 为 PSD 文件提供了高效的批处理功能。
 ### 问题5：Aspose.PSD for .NET 有哪些支持选项？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)获得社区支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

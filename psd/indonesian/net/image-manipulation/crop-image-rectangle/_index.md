@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong Gambar berdasarkan Rectangle di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -116,9 +112,3 @@ A3: Aspose.PSD untuk .NET dirancang untuk menangani gambar dengan berbagai ukura
 ### Q5: Di mana saya bisa mendapatkan dukungan atau bantuan tambahan?
 
  A5: Kunjungi[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34)untuk terhubung dengan komunitas dan mencari dukungan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /fr/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un filigrane diagonal – Modifier et convertir des images PSD
 
 ## Introduction
@@ -153,10 +149,3 @@ A : Toutes les versions récentes (2023‑2025) prennent en charge Java 8+, 
 **Dernière mise à jour :** 2026-03-02  
 **Testé avec :** Aspose.PSD 24.11 for Java  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

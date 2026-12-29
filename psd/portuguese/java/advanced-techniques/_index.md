@@ -50,10 +50,6 @@ url: /pt/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagem em Tons de Cinza Java – Técnicas Avançadas
 
 ## Introdução
@@ -179,8 +175,3 @@ A: Visite a página de download do site oficial da Aspose ou use o Maven Central
 - [Tutorial de Processamento de Imagem Java - Ajustar Brilho de uma Imagem com Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Como Converter PSD para TIFF e Ajustar Contraste com Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Como Ajustar Gama no Processamento de Imagem Java com Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

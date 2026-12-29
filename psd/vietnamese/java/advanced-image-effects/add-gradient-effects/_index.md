@@ -89,10 +89,6 @@ url: /vi/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hiệu ứng gradient dạng tròn java với Aspose.PSD
 
 ## Giới thiệu
@@ -314,9 +310,3 @@ Aspose.PSD hỗ trợ **hơn 50** định dạng đầu vào và đầu ra — b
 - [Tạo Gradient Fill PSD với Java sử dụng Aspose.PSD – Thêm lớp Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Thêm hiệu ứng với Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Áp dụng Color Overlay và Đặt Opacity trong Java với Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

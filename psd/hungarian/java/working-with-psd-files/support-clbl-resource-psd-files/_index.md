@@ -7,10 +7,6 @@ weight: 12
 url: /hu/java/working-with-psd-files/support-clbl-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Támogassa a Clbl-erőforrást PSD-fájlokban Java használatával
 
 ## Bevezetés
@@ -162,9 +158,3 @@ Igen, a teljes funkcionalitáshoz licenc szükséges. Kaphatsz a[ideiglenes enge
 
 ### Hogyan kezelhetem a nagy PSD fájlokat?  
 Az Aspose.PSD for Java a nagy PSD-fájlok hatékony kezelésére készült, de az optimális teljesítmény érdekében gondoskodnia kell a rendszer megfelelő memóriájáról és feldolgozási teljesítményéről.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

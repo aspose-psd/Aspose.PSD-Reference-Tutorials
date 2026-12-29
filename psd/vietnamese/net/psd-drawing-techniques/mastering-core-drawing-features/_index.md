@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các tính năng vẽ cốt lõi trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -116,9 +112,3 @@ Chúc mừng! Bạn đã nắm vững các tính năng vẽ cốt lõi của Asp
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ cho Aspose.PSD cho .NET ở đâu?
 
  A5: Truy cập diễn đàn hỗ trợ[đây](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

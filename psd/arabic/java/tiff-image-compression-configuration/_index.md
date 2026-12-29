@@ -7,10 +7,6 @@ weight: 25
 url: /ar/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط الصور وتكوينها TIFF
 
 ## مقدمة
@@ -42,9 +38,3 @@ url: /ar/java/tiff-image-compression-configuration/
 تعرف على كيفية تطبيق ضغط Adobe Deflate على صور TIFF باستخدام Aspose.PSD لـ Java. دليل خطوة بخطوة لمعالجة الصور بكفاءة.
 ### [قم بتطبيق ضغط الانكماش على ملفات TIFF باستخدام Java](./apply-deflate-compression-tiff-files/)
 تعرف على كيفية تطبيق ضغط التفريغ على ملفات TIFF باستخدام Aspose.PSD لـ Java. اتبع دليلنا خطوة بخطوة لتقليل حجم الملف بكفاءة دون فقدان الجودة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

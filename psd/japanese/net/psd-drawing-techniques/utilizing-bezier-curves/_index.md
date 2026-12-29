@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/psd-drawing-techniques/utilizing-bezier-curves/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でベジェ曲線を活用する
 
 ## 導入
@@ -112,9 +108,3 @@ A4: Aspose.PSDコミュニティに参加するには[このフォーラム](htt
 ### Q5: Aspose.PSD for .NET を学習するための無料リソースはありますか?
 
  A5: 探索する[ドキュメント](https://reference.aspose.com/psd/net/)包括的なガイドと例については、こちらをご覧ください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

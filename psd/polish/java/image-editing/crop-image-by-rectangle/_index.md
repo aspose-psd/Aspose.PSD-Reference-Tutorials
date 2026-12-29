@@ -7,10 +7,6 @@ weight: 15
 url: /pl/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przytnij obraz według prostokąta w Aspose.PSD dla Java
 
 ## Wstęp
@@ -111,9 +107,3 @@ Odpowiedź 1: Tak, Aspose.PSD for Java można zintegrować z różnymi framework
 ### P5: Jakie są obsługiwane formaty obrazów do kadrowania w Aspose.PSD dla Java?
 
 O5: Aspose.PSD dla Java obsługuje różne formaty obrazów, w tym PSD, PNG, JPEG i inne.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

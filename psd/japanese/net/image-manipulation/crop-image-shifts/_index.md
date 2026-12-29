@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でシフトによる画像の切り抜き
 
 ## 導入
@@ -111,10 +107,3 @@ A1: はい、Aspose.PSD はさまざまな画像形式をサポートしてお�
 ### Q5: Aspose.PSD for .NET を Web サイトから直接購入できますか?
 
  A5: はい、ライブラリは安全に購入できます。[購入ページ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

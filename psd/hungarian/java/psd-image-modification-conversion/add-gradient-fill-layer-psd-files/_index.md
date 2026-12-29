@@ -11,10 +11,6 @@ url: /hu/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Kitöltő Réteg hozzáadása PSD fájlokhoz Java-val
 
 ## Bevezetés
@@ -203,13 +199,6 @@ A: Igen. Iterálj a `image.getLayers()`-en, ellenőrizd minden `FillLayer`-t, ho
 A: Érvényes Aspose.PSD licenc szükséges a termelési környezetben való használathoz. Ingyenes próba elérhető értékelési célokra.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest)  

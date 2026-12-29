@@ -10,10 +10,6 @@ url: /tr/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parlaklığı Ayarlama PSD Java – Parlaklık ve Kontrastı Yönetme
 
 ## Giriş
@@ -161,10 +157,3 @@ Bu kod satırı, yeni parlaklık ve kontrast ayarlarıyla düzenlenmiş PSD dosy
 **Son Güncelleme:** 2026-03-28  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

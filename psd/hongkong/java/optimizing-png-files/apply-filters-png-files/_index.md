@@ -9,10 +9,6 @@ url: /zh-hant/java/optimizing-png-files/apply-filters-png-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.PSD for Java 中過濾 PNG 檔案
 
 ## 介紹
@@ -121,10 +117,3 @@ A: 可前往 Aspose 論壇 [此處](https://forum.aspose.com/c/psd/34) 取得協
 **最後更新：** 2026-03-15  
 **測試環境：** Aspose.PSD for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

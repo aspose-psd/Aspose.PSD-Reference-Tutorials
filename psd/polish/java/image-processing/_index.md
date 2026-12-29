@@ -52,10 +52,6 @@ url: /pl/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazu binarnego przy użyciu Aspose.PSD dla Javy
 
 Przetwarzanie obrazów staje się ekscytującą podróżą z Aspose.PSD dla Javy, zestawem narzędzi, który umożliwia programistom **tworzyć obraz binarny** i ulepszanie treści wizualnych. Niezależnie od tego, czy potrzebujesz segmentować zdjęcia, przygotować dane do OCR, czy po prostu zmniejszyć rozmiar pliku, ta seria samouczków przeprowadzi Cię przez najskuteczniejsze filtry i techniki, zachowując wysoką wydajność na platformie Java.
@@ -145,10 +141,3 @@ A: Biblioteka obsługuje Java 8 do Java 21, w tym wszystkie wydania LTS.
 - [Samouczek przetwarzania obrazów w Javie – filtry Gaussa i Wienera](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Krok po kroku – Zastosuj filtry Motion Wiener przy użyciu Aspose.PSD dla Javy](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Krok po kroku – Zastosuj filtry Medianowy i Wiener (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

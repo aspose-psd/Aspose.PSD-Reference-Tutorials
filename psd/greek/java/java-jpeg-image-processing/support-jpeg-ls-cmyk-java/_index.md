@@ -10,10 +10,6 @@ url: /el/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία Εικόνας Java: Υποστήριξη JPEG-LS με CMYK
 
 ## Εισαγωγή
@@ -147,10 +143,3 @@ CMYK σημαίνει Cyan, Magenta, Yellow και Key (Black). Είναι έν�
 **Τελευταία ενημέρωση:** 2026-01-27  
 **Δοκιμάστηκε με:** Aspose.PSD for Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

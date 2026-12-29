@@ -7,10 +7,6 @@ weight: 22
 url: /tr/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak PSD Dosyalarındaki Metin Bölümlerine Stil Verme
 
 ## giriiş
@@ -183,9 +179,3 @@ Doğrudan desteklenmese de, aynı genel bölüm içinde birden fazla metin böl�
 
 ### İşlenebilecek metin bölümlerinin veya karakterlerin sayısında herhangi bir sınırlama var mı?
 Pratik sınırlamalar sistem kaynaklarına ve PSD dosyasının karmaşıklığına bağlıdır. Ancak Aspose.PSD for Java, büyük PSD dosyalarını verimli bir şekilde işleyecek şekilde tasarlanmıştır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

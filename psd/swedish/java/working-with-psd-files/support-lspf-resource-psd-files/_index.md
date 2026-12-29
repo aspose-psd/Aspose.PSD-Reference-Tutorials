@@ -7,10 +7,6 @@ weight: 14
 url: /sv/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd Lspf-resurs i PSD-filer med Java
 
 ## Introduktion
@@ -188,9 +184,3 @@ Om du inte verifierar ändringarna finns det en risk att inställningarna inte t
 
 ### Kan jag ångra ändringar som gjorts i LspfResource efter att ha sparat filen?  
 När filen väl har sparats är det inte möjligt att ångra ändringar direkt. Du kan dock ladda om originalfilen och tillämpa ändringarna igen efter behov.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

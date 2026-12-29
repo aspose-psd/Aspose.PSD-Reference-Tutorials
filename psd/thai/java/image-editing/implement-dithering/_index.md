@@ -44,10 +44,6 @@ url: /th/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกำจัดการแถบสีโดยใช้ Dithering ใน Aspose.PSD สำหรับ Java
 
 หากคุณเป็นนักพัฒนา Java ที่ต้องการ **ปรับปรุงคุณภาพภาพ**, Aspose.PSD มีวิธีที่ง่ายแต่ทรงพลังในการกำจัดการแถบสี ในบทแนะนำนี้เราจะอธิบายการใช้ Floyd‑Steinberg dithering กับภาพแรสเตอร์ ซึ่งไม่เพียงแต่ขจัดการแถบสีที่ไม่ต้องการ แต่ยัง **ปรับปรุงคุณภาพภาพ** สำหรับแอปพลิเคชัน Java อีกด้วย เมื่อเสร็จสิ้นคุณจะได้ตัวอย่างโค้ดที่พร้อมรันซึ่งสร้างการไล่สีที่เรียบเนียนและผลลัพธ์ภาพที่สมบูรณ์ยิ่งขึ้น.
@@ -159,15 +155,8 @@ image.save(destName, new BmpOptions());
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การปรับขนาดภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [วิธีปรับความคอนทราสต์ของภาพด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [ปรับขนาดภาพ Java - การใช้ Resize Type Enumeration ใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

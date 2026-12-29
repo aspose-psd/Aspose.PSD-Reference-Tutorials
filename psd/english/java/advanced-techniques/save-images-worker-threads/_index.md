@@ -37,10 +37,6 @@ schemas:
     answer: To purchase Aspose.PSD for Java, visit the [purchase page](https://purchase.aspose.com/buy).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PSD as PNG Using Worker Threads with Aspose.PSD for Java
 
 ## Introduction
@@ -183,11 +179,3 @@ A: To purchase Aspose.PSD for Java, visit the [purchase page](https://purchase.a
 - [Multi-Threaded Image Export Tutorial - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Save Images to Disk with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

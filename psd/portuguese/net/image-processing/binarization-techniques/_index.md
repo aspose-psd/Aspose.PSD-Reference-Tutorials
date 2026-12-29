@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas de binarização em Aspose.PSD para .NET
 
 ## Introdução
@@ -110,9 +106,3 @@ A3: O cache melhora o desempenho armazenando dados de imagem na memória, reduzi
 ### Q5: Existe uma versão de teste disponível para Aspose.PSD?
 
  A5: Sim, você pode acessar o[teste gratuito](https://releases.aspose.com/)para explorar os recursos do Aspose.PSD antes de fazer uma compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

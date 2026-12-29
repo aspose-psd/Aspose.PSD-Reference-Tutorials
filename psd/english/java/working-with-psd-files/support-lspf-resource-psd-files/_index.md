@@ -7,10 +7,6 @@ weight: 14
 url: /java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Support Lspf Resource in PSD Files using Java
 
 ## Introduction
@@ -188,10 +184,3 @@ If you don’t verify the changes, there’s a risk that the settings might not 
 
 ### Can I undo changes made to LspfResource after saving the file?  
 Once the file is saved, undoing changes directly is not possible. However, you can reload the original file and reapply the changes as needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

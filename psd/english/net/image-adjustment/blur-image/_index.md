@@ -7,10 +7,6 @@ weight: 13
 url: /net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blurring an Image in Aspose.PSD for .NET
 
 ## Introduction
@@ -103,10 +99,3 @@ A4: Absolutely! Aspose.PSD offers a comprehensive set of features, including res
 ### Q5: Where can I seek help or connect with the Aspose.PSD community?
 
 A5: For any queries or discussions, head over to the [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

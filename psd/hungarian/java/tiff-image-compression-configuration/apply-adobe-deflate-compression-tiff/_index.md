@@ -7,10 +7,6 @@ weight: 12
 url: /hu/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazza az Adobe Deflate tömörítést a TIFF - Java fájlra
 
 ## Bevezetés
@@ -131,9 +127,3 @@ A felbontás határozza meg a kép tisztaságát nyomtatáskor vagy megjelenít�
 
 ### Módosíthatok más képformátumokat az Aspose.PSD for Java segítségével?
 Teljesen! Az Aspose.PSD különféle formátumokat támogat, mint például a PSD, PNG, JPEG stb.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

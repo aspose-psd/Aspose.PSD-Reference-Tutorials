@@ -41,10 +41,6 @@ url: /zh-hant/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.PSD for Java 中使用串流建立 BMP
 
 ## 簡介
@@ -196,11 +192,3 @@ A5: 請參考[文件說明](https://reference.aspose.com/psd/java/)了解支援�
 - [使用 Aspose.PSD for Java 從串流載入影像](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [使用 Aspose.PSD for Java 儲存影像至串流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Aspose.PSD for Java 以路徑建立影像](/psd/java/image-editing/create-image-by-setting-path/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

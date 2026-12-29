@@ -10,10 +10,6 @@ url: /tr/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PSD Dosyalarına Çapraz Filigran Ekleme
 
 ## Giriiş
@@ -161,10 +157,3 @@ Belgeleri [burada](https://reference.aspose.com/psd/java/) inceleyebilirsiniz.
 **Son Güncelleme:** 2026-03-04
 **Test Edilen Sürüm:** Aspose.PSD 24.12 for Java
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

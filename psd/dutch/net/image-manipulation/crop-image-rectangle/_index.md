@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen bijsnijden per rechthoek in Aspose.PSD voor .NET
 
 ## Invoering
@@ -116,9 +112,3 @@ A3: Aspose.PSD voor .NET is ontworpen om afbeeldingen van verschillende formaten
 ### Vraag 5: Waar kan ik aanvullende ondersteuning of assistentie vinden?
 
  A5: Bezoek de[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34)om verbinding te maken met de gemeenschap en steun te zoeken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

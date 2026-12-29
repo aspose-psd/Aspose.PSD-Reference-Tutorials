@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में PSD छवि टाइमलाइन को संभालना
 
 ## परिचय
@@ -86,9 +82,3 @@ A1: नहीं, Aspose.PSD विशेष रूप से .NET अनुप�
 ### प्रश्न 5: क्या आपको सहायता चाहिए या कोई प्रश्न है?
 
  A5: Aspose.PSD समुदाय फोरम पर जाएँ[यहाँ](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

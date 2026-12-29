@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Berbagai Jenis Tanda Tangan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -85,10 +81,3 @@ Selamat! Anda telah berhasil mendukung berbagai jenis tanda tangan di Aspose.PSD
 ### Q5: Mencari lisensi sementara?
 
  A5: Dapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

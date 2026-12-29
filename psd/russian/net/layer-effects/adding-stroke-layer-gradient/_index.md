@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление слоя обводки с градиентом в Aspose.PSD для .NET
 
 ## Введение
@@ -125,9 +121,3 @@ im.Save(exportPath);
 ### Вопрос 5: Как приобрести лицензию на Aspose.PSD для .NET?
 
  A5: Вы можете купить лицензию[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

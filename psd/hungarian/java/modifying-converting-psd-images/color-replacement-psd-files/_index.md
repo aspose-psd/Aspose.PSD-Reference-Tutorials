@@ -10,13 +10,6 @@ url: /hu/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színek cseréje PSD fájlokban az Aspose.PSD for Java használatával
 
 ## Bevezetés
@@ -136,10 +129,3 @@ A: Az intelligens objektumok külön rétegekként kezelődnek; továbbra is mó
 **Utoljára frissítve:** 2026-03-13  
 **Tesztelt verzió:** Aspose.PSD for Java (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

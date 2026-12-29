@@ -73,10 +73,6 @@ url: /cs/java/java-jpeg-image-processing/add-thumbnail-to-jfif-segment-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat miniaturu do segmentu JFIF v Javě
 
 ## Úvod
@@ -209,11 +205,3 @@ A: Pro podporu navštivte [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 - [Přidat IOPA zdroj do souborů PSD pomocí Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Přidat podpis k obrázku – kreslit obrázek na plátno s Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Jak otočit obrázek o konkrétní úhel s Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

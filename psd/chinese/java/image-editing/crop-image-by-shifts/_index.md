@@ -59,10 +59,6 @@ url: /zh/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 按位移裁剪 Java 图像
 
 ## 介绍
@@ -181,8 +177,6 @@ A: 请在 [Aspose.PSD Java Documentation](https://reference.aspose.com/psd/java/
 **已测试于:** Aspose.PSD 24.11 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,8 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [在 Aspose.PSD for Java 中按矩形裁剪图像](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Java 图像裁剪 - 使用 Aspose.PSD for Java 扩展和裁剪图像](/psd/java/image-editing/expand-and-crop-images/)
 - [Java 图像缩放 - 在 Aspose.PSD for Java 中使用 Resize Type 枚举](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

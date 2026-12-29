@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng hình chữ nhật trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Câu trả lời 1: Có, Aspose.PSD được thiết kế để hoạt động v
 ### Câu hỏi 5: Aspose.PSD có bản dùng thử miễn phí không?
 
  Câu trả lời 5: Có, bạn có thể khám phá Aspose.PSD với bản dùng thử miễn phí. Tải xuống[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

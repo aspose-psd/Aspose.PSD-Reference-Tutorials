@@ -7,10 +7,6 @@ weight: 10
 url: /net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating XMP Metadata in Aspose.PSD for .NET
 
 ## Introduction
@@ -176,10 +172,3 @@ A4: Updates are regularly released to ensure compatibility with the latest .NET 
 ### Q5: Is there a community forum for Aspose.PSD support?
 
 A: Yes, you can find support and discussions on the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

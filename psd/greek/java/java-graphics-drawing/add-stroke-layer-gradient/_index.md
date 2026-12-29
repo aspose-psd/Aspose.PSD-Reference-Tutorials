@@ -68,10 +68,6 @@ url: /el/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διαβαθμισμένο περίγραμμα java με Aspose.PSD
 
 ## Εισαγωγή
@@ -277,10 +273,3 @@ A: Η επίσημη τεκμηρίωση είναι διαθέσιμη στην
 - [Δημιουργία διαβαθμισμένης γέμισης PSD με Java χρησιμοποιώντας Aspose.PSD – Προσθήκη στρώματος διαβαθμισμένης γέμισης](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Πώς να δημιουργήσετε κυκλικά εφέ διαβάθμισης στο Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Πώς να αλλάξετε το χρώμα περιγράμματος Java χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

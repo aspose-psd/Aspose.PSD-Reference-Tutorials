@@ -69,10 +69,6 @@ url: /tr/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD ile Otsu Eşiği Uygulama java
 
 ## Giriş
@@ -156,8 +152,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Yaygın sorunlar ve çözümler
 
 - Bellek‑sınır‑dışı hataları – İşleme başlamadan önce büyük katmanlarda `cache()` çağırdığınızdan emin olun; bu, Aspose.PSD'nin akış (streaming) yaklaşımını kullanmasını sağlar.  
@@ -196,7 +190,3 @@ Evet, Aspose geçici‑lisans sayfasından geçici bir lisans alabilirsiniz: [As
 - [Aspose.PSD for Java ile Görüntüyü Gri Tonlamaya Çevir](/psd/java/advanced-techniques/grayscale-image/)
 - [Java Görüntü İşleme Öğreticisi - Aspose.PSD for Java ile Görüntünün Parlaklığını Ayarlama](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD ile Java Görüntü İşlemede Gamma Ayarlama](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

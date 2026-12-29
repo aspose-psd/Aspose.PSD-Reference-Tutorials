@@ -62,10 +62,6 @@ url: /ar/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة طبقات PSD في Java – استخدام محمل بيانات خام مخصص
 
 العمل مع ملفات Photoshop (PSD) في Java قد يبدو مخيفًا، خاصةً عندما تحتاج إلى تحكم دقيق في بيانات البكسل. **Read PSD layers Java** يصبح بسيطًا بمجرد الاستفادة من نقاط التوسعة في Aspose.PSD. يوضح هذا الدليل كيفية **تنفيذ واجهة `IPartialRawDataLoader`**، مما يمنحك القدرة على اعتراض تدفقات البكسل الخام، ومعالجة المناطق التي تهمك فقط، والحفاظ على استهلاك الذاكرة منخفضًا عند التعامل مع ملفات PSD الكبيرة. في نهاية هذا الدليل ستحصل على محمل قابل لإعادة الاستخدام، وإعداد مشروع واضح، وخطوات تنظيف وفق أفضل الممارسات—كل ذلك موضح بأسلوب حواري خطوة بخطوة.
@@ -198,14 +194,8 @@ try {
 **تم الاختبار مع:** Aspose.PSD for Java (latest version at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [استخراج طبقات PSD وإضافة دعم الطبقة لملفات PSD باستخدام Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [تطبيق طبقات الضبط Java - تعديل ملفات PSD باستخدام Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [دمج الطبقات في ملفات PSD باستخدام Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

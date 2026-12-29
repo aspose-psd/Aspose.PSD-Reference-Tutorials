@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi Độ trong suốt Lớp PSD với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -136,10 +132,3 @@ A: Tham khảo tài liệu đầy đủ [tại đây](https://reference.aspose.c
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.PSD for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

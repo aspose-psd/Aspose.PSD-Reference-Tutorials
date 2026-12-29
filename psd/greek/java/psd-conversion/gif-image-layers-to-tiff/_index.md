@@ -11,10 +11,6 @@ url: /el/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός Μετατροπής Στρωμάτων GIF σε TIFF - Aspose.PSD for Java
 
 ## Εισαγωγή
@@ -135,10 +131,3 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 **Τελευταία Ενημέρωση:** 2026-03-21  
 **Δοκιμάστηκε Με:** Aspose.PSD for Java 23.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Στρώματος Απόχρωσης/Κορεσμού σε PSD
 
 ## Εισαγωγή
@@ -164,13 +160,6 @@ img.save(psdPathAfterNewLayerChange);
 Η προγραμματιστική εργασία με γραφικά ανοίγει έναν κόσμο δυνατοτήτων. Χρησιμοποιώντας το Aspose.PSD for Java για **προσθήκη στρώματος απόχρωσης/κορεσμού** και **δημιουργία στρώματος προσαρμογής απόχρωσης** προσφέρει ευελιξία και αποδοτικότητα που μπορούν να βελτιώσουν σημαντικά τη ροή εργασίας σας. Είτε βελτιώνετε φωτογραφίες για ένα έργο είτε δημιουργείτε εντυπωσιακό οπτικό περιεχόμενο, η εξοικείωση με αυτά τα εργαλεία μπορεί να ενισχύσει σημαντικά το αποτέλεσμα.
 
 Ανακαλύψτε περισσότερες λειτουργίες του Aspose.PSD εξερευνώντας την [τεκμηρίωση](https://reference.aspose.com/psd/java/) ή σκεφτείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε όλη τη δύναμη της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

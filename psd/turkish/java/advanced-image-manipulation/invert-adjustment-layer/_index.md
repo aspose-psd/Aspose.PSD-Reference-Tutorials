@@ -48,10 +48,6 @@ url: /tr/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD'yi Java'da ters çevirme ayar katmanı eklemek için nasıl kullanılır
 
 ## Giriş
@@ -155,14 +151,6 @@ A: Geçici bir lisans talep edin [geçici lisans talep sayfası](https://purch
 **Test Edilen:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -193,11 +181,3 @@ im.save(outputPath);
 - [Aspose.PSD for Java ile PSD Dosyalarına Seviye Ayar Katmanı Ekleme](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [PSD'de Ayar Katmanı – Kanal Karıştırıcı Nasıl Eklenir (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [PSD'yi Düzenleme - Java Kullanarak Eğriler Ayar Katmanı Ekleme](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

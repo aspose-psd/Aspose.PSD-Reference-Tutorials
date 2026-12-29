@@ -7,10 +7,6 @@ weight: 24
 url: /ko/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 조정
 
 ## 소개
@@ -48,9 +44,3 @@ url: /ko/net/image-adjustment/
 .NET용 Aspose.PSD를 사용하여 손쉽게 이미지를 흐리게 하는 방법을 알아보세요. C# 프로젝트에서 원활한 이미지 조작을 위한 단계별 가이드입니다.
 ### [.NET용 Aspose.PSD에서 색상 균형 조정 적용](./color-balance-adjustment/)
 .NET용 Aspose.PSD의 색상 균형 조정 기능을 사용하여 PSD 이미지 색상을 손쉽게 향상하세요. 놀라운 결과를 얻으려면 단계별 가이드를 따르십시오.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ru/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать эллипс в Java с использованием библиотеки Aspose.PSD
 
 ## Введение
@@ -179,11 +175,3 @@ A: Да, библиотека разработана для высокопрои
 - [Нарисовать и сохранить прямоугольник в PSD с помощью Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Изменить размер изображения с Aspose.PSD for Java – Рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Добавить подпись к изображению – Рисовать изображение на холсте с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

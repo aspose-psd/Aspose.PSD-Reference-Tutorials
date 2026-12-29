@@ -60,10 +60,6 @@ url: /ar/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باستخدام Graphics Path في Java
 
 ## مقدمة
@@ -200,10 +196,3 @@ image.save(dataDir + "DrawingUsingGraphicsPath_output.psd");
 - [إنشاء صورة PSD في Java عن طريق تعيين المسار باستخدام Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال والعمليات الأساسية على الصورة](/psd/java/basic-image-operations/)
 - [إضافة توقيع إلى الصورة – رسم الصورة على لوحة قماش باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

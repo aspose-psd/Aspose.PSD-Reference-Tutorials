@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Đánh Dấu Nước Đường Chéo vào Tệp PSD bằng Java
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ Bạn có thể xem tài liệu [tại đây](https://reference.aspose.com/psd/j
 **Cập nhật lần cuối:** 2026-03-04  
 **Đã kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

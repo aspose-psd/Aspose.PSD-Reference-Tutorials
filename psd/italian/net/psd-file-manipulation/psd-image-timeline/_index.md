@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione della sequenza temporale delle immagini PSD in Aspose.PSD per .NET
 
 ## Introduzione
@@ -86,9 +82,3 @@ A1: No, Aspose.PSD è progettato specificamente per le applicazioni .NET.
 ### Q5: Hai bisogno di assistenza o hai domande?
 
  A5: Visita il forum della community Aspose.PSD[Qui](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

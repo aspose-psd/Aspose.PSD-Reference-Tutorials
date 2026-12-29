@@ -10,10 +10,6 @@ url: /th/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการส่งออกภาพแบบหลายเธรด – Aspose.PSD for Java  
 
 คุณกำลังมองหา **การลบไฟล์ชั่วคราว** พร้อมเพิ่มความสามารถในการส่งออกภาพของแอปพลิเคชัน Java ของคุณในสภาพแวดล้อมแบบหลายเธรดหรือไม่? Aspose.PSD for Java ทำให้การ **แปลง PSD เป็น raster** ทำงานกับ **save pixels java** ได้ง่ายขึ้นและช่วยให้ระบบไฟล์ของคุณเป็นระเบียบ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างที่พร้อมใช้งานในระดับการผลิตซึ่งแสดงวิธีส่งออกภาพ, จัดการเธรดอย่างปลอดภัย, และทำความสะอาดไฟล์ที่เหลือโดยอัตโนมัติ.
@@ -140,10 +136,3 @@ Aspose.PSD รองรับ Java 1.7 ขึ้นไป.
 **อัปเดตล่าสุด:** 2026-03-21  
 **ทดสอบกับ:** Aspose.PSD for Java 24.12 (รุ่นล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

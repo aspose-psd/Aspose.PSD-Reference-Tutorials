@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamiana czcionek w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -100,9 +96,3 @@ O4: Chociaż samouczek koncentruje się na procesie wymiany, możesz wykonać do
 ### P5: Czy Aspose.PSD obsługuje zastępowanie czcionek w warstwach tekstowych efektami warstw?
 
 O5: Tak, Aspose.PSD dla .NET obsługuje wymianę czcionek dla warstw tekstowych z efektami warstw, zapewniając kompleksową obsługę czcionek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

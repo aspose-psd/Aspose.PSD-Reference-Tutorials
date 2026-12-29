@@ -72,10 +72,6 @@ url: /el/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Θόλωση Εικόνας Java με Aspose.PSD – Προσθήκη Εφέ Θόλωσης
 
 ## Εισαγωγή
@@ -209,11 +205,3 @@ rasterImage.save(destName, new GifOptions());
 - [Μετατροπή PSD σε GIF - Εφαρμογή Gaussian και Wiener Φίλτρων για Χρωματιστές Εικόνες με Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Φίλτρο Βήμα-Βήμα - Εφαρμογή Motion Wiener Φίλτρων χρησιμοποιώντας Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Πώς να Εφαρμόσετε Εφέ Διαβάθμισης σε Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

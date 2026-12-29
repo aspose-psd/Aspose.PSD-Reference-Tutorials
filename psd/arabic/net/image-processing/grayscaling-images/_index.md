@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صور ذات تدرج رمادي باستخدام Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -114,9 +110,3 @@ A1: نعم، يدعم Aspose.PSD تنسيقات الصور المختلفة، ب
 ### س5: كيف يمكنني شراء ترخيص Aspose.PSD لـ .NET؟
 
  ج5: يمكنك شراء ترخيص من[صفحة الشراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

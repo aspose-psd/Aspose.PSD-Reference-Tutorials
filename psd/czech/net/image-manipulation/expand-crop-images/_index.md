@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozšiřování a ořezávání obrázků v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -104,9 +100,3 @@ Odpověď 1: Ano, Aspose.PSD podporuje širokou škálu obrazových formátů, v
 ### Q5: Kde mohu zakoupit Aspose.PSD pro .NET?
 
  A5: Knihovnu si můžete koupit na[Nákupní stránka Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /hu/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként vonalhatással és színkitöltéssel – Java
 
 ## Bevezetés
@@ -156,10 +152,3 @@ A: Egy ingyenes próba elérhető értékeléshez. A teljes funkcionalitáshoz m
 **Utoljára frissítve:** 2026-04-03  
 **Tesztelve:** Aspose.PSD 24.12 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

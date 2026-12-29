@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ब्लेंड मोड्स के साथ कार्य करना
 
 ## परिचय
@@ -108,9 +104,3 @@ A4: बिल्कुल! उन्नत छवि हेरफेर के �
 ### प्रश्न 5: क्या Aspose.PSD समर्थन के लिए कोई सामुदायिक मंच है?
 
  A5: हां, आप सहायता पा सकते हैं और अन्य उपयोगकर्ताओं से जुड़ सकते हैं[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

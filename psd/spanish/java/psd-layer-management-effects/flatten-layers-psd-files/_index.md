@@ -13,10 +13,6 @@ url: /es/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reducir el tamaño del archivo PSD aplanando capas – Aspose.PSD Java
 
 ## Introducción
@@ -159,9 +155,3 @@ R: Aspose.PSD permite combinar cualquier capa sin importar su orden en la pila; 
 **Última actualización:** 2026-04-03  
 **Probado con:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

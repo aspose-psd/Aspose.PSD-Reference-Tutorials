@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезка изображений по прямоугольнику в Aspose.PSD для .NET
 
 ## Введение
@@ -116,9 +112,3 @@ A3: Aspose.PSD для .NET предназначен для обработки и
 ### Вопрос 5: Где я могу найти дополнительную поддержку или помощь?
 
  A5: Посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34)для связи с сообществом и поиска поддержки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

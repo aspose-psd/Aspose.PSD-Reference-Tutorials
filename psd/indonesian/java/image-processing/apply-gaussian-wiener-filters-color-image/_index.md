@@ -55,10 +55,6 @@ url: /id/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PSD ke GIF: Terapkan Filter Gaussian dan Wiener untuk Gambar Berwarna dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -208,11 +204,3 @@ A: Ya—Aspose.PSD dapat menangani gambar hingga 10.000 × 10.000 piksel, me
 - [Tutorial Pemrosesan Gambar Java – Filter Gaussian & Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Menyimpan Gambar ke Disk dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

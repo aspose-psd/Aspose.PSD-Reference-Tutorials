@@ -31,10 +31,6 @@ url: /ru/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка прозрачности изображения Java с Aspose.PSD
 
 ## Введение
@@ -157,14 +153,8 @@ A5: Если вы тестируете библиотеку, вы можете �
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как рисовать фигуры Java – Основные операции с изображениями](/psd/java/basic-image-operations/)
 - [Простое изменение размера с Aspose.PSD – Библиотека для работы с изображениями Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Изменение размера изображения Java - Использование перечисления Resize Type в Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

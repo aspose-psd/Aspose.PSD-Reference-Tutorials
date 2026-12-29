@@ -49,10 +49,6 @@ url: /ja/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPSDからサムネイルを抽出する
 
 ## はじめに
@@ -165,11 +161,3 @@ A: はい、ライセンス条件の下で個人・商用プロジェクトの�
 - [Aspose.PSD for JavaでPSDをラスタ画像フォーマットに変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD JavaでPSDをJPEGとして保存しRGBカラーをサポートする](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Javaで画像をリサイズ – 図形描画と基本画像操作](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

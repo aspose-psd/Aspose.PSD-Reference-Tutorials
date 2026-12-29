@@ -58,10 +58,6 @@ url: /pl/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekształcić obraz na odcienie szarości przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -186,14 +182,6 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy **how to grayscale ima
 - [Konwertuj PSD na formaty obrazów rastrowych przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Jak dostosować gamma w przetwarzaniu obrazów Java przy użyciu Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Biblioteka przetwarzania obrazów Java: Odwrócenie warstwy przy użyciu Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

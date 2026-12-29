@@ -73,10 +73,6 @@ url: /zh/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 在 Java 中创建描边图层
 
 ## 介绍
@@ -243,11 +239,3 @@ im.save(exportPath);
 - [如何使用 Aspose.PSD 在 Java 中更改描边颜色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [如何在 Java 中为 PSD 添加阴影 – 高级图层效果](/psd/java/advanced-psd-layer-features-effects/)
 - [模式叠加 PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

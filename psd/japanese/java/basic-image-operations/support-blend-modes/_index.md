@@ -58,10 +58,6 @@ url: /ja/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Javaでレイヤーの不透明度を設定し、ブレンドモードをサポートする方法
 
 このチュートリアルでは、Aspose.PSD for Java を使用してブレンドモードと共に **レイヤーの不透明度を設定する方法** を学びます。目を引く合成画像を作成したい場合でも、単にレイヤーの透明度を調整したい場合でも、`set layer opacity` 機能をマスターすれば PSD ファイル内のすべてのビジュアル要素を細かく調整できます。PSD ファイルの読み込み、透明度の適用、結果の PNG へのエクスポートを、明確で本番環境向けのコードと共に順に解説します。
@@ -188,15 +184,8 @@ A: もちろんです！Aspose.PSD for Java は柔軟性があり、特定のニ
 **テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Java を使用して PSD を PNG にエクスポートし、新しい通常レイヤーを追加する](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Aspose.PSD Java で PSD レイヤーの塗りつぶし不透明度を設定する](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Java を使用して PSD ファイルにレイヤー効果を適用する](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /id/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Lapisan Teks yang Diputar dalam File PSD menggunakan Java
 
 ## Perkenalan
@@ -141,9 +137,3 @@ Ya, menangani file PSD berukuran besar bisa menghabiskan banyak sumber daya. Per
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.PSD untuk Java?
 
 Aspose menawarkan berbagai saluran dukungan, termasuk dokumentasinya ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), forum daring ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)), dan opsi dukungan khusus untuk pengguna berlisensi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /ar/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تصدير الصور متعدد الخيوط – Aspose.PSD للـ Java  
 
 هل ترغب في **حذف الملفات المؤقتة** مع تحسين قدرات تطبيق Java الخاص بك على تصدير الصور في بيئة متعددة الخيوط؟ تجعل لك Aspose.PSD للـ Java عملية **تحويل PSD إلى raster** سهلة، وتعمل مع **save pixels java**، وتحافظ على نظافة نظام الملفات. في هذا الدرس سنرشدك خلال مثال كامل جاهز للإنتاج يوضح كيفية تصدير الصور، إدارة الخيوط بأمان، وحذف أي ملفات متبقية تلقائيًا.
@@ -141,10 +137,3 @@ Aspose.PSD متوافق مع Java 1.7 والإصدارات الأحدث.
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

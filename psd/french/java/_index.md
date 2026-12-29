@@ -72,10 +72,6 @@ url: /fr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD en TIFF – Image en niveaux de gris Java – Tutoriels complets et exemples avec Aspose.PSD
 
 ## Introduction  
@@ -249,10 +245,3 @@ R : Réduire la profondeur de couleur, appliquer des filtres de compression ap
 - [Convertir une image en niveaux de gris avec Aspose.PSD pour Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Comment convertir PSD en formats d’image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Convertir les calques PSD en PNG avec Aspose.PSD pour Java – Modification et conversion d’image](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Image Timeline Property in Aspose.PSD for .NET
 
 ## Introduction
@@ -91,10 +87,3 @@ A4: Yes, you can obtain temporary licenses for Aspose.PSD for .NET [here](https:
 ### Q5: Where can I find detailed documentation for Aspose.PSD for .NET?
 
 A5: Explore the comprehensive documentation [here](https://reference.aspose.com/psd/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

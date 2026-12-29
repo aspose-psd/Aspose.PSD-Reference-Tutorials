@@ -88,10 +88,6 @@ url: /es/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redimensionar imágenes en Java usando la enumeración Resize Type
 
 ## Introducción
@@ -221,10 +217,3 @@ A: While you can call `resize` multiple times, it’s more efficient to calculat
 - [Redimensionamiento simple con Aspose.PSD – Biblioteca de manipulación de imágenes Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Escalado de imágenes de alta calidad con Bicubic Resampler en Aspose.PSD para Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Cómo convertir PSD a PNG y redimensionar proporcionalmente con Aspose.PSD para Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

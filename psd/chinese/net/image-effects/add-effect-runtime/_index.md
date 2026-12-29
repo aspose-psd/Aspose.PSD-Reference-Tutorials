@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中运行时添加效果
 
 ## 介绍
@@ -102,9 +98,3 @@ A3：Aspose.PSD 提供多种效果，但建议查看文档以了解所支持效�
 ### Q5：在哪里可以找到额外的支持和社区讨论？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)寻求支持和讨论。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

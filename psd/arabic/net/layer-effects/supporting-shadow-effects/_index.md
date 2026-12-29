@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم تأثيرات الظل في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -115,9 +111,3 @@ image.Save(psdPathAfterChange);
 ### س5: هل يمكنني تجربة Aspose.PSD لـ .NET مجانًا قبل الشراء؟
 
  ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من[صفحة الإصدارات](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

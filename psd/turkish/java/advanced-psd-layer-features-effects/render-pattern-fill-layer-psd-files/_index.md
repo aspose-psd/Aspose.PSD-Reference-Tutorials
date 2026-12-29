@@ -94,10 +94,6 @@ url: /tr/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Desen Dolgu PSD Dosyaları Nasıl Oluşturulur
 
 ## Giriş
@@ -318,11 +314,3 @@ A: Bir `FillLayer`'dan mevcut `IPatternFillSettings`'i alabilir ve değişiklik 
 - [Aspose.PSD for Java'da PSD Dosyalarına Dolgu Katmanları Ekle](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Aspose.PSD for Java'da Desen Kaplama Efektleri Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java Kullanarak PSD Dosyalarına Renk Dolgu Katmanı Ekle](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

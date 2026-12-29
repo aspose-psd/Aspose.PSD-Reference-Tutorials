@@ -57,10 +57,6 @@ url: /hu/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék színének módosítása Java-ban az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -203,15 +199,8 @@ Ezeknek a lépéseknek a követésével **árnyék színének módosítása**, *
 **Tesztelve a következővel:** Aspose.PSD for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Java képmódosítás - Hatások hozzáadása futásidőben az Aspose.PSD for Java-val](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD mentése PNG-ként és rendereléses Drop Shadow alkalmazása az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Kép elmosása Java-val az Aspose.PSD segítségével – Elmosás hatás hozzáadása](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเอฟเฟกต์เส้นขีดให้กับเลเยอร์ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -115,9 +111,3 @@ A4: ได้ คุณสามารถวนซ้ำไฟล์ PSD หล�
 ### คำถามที่ 5: ฉันสามารถใช้เวอร์ชันทดลองก่อนซื้อ Aspose.PSD ได้หรือไม่
 
  A5: แน่นอน! คว้า[ทดลองใช้ฟรี](https://releases.aspose.com/) เพื่อสำรวจความสามารถของ Aspose.PSD ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

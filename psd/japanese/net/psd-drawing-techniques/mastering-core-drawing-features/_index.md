@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET のコア描画機能をマスターする
 
 ## 導入
@@ -116,9 +112,3 @@ A2: 最新バージョンをダウンロード[ここ](https://releases.aspose.c
 ### Q5: Aspose.PSD for .NET のサポートはどこで受けられますか?
 
  A5: サポートフォーラムにアクセスしてください[ここ](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

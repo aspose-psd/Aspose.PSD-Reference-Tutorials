@@ -39,10 +39,6 @@ url: /ko/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 PNG로 변환하고 Java에서 벡터 마스크 생성 – PSD 파일의 Vmsk 리소스
 
 ## 소개
@@ -245,11 +241,3 @@ A: 무료 평가 라이선스로 개발 및 테스트가 가능하지만, 실제
 - [Java에서 레이어 마스크 지원으로 PSD를 PNG로 내보내기](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aspose.PSD for Java로 PSD를 PNG로 변환하고 비율에 맞게 크기 조정하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [색상 오버레이로 PSD를 PNG로 변환 – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

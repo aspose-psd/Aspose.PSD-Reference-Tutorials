@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntüyü Bulanıklaştırma
 
 ## giriiş
@@ -103,9 +99,3 @@ Cevap4: Kesinlikle! Aspose.PSD, yeniden boyutlandırma, kırpma ve renk ayarlama
 ### S5: Nereden yardım alabilirim veya Aspose.PSD topluluğuyla bağlantı kurabilirim?
 
  A5: Herhangi bir sorunuz veya tartışmanız için şu adrese gidin:[Aspose.PSD Forumu](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /sv/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra lagerblandningsläge i gradientöverlagringseffekt
 
 ## Introduktion
@@ -134,10 +130,3 @@ Du har nu lärt dig hur du **change layer blend mode** och **add gradient overla
 **Senast uppdaterad:** 2026-03-07  
 **Testat med:** Aspose.PSD for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

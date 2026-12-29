@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเอฟเฟ็กต์รูปแบบให้กับรูปภาพใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -114,9 +110,3 @@ A4: ขนาดลวดลายมีความยืดหยุ่น ท
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.PSD สำหรับ .NET ในโครงการเชิงพาณิชย์ได้หรือไม่
 
 A5: ได้ คุณสามารถใช้ Aspose.PSD สำหรับ .NET ในโครงการเชิงพาณิชย์ได้ สำหรับรายละเอียดใบอนุญาต โปรดไปที่[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

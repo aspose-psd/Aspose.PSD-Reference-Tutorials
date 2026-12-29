@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中调整阴影效果不透明度
 
 ## 介绍
@@ -111,9 +107,3 @@ A4：是的，Aspose.PSD for .NET 与 .NET Framework 和 .NET Core 兼容。
 ### Q5：在哪里可以找到 Aspose.PSD for .NET 的社区支持？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)获得社区支持和讨论。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

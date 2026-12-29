@@ -53,10 +53,6 @@ url: /nl/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ellips tekenen met graphics in Java met Aspose.PSD
 
 ## Introductie
@@ -179,11 +175,3 @@ A: Neem contact op met de Aspose.PSD‑community op het [support forum](https://
 - [Afbeelding schalen met Aspose.PSD voor Java – Vormen tekenen & basisbeeldbewerkingen](/psd/java/basic-image-operations/)
 - [Teken en sla een rechthoek op in een PSD met Aspose.PSD voor Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Handtekening toevoegen aan afbeelding – Teken afbeelding op canvas met Aspose.PSD voor Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

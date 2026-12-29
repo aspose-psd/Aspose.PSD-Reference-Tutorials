@@ -72,10 +72,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को TIFF में बदलें – ग्रेस्केल इमेज जावा – Aspose.PSD के साथ व्यापक ट्यूटोरियल्स और उदाहरण
 
 ## परिचय  
@@ -260,10 +256,3 @@ try (PsdImage psdImage = (PsdImage) Image.load("input.psd")) {
 - [Aspose.PSD for Java का उपयोग करके इमेज को ग्रेस्केल में बदलें](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट्स में कैसे बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java का उपयोग करके PSD लेयर्स को PNG में बदलें – इमेज मॉडिफिकेशन & रूपांतरण](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

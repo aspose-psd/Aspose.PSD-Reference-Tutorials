@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Dikdörtgenler Oluşturma
 
 ## giriiş
@@ -100,9 +96,3 @@ Cevap4: 32 Bpp'nin kullanılması daha zengin renk temsiline olanak tanıyarak d
 ### S5: Aspose.PSD'nin ücretsiz deneme sürümü mevcut mu?
 
  Cevap5: Evet, Aspose.PSD'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. İndir[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

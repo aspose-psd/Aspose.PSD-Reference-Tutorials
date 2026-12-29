@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong Gambar dengan Pergeseran di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -111,10 +107,3 @@ A1: Ya, Aspose.PSD mendukung berbagai format gambar, memungkinkan Anda memotong 
 ### Q5: Bisakah saya membeli Aspose.PSD untuk .NET langsung dari situs web?
 
  A5: Ya, Anda dapat membeli perpustakaan dengan aman dari[halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

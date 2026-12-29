@@ -64,10 +64,6 @@ url: /tr/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD ile Java’da Overlay Opaklığını Ayarlama
 
 ## Giriş
@@ -208,11 +204,3 @@ C: Evet, karar vermeden önce [ücretsiz deneme](https://releases.aspose.com/) s
 - [Aspose.PSD for Java'da Katman Opaklığını Ayarlama ve Karışım Modlarını Destekleme](/psd/java/basic-image-operations/support-blend-modes/)
 - [Aspose.PSD Java ile PSD Katmanları için Doldurma Opaklığını Ayarlama](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Aspose.PSD for Java'da Desen Overlay Efektleri Ekleme](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

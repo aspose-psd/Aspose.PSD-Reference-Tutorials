@@ -61,10 +61,6 @@ url: /it/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ritaglia Immagine Java con Spostamenti con Aspose.PSD
 
 ## Introduzione
@@ -181,8 +177,6 @@ A: Esplora la documentazione e gli esempi su [Aspose.PSD Java Documentation](htt
 **Testato Con:** Aspose.PSD 24.11 per Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Ritaglia Immagine per Rettangolo in Aspose.PSD per Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Ritaglia Immagine Java - Espandi e Ritaglia Immagini con Aspose.PSD per Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Ridimensiona Immagine Java - Uso dell'Enumerazione Resize Type in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการเลเยอร์การปรับค่าแสงใน PSD ด้วย Java
 
 ## บทนำ
@@ -140,10 +136,3 @@ A: มี, คุณสามารถค้นหาโครงการตั
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare gli effetti dello stato del livello in Aspose.PSD per .NET
 
 ## Introduzione
@@ -88,9 +84,3 @@ Congratulazioni! Hai lavorato con successo con gli effetti dello stato del livel
 ### Q5: Hai bisogno di supporto o hai domande?
 
  A5: Unisciti a[Forum della comunità Aspose.PSD](https://forum.aspose.com/c/psd/34) per assistenza.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

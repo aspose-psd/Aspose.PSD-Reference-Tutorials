@@ -75,10 +75,6 @@ url: /hi/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ विशिष्ट कोण पर छवि को घुमाने का तरीका
 
 यदि आपको Java एप्लिकेशन में प्रोग्रामेटिक रूप से **छवि को कैसे घुमाएँ** की आवश्यकता है, तो Aspose.PSD for Java एक साफ़, उच्च‑प्रदर्शन API प्रदान करता है जो भारी काम को संभालता है। चाहे आप फोटो‑एडिटर बना रहे हों, थंबनेल जेनरेट कर रहे हों, या वेब सर्विस के लिए एसेट तैयार कर रहे हों, सटीक डिग्री में छवि को घुमाना एक सामान्य आवश्यकता है। इस ट्यूटोरियल में हम पूरी प्रक्रिया को चरण‑दर‑चरण देखेंगे—PSD फ़ाइल को लोड करने से लेकर घुमाए गए परिणाम को सेव करने तक—और कैशिंग और बैकग्राउंड हैंडलिंग जैसी सर्वोत्तम प्रथाओं को उजागर करेंगे।
@@ -218,8 +214,6 @@ image.rotate(20f, true, Color.getRed());
 **टेस्टेड विथ:** Aspose.PSD for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Aspose.PSD for Java में बाइकोबिक रिसैंपलर के साथ हाई क्वालिटी इमेज स्केलिंग](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java में रीसाइज़ टाइप एनेमरेशन का उपयोग करके इमेज रीसाइज़ Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD के साथ इमेज ब्लर Java – ब्लर इफ़ेक्ट जोड़ें](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyesuaian Gambar
 
 ## Perkenalan
@@ -48,9 +44,3 @@ Jelajahi kekuatan Aspose.PSD untuk .NET dengan panduan langkah demi langkah kami
 Pelajari cara memburamkan gambar dengan mudah dengan Aspose.PSD untuk .NET. Panduan langkah demi langkah untuk manipulasi gambar yang lancar di proyek C# Anda.
 ### [Menerapkan Penyesuaian Keseimbangan Warna di Aspose.PSD untuk .NET](./color-balance-adjustment/)
 Sempurnakan warna gambar PSD dengan mudah dengan Aspose.PSD untuk fitur Penyesuaian Keseimbangan Warna .NET. Ikuti panduan langkah demi langkah kami untuk hasil yang menakjubkan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

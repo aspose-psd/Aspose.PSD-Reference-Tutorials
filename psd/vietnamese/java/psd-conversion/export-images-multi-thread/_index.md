@@ -11,10 +11,6 @@ url: /vi/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xuất ảnh đa luồng – Aspose.PSD cho Java  
 
 Bạn có muốn **xóa các tệp tạm thời** trong khi nâng cao khả năng xuất ảnh của ứng dụng Java trong môi trường đa luồng không? Aspose.PSD cho Java giúp bạn dễ dàng **chuyển đổi PSD sang raster**, làm việc với **save pixels java**, và giữ cho hệ thống tệp của bạn gọn gàng. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua một ví dụ hoàn chỉnh, sẵn sàng cho sản xuất, cho thấy cách xuất ảnh, quản lý luồng một cách an toàn, và tự động dọn dẹp bất kỳ tệp còn lại nào.
@@ -141,10 +137,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách **xóa các tệp t
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm thử với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

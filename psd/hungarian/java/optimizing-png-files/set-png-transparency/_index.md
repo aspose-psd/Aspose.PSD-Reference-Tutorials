@@ -9,10 +9,6 @@ url: /hu/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása PNG-re és átlátszóság beállítása az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -137,10 +133,3 @@ A: Igen, a `psdImage.dispose()` és a `pngImage.dispose()` hívása felszabadít
 **Utoljára frissítve:** 2026-03-18  
 **Tesztelve:** Aspose.PSD for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

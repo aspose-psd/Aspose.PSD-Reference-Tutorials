@@ -74,10 +74,6 @@ url: /vi/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất PSD sang PNG với mặt nạ cắt bằng Aspose.PSD
 
 ## Giới thiệu
@@ -197,11 +193,3 @@ Bạn đã học được **cách xuất PSD sang PNG** trong khi giữ nguyên 
 - [Chuyển đổi PSD sang PNG với hỗ trợ Layer Mask bằng Aspose.PSD cho Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Xuất PSD sang PNG với Layer Effects bằng Aspose.PSD cho Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Chuyển đổi PSD sang PNG và tạo Vector Mask Java – Tài nguyên Vmsk trong tệp PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

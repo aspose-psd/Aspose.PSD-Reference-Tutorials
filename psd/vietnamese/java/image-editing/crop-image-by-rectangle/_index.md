@@ -7,10 +7,6 @@ weight: 15
 url: /vi/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt hình ảnh bằng hình chữ nhật trong Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -111,9 +107,3 @@ Câu trả lời 1: Có, Aspose.PSD cho Java có thể được tích hợp vớ
 ### Câu hỏi 5: Các định dạng hình ảnh được hỗ trợ để cắt xén trong Aspose.PSD cho Java là gì?
 
 Câu trả lời 5: Aspose.PSD cho Java hỗ trợ nhiều định dạng hình ảnh khác nhau, bao gồm PSD, PNG, JPEG, v.v.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ar/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقة تشبع اللون إلى PSD
 
 ## المقدمة
@@ -164,13 +160,6 @@ A: توفر Aspose.PSD نسخة تجريبية مجانية، لكن يلزم ا
 العمل مع الرسومات برمجيًا يفتح أمامك عالماً من الإمكانيات. استخدام Aspose.PSD لـ Java **لإضافة طبقة تشبع اللون** و**لإنشاء طبقة ضبط صبغة** يوفر مرونة وكفاءة يمكن أن تُبسّط سير عمل التصميم الخاص بك. سواءً كنت تُحسّن الصور لمشروع ما أو تُنشئ محتوى بصري مذهل، فإن إتقان هذه الأدوات يمكن أن يُحسّن مخرجاتك بشكل كبير.
 
 لا تتردد في استكشاف المزيد من وظائف Aspose.PSD من خلال الاطلاع على [التوثيق](https://reference.aspose.com/psd/java/) أو التفكير في الحصول على [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) لتجربة القوة الكاملة للمكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

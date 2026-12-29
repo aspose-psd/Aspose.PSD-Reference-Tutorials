@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Admite el efecto de brillo exterior en Aspose.PSD para .NET
 
 ## Introducción
@@ -120,9 +116,3 @@ R1: Sí, Aspose.PSD admite una amplia gama de marcos .NET, lo que garantiza la c
 ### P5: ¿Puedo comprar Aspose.PSD para .NET?
 
  R5: Sí, explore las opciones de licencia y realice su compra[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

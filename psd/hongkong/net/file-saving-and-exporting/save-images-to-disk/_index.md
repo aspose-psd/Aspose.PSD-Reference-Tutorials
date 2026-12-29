@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 將映像儲存到磁碟
 
 ## 介紹
@@ -96,9 +92,3 @@ A1：是的，Aspose.PSD 支援多種影像格式，確保您的開發專案的�
 ### Q5：哪裡可以購買 Aspose.PSD for .NET？
 
  A5：您可以購買 Aspose.PSD for .NET[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa zasobów czarno-białych w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -95,9 +91,3 @@ A2: Absolutnie! Aspose.PSD pozwala na układanie wielu warstw dopasowania, umoż
 ### P5: Czy dostępne są przykładowe obrazy do testowania regulacji czerni i bieli?
 
 O5: Tak, przykładowe obrazy można znaleźć w dokumentacji Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /pl/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować warstwy tekstowe PSD bez Photoshopa przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -220,11 +216,3 @@ O: Możesz zadawać pytania i szukać pomocy na **[forum Aspose](https://forum.a
 - [aspose psd java: Dostosuj ramkę warstwy tekstowej w PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Renderuj tekst w różnych kolorach w warstwie tekstowej przy użyciu Aspose.PSD for Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Dodaj warstwę tekstową w czasie wykonywania w plikach PSD przy użyciu Javy](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

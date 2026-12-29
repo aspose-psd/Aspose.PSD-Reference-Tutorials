@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط عتامة تأثير الظل في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -111,9 +107,3 @@ File.Delete(outputImage200);
 ### س5: أين يمكنني العثور على دعم المجتمع لـ Aspose.PSD لـ .NET؟
 
  ج5: قم بزيارة[منتديات Aspose.PSD](https://forum.aspose.com/c/psd/34) لدعم المجتمع والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

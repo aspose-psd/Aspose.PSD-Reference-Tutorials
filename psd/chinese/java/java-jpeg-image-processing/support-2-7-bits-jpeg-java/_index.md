@@ -64,10 +64,6 @@ url: /zh/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理教程：支持 2‑和 7‑位 JPEG
 
 ## 介绍
@@ -181,11 +177,3 @@ A: 有，您可以下载[免费试用](https://releases.aspose.com/)以评估该
 - [Java 图像处理 – 支持带 CMYK 的 JPEG-LS](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [将 PSD 保存为 JPEG 并支持 RGB 颜色（Aspose.PSD Java）](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改渐变叠加效果中的图层混合模式
 
 ## 介绍
@@ -133,10 +129,3 @@ A: 这取决于您需要的视觉效果——`Multiply` 使颜色变暗，`Scree
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

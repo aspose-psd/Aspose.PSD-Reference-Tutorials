@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περικοπή εικόνων κατά Rectangle στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -116,9 +112,3 @@ A3: Το Aspose.PSD για .NET έχει σχεδιαστεί για να χει
 ### Ε5: Πού μπορώ να βρω πρόσθετη υποστήριξη ή βοήθεια;
 
  A5: Επισκεφθείτε το[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34)να συνδεθείτε με την κοινότητα και να αναζητήσετε υποστήριξη.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

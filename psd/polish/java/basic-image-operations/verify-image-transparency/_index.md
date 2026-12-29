@@ -31,10 +31,6 @@ url: /pl/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weryfikacja przejrzystości obrazu Java z Aspose.PSD
 
 ## Wprowadzenie
@@ -155,15 +151,8 @@ A: Oczywiście. Możesz ustawić nową wartość przezroczystości za pomocą `i
 **Testowano z:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak rysować kształty Java – Podstawowe operacje na obrazach](/psd/java/basic-image-operations/)
 - [Proste skalowanie z Aspose.PSD – Biblioteka manipulacji obrazami Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Zmiana rozmiaru obrazu Java – użycie enumeracji Resize Type w Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

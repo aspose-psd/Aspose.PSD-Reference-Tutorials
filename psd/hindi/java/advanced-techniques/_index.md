@@ -51,10 +51,6 @@ url: /hi/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रेस्केल इमेज जावा – उन्नत तकनीकें
 
 ## परिचय
@@ -180,8 +176,3 @@ Java में Aspose.PSD के साथ इमेज को ब्लर क�
 - [Java इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.PSD for Java के साथ इमेज की ब्राइटनेस समायोजित करें](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD for Java के साथ PSD को TIFF में बदलें और कॉन्ट्रास्ट समायोजित करें](/psd/java/advanced-techniques/adjust-contrast/)
 - [Aspose.PSD के साथ Java इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

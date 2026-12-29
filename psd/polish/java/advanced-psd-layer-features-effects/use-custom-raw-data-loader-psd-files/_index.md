@@ -62,10 +62,6 @@ url: /pl/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt warstw PSD w Javie – użyj własnego ładowarki danych surowych
 
 Praca z plikami Photoshop (PSD) w Javie może wydawać się przytłaczająca, szczególnie gdy potrzebna jest precyzyjna kontrola nad danymi pikseli. **Read PSD layers Java** staje się prosta, gdy wykorzystasz punkty rozszerzalności Aspose.PSD. Ten samouczek pokazuje, jak **zaimplementować interfejs `IPartialRawDataLoader`**, dając możliwość przechwytywania surowych strumieni pikseli, przetwarzania tylko interesujących Cię obszarów i utrzymania niskiego zużycia pamięci przy obsłudze dużych plików PSD. Po zakończeniu tego przewodnika będziesz mieć wielokrotnego użytku ładowarkę, przejrzystą konfigurację projektu oraz kroki czyszczenia zgodne z najlepszymi praktykami — wszystko wyjaśnione w konwersacyjnym, krok po kroku stylu.
@@ -199,15 +195,8 @@ A: Tymczasową licencję, umożliwiającą ocenę wszystkich funkcji, możesz uz
 **Testowano z:** Aspose.PSD for Java (najnowsza wersja w momencie pisania)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Wyodrębnij warstwy PSD i dodaj obsługę warstw dla plików PSD przy użyciu Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Zastosuj warstwy dopasowawcze w Javie – manipulacja plikami PSD przy użyciu Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Spłaszcz warstwy w plikach PSD przy użyciu Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

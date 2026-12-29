@@ -10,10 +10,6 @@ url: /de/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern der PSD-Ebenen-Deckkraft mit Aspose.PSD für Java
 
 ## Einleitung
@@ -136,10 +132,3 @@ A: Siehe die umfassende Dokumentation [hier](https://reference.aspose.com/psd/ja
 **Zuletzt aktualisiert:** 2026-03-31  
 **Getestet mit:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

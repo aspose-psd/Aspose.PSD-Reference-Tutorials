@@ -13,10 +13,6 @@ url: /ar/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسليط الضوء على لون الورقة في ملفات PSD باستخدام Aspose.PSD Java
 
 ## المقدمة
@@ -149,10 +145,3 @@ im.save(exportPath);
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.PSD 24.11 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

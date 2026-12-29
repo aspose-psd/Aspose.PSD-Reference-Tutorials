@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java를 사용한 PSD 이미지 레이어 가져오기
 
 ## Introduction
@@ -150,10 +146,3 @@ A: [Aspose 구매 페이지](https://purchase.aspose.com/buy)에서 라이선스
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

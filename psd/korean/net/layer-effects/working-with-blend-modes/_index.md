@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 블렌드 모드 작업
 
 ## 소개
@@ -108,9 +104,3 @@ A4: 물론이죠! 고급 이미지 조작을 위해 블렌드 모드를 다른 A
 ### Q5: Aspose.PSD 지원을 위한 커뮤니티 포럼이 있습니까?
 
  A5: 예, 다음 사이트에서 지원을 찾고 다른 사용자와 연결할 수 있습니다.[Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

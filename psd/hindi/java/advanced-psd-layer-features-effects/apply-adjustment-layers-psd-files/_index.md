@@ -77,10 +77,6 @@ url: /hi/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में PSD को इमेज में बदलें – Aspose.PSD के साथ एडजस्टमेंट लेयर्स लागू करें
 
 ## परिचय
@@ -224,14 +220,8 @@ A: बिल्कुल—लोडिंग, मर्जिंग और स�
 **परीक्षित संस्करण:** Aspose.PSD Java API (latest version)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD फ़ाइलों में एक्सपोज़र एडजस्टमेंट लेयर रेंडर करें - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Java का उपयोग करके PSD फ़ाइलों में लेयर इफ़ेक्ट्स लागू करें](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

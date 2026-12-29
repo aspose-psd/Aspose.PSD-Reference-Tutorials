@@ -40,10 +40,6 @@ url: /pl/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak scalać obrazy – Edycja obrazów
 
 ## Wprowadzenie
@@ -142,15 +138,8 @@ A: Korzystaj z API strumieniowych, niezwłocznie zwalniaj obiekty pośrednie i o
 **Testowano z:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zastosować efekt nakładki w Aspose.PSD dla Javy](/psd/java/image-editing/color-overlay-effect/)
 - [Kadruj obraz prostokątem w Aspose.PSD dla Javy](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Twórz metadane XMP w Aspose.PSD dla Javy](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

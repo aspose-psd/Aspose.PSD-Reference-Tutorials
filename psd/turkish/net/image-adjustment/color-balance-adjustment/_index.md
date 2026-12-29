@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Renk Dengesi Ayarını Uygulama
 
 ## giriiş
@@ -103,10 +99,3 @@ A2: Kesinlikle! Aspose.PSD, PSD dosyaları için etkili toplu işleme yetenekler
 ### S5: Aspose.PSD for .NET için hangi destek seçenekleri mevcut?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) topluluk desteği ve tartışmalar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

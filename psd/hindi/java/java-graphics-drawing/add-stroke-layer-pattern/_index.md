@@ -82,10 +82,6 @@ url: /hi/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में लेयर में पैटर्न कैसे जोड़ें
 
 ## परिचय
@@ -290,10 +286,3 @@ A: आपको JDK स्थापित होना चाहिए और �
 - [रेंडर पैटर्न फ़िल लेयर Psd फ़ाइलें](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [पैटर्न ओवरले PSD: Aspose.PSD for Java के साथ इफ़ेक्ट जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [जावा में स्ट्रोक रंग कैसे बदलें Aspose.PSD का उपयोग करके](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

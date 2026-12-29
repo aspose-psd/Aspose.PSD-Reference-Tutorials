@@ -73,10 +73,6 @@ url: /cs/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte vrstvy PSD a přidejte podporu vrstev pro soubory PSD pomocí Aspose.PSD Java
 
 ## Úvod
@@ -218,9 +214,3 @@ Nyní jste se naučili, jak **extract PSD layers**, povolit plnou podporu vrstev
 - [Export PSD do PNG a přidat novou běžnou vrstvu pomocí Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Export PSD do PNG s podporou masky vrstvy v Javě](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Převod PSD na obrázek v Javě – aplikovat vrstvy úprav s Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

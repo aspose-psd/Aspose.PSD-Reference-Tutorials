@@ -72,10 +72,6 @@ url: /fr/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD en JPEG avec binarisation à seuil fixe en Java
 
 ## Introduction
@@ -210,8 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarisation avec le seuil d’Otsu dans Aspose.PSD pour Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Convertir PSD en formats d’image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Convertir PSD en JPEG et prendre en charge la couleur RVB avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

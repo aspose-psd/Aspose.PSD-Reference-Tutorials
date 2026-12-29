@@ -10,10 +10,6 @@ url: /id/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Warna dalam File PSD Menggunakan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -133,10 +129,3 @@ A: Smart objects diperlakukan sebagai layer terpisah; Anda masih dapat mengubah 
 **Terakhir Diperbarui:** 2026-03-13  
 **Diuji Dengan:** Aspose.PSD untuk Java (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

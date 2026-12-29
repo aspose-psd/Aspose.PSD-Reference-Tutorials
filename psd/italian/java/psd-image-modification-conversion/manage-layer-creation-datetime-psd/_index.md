@@ -10,10 +10,6 @@ url: /it/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo livello PSD e gestisci la data/ora di creazione in Java
 
 ## Introduzione
@@ -135,10 +131,3 @@ Visita il [forum di supporto](https://forum.aspose.com/c/psd/34) per assistenza 
 **Ultimo aggiornamento:** 2026-03-28  
 **Testato con:** Aspose.PSD per Java 24.10  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

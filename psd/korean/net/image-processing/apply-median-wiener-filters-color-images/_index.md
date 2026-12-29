@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 컬러 이미지에 중앙값 및 위너 필터 적용
 
 ## 소개
@@ -101,9 +97,3 @@ A2: Aspose.PSD를 사용하여 이미지 처리 중에 발생할 수 있는 예�
 ### Q5: Aspose.PSD에 대한 임시 라이선스를 어떻게 얻나요?
 
  A5: 다음에서 임시 라이센스를 받을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

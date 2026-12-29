@@ -58,10 +58,6 @@ url: /vi/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Kích Thước Hình Ảnh Java – Vẽ Hình & Các Thao Tác Hình Ảnh Cơ Bản
 
 ## Giới thiệu
@@ -137,17 +133,8 @@ A: Tài liệu chính thức của Aspose.PSD và tham chiếu API bao gồm cá
 **Kiểm tra với:** Aspose.PSD for Java 24.11  
 **Tác giả:** Aspose
 
-
-
 ## Hướng Dẫn Liên Quan
 
 - [Cách Vẽ Hình Java – Các Thao Tác Hình Ảnh Cơ Bản](/psd/java/basic-image-operations/)
 - [Đặt Độ Trong Suất Lớp và Hỗ Trợ Chế Độ Hòa Trộn trong Aspose.PSD cho Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Xác Minh Độ Trong Suốt Ảnh Java với Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

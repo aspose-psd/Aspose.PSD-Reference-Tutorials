@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Desenli Kontur Katmanı Ekleme
 
 ## giriiş
@@ -150,9 +146,3 @@ Cevap4: Aspose.PSD for .NET kesinlikle toplu işleme için güçlü bir destek s
 ### S5: Nereden yardım alabilirim veya topluluk tartışmalarına katılabilirim?
 
  A5: ziyaret edin[Aspose.PSD Forumu](https://forum.aspose.com/c/psd/34) destek ve topluluk etkileşimleri için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

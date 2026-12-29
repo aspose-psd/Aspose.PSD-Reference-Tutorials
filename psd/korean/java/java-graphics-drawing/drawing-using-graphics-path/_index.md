@@ -60,10 +60,6 @@ url: /ko/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphics Path를 사용하여 Java에서 이미지 생성 방법
 
 ## 소개
@@ -198,11 +194,3 @@ A: 지원 및 토론은 [Aspose’s forum](https://forum.aspose.com/c/psd/34)에
 - [Aspose.PSD를 사용하여 경로 설정으로 Java에서 PSD 이미지 생성](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /cs/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat překrytí vzoru v PSD pomocí Aspose.PSD pro Java
 
 Pokud potřebujete **add pattern overlay** do souborů Photoshop (PSD) z Java aplikace, Aspose.PSD for Java usnadňuje tento úkol. V tomto tutoriálu se naučíte, jak načíst PSD, upravit nastavení překrytí vzoru a výsledek uložit – vše s jasným, produkčně připraveným kódem. Na konci pochopíte, proč jsou překrytí vzorů užitečná pro branding, tvorbu textur a dynamické generování obrázků.
@@ -279,11 +275,3 @@ A: Ano, dočasná licence je k dispozici na [stránce dočasné licence Aspose](
 - [Pattern Overlay PSD: Přidat efekty pomocí Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Použít Color Overlay a nastavit neprůhlednost v Javě s Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Jak přidat výplň: Přidat vrstvu Color Fill do souborů PSD pomocí Javy](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Lớp Điều chỉnh Bộ lọc Ảnh trong PSD - Java
 
 ## Giới thiệu
@@ -159,10 +155,3 @@ Chắc chắn! Bạn có thể nhận hỗ trợ qua diễn đàn Aspose tại [
 **Cập nhật lần cuối:** 2026-03-28  
 **Được kiểm tra với:** Aspose.PSD for Java 24.11 (phiên bản mới nhất tính đến 2026)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

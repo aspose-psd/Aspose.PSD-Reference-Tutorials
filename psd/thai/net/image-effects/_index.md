@@ -7,12 +7,7 @@ weight: 25
 url: /th/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟ็กต์ภาพ
-
 
 ## การแนะนำ
 
@@ -32,7 +27,6 @@ url: /th/net/image-effects/
 
 ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการพัฒนาทักษะหรือนักออกแบบที่ต้องการเพิ่มความโดดเด่นให้กับภาพของคุณ บทช่วยสอน Aspose.PSD สำหรับ .NET ของเรา] ก็เป็นประตูสู่การเรียนรู้เอฟเฟกต์ภาพอย่างเชี่ยวชาญ เจาะลึก สำรวจ และเปลี่ยนแปลงโครงการของคุณด้วยพลังของการประมวลผลภาพแบบไดนามิก
 
-
 ## บทช่วยสอนเอฟเฟกต์รูปภาพ
 ### [การเพิ่มเอฟเฟกต์ที่รันไทม์ใน Aspose.PSD สำหรับ .NET](./add-effect-runtime/)
 สำรวจการปรับปรุงรูปภาพแบบไดนามิกโดยใช้ Aspose.PSD สำหรับ .NET เพิ่มเอฟเฟ็กต์ขณะรันไทม์ได้อย่างง่ายดาย
@@ -40,9 +34,3 @@ url: /th/net/image-effects/
 สำรวจความมหัศจรรย์ของ Aspose.PSD สำหรับ .NET ด้วยบทช่วยสอนของเราเกี่ยวกับเอฟเฟกต์สีซ้อนทับ ยกระดับเกมการประมวลผลภาพของคุณอย่างง่ายดาย
 ### [การแสดงเอฟเฟกต์ Drop Shadow ใน Aspose.PSD สำหรับ .NET](./render-drop-shadow/)
 สำรวจพลังของ Aspose.PSD สำหรับ .NET ในบทช่วยสอนนี้ ฝึกฝนศิลปะแห่งการเรนเดอร์เอฟเฟกต์เงาตกกระทบที่น่าหลงใหล
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

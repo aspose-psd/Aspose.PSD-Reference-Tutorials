@@ -12,10 +12,6 @@ url: /zh-hant/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – 合併一個 PSD 圖層到另一個
 
 ## 簡介
@@ -142,10 +138,3 @@ A: 您可從 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 取
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.PSD for Java (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

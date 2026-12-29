@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD में फोटो फ़िल्टर एडजस्टमेंट लेयर प्रबंधित करें - जावा
 
 ## परिचय
@@ -159,10 +155,3 @@ Aspose.PSD एक .NET और जावा लाइब्रेरी है �
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.11 (2026 तक नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

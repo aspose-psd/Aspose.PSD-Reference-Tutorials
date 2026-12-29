@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/java/tiff-image-compression-configuration/apply-deflate-compression-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 對 TIFF 檔案套用 Deflate 壓縮
 
 ## 介紹
@@ -98,9 +94,3 @@ Deflate 壓縮是一種無損資料壓縮演算法，可以在不遺失任何資
 
 ### 我需要任何特殊工具才能使用 Aspose.PSD for Java 嗎？
 您只需要一個 Java 開發環境和 Aspose.PSD for Java 程式庫，您可以從上面提供的連結下載該程式庫。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /ja/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSDでパスを設定して PSD 画像を Java で作成
 
 ## はじめに
@@ -210,15 +206,8 @@ A: テスト目的の一時ライセンスは [here](https://purchase.aspose.com
 **テスト環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Java でストリームを使用して画像を作成](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD を使用したシンプルリサイズ – Java 画像操作ライブラリ](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD で画像の透明性を検証（Java）](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

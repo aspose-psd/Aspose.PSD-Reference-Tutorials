@@ -49,10 +49,6 @@ url: /pl/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować elipsę w Javie przy użyciu biblioteki Aspose.PSD
 
 ## Wprowadzenie
@@ -179,11 +175,3 @@ Masz teraz kompletny, end‑to‑end przykład **jak narysować elipsę** w Javi
 - [Rysowanie i zapisywanie prostokąta w PSD przy użyciu Aspose.PSD dla Javy](/psd/java/basic-image-operations/simple-drawing/)
 - [Zmiana rozmiaru obrazu przy użyciu Aspose.PSD dla Javy – Rysowanie kształtów i podstawowe operacje na obrazach](/psd/java/basic-image-operations/)
 - [Dodaj podpis do obrazu – Rysowanie obrazu na płótnie przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

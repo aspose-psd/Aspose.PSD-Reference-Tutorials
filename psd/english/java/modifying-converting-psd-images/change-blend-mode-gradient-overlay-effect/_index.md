@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/change-blend-mode-gradient-overlay-ef
 date: 2026-03-07
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Layer Blend Mode in Gradient Overlay Effect
 
 ## Introduction
@@ -133,10 +129,3 @@ You’ve now learned how to **change layer blend mode** and **add gradient overl
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

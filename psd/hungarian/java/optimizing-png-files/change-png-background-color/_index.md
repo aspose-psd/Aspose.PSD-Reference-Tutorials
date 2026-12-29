@@ -10,10 +10,6 @@ url: /hu/java/optimizing-png-files/change-png-background-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása PNG-re és háttérszín módosítása – Aspose.PSD Java
 
 ## Bevezetés
@@ -144,10 +140,3 @@ A: Felveheted a kapcsolatot a [Aspose support forum](https://forum.aspose.com/c/
 **Legutóbb frissítve:** 2026-03-15  
 **Tesztelve:** Aspose.PSD for Java 24.12 (legújabb a kiadás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

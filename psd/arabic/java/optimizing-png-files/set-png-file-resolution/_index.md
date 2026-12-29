@@ -9,10 +9,6 @@ url: /ar/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير دقة PNG في جافا باستخدام Aspose.PSD
 
 ## المقدمة
@@ -133,10 +129,3 @@ psdImage.save(dataDir + "SettingResolution_output.png", options);
 **آخر تحديث:** 2026-03-18  
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

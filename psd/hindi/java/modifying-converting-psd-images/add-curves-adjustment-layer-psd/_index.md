@@ -7,10 +7,6 @@ weight: 11
 url: /hi/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PSD में कर्व्स एडजस्टमेंट लेयर जोड़ें
 
 ## परिचय
@@ -100,9 +96,3 @@ Aspose.PSD जावा सहित विभिन्न प्रोग्र
 बिल्कुल! Aspose.PSD PSD फ़ाइलों में विभिन्न परत प्रकारों के हेरफेर की अनुमति देता है।
 ### मुझे अधिक दस्तावेज कहां मिल सकते हैं?
  विस्तृत दस्तावेज़ीकरण के लिए, कृपया देखें[Aspose.PSD for Java दस्तावेज़](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

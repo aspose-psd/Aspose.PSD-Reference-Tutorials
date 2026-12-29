@@ -60,10 +60,6 @@ url: /ko/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD와 함께 이동을 사용한 Java 이미지 자르기
 
 ## 소개
@@ -180,8 +176,6 @@ rasterImage.crop(leftShift, rightShift, topShift, bottomShift);
 **테스트 환경:** Aspose.PSD 24.11 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -192,9 +186,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java에서 사각형으로 이미지 자르기](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Java 이미지 자르기 - Aspose.PSD for Java로 이미지 확장 및 크롭](/psd/java/image-editing/expand-and-crop-images/)
 - [Java 이미지 크기 조정 - Aspose.PSD for Java에서 Resize Type 열거형 사용](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

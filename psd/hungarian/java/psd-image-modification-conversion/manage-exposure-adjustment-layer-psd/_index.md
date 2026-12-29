@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Expozíciókorrekciós Réteg Kezelése Java-val
 
 ## Bevezetés
@@ -141,10 +137,3 @@ A: Igen, mintaprojekteket és dokumentációt találsz a [Aspose.PSD Referencia 
 **Utoljára frissítve:** 2026-03-28  
 **Tesztelve a következővel:** Aspose.PSD for Java 24.12 (latest)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

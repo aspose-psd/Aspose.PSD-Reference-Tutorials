@@ -34,10 +34,6 @@ url: /ja/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スレッドセーフ ストリーム Java – Aspose.PSD でルートを同期する
 
 ## はじめに
@@ -166,15 +162,8 @@ A5: 一時ライセンスは [こちら](https://purchase.aspose.com/temporary-l
 **テスト環境:** Aspose.PSD for Java (latest release)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Java を使用したストリームからの画像読み込み](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Aspose.PSD for Java を使用したストリームへの画像保存](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java でストリームを使って画像を作成](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

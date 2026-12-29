@@ -76,10 +76,6 @@ url: /fr/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un PSD en PNG et ajouter un calque avec Aspose.PSD pour Java
 
 Dans ce **tutoriel Aspose.PSD**, vous apprendrez **comment convertir un PSD en PNG** tout en **ajoutant un nouveau calque ordinaire** au même fichier, le tout en utilisant une **licence temporaire Aspose**. Que vous créiez des miniatures web, prépariez des ressources pour un pipeline de conception, ou expérimentiez avec la **manipulation d'images PSD**, ce guide vous accompagne à chaque étape — du chargement du fichier source à l'enregistrement à la fois du PSD mis à jour et d'une copie PNG — afin que vous puissiez commencer à travailler immédiatement avec les calques PSD.
@@ -233,10 +229,3 @@ Vous savez maintenant **comment convertir un PSD en PNG** tout en **ajoutant de 
 - [Exporter un PSD en PNG avec effets de calque en utilisant Aspose.PSD pour Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Exporter un PSD en PNG et fusionner les calques en utilisant Aspose.PSD pour Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Exporter un groupe de calques PSD en image en utilisant Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

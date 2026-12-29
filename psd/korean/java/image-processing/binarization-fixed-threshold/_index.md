@@ -71,10 +71,6 @@ url: /ko/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 고정 임계값 이진화로 PSD를 JPEG로 변환
 
 ## 소개
@@ -210,8 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java에서 Otsu 임계값을 사용한 이진화](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java로 PSD를 JPEG로 변환하고 RGB 색상 지원](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

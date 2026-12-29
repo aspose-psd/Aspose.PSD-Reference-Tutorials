@@ -53,10 +53,6 @@ url: /ru/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать эллипс с помощью графики в Java с Aspose.PSD
 
 ## Введение
@@ -179,11 +175,3 @@ A: Обратитесь к сообществу Aspose.PSD на [support forum](
 - [Изменить размер изображения с Aspose.PSD для Java – рисовать фигуры и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Нарисовать и сохранить прямоугольник в PSD с помощью Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Добавить подпись к изображению – рисовать изображение на холсте с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

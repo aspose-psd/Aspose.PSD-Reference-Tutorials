@@ -7,10 +7,6 @@ weight: 29
 url: /cs/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty vrstvy
 
 ## Zavedení
@@ -60,9 +56,3 @@ Vylepšete své obrázky pomocí Aspose.PSD pro .NET! Naučte se podporovat stí
 Naučte se, jak upravit neprůhlednost stínového efektu v Aspose.PSD pro .NET pomocí tohoto komplexního kurzu.
 ### [Práce s režimy prolnutí v Aspose.PSD pro .NET](./working-with-blend-modes/)
 Prozkoumejte sílu režimů prolnutí v Aspose.PSD pro .NET. Tento výukový program vás provede použitím různých režimů prolnutí pomocí příkladů krok za krokem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

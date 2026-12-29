@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar Grayscaling dengan Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -114,9 +110,3 @@ A1: Ya, Aspose.PSD mendukung berbagai format gambar, termasuk PSD, BMP, PNG, dan
 ### Q5: Bagaimana cara membeli lisensi Aspose.PSD untuk .NET?
 
  A5: Anda dapat membeli lisensi dari[halaman pembelian](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

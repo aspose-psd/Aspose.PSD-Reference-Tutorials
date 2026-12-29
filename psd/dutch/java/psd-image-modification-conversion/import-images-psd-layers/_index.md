@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PSD-afbeeldingen importeren naar lagen met Aspose.PSD Java
 
 ## Introductie
@@ -151,10 +147,3 @@ A: Je kunt een licentie aanschaffen door de [Aspose‑aankooppagina](https://pur
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

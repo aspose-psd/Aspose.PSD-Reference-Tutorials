@@ -42,10 +42,6 @@ url: /tr/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dönüştür ve Vektör Maskesi Java Oluştur – PSD Dosyalarındaki Vmsk Kaynağı
 
 ## Giriş
@@ -245,10 +241,3 @@ A: Ücretsiz deneme lisansı geliştirme ve test için çalışır. Üretim dağ
 - [Java'da Katman Maskesi Desteğiyle PSD'yi PNG'ye Dışa Aktar](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aspose.PSD for Java ile PSD'yi PNG'ye Dönüştür ve Orantılı Yeniden Boyutlandır](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Renk Katmanı ile PSD'yi PNG'ye Dönüştür – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

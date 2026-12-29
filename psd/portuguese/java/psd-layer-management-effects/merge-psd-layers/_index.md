@@ -16,10 +16,6 @@ url: /pt/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar PSD para PNG e Mesclar Camadas usando Aspose.PSD para Java
 
 ## Introdução
@@ -128,10 +124,3 @@ A: Sim – instancie `TiffOptions` e chame `psdImage.save("output.tiff", tiffOpt
 **Última atualização:** 2026-04-05  
 **Testado com:** Aspose.PSD for Java 24.12 (mais recente no momento da escrita)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

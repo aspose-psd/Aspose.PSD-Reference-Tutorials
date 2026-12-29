@@ -76,10 +76,6 @@ url: /ja/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでレイヤーマスクサポート付きPSDをPNGにエクスポートする方法
 
 ## はじめに
@@ -214,10 +210,3 @@ A: 問題がある場合は、Aspose のエキスパートやコミュニティ�
 - [Aspose.PSD for Java を使用したレイヤー効果付き PSD から PNG へのエクスポート](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Java で PSD を PNG に変換しベクターマスクを作成 – PSD ファイルの Vmsk リソース](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java を使用した PNG ファイルの圧縮方法](/psd/java/optimizing-png-files/compress-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

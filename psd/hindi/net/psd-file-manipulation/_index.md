@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD फ़ाइल हेरफेर
 
 ## परिचय
@@ -83,9 +79,3 @@ Aspose.PSD for .NET टाइमलाइन क्लास के साथ PS
 Aspose.PSD, एक बहुमुखी टूलकिट के साथ .NET में PSD फ़ाइल क्रॉपिंग की कला का अन्वेषण करें। अपनी छवि हेरफेर गेम को सहजता से बढ़ाएँ।
 ### [.NET के लिए Aspose.PSD के साथ बहु-थ्रेडेड वातावरण में छवियों का निर्यात करना](./export-images-multi-thread/)
 Aspose.PSD के साथ .NET इमेज प्रोसेसिंग को बेहतर बनाएँ: मल्टी-थ्रेडेड वातावरण में इमेज निर्यात करें। बिना किसी प्रयास के प्रदर्शन और दक्षता बढ़ाएँ।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

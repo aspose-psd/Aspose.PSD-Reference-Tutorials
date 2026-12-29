@@ -9,10 +9,6 @@ url: /ar/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى PNG وتعيين الشفافية في Aspose.PSD للـ Java
 
 ## المقدمة
@@ -137,10 +133,3 @@ Aspose.PSD للـ Java هي مكتبة تتيح للمطورين العمل مع
 **آخر تحديث:** 2026-03-18  
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

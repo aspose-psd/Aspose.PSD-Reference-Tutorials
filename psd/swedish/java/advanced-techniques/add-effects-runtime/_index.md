@@ -70,10 +70,6 @@ url: /sv/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Bildmanipulation – Lägg till effekter vid körning med Aspose.PSD
 
 ## Introduktion
@@ -198,9 +194,3 @@ A: Ja, du kan utforska den gratis provversionen [here](https://releases.aspose.c
 - [Hur man applicerar gradienteffekter i Aspose.PSD för Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Lägg till mönsteröverläggseffekter i Aspose.PSD för Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hur man lägger till inre skugga PSD Java – Avancerade lagereffekter](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

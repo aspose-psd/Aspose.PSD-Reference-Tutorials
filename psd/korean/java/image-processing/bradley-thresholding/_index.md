@@ -67,10 +67,6 @@ url: /ko/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Bradley 임계값을 사용하여 이미지 이진화하는 방법
 
 ## 소개
@@ -194,14 +190,8 @@ A: 커뮤니티 지원을 위해 [Aspose.PSD 포럼](https://forum.aspose.com/c/
 **테스트 환경:** Aspose.PSD 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 이미지 처리 튜토리얼 - Aspose.PSD for Java를 사용한 이미지 밝기 조정](/psd/java/advanced-techniques/adjust-brightness/)
 - [Java 이미지 처리에서 Aspose.PSD로 감마 조정하는 방법](/psd/java/advanced-techniques/adjust-gamma/)
 - [이미지 처리 Java 라이브러리: Aspose.PSD를 사용한 레이어 반전](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

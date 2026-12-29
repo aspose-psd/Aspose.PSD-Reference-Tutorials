@@ -12,10 +12,6 @@ keywords:
 - Aspose.PSD Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Exposure Adjustment Layer in PSD Files - Java
 
 ## Introduction
@@ -178,10 +174,3 @@ A: Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corres
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

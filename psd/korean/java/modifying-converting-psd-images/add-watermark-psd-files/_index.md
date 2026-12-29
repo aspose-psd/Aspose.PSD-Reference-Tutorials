@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD 파일에 워터마크 추가
 
 ## Introduction
@@ -156,10 +152,3 @@ A: 자세한 문의는 [Aspose 포럼](https://forum.aspose.com/c/psd/34)이나 
 **마지막 업데이트:** 2026-03-07  
 **테스트 환경:** Aspose.PSD for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

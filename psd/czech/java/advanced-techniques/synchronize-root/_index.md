@@ -35,10 +35,6 @@ url: /cs/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thread Safe Stream Java – Synchronizovat kořen s Aspose.PSD
 
 ## Úvod
@@ -167,15 +163,8 @@ A5: Dočasnou licenci získáte [zde](https://purchase.aspose.com/temporary-lice
 **Testováno s:** Aspose.PSD pro Java (nejnovější verze)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Načítání obrázků ze streamu s Aspose.PSD pro Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Ukládání obrázků do streamu s Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Vytvoření obrázku pomocí streamu v Aspose.PSD pro Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -54,10 +54,6 @@ url: /ru/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD в PNG с помощью Aspose.PSD для Java
 
 ## Введение
@@ -183,11 +179,3 @@ A: Да, установите `PngOptions.setCompressionLevel(int level)`, гд�
 - [Конвертировать PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Сохранить изображения в поток с Aspose.PSD для Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Сохранить PSD в PNG и применить рендеринг теней отбрасывания в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

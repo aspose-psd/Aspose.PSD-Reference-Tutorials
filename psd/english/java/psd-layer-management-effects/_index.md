@@ -8,10 +8,6 @@ url: /java/psd-layer-management-effects/
 date: 2026-03-31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Layer Management and Effects
 
 ## Introduction
@@ -116,10 +112,3 @@ A: A trial license works for evaluation, but a full commercial license is requir
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

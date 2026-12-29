@@ -62,10 +62,6 @@ url: /fr/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire les calques PSD Java – Utiliser un chargeur de données brutes personnalisé
 
 Travailler avec des fichiers Photoshop (PSD) en Java peut sembler intimidant, surtout lorsque vous avez besoin d’un contrôle granulaire sur les données de pixels. **Read PSD layers Java** devient simple une fois que vous exploitez les points d’extensibilité d’Aspose.PSD. Ce tutoriel vous montre comment **implémenter l’interface `IPartialRawDataLoader`**, vous donnant le pouvoir d’intercepter les flux de pixels bruts, de ne traiter que les régions qui vous intéressent et de maintenir une faible consommation de mémoire lors du traitement de gros fichiers PSD. À la fin de ce guide, vous disposerez d’un chargeur réutilisable, d’une configuration de projet claire et d’étapes de nettoyage selon les meilleures pratiques — le tout expliqué de manière conversationnelle, étape par étape.
@@ -199,15 +195,8 @@ R : Vous pouvez obtenir une licence temporaire afin d’évaluer toutes les fo
 **Testé avec :** Aspose.PSD for Java (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Extraire les calques PSD et ajouter la prise en charge des calques pour les fichiers PSD avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Appliquer des calques de réglage Java - Manipuler les fichiers PSD avec Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Aplatir les calques dans les fichiers PSD avec Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

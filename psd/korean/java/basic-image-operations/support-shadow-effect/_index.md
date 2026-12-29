@@ -56,10 +56,6 @@ url: /ko/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 그림자 색상 변경
 
 ## 소개
@@ -202,15 +198,8 @@ A: 지원 문의는 커뮤니티 포럼 [여기](https://forum.aspose.com/c/psd/
 **테스트 환경:** Aspose.PSD for Java 24.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 이미지 조작 - Aspose.PSD for Java로 런타임에 효과 추가](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD를 PNG로 저장하고 Aspose.PSD for Java에서 렌더링 드롭 섀도우 적용](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Java에서 Aspose.PSD로 이미지 흐리게 – 블러 효과 추가](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

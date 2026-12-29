@@ -50,10 +50,6 @@ url: /tr/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yayları Çizme
 
 ## Giriş
@@ -184,11 +180,3 @@ A: Kütüphanenin günlükleme özelliğini (`Logger.setLevel(Level.DEBUG)`) etk
 - [Aspose.PSD for Java Kullanarak PSD'de Bir Dikdörtgen Çiz ve Kaydet](/psd/java/basic-image-operations/simple-drawing/)
 - [Java'da Aspose.PSD Kullanarak Çizgi Rengini Değiştirme](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Aspose.PSD for Java'da Radial Gradyan Efektleri Oluşturma](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

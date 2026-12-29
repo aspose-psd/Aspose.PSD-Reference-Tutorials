@@ -7,10 +7,6 @@ weight: 13
 url: /vi/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên Infx trong tệp PSD bằng Java
 
 ## Giới thiệu
@@ -161,9 +157,3 @@ Khi các thay đổi được lưu, chúng sẽ tồn tại vĩnh viễn trừ k
 ### Tôi có thể tự động hóa việc sửa đổi nhiều tệp PSD bằng Aspose.PSD cho Java không?
 
 Có, bạn có thể tạo tập lệnh để xử lý hàng loạt nhiều tệp PSD, áp dụng các sửa đổi giống nhau cho từng tệp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PSD 縮圖 Java – 從 PSD 產生縮圖
 
 ## 簡介
@@ -193,13 +189,6 @@ A: Aspose.PSD 支援 Java 8 及以上版本。建議使用最新的 JDK，以�
 
 **Q: 此函式庫能有效處理大型 PSD 檔案嗎？**  
 A: 可以，Aspose.PSD 採用延遲載入與最佳化的記憶體管理，能在不耗盡堆積空間的情況下處理大型檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

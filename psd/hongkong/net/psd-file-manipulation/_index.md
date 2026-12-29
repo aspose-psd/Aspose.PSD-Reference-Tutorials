@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 檔案操作
 
 ## 介紹
@@ -83,9 +79,3 @@ url: /zh-hant/net/psd-file-manipulation/
 使用多功能工具包 Aspose.PSD 探索 .NET 中 PSD 檔案裁剪的藝術。輕鬆提升您的影像處理遊戲等級。
 ### [使用 Aspose.PSD for .NET 在多執行緒環境中匯出映像](./export-images-multi-thread/)
 使用 Aspose.PSD 增強 .NET 影像處理：在多執行緒環境中匯出影像。毫不費力地提高性能和效率。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

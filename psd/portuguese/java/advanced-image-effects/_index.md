@@ -69,10 +69,6 @@ url: /pt/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar preenchimento gradiente java com Aspose.PSD para Java
 
 ## Introdução
@@ -207,11 +203,3 @@ A: Aspose.PSD suporta exportação para PNG, JPEG, BMP, GIF e TIFF, permitindo g
 - [Criar preenchimento gradiente PSD com Java usando Aspose.PSD – Adicionar camada de preenchimento gradiente](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Como adicionar preenchimento: Adicionar camada de preenchimento de cor a arquivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Como adicionar sombra no PSD usando Java – Efeitos avançados de camada](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

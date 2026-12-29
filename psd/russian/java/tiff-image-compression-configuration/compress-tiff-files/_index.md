@@ -7,10 +7,6 @@ weight: 10
 url: /ru/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжимайте файлы TIFF с помощью Aspose.PSD для Java
 
 ## Введение
@@ -148,9 +144,3 @@ Aspose.PSD для Java в основном обрабатывает файлы P
 ### Как сжатие оттенков серого влияет на качество изображения?
 
 Сжатие оттенков серого уменьшает количество цветов в изображении, что может привести к снижению визуальной детализации. Однако для некоторых типов изображений этот компромисс минимален и может привести к значительному уменьшению размера файла.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

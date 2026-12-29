@@ -46,10 +46,6 @@ url: /zh/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.PSD 库绘制椭圆
 
 ## 介绍
@@ -173,10 +169,3 @@ A: 是的，该库专为高吞吐量服务器环境设计，包含多线程处�
 - [在 PSD 中使用 Aspose.PSD for Java 绘制并保存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
 - [向图像添加签名 – 在画布上使用 Aspose.PSD for Java 绘制图像](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

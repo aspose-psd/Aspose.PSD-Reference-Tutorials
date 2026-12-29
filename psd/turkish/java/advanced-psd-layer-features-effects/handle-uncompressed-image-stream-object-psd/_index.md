@@ -52,10 +52,6 @@ url: /tr/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dışa Aktar – PSD Grafik Nesnesi Oluştur – Java'da Sıkıştırılmamış Akış
 
 ## Giriş
@@ -224,15 +220,8 @@ A: `psdImage.dispose()` metodunu çağırın ve tüm akışları (ör. `ms.close
 **Test Edilen:** Aspose.PSD for Java (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java ile Görüntüleri Akışa Kaydet](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Java ile PSD Katman Grubunu Görüntüye Dışa Aktar](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Aspose.PSD for Java'da Akış Kullanarak Görüntü Oluştur](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

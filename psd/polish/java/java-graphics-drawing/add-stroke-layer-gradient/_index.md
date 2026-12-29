@@ -68,10 +68,6 @@ url: /pl/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć gradientowy obrys w Javie przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -277,11 +273,3 @@ You now have a complete, end‑to‑end solution for how to **create gradient st
 - [Utwórz gradientowe wypełnienie PSD w Javie przy użyciu Aspose.PSD – Dodaj warstwę wypełnienia gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Jak tworzyć efekty gradientu radialnego w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Jak zmienić kolor obrysu w Javie przy użyciu Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

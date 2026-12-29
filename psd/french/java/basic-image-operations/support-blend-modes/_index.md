@@ -59,10 +59,6 @@ url: /fr/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'opacité du calque et prendre en charge les modes de fusion dans Aspose.PSD pour Java
 
 Dans ce tutoriel, vous découvrirez **comment définir l'opacité d'un calque** tout en travaillant avec les modes de fusion à l'aide d'Aspose.PSD pour Java. Que vous ayez besoin de créer des compositions accrocheuses ou simplement d'ajuster la transparence d'un calque, maîtriser la fonctionnalité `set layer opacity` vous permet d'affiner chaque élément visuel de vos fichiers PSD. Nous parcourrons le chargement des fichiers PSD, l'application de l'opacité et l'exportation des résultats au format PNG — le tout avec du code clair, prêt pour la production.
@@ -185,15 +181,8 @@ En suivant ce guide, vous savez maintenant comment **définir l’opacité d’u
 **Testé avec :** Aspose.PSD pour Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Exporter le PSD en PNG et ajouter un nouveau calque régulier avec Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Définir l’opacité de remplissage pour les calques PSD avec Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Appliquer des effets de calque dans les fichiers PSD en Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

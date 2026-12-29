@@ -7,10 +7,6 @@ weight: 18
 url: /cs/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení otočené textové vrstvy v souborech PSD pomocí Java
 
 ## Zavedení
@@ -141,9 +137,3 @@ Ano, manipulace s velkými soubory PSD může být náročná na zdroje. Zvažte
 ### Jak mohu získat podporu pro Aspose.PSD pro Java?
 
 Aspose nabízí různé kanály podpory, včetně jejich dokumentace ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), online fóra ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) a vyhrazené možnosti podpory pro licencované uživatele.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

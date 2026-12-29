@@ -72,10 +72,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PSD na TIFF – Šedotónový obrázek Java – Komplexní tutoriály a příklady s Aspose.PSD
 
 ## Úvod  
@@ -249,11 +245,3 @@ A: Snížení bitové hloubky, aplikace vhodných kompresních filtrů a odstran
 - [Převod obrázku na šedotón pomocí Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Převod vrstev PSD na PNG pomocí Aspose.PSD for Java – Úprava a konverze obrázku](/psd/java/psd-image-modification-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

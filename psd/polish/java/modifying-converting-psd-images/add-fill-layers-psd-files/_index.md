@@ -10,10 +10,6 @@ url: /pl/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikowanie warstw PSD programowo – Dodawanie warstw wypełnienia (Java)
 
 Jeśli chcesz **modyfikować warstwy PSD programowo**, dodawanie warstw wypełnienia jest jednym z najszybszych sposobów na wzbogacenie dokumentów Photoshop bez konieczności ich otwierania. W tym samouczku przeprowadzimy Cię przez dokładne kroki potrzebne do stworzenia nowego pliku PSD, wstawienia warstw wypełnienia kolorem, gradientem i wzorem, a następnie zapisania wyniku — wszystko przy użyciu Aspose.PSD for Java.
@@ -152,10 +148,3 @@ Teraz wiesz, jak **modyfikować warstwy PSD programowo** poprzez dodawanie róż
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

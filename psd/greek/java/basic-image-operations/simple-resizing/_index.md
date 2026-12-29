@@ -59,10 +59,6 @@ url: /el/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απλή Αλλαγή Μεγέθους με το Aspose.PSD – Βιβλιοθήκη Επεξεργασίας Εικόνας Java
 
 ## Εισαγωγή
@@ -201,11 +197,3 @@ A: Επισκεφθείτε το [Aspose.PSD forum](https://forum.aspose.com/c/p
 - [Αλλαγή Μεγέθους Εικόνας Java - Χρήση της Εκατονομίας Resize Type στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Κλιμάκωση Εικόνας Υψηλής Ποιότητας με Bicubic Resampler στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Πώς να Μετατρέψετε PSD σε PNG και να Αλλάξετε το Μέγεθος Αναλογικά με το Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

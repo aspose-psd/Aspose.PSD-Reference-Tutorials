@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中實現亮度調整
 
 ## 介紹
@@ -103,9 +99,3 @@ Aspose.PSD for .NET 簡化了在 PSD 檔案中實現亮度調整的過程。透�
 ### Q5：如何取得 Aspose.PSD for .NET 的臨時授權？
 
  A5：您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

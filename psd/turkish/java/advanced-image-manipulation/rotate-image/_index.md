@@ -70,10 +70,6 @@ url: /tr/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü çevirme ve PSD'yi JPEG'e dönüştürme Aspose.PSD kullanarak
 
 ## Giriş
@@ -197,10 +193,3 @@ C: Geçici lisansa ihtiyacınız varsa, **temporary license** sayfasından alabi
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Java kullanarak PSD'yi PNG'ye Dönüştürme ve PSD Dosyalarında Katmanları Döndürme](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [Aspose.PSD ile Java'da Görüntüyü Döndürme](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

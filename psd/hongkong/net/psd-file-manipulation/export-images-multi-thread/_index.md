@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 在多執行緒環境中匯出映像
 
 在 .NET 開發領域，有效管理和操作影像至關重要。 Aspose.PSD for .NET 為開發人員提供了強大的工具來無縫處理 PSD 檔案。在本逐步指南中，我們將探索使用 Aspose.PSD for .NET 在多執行緒環境中匯出影像的過程。
@@ -83,9 +79,3 @@ A3：加入 Aspose.PSD 社區[論壇](https://forum.aspose.com/c/psd/34)獲得�
 ### Q5：如何取得 Aspose.PSD for .NET 的臨時授權？
 
  A5：參觀[這個連結](https://purchase.aspose.com/temporary-license/)取得用於測試目的的臨時許可證。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

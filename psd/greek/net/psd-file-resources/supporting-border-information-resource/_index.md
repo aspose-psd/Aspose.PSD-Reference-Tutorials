@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη πόρων πληροφοριών συνόρων στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -95,9 +91,3 @@ A1: Ναι, το Aspose.PSD για .NET είναι συμβατό με διάφ�
 ### Ε5: Είναι διαθέσιμες προσωρινές άδειες;
 
  A5: Ναι, μπορείτε να αποκτήσετε προσωρινές άδειες[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

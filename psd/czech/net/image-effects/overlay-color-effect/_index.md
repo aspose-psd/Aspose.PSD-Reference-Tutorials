@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Překrývání barevných efektů na obrázcích v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -104,9 +100,3 @@ A3: Ano, můžete prozkoumat možnosti Aspose.PSD pro .NET stažením bezplatné
 ### Q5: Mohu získat dočasnou licenci pro Aspose.PSD pro .NET?
 
  A5: Ano, můžete získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

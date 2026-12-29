@@ -73,10 +73,6 @@ url: /pl/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD z czcionkami i wymuś pamięć podręczną czcionek – Aspose.PSD Java
 
 ## Wprowadzenie
@@ -199,8 +195,6 @@ Nauczyłeś się teraz, jak **save PSD with fonts** po wymuszeniu pamięci podr�
 **Testowano z:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -224,11 +218,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Zastąp brakujące czcionki w plikach PSD przy użyciu Aspose.PSD dla Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Jak zapisać PSD jako PNG i zastąpić brakujące czcionki w Javie przy użyciu Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Utwórz obraz PSD przy użyciu Aspose.PSD dla Java – kontrola ponownego przydzielania pamięci podręcznej](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

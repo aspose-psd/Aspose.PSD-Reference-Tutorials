@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarisatietechnieken in Aspose.PSD voor .NET
 
 ## Invoering
@@ -110,9 +106,3 @@ A3: Caching verbetert de prestaties door afbeeldingsgegevens in het geheugen op 
 ### V5: Is er een proefversie beschikbaar voor Aspose.PSD?
 
  A5: Ja, u heeft toegang tot de[gratis proefperiode](https://releases.aspose.com/)om de functies van Aspose.PSD te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

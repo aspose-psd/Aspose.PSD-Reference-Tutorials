@@ -66,10 +66,6 @@ url: /hu/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép átméretezése Java – bikubikus újramintavételező a magas minőségű méretezéshez
 
 ## Bevezetés
@@ -181,10 +177,3 @@ Most már rendelkezik egy teljes, termelés‑kész mintával a **resize image j
 - [Hogyan végezzünk egyszerű átméretezést az Aspose.PSD-vel – Java képműveletek könyvtár](/psd/java/basic-image-operations/simple-resizing/)
 - [Hogyan konvertáljunk PSD-t PNG-re és méretezzünk arányosan az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Hogyan forgassunk képet egy adott szöggel az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

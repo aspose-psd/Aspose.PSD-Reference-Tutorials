@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/image-manipulation/rotate-image-specific-angle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот изображения на определенный угол в Aspose.PSD для .NET
 
 Если вы погружаетесь в мир манипуляций с изображениями с помощью .NET, Aspose.PSD предоставляет мощное решение. В этом уроке мы покажем вам процесс поворота изображения на определенный угол с помощью Aspose.PSD. Прежде чем мы углубимся в этапы, давайте подготовимся к вступлению.
@@ -110,9 +106,3 @@ image.Save(destName, new JpegOptions());
 ### В5: Могу ли я попробовать Aspose.PSD перед покупкой?
 
  А5: Конечно! возьми свой[бесплатная пробная версия](https://releases.aspose.com/)изучить возможности библиотеки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /tr/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PSD Dosyalarında Lspf Kaynağını Destekleyin
 
 ## giriiş
@@ -188,9 +184,3 @@ Değişiklikleri doğrulamazsanız ayarların beklendiği gibi uygulanmaması ve
 
 ### Dosyayı kaydettikten sonra LspfResource'ta yapılan değişiklikleri geri alabilir miyim?  
 Dosya kaydedildikten sonra değişikliklerin doğrudan geri alınması mümkün değildir. Ancak orijinal dosyayı yeniden yükleyebilir ve değişiklikleri gerektiği gibi yeniden uygulayabilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ja/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用してリンクされたレイヤー PSD ファイルを作成する方法
 
 ## はじめに
@@ -237,14 +233,8 @@ finally {
 **テスト環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD Java を使用して PSD レイヤーを抽出し、レイヤーサポートを追加する](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Aspose.PSD for Java で PSD ファイルに塗りつぶしレイヤーを追加する](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Aspose.PSD で PSD ファイルを操作する Java 用調整レイヤーの適用](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

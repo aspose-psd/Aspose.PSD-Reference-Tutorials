@@ -10,10 +10,6 @@ url: /id/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Opasitas Lapisan PSD dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -136,10 +132,3 @@ Dan selesai! Anda telah berhasil **mengubah opasitas lapisan PSD** dengan mengat
 **Terakhir Diperbarui:** 2026-03-31  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

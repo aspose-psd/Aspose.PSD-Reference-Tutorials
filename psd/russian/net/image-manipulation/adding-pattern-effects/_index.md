@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление эффектов узора к изображениям в Aspose.PSD для .NET
 
 ## Введение
@@ -114,9 +110,3 @@ A4: Размеры выкроек гибкие, что позволяет соз
 ### Вопрос 5: Могу ли я использовать Aspose.PSD для .NET в коммерческих проектах?
 
 О5: Да, вы можете использовать Aspose.PSD для .NET в коммерческих проектах. Подробности о лицензировании см.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

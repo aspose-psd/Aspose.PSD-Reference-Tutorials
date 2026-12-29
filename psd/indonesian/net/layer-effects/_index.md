@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Lapisan
 
 ## Perkenalan
@@ -60,9 +56,3 @@ Sempurnakan gambar Anda dengan Aspose.PSD untuk .NET! Belajarlah untuk mendukung
 Pelajari cara menyesuaikan opacity efek bayangan di Aspose.PSD untuk .NET dengan tutorial komprehensif ini.
 ### [Bekerja dengan Blend Mode di Aspose.PSD untuk .NET](./working-with-blend-modes/)
 Jelajahi kekuatan mode campuran di Aspose.PSD untuk .NET. Tutorial ini memandu Anda dalam menerapkan berbagai mode campuran dengan contoh langkah demi langkah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

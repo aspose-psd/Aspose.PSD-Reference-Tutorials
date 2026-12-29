@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überprüfen der Bildtransparenz in Aspose.PSD für .NET
 
 ## Einführung
@@ -97,9 +93,3 @@ A1: Ja, Aspose.PSD ist mit den neuesten .NET-Frameworks kompatibel.
 ### F5: Kann ich Aspose.PSD vor dem Kauf kostenlos testen?
 
 A5: Ja, Sie können eine kostenlose Testversion ausprobieren[Hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,16 +9,6 @@ url: /es/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear miniatura PSD Java – Generar miniaturas a partir de PSD
 
 ## Introducción
@@ -200,13 +190,6 @@ R: Aspose.PSD es compatible con Java 8 y posteriores. Se recomienda usar el JD
 
 **P: ¿La biblioteca maneja archivos PSD grandes de manera eficiente?**  
 R: Sí, Aspose.PSD utiliza carga diferida y gestión de memoria optimizada para trabajar con archivos grandes sin agotar el espacio del heap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -73,10 +73,6 @@ url: /ko/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD에서 PNG를 알파와 오버레이와 함께 Java로 내보내는 방법
 
 동적 색상 오버레이를 추가하면서 **PNG를 알파와 함께 내보내야** 하는 경우, 올바른 곳에 오셨습니다. 이 튜토리얼에서는 PSD 파일을 로드하고 레이어를 조작한 뒤, 알파 투명성을 가진 PNG로 내보내는 전체 과정을 Aspose.PSD for Java를 사용해 단계별로 안내합니다. 마지막까지 진행하면 **Java 이미지 조작**을 위한 견고하고 재사용 가능한 패턴을 얻을 수 있어 어떤 프로젝트에도 적용할 수 있습니다.
@@ -224,10 +220,3 @@ im.save(pngExportPath, saveOptions);
 - [Aspose.PSD for Java를 사용하여 레이어 효과와 함께 PSD를 PNG로 내보내기](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD를 사용하여 Java에서 색상 오버레이 적용 및 불투명도 설정](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java에서 PSD를 PNG로 저장하고 렌더링 드롭 섀도우 적용](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /hi/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Resize Type Enumeration का उपयोग करके इमेज का आकार बदलना कैसे करें
 
 ## परिचय
@@ -223,10 +219,3 @@ A: जबकि आप `resize` को कई बार कॉल कर सक�
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – जावा इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java में Bicubic Resampler के साथ उच्च गुणवत्ता वाली इमेज स्केलिंग](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java के साथ PSD को PNG में बदलना और अनुपातिक रूप से रिसाइज़ करना](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

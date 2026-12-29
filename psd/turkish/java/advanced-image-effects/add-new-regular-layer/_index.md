@@ -75,10 +75,6 @@ url: /tr/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile PSD'yi PNG'ye dönüştürme ve bir katman ekleme
 
 Bu **Aspose.PSD öğreticisinde** **PSD'yi PNG'ye nasıl dönüştüreceğinizi** ve aynı dosyaya **yeni bir normal katman eklemeyi** bir **Aspose geçici lisansı** kullanarak öğreneceksiniz. Web küçük resimleri oluşturuyor, tasarım hattı için varlıklar hazırlıyor veya **PSD görüntü işleme** ile denemeler yapıyor olun, bu kılavuz sizi her adımda—kaynak dosyayı yüklemekten güncellenmiş PSD ve bir PNG kopyasını kaydetmeye kadar—yönlendirir, böylece PSD katmanlarıyla hemen çalışmaya başlayabilirsiniz.
@@ -247,10 +243,3 @@ Artık **Aspose.PSD for Java** kullanarak **PSD'yi PNG'ye nasıl dönüştürece
 - [Aspose.PSD for Java kullanarak Katman Efektleri ile PSD'yi PNG'ye Dışa Aktarma](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java kullanarak PSD'yi PNG'ye Dışa Aktarma ve Katmanları Birleştirme](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Java kullanarak PSD Katman Grubunu Görüntüye Dışa Aktarma](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

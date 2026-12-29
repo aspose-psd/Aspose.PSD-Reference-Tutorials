@@ -8,10 +8,6 @@ url: /java/psd-conversion/gif-image-layers-to-tiff/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert GIF Layers to TIFF Tutorial - Aspose.PSD for Java
 
 ## Introduction
@@ -132,10 +128,3 @@ A: Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preser
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

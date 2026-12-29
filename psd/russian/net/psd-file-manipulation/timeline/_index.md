@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с временной шкалой в Aspose.PSD для .NET
 
 ## Введение
@@ -114,9 +110,3 @@ A2: Класс Timeline специально разработан для изо�
 ### Вопрос 5: Каковы основные преимущества использования Aspose.PSD для .NET?
 
 A5: Aspose.PSD для .NET предлагает расширенные возможности обработки изображений, манипулирование PSD-файлами и высокопроизводительный рендеринг.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

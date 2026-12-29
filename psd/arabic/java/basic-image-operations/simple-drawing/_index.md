@@ -38,10 +38,6 @@ url: /ar/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل في PSD باستخدام Aspose.PSD للـ Java
 
 ## المقدمة
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية رسم الأشكال Java – عمليات الصورة الأساسية](/psd/java/basic-image-operations/)
 - [تغيير الحجم ببساطة مع Aspose.PSD – مكتبة معالجة صور Java](/psd/java/basic-image-operations/simple-resizing/)
 - [قص صورة بمستطيل في Aspose.PSD للـ Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 **آخر تحديث:** 2026-06-13  
 **تم الاختبار مع:** Aspose.PSD for Java 24.12 (أحدث نسخة عند كتابة هذا المقال)  

@@ -75,10 +75,6 @@ url: /zh/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 PSD 转换为图像 – 使用 Aspose.PSD 应用调整图层
 
 ## 介绍
@@ -226,15 +222,8 @@ A: 完全可以——将加载、合并和保存逻辑包装在遍历文件路�
 **Tested With:** Aspose.PSD Java API (latest version)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [在 PSD 文件中渲染曝光调整图层 - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [使用 Java 在 PSD 文件中应用图层效果](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

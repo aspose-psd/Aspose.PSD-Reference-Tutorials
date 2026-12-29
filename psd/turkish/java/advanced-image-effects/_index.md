@@ -68,10 +68,6 @@ url: /tr/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.PSD for Java kullanarak gradient doldurma nasıl oluşturulur
 
 ## Giriş
@@ -205,10 +201,3 @@ Ayrıntılı talimatlar için, [Aspose.PSD for Java'da Stroke Katman Rengi Ekle]
 - [Java kullanarak Aspose.PSD ile Gradient Doldurma PSD Oluştur – Gradient Doldurma Katmanı Ekle](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Nasıl Doldurma Eklenir: Java kullanarak PSD Dosyalarına Renk Doldurma Katmanı Ekle](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Java kullanarak PSD'ye Gölge Ekleme – Gelişmiş Katman Efektleri](/psd/java/advanced-psd-layer-features-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

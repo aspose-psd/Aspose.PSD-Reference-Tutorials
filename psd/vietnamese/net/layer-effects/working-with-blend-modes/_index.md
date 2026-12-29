@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Chế độ hòa trộn trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -108,9 +104,3 @@ A4: Chắc chắn rồi! Chế độ hòa trộn có thể được kết hợp 
 ### Câu hỏi 5: Có diễn đàn cộng đồng nào hỗ trợ Aspose.PSD không?
 
  Câu trả lời 5: Có, bạn có thể tìm thấy sự hỗ trợ và kết nối với những người dùng khác trên[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

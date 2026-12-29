@@ -14,10 +14,6 @@ url: /it/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering del livello di regolazione dell'esposizione nei file PSD - Java
 
 ## Introduzione
@@ -180,10 +176,3 @@ Per il supporto, puoi visitare il [Aspose support forum](https://forum.aspose.co
 **Ultimo aggiornamento:** 2026-04-05  
 **Testato con:** Aspose.PSD for Java 24.10  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

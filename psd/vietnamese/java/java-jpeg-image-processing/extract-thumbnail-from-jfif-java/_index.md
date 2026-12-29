@@ -72,10 +72,6 @@ url: /vi/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất hình thu nhỏ từ JFIF trong Java
 
 ## Giới thiệu
@@ -200,11 +196,3 @@ A: Thư viện thuần Java và chạy trên Windows, macOS và Linux mà không
 - [Xử lý ảnh JPEG trong Java](/psd/java/java-jpeg-image-processing/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Cách thực hiện thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

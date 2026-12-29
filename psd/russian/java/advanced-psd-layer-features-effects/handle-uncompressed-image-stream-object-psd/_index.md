@@ -52,10 +52,6 @@ url: /ru/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт PSD в PNG – Создание объекта графики PSD – Несжатый поток в Java
 
 ## Введение
@@ -224,15 +220,8 @@ Aspose.PSD — это библиотека Java, позволяющая разр
 **Тестировано с:** Aspose.PSD for Java (последний релиз)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Сохранить изображения в поток с Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Экспортировать группу слоёв PSD в изображение с помощью Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Создать изображение с использованием потока в Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

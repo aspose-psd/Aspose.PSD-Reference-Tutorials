@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用時間軸
 
 ## 介紹
@@ -114,9 +110,3 @@ A2：Timeline 類別是專門為 PSD 影像設計的。有關 GIF 操作，請�
 ### 問題 5：使用 Aspose.PSD for .NET 有哪些主要優點？
 
 A5：Aspose.PSD for .NET 提供先進的影像處理功能、PSD 檔案操作和高效能渲染。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

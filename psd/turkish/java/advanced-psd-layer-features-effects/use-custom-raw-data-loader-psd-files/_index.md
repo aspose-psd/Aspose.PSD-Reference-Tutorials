@@ -62,10 +62,6 @@ url: /tr/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Katmanlarını Java’da Oku – Özel Raw Veri Yükleyicisi Kullan
 
 Java’da Photoshop (PSD) dosyalarıyla çalışmak, özellikle piksel verileri üzerinde ince kontrol gerektiğinde göz korkutucu gelebilir. **Read PSD layers Java** Aspose.PSD’nin genişletilebilir noktalarına eriştiğinizde basit hale gelir. Bu öğretici, **`IPartialRawDataLoader` arayüzünü uygulamak** göstererek ham piksel akışlarını yakalama, yalnızca ilgilendiğiniz bölgeleri işleme ve büyük PSD dosyalarını işlerken bellek kullanımını düşük tutma gücünü verir. Rehberin sonunda yeniden kullanılabilir bir yükleyici, net bir proje kurulumu ve en iyi uygulama temizlik adımlarına sahip olacaksınız — tümü konuşma tarzında, adım adım açıklanmıştır.
@@ -195,15 +191,8 @@ Ham veri başarıyla yüklendikten sonra, bellek sızıntılarını önlemek iç
 **Test Edilen:** Aspose.PSD for Java (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PSD Java kullanarak PSD Katmanlarını Çıkar ve Katman Desteği Ekle](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Java’da Ayar Katmanlarını Uygula - Aspose.PSD ile PSD Dosyalarını Manipüle Et](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Aspose.PSD Java kullanarak PSD Dosyalarında Katmanları Düzleştir](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

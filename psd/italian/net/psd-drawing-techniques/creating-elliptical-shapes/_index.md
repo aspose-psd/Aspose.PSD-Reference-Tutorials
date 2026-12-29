@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di forme ellittiche con Aspose.PSD per .NET
 
 ## Introduzione
@@ -107,9 +103,3 @@ Congratulazioni! Hai creato con successo forme ellittiche utilizzando Aspose.PSD
 ### Q5: Ho bisogno di una licenza temporanea per i test?
 
  R5: Sì, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

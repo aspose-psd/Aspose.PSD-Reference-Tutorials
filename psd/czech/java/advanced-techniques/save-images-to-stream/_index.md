@@ -7,10 +7,6 @@ weight: 16
 url: /cs/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání obrázků do streamu pomocí Aspose.PSD pro Javu
 
 ## Zavedení
@@ -103,9 +99,3 @@ A1: Ano, Aspose.PSD je široce používán v profesionálních Java projektech p
 ### Q5: Kde si mohu koupit plnou verzi Aspose.PSD pro Java?
 
  A5: Kupte si plnou verzi[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

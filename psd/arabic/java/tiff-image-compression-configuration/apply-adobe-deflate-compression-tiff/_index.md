@@ -7,10 +7,6 @@ weight: 12
 url: /ar/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتطبيق ضغط Adobe Deflate على TIFF - Java
 
 ## مقدمة
@@ -131,9 +127,3 @@ Adobe Deflate عبارة عن طريقة ضغط بدون فقدان البيان
 
 ### هل يمكنني التعامل مع تنسيقات الصور الأخرى باستخدام Aspose.PSD لـ Java؟
 قطعاً! يدعم Aspose.PSD تنسيقات مختلفة مثل PSD وPNG وJPEG والمزيد.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

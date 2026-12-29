@@ -70,10 +70,6 @@ url: /cs/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozmazání obrázku v Javě pomocí Aspose.PSD – Přidání rozmazávacího efektu
 
 ## Úvod
@@ -209,12 +205,3 @@ Aspose.PSD pro Java usnadňuje úkoly **blur image java**. Ať už potřebujete 
 - [Převod PSD na GIF – Aplikace Gaussovských a Wienerových filtrů pro barevné obrázky s Aspose.PSD pro Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Krok za krokem filtr – Aplikace Motion Wiener filtrů pomocí Aspose.PSD pro Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Jak aplikovat gradientové efekty v Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

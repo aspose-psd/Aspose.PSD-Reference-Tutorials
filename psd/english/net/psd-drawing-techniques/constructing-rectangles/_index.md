@@ -7,10 +7,6 @@ weight: 15
 url: /net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Constructing Rectangles in Aspose.PSD for .NET
 
 ## Introduction
@@ -100,10 +96,3 @@ A4: Using 32 Bpp allows for richer color representation, enabling more detailed 
 ### Q5: Is there a free trial available for Aspose.PSD?
 
 A5: Yes, you can explore Aspose.PSD with a free trial. Download it [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

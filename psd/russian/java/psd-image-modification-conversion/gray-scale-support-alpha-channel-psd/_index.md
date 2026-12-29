@@ -9,10 +9,6 @@ url: /ru/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка градаций серого для альфа‑канала в PSD – Java
 
 ## Введение
@@ -134,13 +130,6 @@ A: Временная лицензия снимает ограничения о�
 **Последнее обновление:** 2026-03-26  
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

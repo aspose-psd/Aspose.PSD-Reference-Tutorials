@@ -57,10 +57,6 @@ url: /th/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดภาพ Java – วาดรูปทรงและการดำเนินการภาพพื้นฐาน
 
 ## บทนำ
@@ -133,16 +129,7 @@ A: เอกสารอย่างเป็นทางการของ Aspo
 **ทดสอบด้วย:** Aspose.PSD for Java 24.11  
 **ผู้เขียน:** Aspose
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 - [วิธีการวาดรูปทรง Java – การดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [ตั้งค่าความทึบของเลเยอร์และรองรับโหมดผสมใน Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [ตรวจสอบความโปร่งใสของภาพ Java ด้วย Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

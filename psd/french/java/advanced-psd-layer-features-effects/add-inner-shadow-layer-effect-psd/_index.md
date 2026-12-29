@@ -71,10 +71,6 @@ url: /fr/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un effet de calque d'ombre interne PSD en Java
 
 ## Introduction
@@ -215,15 +211,8 @@ You’ve now seen how to **add inner shadow PSD** and **apply PSD layer effect**
 **Testé avec :** Aspose.PSD 24.12 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Enregistrer le PSD en PNG et appliquer une ombre portée de rendu dans Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Ajouter des effets de superposition de motif dans Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Comment appliquer des effets de dégradé dans Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -44,10 +44,6 @@ url: /ar/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية القضاء على تدرج اللون باستخدام التظليل في Aspose.PSD للـ Java
 
 إذا كنت مطور Java وتبحث عن **تحسين جودة الصورة**، فإن Aspose.PSD يقدم طريقة بسيطة لكنها قوية للقضاء على تدرج اللون. في هذا الدرس سنستعرض تطبيق تظليل Floyd‑Steinberg على الصور النقطية، والذي لا يزيل فقط التدرج غير المرغوب فيه بل **يعزز جودة الصورة** لتطبيقات Java. في النهاية ستحصل على عينة كود جاهزة للتنفيذ تنتج تدرجات أكثر سلاسة ونتائج بصرية أغنى.
@@ -159,15 +155,8 @@ image.save(destName, new BmpOptions());
 **تم الاختبار مع:** Aspose.PSD for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحجيم صورة عالي الجودة باستخدام Bicubic Resampler في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [كيفية تعديل تباين صورة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [تغيير حجم الصورة في Java - باستخدام تعداد Resize Type في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

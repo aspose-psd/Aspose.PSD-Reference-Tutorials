@@ -43,10 +43,6 @@ url: /ja/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Javaでディザリングを使用してカラー バンディングを除去する方法
 
 Java 開発者で**画像品質を向上**させたい方に、Aspose.PSD はシンプルかつ強力なカラー バンディング除去手段を提供します。本チュートリアルでは、ラスター画像に Floyd‑Steinberg ディザリングを適用する手順を解説します。この手法により不要なバンディングが除去されるだけでなく、Java アプリケーションの**画像品質が向上**します。最後まで読めば、滑らかなグラデーションと豊かなビジュアル結果を生成する実行可能なコードサンプルが手に入ります。
@@ -158,15 +154,8 @@ Aspose.PSD の組み込み Floyd‑Steinberg ディザリングを活用すれ�
 **テスト環境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Javaでバイキュービックリサンプラーを使用した高品質画像スケーリング](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Javaで画像のコントラストを調整する方法](/psd/java/advanced-techniques/adjust-contrast/)
 - [Aspose.PSD for Javaでリサイズタイプ列挙体を使用した画像リサイズ](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

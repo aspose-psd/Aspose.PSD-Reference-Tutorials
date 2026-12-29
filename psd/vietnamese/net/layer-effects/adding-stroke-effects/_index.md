@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hiệu ứng nét vẽ vào các lớp trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -115,9 +111,3 @@ Câu trả lời 4: Có, bạn có thể lặp qua nhiều tệp PSD và áp d�
 ### Câu hỏi 5: Tôi có thể sử dụng phiên bản dùng thử trước khi mua Aspose.PSD không?
 
  A5: Chắc chắn rồi! Lấy[dùng thử miễn phí](https://releases.aspose.com/) để khám phá các khả năng của Aspose.PSD trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

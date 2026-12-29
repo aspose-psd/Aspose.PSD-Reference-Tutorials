@@ -53,10 +53,6 @@ url: /cs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět pokročilou manipulaci s obrázky pomocí Aspose.PSD
 
 V tomto komplexním průvodci zjistíte, jak použít **Aspose.PSD advanced image manipulation** k převodu, úpravě a exportu souborů Photoshopu programově. Ať už cílíte na .NET nebo Java, API vám umožní automatizovat převod PSD‑na‑PNG, export JPEG, úpravy jasu, přidávání efektů vrstev a generování PDF bez nutnosti spouštět Photoshop.
@@ -88,9 +84,8 @@ Aspose.PSD zachovává 100 % původní věrnost PSD a zároveň poskytuje jedn
 - **Dávková konverze** – zpracovávejte velké složky PSD souborů přes noc pro archivaci nebo migrační projekty.
 
 ## Tutoriály Aspose.PSD pro .NET
-{{% alert color="primary" %}}
-Prozkoumejte dynamický svět Aspose.PSD pro .NET prostřednictvím našich stručných a informativních tutoriálů. Navrženy pro vývojáře všech úrovní, tyto tutoriály nabízejí praktické vedení k využití možností Aspose.PSD ve vašich .NET aplikacích. Od základních konceptů po pokročilé techniky získáte přehled o efektivním zpracování, manipulaci a konverzi obrázků. Ať už jste zkušený profesionál nebo nováček, tyto tutoriály poskytují zjednodušenou cestu k ovládnutí Aspose.PSD, umožňující vám bezproblémově integrovat výkonné funkce úpravy obrázků do vašich .NET projektů. Začněte svou cestu k vylepšení vývoje v .NET s Aspose.PSD ještě dnes!
-{{% /alert %}}
+> [!NOTE]
+> Prozkoumejte dynamický svět Aspose.PSD pro .NET prostřednictvím našich stručných a informativních tutoriálů. Navrženy pro vývojáře všech úrovní, tyto tutoriály nabízejí praktické vedení k využití možností Aspose.PSD ve vašich .NET aplikacích. Od základních konceptů po pokročilé techniky získáte přehled o efektivním zpracování, manipulaci a konverzi obrázků. Ať už jste zkušený profesionál nebo nováček, tyto tutoriály poskytují zjednodušenou cestu k ovládnutí Aspose.PSD, umožňující vám bezproblémově integrovat výkonné funkce úpravy obrázků do vašich .NET projektů. Začněte svou cestu k vylepšení vývoje v .NET s Aspose.PSD ještě dnes!
 
 Jedná se o odkazy na některé užitečné zdroje:
 
@@ -130,9 +125,8 @@ Vytvořte konkrétní efekt, např. `new DropShadowEffect()` nebo `new OuterGlow
 Zavolejte `psdImage.Save("output.pdf", new PdfOptions())`. Konverze zachovává vrstvy vektorového textu, vkládá ICC profily a vytváří PDF připravené k tisku, které odráží původní rozložení.
 
 ## Tutoriály Aspose.PSD pro Java
-{{% alert color="primary" %}}
-Vydejte se na kreativní cestu s Aspose.PSD pro Java! Naše komplexní tutoriály pokrývají vše od zvládnutí pokročilých filtrů pro zpracování obrázků po odhalení tajemství konverze PSD a zkoumání složitostí grafického designu. Zvyšujte své dovednosti krok za krokem, ať už se ponořujete do kouzel úpravy obrázků, pokročilé manipulace nebo základních operací grafického designu. Aspose.PSD vám umožní oživit vaše kreativní vize, což dělá z Java zpracování obrázků vzrušující a naplňující zkušenost. Ponořte se do našich tutoriálů, prozkoumejte možnosti a uvolněte svůj plný potenciál ve světě grafického designu a manipulace s obrázky!
-{{% /alert %}}
+> [!NOTE]
+> Vydejte se na kreativní cestu s Aspose.PSD pro Java! Naše komplexní tutoriály pokrývají vše od zvládnutí pokročilých filtrů pro zpracování obrázků po odhalení tajemství konverze PSD a zkoumání složitostí grafického designu. Zvyšujte své dovednosti krok za krokem, ať už se ponořujete do kouzel úpravy obrázků, pokročilé manipulace nebo základních operací grafického designu. Aspose.PSD vám umožní oživit vaše kreativní vize, což dělá z Java zpracování obrázků vzrušující a naplňující zkušenost. Ponořte se do našich tutoriálů, prozkoumejte možnosti a uvolněte svůj plný potenciál ve světě grafického designu a manipulace s obrázky!
 
 Jedná se o odkazy na některé užitečné zdroje:
 
@@ -181,10 +175,3 @@ A: API také podporuje TIFF, BMP, GIF a WebP, což vám poskytuje flexibilitu pr
 **Poslední aktualizace:** 2026-12-23  
 **Testováno s:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

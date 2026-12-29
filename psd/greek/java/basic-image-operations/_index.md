@@ -58,10 +58,6 @@ url: /el/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Μεγέθους Εικόνας Java – Σχεδίαση Σχημάτων & Βασικές Λειτουργίες Εικόνας
 
 ## Εισαγωγή
@@ -142,17 +138,8 @@ weight: 25
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Σχεδιάσετε Σχήματα Java – Βασικές Λειτουργίες Εικόνας](/psd/java/basic-image-operations/)
 - [Ορισμός Αδιαφάνειας Επιπέδου και Υποστήριξη Λειτουργιών Ανάμειξης στο Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Επαλήθευση Διαφάνειας Εικόνας Java με Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

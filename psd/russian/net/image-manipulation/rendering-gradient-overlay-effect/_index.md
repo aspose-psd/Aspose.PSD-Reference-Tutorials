@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/image-manipulation/rendering-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг эффекта наложения градиента в Aspose.PSD для .NET
 
 В области графического дизайна и обработки изображений с помощью .NET Aspose.PSD выделяется как мощная библиотека, предлагающая множество функций для расширения вашего творчества. Одной из таких замечательных возможностей является рендеринг эффекта наложения градиента, добавляющего глубину и яркость вашим изображениям. В этом пошаговом руководстве мы покажем вам весь процесс использования Aspose.PSD для .NET.
@@ -96,9 +92,3 @@ using (var psdImage = (PsdImage)Image.Load(sourceFilePath, new PsdLoadOptions() 
 ### В5: Где я могу найти поддержку Aspose.PSD?
 
  A5: По любым вопросам или помощи посетите[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

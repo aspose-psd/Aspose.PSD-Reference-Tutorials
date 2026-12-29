@@ -74,10 +74,6 @@ url: /ar/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تدوير الصورة بزاوية محددة باستخدام Aspose.PSD للـ Java
 
 إذا كنت بحاجة إلى **كيفية تدوير الصورة** برمجياً في تطبيق Java، فإن Aspose.PSD للـ Java يقدم واجهة برمجة تطبيقات نظيفة وعالية الأداء تتولى الأعمال الشاقة. سواءً كنت تبني محرّراً للصور، أو تولّد صوراً مصغرة، أو تُعدّ أصولاً لخدمة ويب، فإن تدوير الصورة بزاوية دقيقة يُعدّ متطلباً شائعاً. في هذا الدرس سنستعرض العملية بالكامل — من تحميل ملف PSD إلى حفظ النتيجة المدورة — مع تسليط الضوء على أفضل الممارسات مثل التخزين المؤقت ومعالجة الخلفية.
@@ -217,8 +213,6 @@ image.rotate(20f, true, Color.getRed());
 **تم الاختبار مع:** Aspose.PSD للـ Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -228,8 +222,3 @@ image.save(destName, new JpegOptions());
 - [تحجيم الصورة بجودة عالية باستخدام Bicubic Resampler في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [تغيير حجم الصورة في Java - باستخدام تعداد نوع التحجيم في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [تمويه الصورة في Java مع Aspose.PSD – إضافة تأثير تمويه](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

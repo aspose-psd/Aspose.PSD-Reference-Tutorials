@@ -67,10 +67,6 @@ url: /ko/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 모션 와이너 필터 적용
 
 ## 소개
@@ -204,10 +200,3 @@ A: 조정 레이어는 로드 시 래스터화되므로 필터는 최종 픽셀 
 
 - [PSD를 GIF로 변환 - Aspose.PSD for Java를 사용한 컬러 이미지에 대한 가우시안 및 와이너 필터 적용](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Aspose.PSD for Java를 사용해 PSD를 GIF로 변환하는 방법 – 손실 압축기](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /vi/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính năng và hiệu ứng lớp PSD nâng cao
 
 ## Giới thiệu
@@ -152,10 +148,3 @@ Thao tác PSD hiệu quả là chìa khóa để cải thiện quy trình làm v
 **Cập nhật lần cuối:** 2026-05-04  
 **Đã kiểm tra với:** Aspose.PSD for Java 24.12 (latest)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

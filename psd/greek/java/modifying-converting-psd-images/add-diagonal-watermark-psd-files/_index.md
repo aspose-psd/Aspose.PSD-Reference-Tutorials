@@ -10,10 +10,6 @@ url: /el/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Diagonal Watermark to PSD Files with Java
 
 ## Εισαγωγή
@@ -154,10 +150,3 @@ psdImage.save(dataDir + "AddDiagnolWatermark_output.png", new PngOptions());
 **Τελευταία ενημέρωση: ** 04-03-2026
 **Δοκιμασμένο με: ** Aspose.PSD 24.12 για Java
 **Συγγραφέας:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

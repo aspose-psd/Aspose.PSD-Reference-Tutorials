@@ -7,12 +7,7 @@ weight: 25
 url: /zh-hant/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 影像效果
-
 
 ## 介紹
 
@@ -32,7 +27,6 @@ url: /zh-hant/net/image-effects/
 
 無論您是尋求提陞技能的開發人員，還是希望為視覺效果增添額外天賦的設計師，我們的 Aspose.PSD for .NET 教學] 都是您掌握影像效果的入口網站。借助動態影像處理的力量深入、探索和改造您的專案。
 
-
 ## 圖像效果教學
 ### [在 Aspose.PSD for .NET 中在執行時加入效果](./add-effect-runtime/)
 使用 Aspose.PSD for .NET 探索動態影像增強功能。運行時輕鬆添加效果。
@@ -40,9 +34,3 @@ url: /zh-hant/net/image-effects/
 透過我們的疊加色彩效果教學探索 Aspose.PSD for .NET 的魔力。輕鬆提升您的影像處理能力。
 ### [在 Aspose.PSD for .NET 中渲染投影效果](./render-drop-shadow/)
 在本教學中探索 Aspose.PSD for .NET 的強大功能，掌握渲染迷人投影效果的藝術。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

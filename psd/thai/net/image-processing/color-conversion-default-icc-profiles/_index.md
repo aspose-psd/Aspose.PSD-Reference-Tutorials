@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/image-processing/color-conversion-default-icc-profiles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงสีโดยใช้ค่าเริ่มต้นและโปรไฟล์ ICC ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -107,9 +103,3 @@ A2: ดังที่แสดงในตัวอย่าง คุณสา
 ### คำถามที่ 5: ฉันจะหาการสนับสนุนชุมชนสำหรับ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) เพื่อสนับสนุนชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

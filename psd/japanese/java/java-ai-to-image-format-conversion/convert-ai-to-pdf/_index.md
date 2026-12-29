@@ -60,10 +60,6 @@ url: /ja/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI を PDF に変換する（Java）
 
 ## はじめに
@@ -200,11 +196,3 @@ A: `PdfOptions.getMetadata()` を使用して、タイトル、作者、キー�
 - [Java 画像変換 – AI ファイルを複数フォーマットに変換](/psd/java/java-ai-to-image-format-conversion/)
 - [Java で Illustrator を PNG に変換 – Aspose.PSD ガイド](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Java で PSD を PDF に保存 – Aspose.PSD を使用して PSB を PDF に変換](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

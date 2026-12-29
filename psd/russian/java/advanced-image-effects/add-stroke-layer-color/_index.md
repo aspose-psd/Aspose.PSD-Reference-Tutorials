@@ -75,10 +75,6 @@ url: /ru/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать слой обводки Java с использованием Aspose.PSD
 
 ## Введение
@@ -245,11 +241,3 @@ A: Получите [временную лицензию](https://purchase.aspos
 - [Как изменить цвет обводки Java с использованием Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Как добавить тень в PSD с помощью Java — расширенные эффекты слоёв](/psd/java/advanced-psd-layer-features-effects/)
 - [Наложение узора PSD: добавление эффектов с Aspose.PSD для Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

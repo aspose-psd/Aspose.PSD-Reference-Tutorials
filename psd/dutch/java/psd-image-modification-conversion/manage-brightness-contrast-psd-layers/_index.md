@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas helderheid PSD Java aan – Beheer helderheid en contrast
 
 ## Inleiding
@@ -161,10 +157,3 @@ A: Je kunt ondersteuning voor Aspose.PSD krijgen op hun [support forum](https://
 **Laatst bijgewerkt:** 2026-03-28  
 **Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

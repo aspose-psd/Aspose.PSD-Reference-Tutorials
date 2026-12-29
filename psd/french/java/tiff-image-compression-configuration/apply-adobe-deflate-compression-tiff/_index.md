@@ -7,10 +7,6 @@ weight: 12
 url: /fr/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer la compression Adobe Deflate au TIFF - Java
 
 ## Introduction
@@ -131,9 +127,3 @@ La résolution détermine la clarté de l'image lorsqu'elle est imprimée ou aff
 
 ### Puis-je manipuler d’autres formats d’image avec Aspose.PSD pour Java ?
 Absolument! Aspose.PSD prend en charge divers formats tels que PSD, PNG, JPEG, etc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

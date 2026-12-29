@@ -8,11 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 替換 PSD 檔案中的顏色
 
 ## 介紹
@@ -145,10 +140,3 @@ A: 智慧物件會被視為獨立圖層；若其提供背景屬性，仍可更�
 **最後更新：** 2026-03-13  
 **測試環境：** Aspose.PSD for Java (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

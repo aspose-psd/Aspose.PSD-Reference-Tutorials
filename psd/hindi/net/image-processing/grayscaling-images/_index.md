@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ ग्रेस्केलिंग छवियाँ
 
 ## परिचय
@@ -114,9 +110,3 @@ A1: हां, Aspose.PSD PSD, BMP, PNG, और JPEG सहित विभि�
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD का लाइसेंस कैसे खरीदूं?
 
  A5: आप यहाँ से लाइसेंस खरीद सकते हैं[खरीद पृष्ठ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

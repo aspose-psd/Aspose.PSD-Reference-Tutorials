@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/psd-file-manipulation/animated-data-sections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.PSD for .NET 中的動畫 PSD 處理
 
 ## 介紹
@@ -113,9 +109,3 @@ A4：Aspose.PSD for .NET 可以處理各種大小的 PSD 文件，但過大的�
 ### Q5：我如何尋求額外的支持或協助？
 
  A5：參觀我們的[論壇](https://forum.aspose.com/c/psd/34)尋求社區支持或參閱[文件](https://reference.aspose.com/psd/net/)獲取詳細資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

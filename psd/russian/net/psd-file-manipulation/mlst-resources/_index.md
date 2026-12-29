@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки ресурсов MLST в Aspose.PSD для .NET
 
 ## Введение
@@ -92,9 +88,3 @@ A3: документация доступна.[здесь](https://reference.asp
 ### Вопрос 5: Как приобрести лицензию на Aspose.PSD для .NET?
 
  A5: Вы можете купить лицензию[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

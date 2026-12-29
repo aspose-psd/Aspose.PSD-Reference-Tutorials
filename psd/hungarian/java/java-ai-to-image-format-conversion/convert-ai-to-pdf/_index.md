@@ -64,10 +64,6 @@ url: /hu/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI konvertálása PDF-be Java-ban
 
 ## Bevezetés
@@ -205,11 +201,3 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **ai to p
 - [Java képkonvertálás – AI fájlok konvertálása több formátumba](/psd/java/java-ai-to-image-format-conversion/)
 - [Illustrator konvertálása PNG-re Java-ban – Aspose.PSD útmutató](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [PSD mentése PDF-ként Java-ban – PSB konvertálása PDF-re az Aspose.PSD használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

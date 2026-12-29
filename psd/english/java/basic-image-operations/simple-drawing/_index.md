@@ -36,10 +36,6 @@ schemas:
       manipulating layers. The loaded image retains all original layers and masks.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Draw Rectangle in PSD with Aspose.PSD for Java
 
 ## Introduction
@@ -213,28 +209,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-
-
 ## Related Tutorials
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-06-13  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

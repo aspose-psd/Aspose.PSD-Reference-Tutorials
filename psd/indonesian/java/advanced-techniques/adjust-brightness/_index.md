@@ -75,10 +75,6 @@ url: /id/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan kecerahan gambar dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -228,11 +224,3 @@ A: Tentu. Setelah menyesuaikan kecerahan, Anda dapat memanggil `adjustContrast`,
 - [Perpustakaan Java Pemrosesan Gambar: Invert Lapisan menggunakan Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Konversi Gambar ke Grayscale Menggunakan Aspose.PSD untuk Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Cara Memutar Gambar pada Sudut Tertentu dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

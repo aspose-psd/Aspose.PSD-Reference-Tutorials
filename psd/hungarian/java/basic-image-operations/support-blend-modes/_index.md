@@ -60,10 +60,6 @@ url: /hu/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réteg átlátszóság beállítása és keverési módok támogatása az Aspose.PSD for Java-ban
 
 Ebben az útmutatóban megtudja, **hogyan állítsa be a réteg átlátszóságát** a keverési módok használata közben az Aspose.PSD for Java-val. Akár látványos kompozíciókat szeretne létrehozni, akár egyszerűen egy réteg átlátszóságát szeretné módosítani, a `set layer opacity` funkció elsajátítása lehetővé teszi, hogy finomhangolja a PSD fájlok minden vizuális elemét. Lépésről lépésre bemutatjuk a PSD fájlok betöltését, az átlátszóság alkalmazását és az eredmények PNG‑ként történő exportálását – mindezt tiszta, termelésre kész kóddal.
@@ -186,14 +182,8 @@ Ezzel az útmutatóval most már tudja, hogyan **állítsa be a réteg átlátsz
 **Tesztelve ezzel:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [PSD exportálása PNG‑be és új szabályos réteg hozzáadása az Aspose.PSD for Java használatával](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Kitöltés átlátszóságának beállítása PSD rétegekhez Aspose.PSD Java-val](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Réteg hatások alkalmazása PSD fájlokban Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /zh/java/java-ai-to-image-format-conversion/convert-ai-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 AI 转换为 TIFF
 
 ## 介绍
@@ -183,10 +179,3 @@ A: 访问 [Aspose.PSD Support Forum](https://forum.aspose.com/c/psd/34) 获取�
 - [在 Java 中将 Illustrator 转换为 PNG – Aspose.PSD 指南](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [在 Aspose.PSD for Java 中配置 TIFF 选项](/psd/java/tiff-image-compression-configuration/configure-tiff-options/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为 TIFF](/psd/java/psd-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

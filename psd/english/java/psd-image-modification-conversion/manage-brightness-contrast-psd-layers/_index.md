@@ -8,10 +8,6 @@ weight: 21
 url: /java/psd-image-modification-conversion/manage-brightness-contrast-psd-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjust Brightness PSD Java – Manage Brightness & Contrast
 
 ## Introduction
@@ -159,10 +155,3 @@ A: You can get support for Aspose.PSD on their [support forum](https://forum.asp
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

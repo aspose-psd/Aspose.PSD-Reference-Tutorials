@@ -7,12 +7,7 @@ weight: 26
 url: /ru/java/working-with-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с PSD-файлами
-
 
 ## Введение
 
@@ -43,9 +38,3 @@ url: /ru/java/working-with-psd-files/
 Узнайте, как манипулировать ресурсом Infx в файлах PSD с помощью Aspose.PSD для Java, с помощью этого подробного пошагового руководства. Идеально подходит для разработчиков всех уровней.
 ### [Поддержка ресурса Lspf в PSD-файлах с использованием Java](./support-lspf-resource-psd-files/)
 Узнайте, как поддерживать и манипулировать ресурсами Lspf в файлах PSD с помощью Aspose.PSD для Java, с помощью нашего пошагового руководства.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

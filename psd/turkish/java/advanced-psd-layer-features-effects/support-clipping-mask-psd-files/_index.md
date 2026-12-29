@@ -74,10 +74,6 @@ url: /tr/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD kullanarak kırpma maskesiyle PSD'yi PNG'ye nasıl dışa aktarılır
 
 ## Giriş
@@ -197,10 +193,3 @@ Artık Aspose.PSD for Java kullanarak kırpma maskelerini koruyarak **PSD'yi PNG
 - [Aspose.PSD for Java kullanarak Katman Maskesi Desteğiyle PSD'yi PNG'ye Dönüştür](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aspose.PSD for Java kullanarak Katman Efektleriyle PSD'yi PNG'ye Dışa Aktar](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java ile PSD'yi PNG'ye Dönüştür ve Vektör Maskesi Oluştur – PSD Dosyalarındaki Vmsk Kaynağı](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

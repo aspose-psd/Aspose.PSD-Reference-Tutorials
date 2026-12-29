@@ -56,10 +56,6 @@ url: /vi/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Màu Bóng Java với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -202,14 +198,8 @@ A: Tham gia diễn đàn cộng đồng [tại đây](https://forum.aspose.com/c
 **Kiểm tra với:** Aspose.PSD for Java 24.10  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Hướng Dẫn Liên Quan
 
 - [Xử Lý Ảnh Java - Thêm Hiệu Ứng Khi Chạy với Aspose.PSD cho Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Lưu PSD dưới dạng PNG và Áp Dụng Đổ Bóng Khi Render trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Làm Mờ Ảnh Java với Aspose.PSD – Thêm Hiệu Ứng Làm Mờ](/psd/java/advanced-techniques/blur-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

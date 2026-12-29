@@ -9,10 +9,6 @@ url: /de/java/optimizing-png-files/specify-png-bit-depth/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD in PNG mit angegebener Bittiefe konvertieren mit Aspose.PSD für Java
 
 ## Einführung
@@ -134,10 +130,3 @@ Sie haben nun gelernt, wie Sie **convert psd to png** durchführen und dabei die
 **Zuletzt aktualisiert:** 2026-03-18  
 **Getestet mit:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

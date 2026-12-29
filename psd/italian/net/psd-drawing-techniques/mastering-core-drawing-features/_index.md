@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le funzionalità di disegno principali in Aspose.PSD per .NET
 
 ## Introduzione
@@ -116,9 +112,3 @@ Congratulazioni! Hai imparato le funzionalità di disegno principali di Aspose.P
 ### Q5: Dove posso ottenere supporto per Aspose.PSD per .NET?
 
  R5: Visita il forum di supporto[Qui](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /fr/java/java-ai-to-image-format-conversion/convert-ai-to-gif/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir AI en GIF en Java avec la conversion Aspose PSD Java
 
 ## Introduction
@@ -216,8 +212,3 @@ En suivant ces étapes, vous pouvez réaliser une **aspose psd java conversion**
 - [Convertir Illustrator en PNG en Java – Guide Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Comment convertir PSD en GIF avec Aspose.PSD pour Java – Compresseur avec perte](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
 - [Convertir PSD en formats d’image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

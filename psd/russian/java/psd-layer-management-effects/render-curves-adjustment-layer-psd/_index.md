@@ -14,10 +14,6 @@ url: /ru/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отрисовка слоя кривых Java – Регулировка слоя корректировки кривых в PSD‑файлах
 
 ## Введение
@@ -166,10 +162,3 @@ im.save(pngExportPath + ".png", saveOptions);
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.PSD for Java 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

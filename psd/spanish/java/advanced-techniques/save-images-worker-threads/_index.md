@@ -38,10 +38,6 @@ url: /es/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PSD como PNG usando hilos de trabajo con Aspose.PSD para Java
 
 ## Introducción
@@ -184,11 +180,3 @@ R: Para comprar Aspose.PSD para Java, visite la [página de compra](https://purc
 - [Tutorial de exportación de imágenes multihilo - Aspose.PSD para Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Convertir PSD a formatos de imagen rasterizados con Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Guardar imágenes en disco con Aspose.PSD para Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

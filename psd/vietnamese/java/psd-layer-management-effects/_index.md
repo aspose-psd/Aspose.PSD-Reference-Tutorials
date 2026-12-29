@@ -10,10 +10,6 @@ url: /vi/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý lớp PSD và Hiệu ứng
 
 ## Giới thiệu
@@ -118,10 +114,3 @@ A: Giấy phép dùng thử đủ cho việc đánh giá, nhưng cần giấy ph
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.PSD for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

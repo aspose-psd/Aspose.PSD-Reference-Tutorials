@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření eliptických tvarů pomocí Aspose.PSD pro .NET
 
 ## Zavedení
@@ -107,9 +103,3 @@ Gratuluji! Úspěšně jste vytvořili eliptické tvary pomocí Aspose.PSD pro .
 ### Q5: Potřebuji pro testování dočasnou licenci?
 
  A5: Ano, můžete získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

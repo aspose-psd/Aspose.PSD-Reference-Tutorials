@@ -17,10 +17,6 @@ url: /cs/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit Gradient Overlay v Javě – Upravit efekt Gradient Overlay v PSD pomocí Javy
 
 ## Úvod
@@ -195,10 +191,3 @@ A: Pro testování stačí bezplatná evaluační licence, ale pro nasazení do 
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

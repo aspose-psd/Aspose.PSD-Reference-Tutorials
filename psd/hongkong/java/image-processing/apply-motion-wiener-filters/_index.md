@@ -67,10 +67,6 @@ url: /zh-hant/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 套用動態 Wiener 濾鏡
 
 ## 簡介
@@ -202,10 +198,3 @@ A: 調整圖層在載入時會被光柵化，因此濾鏡會作用於最終像�
 
 - [將 PSD 轉為 GIF - 使用 Aspose.PSD for Java 套用高斯與 Wiener 濾鏡於彩色影像](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉為 GIF – 有損壓縮器](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

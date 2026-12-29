@@ -7,10 +7,6 @@ weight: 22
 url: /ru/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оформление частей текста в файлах PSD с использованием Java
 
 ## Введение
@@ -183,9 +179,3 @@ psdImage.save(outPsdFilePath);
 
 ### Существуют ли какие-либо ограничения на количество обрабатываемых частей текста или символов?
 Практические ограничения зависят от системных ресурсов и сложности PSD-файла. Однако Aspose.PSD для Java предназначен для эффективной обработки больших файлов PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

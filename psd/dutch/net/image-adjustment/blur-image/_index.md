@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een afbeelding vervagen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -103,9 +99,3 @@ A4: Absoluut! Aspose.PSD biedt een uitgebreide reeks functies, waaronder formaat
 ### V5: Waar kan ik hulp zoeken of contact maken met de Aspose.PSD-gemeenschap?
 
  A5: Ga voor vragen of discussies naar de[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

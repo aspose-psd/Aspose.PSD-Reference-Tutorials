@@ -7,10 +7,6 @@ weight: 10
 url: /net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Stroke Effects to Layers in Aspose.PSD for .NET
 
 ## Introduction
@@ -115,10 +111,3 @@ A4: Yes, you can loop through multiple PSD files and apply the stroke effect usi
 ### Q5: Can I use the trial version before purchasing Aspose.PSD?
 
 A5: Certainly! Grab the [free trial](https://releases.aspose.com/) to explore Aspose.PSD's capabilities before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

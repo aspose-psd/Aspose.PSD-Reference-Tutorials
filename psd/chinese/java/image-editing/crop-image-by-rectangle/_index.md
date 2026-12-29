@@ -7,10 +7,6 @@ weight: 15
 url: /zh/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for Java 中通过矩形裁剪图像
 
 ## 介绍
@@ -111,9 +107,3 @@ A1：是的，Aspose.PSD for Java 可以与各种 Java 框架集成，为您的�
 ### Q5：Aspose.PSD for Java 支持裁剪哪些图像格式？
 
 A5：Aspose.PSD for Java 支持各种图像格式，包括 PSD、PNG、JPEG 等。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

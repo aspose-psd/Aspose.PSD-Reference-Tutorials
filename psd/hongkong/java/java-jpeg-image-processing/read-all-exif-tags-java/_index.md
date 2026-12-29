@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用 Java 讀取所有 EXIF 標籤
 
 ## 介紹
@@ -71,9 +67,3 @@ Aspose.PSD for Java 是一個 Java 函式庫，用於以程式設計方式處理
 請造訪 Aspose.PSD 論壇[這裡](https://forum.aspose.com/c/psd/34)如有任何支援查詢。
 ### 我需要許可證才能使用 Aspose.PSD for Java 嗎？
 是的，您可以購買許可證[這裡](https://purchase.aspose.com/buy)或獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

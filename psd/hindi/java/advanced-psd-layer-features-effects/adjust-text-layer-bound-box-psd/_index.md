@@ -56,10 +56,6 @@ url: /hi/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को कैसे संपादित करें: जावा में टेक्स्ट लेयर बाउंड बॉक्स समायोजित करें
 
 ## परिचय
@@ -201,11 +197,3 @@ A: हाँ! आप [Aspose वेबसाइट](https://releases.aspose.com/
 - [Aspose.PSD for Java के साथ PSD टेक्स्ट लेयर कैसे संपादित करें](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [जावा का उपयोग करके PSD फ़ाइलों में रनटाइम पर टेक्स्ट लेयर जोड़ें](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [जावा का उपयोग करके PSD फ़ाइलों में घुमाए गए टेक्स्ट लेयर को रेंडर करें](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

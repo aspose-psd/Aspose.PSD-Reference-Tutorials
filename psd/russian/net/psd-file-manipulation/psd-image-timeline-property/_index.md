@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойство временной шкалы PSD-изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -91,9 +87,3 @@ Aspose.PSD для .NET дает разработчикам возможност�
 ### Вопрос 5: Где я могу найти подробную документацию по Aspose.PSD для .NET?
 
  A5: Изучите полную документацию[здесь](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

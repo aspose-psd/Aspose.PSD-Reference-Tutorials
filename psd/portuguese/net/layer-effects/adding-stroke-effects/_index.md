@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando efeitos de traço a camadas em Aspose.PSD para .NET
 
 ## Introdução
@@ -115,9 +111,3 @@ A4: Sim, você pode percorrer vários arquivos PSD e aplicar o efeito de traço 
 ### Q5: Posso usar a versão de teste antes de comprar o Aspose.PSD?
 
  A5: Certamente! Pegue o[teste gratuito](https://releases.aspose.com/) para explorar os recursos do Aspose.PSD antes de fazer uma compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

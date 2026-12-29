@@ -75,10 +75,6 @@ url: /tr/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Aspose.PSD ile stroke katmanı oluşturma
 
 ## Giriş
@@ -245,11 +241,3 @@ Henüz bir stroke efekti olmayan bir katmana yeni bir stroke eklemek için bir `
 - [Java kullanarak Aspose.PSD ile Stroke Rengini Değiştirme](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Java kullanarak PSD'ye Gölge Ekleme – Gelişmiş Katman Efektleri](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Aspose.PSD for Java ile Efekt Ekleme](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

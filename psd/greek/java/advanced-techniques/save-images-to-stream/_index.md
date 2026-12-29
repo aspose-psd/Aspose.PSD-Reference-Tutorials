@@ -7,10 +7,6 @@ weight: 16
 url: /el/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εικόνων σε ροή με το Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -103,9 +99,3 @@ A1: Ναι, το Aspose.PSD χρησιμοποιείται ευρέως σε ε�
 ### Ε5: Πού μπορώ να αγοράσω την πλήρη έκδοση του Aspose.PSD για Java;
 
  A5: Αγοράστε την πλήρη έκδοση[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

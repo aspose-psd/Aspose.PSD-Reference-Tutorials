@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير وضع المزج للطبقة في تأثير التدرج المتراكب
 
 ## المقدمة
@@ -134,10 +130,3 @@ try {
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.PSD for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

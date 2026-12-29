@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でのブレンド モードの操作
 
 ## 導入
@@ -108,9 +104,3 @@ A4: もちろんです! ブレンド モードを他の Aspose.PSD 機能と組�
 ### Q5: Aspose.PSD サポートのコミュニティ フォーラムはありますか?
 
  A5: はい、サポートを見つけたり、他のユーザーと交流したりできます。[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

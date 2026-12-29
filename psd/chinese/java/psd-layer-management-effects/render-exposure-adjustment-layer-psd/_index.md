@@ -12,10 +12,6 @@ url: /zh/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 文件中渲染曝光调整图层 - Java
 
 ## 介绍
@@ -178,10 +174,3 @@ A: Aspose.PSD 通过相应的 `*Options` 类支持 JPEG、BMP、TIFF 以及其�
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /tr/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'den PNG'yi alfa kanalı ve kaplama ile Java'da nasıl dışa aktarılır
 
 Dinamik bir renk kaplaması eklerken **export PNG with alpha** yapmanız gerekiyorsa, doğru yerdesiniz. Bu öğreticide, bir PSD dosyasını yüklemek, katmanlarını manipüle etmek ve **alfa şeffaflığıyla PNG'yi dışa aktarmak** sürecini Aspose.PSD for Java kullanarak adım adım inceleyeceğiz. Sonunda, **Java image manipulation** için herhangi bir projeye ekleyebileceğiniz sağlam, yeniden kullanılabilir bir desen elde edeceksiniz.
@@ -237,11 +233,3 @@ Artık Aspose.PSD for Java kullanarak bir render renk efekti uygularken **export
 - [Aspose.PSD for Java kullanarak Katman Efektleriyle PSD'yi PNG'ye Dışa Aktarma](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD ile Java'da Renk Kaplaması Uygulama ve Opaklık Ayarlama](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java'da PSD'yi PNG olarak Kaydetme ve Rendering Drop Shadow Uygulama](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

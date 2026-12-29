@@ -10,10 +10,6 @@ url: /hi/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD का उपयोग करके PNG रिज़ॉल्यूशन जावा बदलें
 
 ## Introduction
@@ -138,10 +134,3 @@ Aspose.PSD कई सामान्य समस्याओं को सं�
 **अंतिम अपडेट:** 2026-03-18  
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.10  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

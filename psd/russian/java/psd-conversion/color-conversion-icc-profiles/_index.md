@@ -10,10 +10,6 @@ url: /ru/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать ICC‑профили для цветового преобразования в Aspose.PSD
 
 ## Introduction
@@ -135,13 +131,6 @@ image.save(dataDir + "Ycck_profiles.jpg", options);
 
 **В: Каковы преимущества использования ICC‑профилей при цветовом преобразовании?**  
 О: Они гарантируют согласованность цвета на разных устройствах, упрощают автоматизацию рабочего процесса и снижают необходимость ручного подбора цветов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Последнее обновление:** 2026-03-21  
 **Тестировано с:** Aspose.PSD for Java (latest)  

@@ -66,10 +66,6 @@ url: /el/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κόψιμο αρχείου psd java με χρήση Aspose.PSD
 
 ## Εισαγωγή
@@ -178,8 +174,6 @@ image.save(exportPathPsd, new PsdOptions());
 
 Α5: Ναι, μπορείτε να κατεβάσετε μια πλήρως λειτουργική δωρεάν δοκιμή [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -192,8 +186,3 @@ image.save(exportPathPng, options);
 - [Κόψιμο εικόνας με ορθογώνιο στο Aspose.PSD για Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Κόψιμο εικόνας με μετατοπίσεις στο Aspose.PSD για Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Πώς να περιστρέψετε εικόνα σε Java με Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

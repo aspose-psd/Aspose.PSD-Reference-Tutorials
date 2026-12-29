@@ -72,10 +72,6 @@ url: /vi/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSD sang JPEG với nhị phân ngưỡng cố định trong Java
 
 ## Giới thiệu
@@ -210,9 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Nhị phân với ngưỡng Otsu trong Aspose.PSD cho Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Chuyển đổi PSD sang JPEG và hỗ trợ màu RGB với Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

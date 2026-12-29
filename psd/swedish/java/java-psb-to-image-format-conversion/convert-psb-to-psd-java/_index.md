@@ -9,10 +9,6 @@ url: /sv/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PSB till PSD i Java
 
 ## Introduktion
@@ -105,10 +101,3 @@ A: Ladda filen med `Image.load(path, new LoadOptions(password))` för att ange d
 **Senast uppdaterad:** 2026-03-02  
 **Testad med:** Aspose.PSD för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

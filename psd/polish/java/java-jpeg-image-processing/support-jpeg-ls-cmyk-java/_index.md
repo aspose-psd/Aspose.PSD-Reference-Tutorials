@@ -10,10 +10,6 @@ url: /pl/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazów w Javie: Obsługa JPEG‑LS z CMYK
 
 ## Wstęp
@@ -145,10 +141,3 @@ Gratulacje! Pomyślnie nauczyłeś się, jak JPEG-LS z trybem króla CMYK przy u
 **Ostatnia aktualizacja:** 27.01.2026
 **Testowano z:** Aspose.PSD dla Java (najnowsza wersja)
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile Görüntüleri Diske Kaydetme
 
 ## giriiş
@@ -96,9 +92,3 @@ Cevap1: Evet, Aspose.PSD çeşitli görüntü formatlarını destekleyerek geli�
 ### S5: Aspose.PSD for .NET'i nereden satın alabilirim?
 
  Cevap5: .NET için Aspose.PSD'yi satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

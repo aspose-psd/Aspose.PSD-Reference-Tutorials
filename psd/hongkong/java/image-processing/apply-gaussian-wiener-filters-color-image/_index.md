@@ -50,10 +50,6 @@ url: /zh-hant/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 PSD 為 GIF：對彩色圖像套用 Gaussian 與 Wiener 濾鏡（使用 Aspose.PSD for Java）
 
 ## 介紹
@@ -201,11 +197,3 @@ A: 可以——Aspose.PSD 能處理最高 10,000 × 10,000 像素的影像�
 - [Java 圖像處理教學 – Gaussian 與 Wiener 濾鏡](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [使用 Aspose.PSD for Java 轉換 PSD 為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 將影像儲存至磁碟](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

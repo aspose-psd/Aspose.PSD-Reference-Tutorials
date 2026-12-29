@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Overlay Effect támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -139,9 +135,3 @@ Ebben az oktatóanyagban megvizsgáltuk a Gradient Overlay Effect támogatásán
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.PSD-hez?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) közösségi támogatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

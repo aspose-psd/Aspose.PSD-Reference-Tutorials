@@ -64,10 +64,6 @@ url: /ko/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 크기 조정 Java – 고품질 스케일링을 위한 Bicubic Resampler
 
 ## 소개
@@ -181,11 +177,3 @@ A: 다음 구매 페이지에서 구매할 수 있습니다: [Aspose.PSD purchas
 - [Aspose.PSD를 사용한 간단한 리사이징 수행 방법 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java로 PSD를 PNG로 변환하고 비례적으로 리사이즈하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Aspose.PSD for Java로 특정 각도에서 이미지 회전하는 방법](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

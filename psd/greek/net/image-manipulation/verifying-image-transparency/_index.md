@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση διαφάνειας εικόνας στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -97,9 +93,3 @@ A1: Ναι, το Aspose.PSD είναι συμβατό με τα πιο πρόσ�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.PSD δωρεάν πριν το αγοράσω;
 
 A5: Ναι, μπορείτε να εξερευνήσετε μια δωρεάν δοκιμή[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

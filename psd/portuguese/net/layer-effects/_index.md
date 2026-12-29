@@ -7,10 +7,6 @@ weight: 29
 url: /pt/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efeitos de camada
 
 ## Introdução
@@ -60,9 +56,3 @@ Aprimore suas imagens com Aspose.PSD para .NET! Aprenda a suportar efeitos de so
 Aprenda como ajustar a opacidade do efeito de sombra em Aspose.PSD para .NET com este tutorial abrangente.
 ### [Trabalhando com modos de mesclagem em Aspose.PSD para .NET](./working-with-blend-modes/)
 Explore o poder dos modos de mesclagem no Aspose.PSD para .NET. Este tutorial orienta você na aplicação de vários modos de mesclagem com exemplos passo a passo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

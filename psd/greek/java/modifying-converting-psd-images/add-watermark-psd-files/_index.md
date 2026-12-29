@@ -11,10 +11,6 @@ url: /el/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Υδατογραφήματος σε Αρχεία PSD με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -158,10 +154,3 @@ psdImage.save(dataDir + "AddWatermark_output.png", new PngOptions());
 **Τελευταία ενημέρωση:** 2026-03-07  
 **Δοκιμή με:** Aspose.PSD για Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

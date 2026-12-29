@@ -75,10 +75,6 @@ url: /id/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memutar Gambar pada Sudut Tertentu dengan Aspose.PSD untuk Java
 
 Jika Anda perlu **cara memutar gambar** secara programatis dalam aplikasi Java, Aspose.PSD untuk Java menawarkan API bersih dan berperforma tinggi yang menangani pekerjaan berat. Baik Anda sedang membangun editor foto, menghasilkan thumbnail, atau menyiapkan aset untuk layanan web, memutar gambar dengan derajat yang tepat adalah kebutuhan umum. Dalam tutorial ini kami akan membahas proses lengkap—dari memuat file PSD hingga menyimpan hasil yang diputar—serta menyoroti praktik terbaik seperti caching dan penanganan latar belakang.
@@ -218,8 +214,6 @@ A: Ya, kunjungi [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) untuk meng
 **Diuji Dengan:** Aspose.PSD untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Skala Gambar Berkualitas Tinggi dengan Bicubic Resampler di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Ubah Ukuran Gambar Java - Menggunakan Enumerasi Resize Type di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Blur Gambar Java dengan Aspose.PSD – Tambahkan Efek Blur](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

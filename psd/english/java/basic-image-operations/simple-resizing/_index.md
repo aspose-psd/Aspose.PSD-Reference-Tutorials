@@ -57,10 +57,6 @@ schemas:
       questions and share experiences with the community.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simple Resizing with Aspose.PSD – Java Image Manipulation Library
 
 ## Introduction
@@ -198,13 +194,6 @@ In this tutorial we demonstrated how a **java image manipulation library** like 
 
 ## Related Tutorials
 
-- [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java]({{< relref "/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/" >}})
-- [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java]({{< relref "/java/advanced-image-manipulation/implement-bicubic-resampler/" >}})
-- [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java]({{< relref "/java/advanced-image-manipulation/resize-image-proportionally/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](../../advanced-image-manipulation/resizing-with-resize-type-enumeration/)
+- [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](../../advanced-image-manipulation/implement-bicubic-resampler/)
+- [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](../../advanced-image-manipulation/resize-image-proportionally/)

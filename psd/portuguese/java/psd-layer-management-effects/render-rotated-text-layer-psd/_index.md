@@ -7,10 +7,6 @@ weight: 18
 url: /pt/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar camada de texto girada em arquivos PSD usando Java
 
 ## Introdução
@@ -141,9 +137,3 @@ Sim, o manuseio de arquivos PSD grandes pode consumir muitos recursos. Considere
 ### Como posso obter suporte para Aspose.PSD para Java?
 
 Aspose oferece vários canais de suporte, incluindo sua documentação ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), fóruns on-line ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) e opções de suporte dedicadas para usuários licenciados.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

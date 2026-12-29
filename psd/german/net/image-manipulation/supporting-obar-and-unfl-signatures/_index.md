@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/image-manipulation/supporting-obar-and-unfl-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützung von ObAr- und UnFl-Signaturen in Aspose.PSD für .NET
 
 ## Einführung
@@ -125,9 +121,3 @@ Herzlichen Glückwunsch! Sie haben die Unterstützung für ObAr- und UnFl-Signat
 ### F5: Wo kann ich Aspose.PSD für .NET kaufen?
 
  A5: Sie können Aspose.PSD kaufen[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ url: /vi/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh độ trong suốt hình ảnh Java với Aspose.PSD
 
 ## Giới thiệu
@@ -154,15 +150,8 @@ A: Chắc chắn. Bạn có thể đặt độ trong suốt mới bằng `image.
 **Kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách vẽ hình dạng Java – Các thao tác hình ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý hình ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Thay đổi kích thước hình ảnh Java - Sử dụng enum Resize Type trong Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

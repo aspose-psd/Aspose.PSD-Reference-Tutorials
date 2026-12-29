@@ -61,10 +61,6 @@ url: /ko/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 결합 Java – Aspose.PSD로 사진을 병합하여 PSD 파일 만들기
 
 ## 소개
@@ -194,18 +190,11 @@ A: [Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34)에서 커뮤니티 지
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java에서 경로 지정으로 이미지 만들기](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Java에서 스트림을 사용하여 이미지 만들기](/psd/java/image-editing/create-image-using-stream/)
 - [Resize Image Java - Aspose.PSD for Java에서 Resize Type 열거형 사용](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

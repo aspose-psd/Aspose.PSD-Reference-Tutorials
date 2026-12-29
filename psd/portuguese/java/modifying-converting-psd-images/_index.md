@@ -11,10 +11,6 @@ url: /pt/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Marca d'água Diagonal – Modificando e Convertendo Imagens PSD
 
 ## Introdução
@@ -150,10 +146,3 @@ A: Todas as versões recentes (2023‑2025) suportam Java 8+, incluindo Java�
 **Última Atualização:** 2026-03-02  
 **Testado com:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ đường hiệu quả trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -121,9 +117,3 @@ Chúc mừng! Bạn đã học thành công cách vẽ đường hiệu quả b�
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời cho Aspose.PSD cho .NET không?
 
  A5: Nếu được yêu cầu, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /th/java/java-ai-to-image-format-conversion/convert-ai-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง AI เป็น TIFF ใน Java
 
 ## บทนำ
@@ -186,10 +182,3 @@ image.save(outFileName, tiffOptions);
 - [แปลง Illustrator เป็น PNG ใน Java – คู่มือ Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [กำหนดค่าตัวเลือก TIFF ใน Aspose.PSD สำหรับ Java](/psd/java/tiff-image-compression-configuration/configure-tiff-options/)
 - [วิธีแปลง PSD เป็น TIFF ด้วย Aspose.PSD สำหรับ Java](/psd/java/psd-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

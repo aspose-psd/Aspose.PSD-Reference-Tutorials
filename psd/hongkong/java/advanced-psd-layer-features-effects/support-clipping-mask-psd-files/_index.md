@@ -72,10 +72,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-clipping-mask-psd
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 匯出帶剪裁遮罩的 PSD 為 PNG
 
 ## 介紹
@@ -194,11 +190,3 @@ A: 如有任何問題或需求，您可透過 [Aspose PSD forum](https://forum.a
 - [使用 Aspose.PSD for Java 轉換 PSD 為 PNG（支援圖層遮罩）](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [使用 Aspose.PSD for Java 匯出 PSD 為 PNG（含圖層效果）](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [使用 Java 轉換 PSD 為 PNG 並建立向量遮罩 – PSD 檔案中的 Vmsk 資源](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

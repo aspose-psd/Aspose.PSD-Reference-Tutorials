@@ -62,10 +62,6 @@ url: /it/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi i livelli PSD Java – Usa un caricatore di dati grezzi personalizzato
 
 Lavorare con file Photoshop (PSD) in Java può sembrare intimidatorio, soprattutto quando è necessario un controllo dettagliato sui dati dei pixel. **Read PSD layers Java** diventa semplice una volta sfruttati i punti di estensibilità di Aspose.PSD. Questo tutorial mostra come **implementare l'interfaccia `IPartialRawDataLoader`**, dandoti la possibilità di intercettare i flussi di pixel grezzi, elaborare solo le regioni di interesse e mantenere basso l'uso di memoria quando si gestiscono grandi file PSD. Alla fine di questa guida avrai un loader riutilizzabile, una chiara configurazione del progetto e passaggi di pulizia secondo le migliori pratiche, tutti spiegati in uno stile conversazionale passo‑passo.
@@ -199,15 +195,8 @@ A: Puoi acquisire una licenza temporanea per valutare tutte le funzionalità vis
 **Testato con:** Aspose.PSD per Java (ultima versione al momento della stesura)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Estrai i livelli PSD e aggiungi il supporto dei livelli per file PSD usando Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Applica i livelli di regolazione Java - Manipolazione di file PSD con Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Appiattisci i livelli nei file PSD usando Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

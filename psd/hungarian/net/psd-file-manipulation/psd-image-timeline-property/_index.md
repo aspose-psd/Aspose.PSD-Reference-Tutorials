@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-kép idővonal-tulajdonsága az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -91,9 +87,3 @@ Az Aspose.PSD for .NET lehetővé teszi a fejlesztők számára, hogy kiaknázz�
 ### 5. kérdés: Hol találom az Aspose.PSD for .NET részletes dokumentációját?
 
  V5: Fedezze fel az átfogó dokumentációt[itt](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

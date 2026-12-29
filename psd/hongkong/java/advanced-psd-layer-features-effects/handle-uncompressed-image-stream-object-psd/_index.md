@@ -49,10 +49,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/handle-uncompressed-image
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 PSD 為 PNG – 建立 PSD 圖形物件 – Java 中未壓縮串流
 
 ## 介紹
@@ -219,15 +215,8 @@ A: 呼叫 `psdImage.dispose()`，並關閉任何串流（例如 `ms.close()`）�
 **測試環境：** Aspose.PSD for Java（最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PSD for Java 將影像儲存至串流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Java 匯出 PSD 圖層群組為影像](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [使用 Aspose.PSD for Java 以串流建立影像](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

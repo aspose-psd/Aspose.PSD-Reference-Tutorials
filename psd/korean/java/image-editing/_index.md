@@ -39,10 +39,6 @@ url: /ko/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 병합 방법 – 이미지 편집
 
 ## 소개
@@ -131,14 +127,8 @@ A: 스트리밍 API를 활용하고 중간 객체를 즉시 해제하며, 캔버
 **테스트 대상:** Aspose.PSD for Java 24.12  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java에서 오버레이 효과 적용 방법](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java에서 사각형으로 이미지 자르기](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java로 XMP 메타데이터 만들기](/psd/java/image-editing/create-xmp-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -66,10 +66,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/add-layer-support-psd-fil
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD Java 提取 PSD 圖層並新增圖層支援
 
 ## 簡介
@@ -209,8 +205,3 @@ A: 可遍歷 `image.getLayers()`，為每個圖層建立新的 `Bitmap`，並使
 - [使用 Aspose.PSD for Java 匯出 PSD 為 PNG 並新增常規圖層](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [在 Java 中匯出 PSD 為 PNG 並支援圖層遮罩](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [在 Java 中將 PSD 轉換為影像 – 使用 Aspose.PSD 套用調整圖層](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

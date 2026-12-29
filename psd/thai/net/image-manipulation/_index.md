@@ -7,10 +7,6 @@ weight: 26
 url: /th/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการภาพ
 
 ## การแนะนำ
@@ -120,9 +116,3 @@ url: /th/net/image-manipulation/
 ฝึกฝนศิลปะแห่งการเรนเดอร์เอฟเฟกต์การซ้อนทับไล่ระดับสีใน Aspose.PSD สำหรับ .NET ยกระดับทักษะการออกแบบกราฟิกของคุณด้วยบทช่วยสอนทีละขั้นตอนนี้
 ### [รองรับเอฟเฟกต์การซ้อนทับแบบไล่ระดับสีใน Aspose.PSD สำหรับ .NET](./supporting-gradient-overlay-effect/)
 ปรับปรุงกราฟิกใน .NET ด้วย Aspose.PSD บทช่วยสอนนี้จะแนะนำคุณตลอดการสนับสนุนเอฟเฟกต์การไล่ระดับสีแบบไล่สี
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

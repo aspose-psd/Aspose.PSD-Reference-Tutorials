@@ -9,10 +9,6 @@ url: /es/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD a PNG y establecer transparencia en Aspose.PSD para Java
 
 ## Introducción
@@ -135,10 +131,3 @@ R: Sí, llamar a `psdImage.dispose()` y `pngImage.dispose()` libera recursos nat
 **Última actualización:** 2026-03-18  
 **Probado con:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các hiệu ứng trạng thái lớp trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -88,9 +84,3 @@ Chúc mừng! Bạn đã làm việc thành công với Hiệu ứng trạng th�
 ### Câu 5: Cần hỗ trợ hoặc có thắc mắc?
 
  A5: Tham gia[Diễn đàn cộng đồng Aspose.PSD](https://forum.aspose.com/c/psd/34) để được hỗ trợ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

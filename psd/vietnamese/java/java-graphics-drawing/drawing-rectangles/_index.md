@@ -77,10 +77,6 @@ url: /vi/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ hình chữ nhật trên ảnh bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -213,11 +209,3 @@ Bạn giờ đã biết **how to draw rectangle** trên một ảnh bằng Aspos
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Thêm chữ ký vào ảnh – Vẽ ảnh trên Canvas với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Cắt ảnh bằng hình chữ nhật với Aspose.PSD cho Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'in Temel Çizim Özelliklerinde Uzmanlaşma
 
 ## giriiş
@@ -116,9 +112,3 @@ Tebrikler! Aspose.PSD for .NET'in temel çizim özelliklerine hakim oldunuz. Bu 
 ### S5: Aspose.PSD for .NET desteğini nereden alabilirim?
 
  Cevap5: Destek forumunu ziyaret edin[Burada](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

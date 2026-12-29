@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oskärpa en bild i Aspose.PSD för .NET
 
 ## Introduktion
@@ -103,9 +99,3 @@ A4: Absolut! Aspose.PSD erbjuder en omfattande uppsättning funktioner, inklusiv
 ### F5: Var kan jag söka hjälp eller få kontakt med Aspose.PSD-communityt?
 
  S5: För eventuella frågor eller diskussioner, gå över till[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

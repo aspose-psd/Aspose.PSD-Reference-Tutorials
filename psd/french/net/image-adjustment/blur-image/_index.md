@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flou d'une image dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -103,9 +99,3 @@ A4 : Absolument ! Aspose.PSD offre un ensemble complet de fonctionnalités, nota
 ### Q5 : Où puis-je demander de l'aide ou me connecter à la communauté Aspose.PSD ?
 
  A5 : Pour toute question ou discussion, rendez-vous sur le[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

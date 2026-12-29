@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär bilder med Shifts i Aspose.PSD för .NET
 
 ## Introduktion
@@ -111,10 +107,3 @@ S1: Ja, Aspose.PSD stöder olika bildformat, så att du kan beskära bilder i fo
 ### F5: Kan jag köpa Aspose.PSD för .NET direkt från webbplatsen?
 
  S5: Ja, du kan köpa biblioteket säkert från[köpsidan](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

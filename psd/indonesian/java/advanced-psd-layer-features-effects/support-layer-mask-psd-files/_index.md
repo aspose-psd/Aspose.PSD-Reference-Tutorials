@@ -79,10 +79,6 @@ url: /id/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor PSD ke PNG dengan dukungan layer mask di Java
 
 ## Pendahuluan
@@ -217,11 +213,3 @@ Anda kini telah mempelajari **cara mengekspor PSD ke PNG** sambil mempertahankan
 - [Ekspor PSD ke PNG dengan Efek Layer menggunakan Aspose.PSD untuk Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Konversi PSD ke PNG dan Buat Vector Mask Java – Sumber Vmsk dalam File PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Cara mengompres file PNG menggunakan Aspose.PSD untuk Java](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pt/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar o Modo de Mesclagem da Camada no Efeito de Sobreposição de Gradiente
 
 ## Introdução
@@ -135,10 +131,3 @@ Agora você aprendeu como **alterar o modo de mesclagem da camada** e **adiciona
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

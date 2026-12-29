@@ -80,10 +80,6 @@ url: /zh/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中向图层添加图案
 
 ## 介绍
@@ -288,10 +284,3 @@ A: 您需要安装 JDK 并拥有用于开发的 IDE。该库支持 Windows、Lin
 - [渲染图案填充图层 PSD 文件](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [图案叠加 PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [如何使用 Aspose.PSD 在 Java 中更改描边颜色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

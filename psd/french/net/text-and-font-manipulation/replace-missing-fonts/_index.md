@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/text-and-font-manipulation/replace-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètre de remplacement des polices manquantes dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -81,9 +77,3 @@ A1 : Oui, Aspose.PSD vous permet de remplacer les polices de manière sélective
 ### Q5 : Où puis-je trouver une documentation complète pour Aspose.PSD ?
 
  A5 : reportez-vous aux détails[documentation](https://reference.aspose.com/psd/net/) pour un aperçu approfondi des fonctionnalités d’Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

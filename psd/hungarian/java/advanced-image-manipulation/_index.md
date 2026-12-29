@@ -73,10 +73,6 @@ url: /hu/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek tetszőleges szögben való forgatása Java-ban – fejlett képfeldolgozás
 
 ## Bevezetés
@@ -283,10 +279,3 @@ A: Az Aspose.PSD for Java támogatja a Java 8, 11, 17 és újabb LTS kiadások
 - [Hogyan forgassuk a képet specifikus szöggel Aspose.PSD for Java-val](./rotate-image-specific-angle/)
 - [Magas minőségű képméretezés Bikubikus újramintavételezővel Aspose.PSD for Java-ban](./implement-bicubic-resampler/)
 - [Aspose PSD betűtípus helyettesítés Java-ban – Hiányzó betűtípusok cseréje](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

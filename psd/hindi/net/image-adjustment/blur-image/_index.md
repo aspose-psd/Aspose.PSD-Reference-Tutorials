@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में छवि को धुंधला करना
 
 ## परिचय
@@ -103,9 +99,3 @@ A4: बिल्कुल! Aspose.PSD में आकार बदलने, �
 ### प्रश्न 5: मैं सहायता कहां प्राप्त कर सकता हूं या Aspose.PSD समुदाय से कहां जुड़ सकता हूं?
 
  A5: किसी भी प्रश्न या चर्चा के लिए, यहां जाएं[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

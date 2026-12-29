@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen opslaan om te streamen met Aspose.PSD voor .NET
 
 ## Invoering
@@ -97,9 +93,3 @@ Gefeliciteerd! U hebt met succes geleerd hoe u afbeeldingen in een stream kunt o
 ### Vraag 5: Waar kan ik Aspose.PSD kopen?
 
  A5: U kunt Aspose.PSD kopen[hier](https://purchase.aspose.com/buy) om het volledige potentieel voor uw ontwikkelingsbehoeften te ontsluiten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

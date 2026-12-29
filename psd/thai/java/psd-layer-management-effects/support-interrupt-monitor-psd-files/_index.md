@@ -7,10 +7,6 @@ weight: 24
 url: /th/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับ Interrupt Monitor ในไฟล์ PSD - Java
 
 ## การแนะนำ
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### มีผลกระทบต่อประสิทธิภาพการทำงานใดๆ จากการใช้ Interrupt Monitor หรือไม่
 
  โดยทั่วไปค่าใช้จ่ายด้านประสิทธิภาพในการใช้ Interrupt Monitor นั้นน้อยมาก อย่างไรก็ตามความถี่ของการตรวจสอบการขัดจังหวะภายใน`SaveImageWorker` สามารถส่งผลกระทบต่อประสิทธิภาพการทำงานได้ สิ่งสำคัญคือต้องสร้างสมดุลระหว่างการตอบสนองและประสิทธิภาพ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

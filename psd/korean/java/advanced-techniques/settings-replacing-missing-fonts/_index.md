@@ -33,10 +33,6 @@ url: /ko/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일에서 Aspose.PSD for Java를 사용하여 글꼴 교체하는 방법
 
 현대 Java 개발에서 Photoshop(PSD) 파일의 **글꼴을 교체하는 방법**은 디자인의 시각적 레이아웃을 깨뜨릴 수 있는 일반적인 문제입니다. Aspose.PSD for Java는 글꼴 대체를 자동화하는 강력한 API를 제공하여 이미지가 의도한 대로 정확히 표시되도록 합니다. 이 가이드는 환경 설정부터 최종 PNG 저장까지 모든 단계를 안내하므로 PSD 파일의 누락된 글꼴을 자신 있게 처리할 수 있습니다.
@@ -159,15 +155,8 @@ A5: 평가, 테스트 또는 개념 증명 프로젝트를 위해 비용 없이 
 **테스트 대상:** Aspose.PSD 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [색상 오버레이로 PSD를 PNG로 변환 – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Aspose.PSD for Java를 사용하여 PSD를 PNG로 변환하고 비례적으로 크기 조정하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

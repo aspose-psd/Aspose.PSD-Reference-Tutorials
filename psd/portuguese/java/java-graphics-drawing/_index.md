@@ -49,10 +49,6 @@ url: /pt/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar arcos
 
 ## Introdução
@@ -183,11 +179,3 @@ A: Ative o recurso de registro da biblioteca (`Logger.setLevel(Level.DEBUG)`) pa
 - [Desenhar e salvar um retângulo em um PSD usando Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Como mudar a cor do contorno Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Como criar efeitos de gradiente radial no Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

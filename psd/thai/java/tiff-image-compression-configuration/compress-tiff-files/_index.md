@@ -7,10 +7,6 @@ weight: 10
 url: /th/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บีบอัดไฟล์ TIFF โดยใช้ Aspose.PSD สำหรับ Java
 
 ## การแนะนำ
@@ -148,9 +144,3 @@ Aspose.PSD สำหรับ Java จัดการไฟล์ PSD เป็�
 ### การบีบอัดระดับสีเทาส่งผลต่อคุณภาพของภาพอย่างไร
 
 การบีบอัดระดับสีเทาจะลดจำนวนสีในภาพ ซึ่งอาจส่งผลให้รายละเอียดของภาพลดลง อย่างไรก็ตาม สำหรับรูปภาพบางประเภท ข้อเสียนี้มีเพียงเล็กน้อยและอาจส่งผลให้ขนาดไฟล์ลดลงอย่างมาก
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

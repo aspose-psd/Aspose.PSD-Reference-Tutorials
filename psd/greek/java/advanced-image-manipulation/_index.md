@@ -74,10 +74,6 @@ url: /el/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή εικόνας σε οποιαδήποτε γωνία σε Java – προχωρημένη επεξεργασία εικόνας
 
 ## Εισαγωγή
@@ -248,10 +244,3 @@ image.save("output.psd");
 - [Πώς να Περιστρέψετε την Εικόνα σε Συγκεκριμένη Γωνία με το Aspose.PSD για Java](./rotate-image-specific-angle/)
 - [Κλιμάκωση Εικόνας Υψηλής Ποιότητας με Βικουβικό Ανασυμπιεστή στο Aspose.PSD για Java](./implement-bicubic-resampler/)
 - [Αντικατάσταση Γραμματοσειρών Aspose PSD σε Java – Αντικατάσταση Ελλειπουσών Γραμματοσειρών](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

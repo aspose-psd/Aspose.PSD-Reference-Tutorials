@@ -75,10 +75,6 @@ url: /it/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota immagine a qualsiasi angolo in Java – manipolazione avanzata delle immagini
 
 ## Introduzione
@@ -249,10 +245,3 @@ R: Aspose.PSD per Java supporta Java 8, 11, 17 e le versioni LTS più recenti.
 - [Come ruotare un'immagine su un angolo specifico con Aspose.PSD per Java](./rotate-image-specific-angle/)
 - [Scaling di immagini ad alta qualità con ricampionatore bicubico in Aspose.PSD per Java](./implement-bicubic-resampler/)
 - [Sostituzione dei font Aspose PSD in Java – Sostituisci i font mancanti](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

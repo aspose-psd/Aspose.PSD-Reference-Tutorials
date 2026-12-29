@@ -46,10 +46,6 @@ url: /ar/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم لوحة صورة وإضافة توقيع في Java
 
 ## مقدمة
@@ -198,11 +194,3 @@ canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم أشكال وعمليات أساسية على الصورة](/psd/java/basic-image-operations/)
 - [نمط تغطية PSD: إضافة تأثيرات باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

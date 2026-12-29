@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε εικόνα ως PSD με Java χρησιμοποιώντας το Aspose.PSD
 
 ## Πώς να αποθηκεύσετε εικόνα ως PSD με Java
@@ -163,10 +159,3 @@ bmpImage.save(dataDir + "ExportImageToPSD_output.psd", psdOptions);
 **Τελευταία ενημέρωση:** 2026-03-23  
 **Δοκιμάστηκε με:** Aspose.PSD for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

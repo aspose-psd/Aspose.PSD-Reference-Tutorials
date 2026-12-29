@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Parlaklık Ayarını Uygulama
 
 ## giriiş
@@ -103,9 +99,3 @@ Aspose.PSD for .NET, PSD dosyalarında parlaklık ayarlarının uygulanması sü
 ### S5: Aspose.PSD for .NET için geçici lisansı nasıl edinebilirim?
 
  Cevap5: Geçici bir lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

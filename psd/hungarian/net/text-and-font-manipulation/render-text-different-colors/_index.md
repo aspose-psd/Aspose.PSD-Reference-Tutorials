@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmegjelenítés elsajátítása PSD-fájlokban az Aspose.PSD for .NET segítségével
 
 ## Bevezetés
@@ -82,9 +78,3 @@ Gratulálok! Sikeresen renderelte a szöveget különböző színekkel a szöveg
 ### 5. kérdés: Rendelkezésre állnak-e ideiglenes licencek az Aspose.PSD for .NET számára?
 
  V5: Igen, ha ideiglenes engedélyre van szüksége, beszerezhet egyet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

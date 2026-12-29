@@ -10,10 +10,6 @@ url: /el/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Στρωμάτων PSD και Εφέ
 
 ## Εισαγωγή
@@ -118,10 +114,3 @@ A: Μια δοκιμαστική άδεια λειτουργεί για αξιο
 **Τελευταία Ενημέρωση:** 2026-03-31  
 **Δοκιμασμένο Με:** Aspose.PSD for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando imagens para transmitir com Aspose.PSD para .NET
 
 ## Introdução
@@ -97,9 +93,3 @@ Parabéns! Você aprendeu com sucesso como salvar imagens em um stream usando As
 ### Q5: Onde posso comprar Aspose.PSD?
 
  A5: Você pode comprar Aspose.PSD[aqui](https://purchase.aspose.com/buy) para desbloquear todo o seu potencial para suas necessidades de desenvolvimento.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

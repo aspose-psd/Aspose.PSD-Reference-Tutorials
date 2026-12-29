@@ -47,10 +47,6 @@ url: /fr/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner une toile d'image et ajouter une signature en Java
 
 ## Introduction
@@ -194,11 +190,3 @@ En suivant ces étapes, vous avez appris **how to draw image canvas and add a si
 - [Dessiner et enregistrer un rectangle dans un PSD avec Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionner une image avec Aspose.PSD for Java – Dessiner des formes & opérations d'image de base](/psd/java/basic-image-operations/)
 - [Superposition de motif PSD : ajouter des effets avec Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

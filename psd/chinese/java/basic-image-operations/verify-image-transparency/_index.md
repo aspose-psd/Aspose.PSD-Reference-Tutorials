@@ -30,10 +30,6 @@ url: /zh/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证图像透明度（Java）使用 Aspose.PSD
 
 ## 介绍
@@ -161,15 +157,8 @@ A5: 如果您正在测试库，可以在[此处](https://purchase.aspose.com/tem
 **测试环境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中绘制形状 – 基础图像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD 的简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [Java 图像缩放 - 在 Aspose.PSD for Java 中使用 Resize Type 枚举](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

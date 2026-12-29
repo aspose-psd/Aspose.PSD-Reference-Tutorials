@@ -75,10 +75,6 @@ url: /pt/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar brilho de uma imagem com Aspose.PSD para Java
 
 ## Introdução
@@ -232,11 +228,3 @@ A: Absolutamente. Após ajustar o brilho, você pode chamar `adjustContrast`, `a
 - [Biblioteca de Processamento de Imagens Java: Inverter Camada usando Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Converter Imagem para Escala de Cinza Usando Aspose.PSD para Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Como Rotacionar Imagem em um Ângulo Específico com Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

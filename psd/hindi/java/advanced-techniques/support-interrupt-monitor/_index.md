@@ -59,10 +59,6 @@ url: /hi/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java में Interrupt Monitor के साथ PSD को PNG के रूप में सहेजें
 
 ## परिचय
@@ -209,15 +205,8 @@ A: बिल्कुल; Aspose.PSD एम्बेडेड ICC प्रो�
 **परीक्षित संस्करण:** Aspose.PSD 23.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java में PSD को PNG के रूप में सहेजें और रेंडरिंग ड्रॉप शैडो लागू करें](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Aspose.PSD for Java का उपयोग करके PSD को PNG में निर्यात करें और एक नया नियमित लेयर जोड़ें](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [PSD फ़ाइलों में Interrupt Monitor का समर्थन - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

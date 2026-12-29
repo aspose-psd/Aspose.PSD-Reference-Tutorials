@@ -44,10 +44,6 @@ url: /cs/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit barevné pásky pomocí ditheringu v Aspose.PSD pro Java
 
 Pokud jste vývojář Java a chcete **zlepšit kvalitu obrazu**, Aspose.PSD nabízí jednoduchý, ale výkonný způsob, jak odstranit barevné pásky. V tomto tutoriálu vás provedeme aplikací Floyd‑Steinberg ditheringu na rastrové obrázky, což nejen odstraňuje nežádoucí pásky, ale také **zlepšuje kvalitu obrazu** pro Java aplikace. Na konci budete mít připravený ukázkový kód, který vytváří plynulejší přechody a bohatší vizuální výsledek.
@@ -159,15 +155,8 @@ Využitím vestavěného Floyd‑Steinberg ditheringu v Aspose.PSD můžete **zl
 **Testováno s:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Škálování obrázků ve vysoké kvalitě s bicubickým resamplrem v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Jak upravit kontrast obrázku pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Změna velikosti obrázku v Java – Použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

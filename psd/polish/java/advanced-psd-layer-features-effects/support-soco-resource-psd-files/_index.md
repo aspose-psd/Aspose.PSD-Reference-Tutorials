@@ -76,10 +76,6 @@ url: /pl/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować zasób SoCo w Javie i zmienić kolor stały
 
 ## Wprowadzenie
@@ -250,11 +246,3 @@ O: Blok `finally` z `im.dispose()` zapewnia zwolnienie wszystkich zasobów natyw
 - [Dodaj zasób IOPA do plików PSD przy użyciu Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Obsługa zasobu Clbl w plikach PSD przy użyciu Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Obsługa zasobu Infx w plikach PSD przy użyciu Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

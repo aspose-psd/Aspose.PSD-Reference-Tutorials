@@ -45,10 +45,6 @@ url: /zh/java/image-processing/apply-gaussian-wiener-filters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理教程 – 使用 Aspose.PSD 应用高斯和维纳滤波器
 
 ## 介绍
@@ -178,10 +174,3 @@ A5: 请参考 **[documentation](https://reference.aspose.com/psd/java/)**，获�
 - [逐步过滤器 - 使用 Aspose.PSD for Java 应用运动维纳滤波器](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [逐步过滤器 - 应用中值和维纳滤波器（Java）](/psd/java/image-processing/apply-median-wiener-filters/)
 - [如何在 Aspose.PSD for Java 中过滤 PNG 文件](/psd/java/optimizing-png-files/apply-filters-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

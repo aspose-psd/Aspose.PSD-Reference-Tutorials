@@ -7,12 +7,7 @@ weight: 20
 url: /hu/net/image-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képfeldolgozás
-
 
 ## Bevezetés
 
@@ -52,9 +47,3 @@ Fedezze fel a színkonverziót az Aspose.PSD for .NET-ben. Tanulja meg frissíte
 Ismerje meg, hogyan alkalmazhat könnyedén szürkeárnyalatos effektusokat a képekre az Aspose.PSD for .NET segítségével.
 ### [A Bradley Threshold alkalmazása az Aspose.PSD-ben .NET-hez](./apply-bradley-threshold/)
 Javítsa a képszegmentálást a Bradley Threshold segítségével az Aspose.PSD for .NET-ben. Lépésről lépésre szóló útmutató a hatékony binarizáláshoz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

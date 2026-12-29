@@ -42,10 +42,6 @@ url: /ko/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 이미지 편집 라이브러리: Aspose.PSD를 사용한 Java 이미지 자르기
 
 ## 소개
@@ -178,8 +174,6 @@ A5: 예, 무료 체험판으로 Aspose.PSD를 체험할 수 있습니다. [here]
 **테스트 환경:** Aspose.PSD for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -189,7 +183,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Aspose.PSD를 사용한 간단한 리사이징 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java로 이미지 270도 회전하는 방법](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Aspose.PSD를 사용한 Java 이미지 처리에서 감마 조정 방법](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

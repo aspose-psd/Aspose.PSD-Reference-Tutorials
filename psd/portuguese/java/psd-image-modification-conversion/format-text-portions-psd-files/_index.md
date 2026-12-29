@@ -10,10 +10,6 @@ url: /pt/java/psd-image-modification-conversion/format-text-portions-psd-files/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Text Layers PSD Files Using Java
 
 ## Introdução
@@ -195,10 +191,3 @@ Você pode consultar a documentação para cenários de uso detalhados e referê
 **Última atualização:** 2026-03-26  
 **Testado com:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

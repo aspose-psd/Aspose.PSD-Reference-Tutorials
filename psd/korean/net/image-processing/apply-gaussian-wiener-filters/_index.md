@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 가우시안 및 위너 필터 적용
 
 ## 소개
@@ -116,10 +112,3 @@ A2: 반경 크기는 필터가 작동하는 영역을 결정하는 반면, 부�
 ### Q5: Aspose.PSD의 무료 평가판이 있습니까?
 
  A5: 예, Aspose.PSD를 다운로드하여 기능을 탐색할 수 있습니다.[무료 평가판](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

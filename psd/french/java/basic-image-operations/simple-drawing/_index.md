@@ -38,10 +38,6 @@ url: /fr/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un rectangle dans un PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment dessiner des formes Java – Opérations d’image de base](/psd/java/basic-image-operations/)
 - [Redimensionnement simple avec Aspose.PSD – Bibliothèque de manipulation d’images Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Recadrer une image par rectangle avec Aspose.PSD pour Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

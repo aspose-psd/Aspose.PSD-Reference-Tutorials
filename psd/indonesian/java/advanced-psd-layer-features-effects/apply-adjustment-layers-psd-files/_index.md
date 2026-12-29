@@ -77,10 +77,6 @@ url: /id/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PSD ke Gambar di Java – Terapkan Layer Penyesuaian dengan Aspose.PSD
 
 ## Pendahuluan
@@ -228,15 +224,8 @@ Selamat! Anda kini tahu cara **convert PSD to image** dan **apply adjustment lay
 **Diuji Dengan:** Aspose.PSD Java API (versi terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Render Exposure Adjustment Layer dalam File PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Terapkan Efek Layer dalam File PSD menggunakan Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

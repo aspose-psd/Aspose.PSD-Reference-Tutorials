@@ -71,10 +71,6 @@ url: /vi/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Hiệu Ứng Lớp PSD Đổ Bóng Nội trong Java
 
 ## Giới thiệu
@@ -213,15 +209,8 @@ Bạn đã thấy cách **add inner shadow PSD** và **apply PSD layer effect** 
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lưu PSD dưới dạng PNG và Áp dụng Đổ Bóng Kết Xuất trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Thêm Hiệu Ứng Lớp Mẫu trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cách Áp Dụng Hiệu Ứng Gradient trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

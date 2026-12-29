@@ -10,10 +10,6 @@ url: /ru/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить слой градиентной заливки в PSD‑файлы с Java
 
 ## Introduction
@@ -203,13 +199,6 @@ A: Да. Пройдитесь по `image.getLayers()`, проверьте ка�
 A: Да, для производственного использования требуется действующая лицензия Aspose.PSD. Доступна бесплатная пробная версия для оценки.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Последнее обновление:** 2026-03-23  
 **Тестировано с:** Aspose.PSD for Java 24.11 (latest)  

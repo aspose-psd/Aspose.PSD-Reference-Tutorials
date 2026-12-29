@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/format-text-portions-psd-files/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar capas de texto PSD usando Java
 
 ## Introducción
@@ -211,10 +207,3 @@ Puede consultar la documentación para escenarios de uso detallados y referencia
 **Última actualización:** 2026-03-26  
 **Probado con:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /pt/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Arquivos PSD com Camadas Vinculadas Usando Java  
 
 ## Introdução  
@@ -238,15 +234,8 @@ Agora você tem um fluxo de trabalho completo e pronto para produção de **como
 **Testado com:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Extrair Camadas PSD e Adicionar Suporte a Camadas para Arquivos PSD usando Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Adicionar Camadas de Preenchimento a Arquivos PSD no Aspose.PSD para Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Aplicar Camadas de Ajuste Java - Manipulando Arquivos PSD com Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

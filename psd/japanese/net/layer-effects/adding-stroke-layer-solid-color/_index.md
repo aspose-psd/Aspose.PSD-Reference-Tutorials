@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で単色のストローク レイヤーを追加する
 
 ## 導入
@@ -136,9 +132,3 @@ A2: もちろんです! Aspose.PSD for .NET は商用製品であり、ライセ
 ### Q5: Aspose.PSD for .NET のサポートを受けるにはどうすればよいですか?
 
  A5: 訪問[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34)支援を求め、コミュニティとつながる。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज प्रोसेसिंग जावा: JPEG-LS के साथ CMYK समर्थन
 
 ## परिचय
@@ -145,10 +141,3 @@ A: Aspose.PSD मुख्यतः JPEG आउटपुट के लिए RGB
 **अंतिम अपडेट:** 2026-01-27  
 **परीक्षण किया गया:** Aspose.PSD for Java (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

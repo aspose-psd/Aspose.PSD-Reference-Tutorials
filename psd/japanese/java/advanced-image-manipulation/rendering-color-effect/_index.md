@@ -73,10 +73,6 @@ url: /ja/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDからJavaでアルファ付きPNGとオーバーレイをエクスポートする方法
 
 動的なカラーオーバーレイを追加しながら **PNG（アルファ付き）をエクスポート** したい場合は、ここが正解です。このチュートリアルでは、PSDファイルの読み込み、レイヤーの操作、アルファ透過付きPNGのエクスポートまでの全プロセスを Aspose.PSD for Java を使って解説します。最後まで読むと、**Java画像操作** のための堅牢で再利用可能なパターンが手に入り、任意のプロジェクトに組み込むことができます。
@@ -237,11 +233,3 @@ A: `loadOptions.setLoadEffectsResource(true)` が有効で、アルファをサ�
 - [Aspose.PSD for Java を使用したレイヤー効果付き PSD の PNG へのエクスポート](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD を使用した Java でのカラーベースオーバーレイと不透明度設定](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java で PSD を PNG として保存し、レンダリングドロップシャドウを適用する](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

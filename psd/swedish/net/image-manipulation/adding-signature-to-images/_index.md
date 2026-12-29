@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till signatur till bilder med Aspose.PSD för .NET
 
 ## Introduktion
@@ -109,9 +105,3 @@ S3: Du kan implementera try-catch-block för att hantera undantag elegant.
 ### F5: Kan jag prova Aspose.PSD innan jag köper?
 
  S5: Visst, en gratis provperiod är tillgänglig[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

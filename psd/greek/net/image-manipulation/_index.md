@@ -7,10 +7,6 @@ weight: 26
 url: /el/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός εικόνας
 
 ## Εισαγωγή
@@ -120,9 +116,3 @@ url: /el/net/image-manipulation/
 Κατακτήστε την τέχνη της απόδοσης Gradient Overlay Effect στο Aspose.PSD για .NET. Αναβαθμίστε τις δεξιότητές σας στο γραφικό σχεδιασμό με αυτό το βήμα προς βήμα σεμινάριο.
 ### [Υποστήριξη Gradient Overlay Effect στο Aspose.PSD για .NET](./supporting-gradient-overlay-effect/)
 Βελτιώστε τα γραφικά στο .NET με το Aspose.PSD. Αυτό το σεμινάριο σάς καθοδηγεί στην υποστήριξη των εφέ επικάλυψης κλίσης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

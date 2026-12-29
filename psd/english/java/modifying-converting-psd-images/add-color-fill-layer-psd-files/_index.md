@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 date: 2026-03-02
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Color Fill Layer to PSD Files using Java
 
 ## Introduction
@@ -145,10 +141,3 @@ You now know **how to add fill** to a Photoshop document programmatically with J
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

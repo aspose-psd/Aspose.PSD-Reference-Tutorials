@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-filhantering
 
 ## Introduktion
@@ -83,9 +79,3 @@ Lär dig hur du beskär PSD-filer utan ansträngning med Aspose.PSD för .NET. F
 Utforska konsten att beskära PSD-filer i .NET med Aspose.PSD, en mångsidig verktygslåda. Höj ditt bildmanipuleringsspel utan ansträngning.
 ### [Exportera bilder i flertrådig miljö med Aspose.PSD för .NET](./export-images-multi-thread/)
 Förbättra .NET-bildbehandling med Aspose.PSD: Exportera bilder i en flertrådig miljö. Öka prestanda och effektivitet utan ansträngning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

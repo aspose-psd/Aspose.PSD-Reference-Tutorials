@@ -63,10 +63,6 @@ url: /zh-hant/java/java-ai-to-image-format-conversion/convert-ai-to-jpg/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 AI 轉換為 JPG
 
 ## 簡介
@@ -211,9 +207,3 @@ A: 當然可以——將轉換邏輯包在迴圈中，遍歷 AI 檔案目錄即�
 - [Java 圖像轉換 – 將 AI 檔案轉換為多種格式](/psd/java/java-ai-to-image-format-conversion/)
 - [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – 使用 Aspose.PSD 將 PSB 轉換為 JPG](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /ar/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PSD مع الخطوط وإجبار تخزين الخطوط المؤقت – Aspose.PSD Java
 
 ## مقدمة
@@ -217,11 +213,3 @@ image1.save(dataDir + "HasFont.psd");
 - [استبدال الخطوط المفقودة في ملفات PSD باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [كيفية حفظ PSD كـ PNG واستبدال الخطوط المفقودة في Java باستخدام Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [إنشاء صورة PSD باستخدام Aspose.PSD for Java – التحكم في إعادة تخصيص التخزين المؤقت](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

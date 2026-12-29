@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlós vízjelekkel PSD fájlokhoz Java-val
 
 ## Bevezetés
@@ -154,10 +150,3 @@ A dokumentációt [itt](https://reference.aspose.com/psd/java/) tekintheti meg.
 **Utolsó frissítés:** 2026-03-04
 **Tesztelve:** Aspose.PSD 24.12 for Java
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

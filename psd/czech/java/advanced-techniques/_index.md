@@ -50,10 +50,6 @@ url: /cs/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šedotónový obrázek Java – Pokročilé techniky
 
 ## Úvod
@@ -179,9 +175,3 @@ A: Navštivte oficiální stránku ke stažení na webu Aspose nebo použijte Ma
 - [Java tutoriál zpracování obrázků – Úprava jasu obrázku s Aspose.PSD pro Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak převést PSD na TIFF a upravit kontrast s Aspose.PSD pro Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Jak upravit gamma v Java zpracování obrázků s Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

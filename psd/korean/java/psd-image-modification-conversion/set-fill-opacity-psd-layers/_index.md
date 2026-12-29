@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD 레이어 불투명도 변경
 
 ## 소개
@@ -135,10 +131,3 @@ A: 포괄적인 문서는 [여기](https://reference.aspose.com/psd/java/)에서
 **마지막 업데이트:** 2026-03-31  
 **테스트 환경:** Aspose.PSD for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

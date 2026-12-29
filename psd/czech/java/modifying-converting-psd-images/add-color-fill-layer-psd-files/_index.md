@@ -10,10 +10,6 @@ url: /cs/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstvy výplně barvou do souborů PSD pomocí Javy
 
 ## Úvod
@@ -143,10 +139,3 @@ Nyní už víte **jak přidat výplň** do Photoshop dokumentu programově pomoc
 **Poslední aktualizace:** 2026-03-02  
 **Testováno s:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

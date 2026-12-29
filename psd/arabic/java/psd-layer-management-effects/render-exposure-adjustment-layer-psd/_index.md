@@ -13,10 +13,6 @@ url: /ar/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض طبقة تعديل التعرض في ملفات PSD - Java
 
 ## مقدمة
@@ -178,10 +174,3 @@ Aspose.PSD for Java هي مكتبة تتيح لك إنشاء وتعديل وتح
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.PSD for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

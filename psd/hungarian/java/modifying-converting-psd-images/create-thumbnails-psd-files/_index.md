@@ -10,12 +10,6 @@ url: /hu/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD bélyegkép létrehozása Java‑ban – Bélyegképek generálása PSD‑ből
 
 ## Bevezetés
@@ -198,13 +192,6 @@ A: Az Aspose.PSD támogatja a Java 8‑at és újabbakat. A legújabb JDK hasz
 
 **Q: Kezeli a könyvtár hatékonyan a nagy PSD fájlokat?**  
 A: Igen, az Aspose.PSD lusta betöltést és optimalizált memória kezelést alkalmaz, hogy nagy fájlokkal dolgozzon a heap memória kimerülése nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

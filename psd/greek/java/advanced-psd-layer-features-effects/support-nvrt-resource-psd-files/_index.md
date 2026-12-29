@@ -52,10 +52,6 @@ url: /el/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε PSD και να εξάγετε τον πόρο Nvrt από στρώματα προσαρμογής αντιστροφής χρησιμοποιώντας Java
 
 Όταν χρειάζεστε **how to load PSD** αρχεία προγραμματιστικά και να εργαστείτε με ένα **invert adjustment layer**, το οικοσύστημα της Java—ιδιαίτερα η βιβλιοθήκη Aspose.PSD—σας παρέχει πλήρη έλεγχο. Είτε δημιουργείτε έναν επεξεργαστή γραφικών, αυτοματοποιείτε μια διαδικασία σχεδίασης, είτε εξάγετε πόρους από έγγραφα Photoshop, η εξοικείωση με τη διαχείριση PSD είναι απαραίτητη για σύγχρονα ροές επεξεργασίας εικόνας.
@@ -199,11 +195,3 @@ Assert.isNotNull(nvrtResource);
 - [Image Processing Java Library: Invert Layer using Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Add Level Adjustment Layer to PSD Files with Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Read PSD Layers with Aspose.PSD for Java – Use Custom Raw Data Loader](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

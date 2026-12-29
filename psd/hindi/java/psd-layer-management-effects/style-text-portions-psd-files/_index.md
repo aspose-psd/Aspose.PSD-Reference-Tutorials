@@ -7,10 +7,6 @@ weight: 22
 url: /hi/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PSD फ़ाइलों में टेक्स्ट भागों को स्टाइल करें
 
 ## परिचय
@@ -183,9 +179,3 @@ psdImage.save(outPsdFilePath);
 
 ### क्या पाठ के भागों या अक्षरों की संख्या पर कोई सीमाएं हैं?
 व्यावहारिक सीमाएँ सिस्टम संसाधनों और PSD फ़ाइल की जटिलता पर निर्भर करती हैं। हालाँकि, Aspose.PSD for Java को बड़ी PSD फ़ाइलों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

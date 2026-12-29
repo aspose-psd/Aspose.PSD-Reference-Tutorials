@@ -7,10 +7,6 @@ weight: 19
 url: /ko/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PSD 파일에 레이어 효과 적용
 
 ## 소개
@@ -117,9 +113,3 @@ Aspose.PSD는 기존 레이어 효과를 수정하기 위한 광범위한 기능
 
 ### 자세한 정보와 지원은 어디서 찾을 수 있나요?
 Aspose.PSD 문서([Java 문서용 Aspose.PSD](https://reference.aspose.com/psd/java/))은 심층적인 정보를 얻을 수 있는 귀중한 리소스입니다. 문제가 발생하거나 질문이 있는 경우 Aspose 포럼([Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34))는 커뮤니티와 Aspose 지원으로부터 도움을 구할 수 있는 좋은 장소입니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

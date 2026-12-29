@@ -10,10 +10,6 @@ url: /pl/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD jako PNG z efektami warstw przy użyciu Javy
 
 ## Wprowadzenie
@@ -130,10 +126,3 @@ Teraz wiesz, jak **zapisać PSD jako PNG** zachowując wszystkie artystyczne efe
 **Ostatnia aktualizacja:** 2026-03-23  
 **Testowano z:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

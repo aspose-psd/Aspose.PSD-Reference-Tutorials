@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Dòng thời gian trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -114,9 +110,3 @@ Câu trả lời 2: Lớp Dòng thời gian được thiết kế đặc biệt 
 ### Câu hỏi 5: Lợi ích chính của việc sử dụng Aspose.PSD cho .NET là gì?
 
 Câu trả lời 5: Aspose.PSD cho .NET cung cấp khả năng xử lý hình ảnh nâng cao, thao tác với tệp PSD và kết xuất hiệu suất cao.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

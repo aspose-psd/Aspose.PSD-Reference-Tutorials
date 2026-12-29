@@ -67,10 +67,6 @@ url: /it/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un contorno gradiente java con Aspose.PSD
 
 ## Introduzione
@@ -276,11 +272,3 @@ Ora disponi di una soluzione completa, end‑to‑end, per **create gradient str
 - [Crea riempimento gradiente PSD con Java usando Aspose.PSD – Aggiungi livello di riempimento gradiente](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Come creare effetti di gradiente radiale in Aspose.PSD per Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Come cambiare il colore del contorno Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

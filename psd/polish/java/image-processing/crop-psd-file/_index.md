@@ -67,10 +67,6 @@ url: /pl/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie pliku PSD w Javie przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -179,8 +175,6 @@ A4: Odwiedź [forum Aspose.PSD for Java](https://forum.aspose.com/c/psd/34), aby
 
 A5: Tak, w pełni funkcjonalna wersja próbna może być pobrana [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -193,8 +187,3 @@ image.save(exportPathPng, options);
 - [Przycinanie obrazu prostokątem w Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Przycinanie obrazu przesunięciami w Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Jak obrócić obraz w Javie przy użyciu Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

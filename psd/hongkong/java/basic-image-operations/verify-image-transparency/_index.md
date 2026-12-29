@@ -30,10 +30,6 @@ url: /zh-hant/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證圖像透明度 Java 與 Aspose.PSD
 
 ## 簡介
@@ -161,15 +157,8 @@ A：當然可以。您可以使用 `image.setImageOpacity(newOpacity)` 設定新
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中繪製形狀 – 基本影像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD 進行簡易縮放 – Java 影像處理函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Java 中調整影像大小 – 使用 Aspose.PSD for Java 的 Resize Type 列舉](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

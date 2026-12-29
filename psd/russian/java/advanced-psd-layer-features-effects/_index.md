@@ -14,10 +14,6 @@ url: /ru/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные функции и эффекты слоёв PSD
 
 ## Введение
@@ -132,10 +128,3 @@ Aspose.PSD for Java разработан для предоставления о�
 **Последнее обновление:** 2026-05-04  
 **Тестировано с:** Aspose.PSD for Java 24.12 (latest)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

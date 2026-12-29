@@ -7,10 +7,6 @@ weight: 10
 url: /java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD Layer Group to Image using Java
 
 ## Introduction
@@ -125,10 +121,3 @@ Yes, you can modify the layers, such as applying transformations or effects, bef
 
 ### How can I get a temporary license for Aspose.PSD for Java?
 You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/). This will allow you to test the full functionality of the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

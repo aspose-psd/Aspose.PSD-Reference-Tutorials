@@ -10,10 +10,6 @@ url: /cs/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programatická úprava vrstev PSD – Přidání výplňových vrstev (Java)
 
 Pokud chcete **programaticky upravovat vrstvy PSD**, přidání výplňových vrstev je jedním z nejrychlejších způsobů, jak obohatit své Photoshop dokumenty, aniž byste museli Photoshop vůbec otevřít. V tomto tutoriálu projdeme přesně kroky, které potřebujete k vytvoření nového PSD, vložení barevných, gradientových a vzorových výplňových vrstev a následnému uložení výsledku – vše pomocí Aspose.PSD for Java.
@@ -154,10 +150,3 @@ Nyní jste se naučili, jak **programaticky upravovat vrstvy PSD** přidáním r
 **Poslední aktualizace:** 2026-03-04  
 **Testováno s:** Aspose.PSD for Java (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

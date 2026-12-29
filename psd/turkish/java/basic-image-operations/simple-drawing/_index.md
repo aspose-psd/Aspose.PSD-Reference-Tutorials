@@ -38,10 +38,6 @@ url: /tr/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile PSD'de Dikdörtgen Çizme
 
 ## Giriş
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java’da Şekil Çizme – Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD ile Basit Yeniden Boyutlandırma – Java Görüntü Manipülasyon Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java’da Dikdörtgen ile Görüntüyü Kırpma](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 **Son Güncelleme:** 2026-06-13  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (latest at time of writing)  

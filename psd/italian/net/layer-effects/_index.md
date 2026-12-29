@@ -7,10 +7,6 @@ weight: 29
 url: /it/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effetti di livello
 
 ## Introduzione
@@ -60,9 +56,3 @@ Migliora le tue immagini con Aspose.PSD per .NET! Impara a supportare gli effett
 Scopri come regolare l'opacità dell'effetto ombra in Aspose.PSD per .NET con questo tutorial completo.
 ### [Lavorare con le modalità di fusione in Aspose.PSD per .NET](./working-with-blend-modes/)
 Esplora la potenza delle modalità di fusione in Aspose.PSD per .NET. Questo tutorial ti guida attraverso l'applicazione di varie modalità di fusione con esempi passo passo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

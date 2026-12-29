@@ -40,10 +40,6 @@ url: /hu/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan egyesítsünk képeket – Képszerkesztés
 
 ## Bevezetés
@@ -142,15 +138,8 @@ Használja a streaming API-kat, gyorsan szabadítsa fel a köztes objektumokat, 
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan alkalmazzon átfedés hatást az Aspose.PSD for Java-ban](/psd/java/image-editing/color-overlay-effect/)
 - [Kép vágása téglalappal az Aspose.PSD for Java-ban](/psd/java/image-editing/crop-image-by-rectangle/)
 - [XMP metaadatok létrehozása az Aspose.PSD for Java-val](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

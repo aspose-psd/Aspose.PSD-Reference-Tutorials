@@ -62,10 +62,6 @@ url: /ar/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ AI كـ PNG في Java
 
 ## مقدمة
@@ -170,11 +166,3 @@ Aspose.PSD هي مكتبة Java تمكّن المطورين من العمل مع
 - [تحويل طبقات PSD إلى PNG باستخدام Aspose.PSD for Java – تعديل الصورة والتحويل](/psd/java/psd-image-modification-conversion/)
 - [حفظ PSD كـ PNG باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [تحويل PSD إلى PNG مع تراكب اللون – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

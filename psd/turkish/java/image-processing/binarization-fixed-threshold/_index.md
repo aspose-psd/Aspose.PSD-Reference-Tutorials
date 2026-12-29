@@ -72,10 +72,6 @@ url: /tr/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi Java'da Sabit Eşik İkiliği ile JPEG'e Dönüştürme
 
 ## Giriş
@@ -210,9 +206,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java'da Otsu Eşiği ile İkileme](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java ile PSD'yi JPEG'e Dönüştürme ve RGB Renk Desteği](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

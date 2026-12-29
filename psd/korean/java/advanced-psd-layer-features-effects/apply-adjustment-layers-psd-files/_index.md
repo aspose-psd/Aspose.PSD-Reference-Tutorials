@@ -75,10 +75,6 @@ url: /ko/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-fi
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 PSD를 이미지로 변환 – Aspose.PSD로 조정 레이어 적용
 
 ## 소개
@@ -222,15 +218,8 @@ A: 물론입니다—로드, 병합 및 저장 로직을 파일 경로 목록을
 **테스트 환경:** Aspose.PSD Java API (latest version)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [PSD 파일에서 노출 조정 레이어 렌더링 - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Java를 사용하여 PSD 파일에 레이어 효과 적용](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

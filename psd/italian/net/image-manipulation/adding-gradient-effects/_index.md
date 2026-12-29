@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di effetti sfumati alle immagini in Aspose.PSD per .NET
 
 ## Introduzione
@@ -154,9 +150,3 @@ A3: Sì, puoi esplorare le funzionalità di Aspose.PSD per .NET scaricando la ve
 ### Q5: Dove posso acquistare Aspose.PSD per .NET?
 
  R5: È possibile acquistare la libreria da[Aspose.PSD per la pagina di acquisto .NET](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

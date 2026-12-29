@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie krycia efektu cienia w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -111,9 +107,3 @@ O4: Tak, Aspose.PSD dla .NET jest kompatybilny zarówno z .NET Framework, jak i 
 ### P5: Gdzie mogę znaleźć wsparcie społeczności dla Aspose.PSD dla .NET?
 
  A5: Odwiedź[Fora Aspose.PSD](https://forum.aspose.com/c/psd/34) za wsparcie społeczności i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /ko/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 레이어에 패턴 추가하기
 
 ## 소개
@@ -288,10 +284,3 @@ A: JDK가 설치되어 있어야 하며 개발을 위한 IDE가 필요합니다.
 - [패턴 채우기 레이어 PSD 파일 렌더링](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [패턴 오버레이 PSD: Aspose.PSD for Java로 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java에서 Aspose.PSD를 사용하여 스트로크 색상 변경 방법](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

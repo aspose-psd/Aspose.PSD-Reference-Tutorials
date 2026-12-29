@@ -53,10 +53,6 @@ url: /de/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ellipse mit Grafik in Java mit Aspose.PSD zeichnet
 
 ## Einführung
@@ -179,11 +175,3 @@ image.save(dataDir + "DrawingUsingGraphics_output.bmp", new BmpOptions());
 - [Bildgröße ändern mit Aspose.PSD für Java – Formen zeichnen & Grundlegende Bildoperationen](/psd/java/basic-image-operations/)
 - [Rechteck in einer PSD mit Aspose.PSD für Java zeichnen und speichern](/psd/java/basic-image-operations/simple-drawing/)
 - [Signatur zum Bild hinzufügen – Bild auf Leinwand zeichnen mit Aspose.PSD für Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

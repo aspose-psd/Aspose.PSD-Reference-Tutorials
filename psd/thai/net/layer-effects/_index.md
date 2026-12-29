@@ -7,10 +7,6 @@ weight: 29
 url: /th/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์เลเยอร์
 
 ## การแนะนำ
@@ -60,9 +56,3 @@ url: /th/net/layer-effects/
 เรียนรู้วิธีปรับความทึบของเอฟเฟกต์เงาใน Aspose.PSD สำหรับ .NET ด้วยบทช่วยสอนที่ครอบคลุมนี้
 ### [การทำงานกับโหมดผสมผสานใน Aspose.PSD สำหรับ .NET](./working-with-blend-modes/)
 สำรวจพลังของโหมดผสมผสานใน Aspose.PSD สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้โหมดผสมผสานต่างๆ พร้อมตัวอย่างทีละขั้นตอน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

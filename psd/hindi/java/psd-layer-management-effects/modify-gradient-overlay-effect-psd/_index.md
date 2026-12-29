@@ -17,10 +17,6 @@ url: /hi/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रेडिएंट ओवरले जावा संशोधित करें – PSD में ग्रेडिएंट ओवरले प्रभाव को जावा का उपयोग करके संशोधित करें
 
 ## परिचय
@@ -193,10 +189,3 @@ Aspose.PSD for Java आपको विभिन्न प्रभाव ला
 **अंतिम अपडेट:** 2026-04-05  
 **परीक्षण किया गया:** Aspose.PSD for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /hu/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép elmosása Java-val az Aspose.PSD‑vel – Elmosási hatás hozzáadása
 
 ## Bevezetés
@@ -209,11 +205,3 @@ Az Aspose.PSD for Java egyszerűvé teszi a **blur image java** feladatokat. Ak�
 - [PSD konvertálása GIF‑re – Gaussian és Wiener szűrők alkalmazása színes képekre az Aspose.PSD for Java‑val](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Lépésről‑lépésre szűrő – Motion Wiener szűrők alkalmazása az Aspose.PSD for Java‑val](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Hogyan alkalmazzon gradient hatásokat az Aspose.PSD for Java‑ban](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

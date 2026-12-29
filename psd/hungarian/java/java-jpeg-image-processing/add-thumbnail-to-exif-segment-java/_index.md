@@ -50,10 +50,6 @@ url: /hu/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képméta bélyegkép hozzáadása az EXIF szegmenshez
 
 ## Bevezetés
@@ -153,11 +149,3 @@ A: Támogatásért látogassa meg az [Aspose.PSD forum](https://forum.aspose.com
 - [XMP metaadat létrehozása PSD fájlokban az Aspose.PSD for Java használatával](/psd/java/image-editing/create-xmp-metadata/)
 - [Kép átméretezése az Aspose.PSD for Java‑val – Alakzatok rajzolása és alap képműveletek](/psd/java/basic-image-operations/)
 - [Hogyan konvertáljunk PSD-t raszter képfájlformátumokra az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

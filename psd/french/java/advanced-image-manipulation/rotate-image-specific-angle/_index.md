@@ -76,10 +76,6 @@ url: /fr/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire pivoter une image à un angle spécifique avec Aspose.PSD pour Java
 
 Si vous devez **comment faire pivoter une image** de façon programmatique dans une application Java, Aspose.PSD for Java propose une API propre et haute performance qui se charge du travail lourd. Que vous construisiez un éditeur photo, génériez des miniatures ou prépariez des actifs pour un service web, faire pivoter une image d’un degré précis est une exigence courante. Dans ce tutoriel, nous parcourrons le processus complet — du chargement d’un fichier PSD à l’enregistrement du résultat pivoté — tout en soulignant les meilleures pratiques telles que la mise en cache et la gestion du fond.
@@ -219,8 +215,6 @@ R : Oui, visitez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour
 **Testé avec :** Aspose.PSD for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -230,8 +224,3 @@ image.save(destName, new JpegOptions());
 - [Mise à l'échelle d'image haute qualité avec le rééchantillonneur bicubique dans Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Redimensionner une image Java - Utilisation de l'énumération Resize Type dans Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Flouter une image Java avec Aspose.PSD – Ajouter un effet de flou](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

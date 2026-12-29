@@ -10,10 +10,6 @@ url: /id/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan Skala Abu-abu untuk Saluran Alpha di PSD - Java
 
 ## Pendahuluan
@@ -139,13 +135,6 @@ Selamat, Anda telah berhasil menggunakan Aspose.PSD untuk Java untuk **create PN
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## FAQ's
 

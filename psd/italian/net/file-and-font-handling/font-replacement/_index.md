@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituzione dei caratteri in Aspose.PSD per .NET
 
 ## Introduzione
@@ -100,9 +96,3 @@ A4: Sebbene l'esercitazione si concentri sul processo di sostituzione, è possib
 ### Q5: Aspose.PSD supporta la sostituzione dei caratteri per i livelli di testo con effetti di livello?
 
 A5: Sì, Aspose.PSD per .NET supporta la sostituzione dei caratteri per i livelli di testo con effetti di livello, garantendo una gestione completa dei caratteri.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

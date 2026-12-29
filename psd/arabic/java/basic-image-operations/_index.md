@@ -57,10 +57,6 @@ url: /ar/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم صورة Java – رسم الأشكال والعمليات الأساسية على الصورة
 
 ## مقدمة
@@ -141,17 +137,8 @@ Aspose.PSD يدعم **أكثر من 50 تنسيق إدخال وإخراج** (ب�
 **تم الاختبار مع:** Aspose.PSD for Java 24.11  
 **المؤلف:** Aspose
 
-
-
 ## دروس ذات صلة
 
 - [كيفية رسم الأشكال Java – عمليات الصورة الأساسية](/psd/java/basic-image-operations/)
 - [ضبط شفافية الطبقة ودعم أوضاع المزج في Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [التحقق من شفافية الصورة Java باستخدام Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

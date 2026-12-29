@@ -7,10 +7,6 @@ weight: 12
 url: /zh/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 创建 XMP 元数据
 
 ## 介绍
@@ -161,9 +157,3 @@ A3：Aspose.PSD 旨在处理各种尺寸的图像，确保您的项目具有可�
 ### Q5：我可以在哪里寻求与 Aspose.PSD 相关的问题的支持？
 
  A5：如需任何帮助或疑问，请访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh hình ảnh
 
 ## Giới thiệu
@@ -48,9 +44,3 @@ Khám phá sức mạnh của Aspose.PSD cho .NET với hướng dẫn từng b�
 Tìm hiểu cách làm mờ hình ảnh dễ dàng bằng Aspose.PSD cho .NET. Hướng dẫn từng bước để thao tác hình ảnh liền mạch trong các dự án C# của bạn.
 ### [Áp dụng Điều chỉnh Cân bằng Màu trong Aspose.PSD cho .NET](./color-balance-adjustment/)
 Dễ dàng nâng cao màu sắc hình ảnh PSD với tính năng Điều chỉnh Cân bằng Màu của Aspose.PSD cho .NET. Hãy làm theo hướng dẫn từng bước của chúng tôi để có kết quả tuyệt vời.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

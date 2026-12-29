@@ -48,10 +48,6 @@ url: /hu/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk képi vásznat és adjunk aláírást Java-ban
 
 ## Bevezetés
@@ -195,11 +191,3 @@ E lépések követésével megtanultad, **hogyan rajzolj képi vásznat és adj 
 - [Körvonal és mentés egy téglalapra PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Kép átméretezése az Aspose.PSD for Java‑val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Minta átfedés PSD: Effektek hozzáadása az Aspose.PSD for Java‑val](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

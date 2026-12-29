@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/psd-file-manipulation/animated-data-sections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में एनिमेटेड PSD हैंडलिंग में महारत हासिल करें
 
 ## परिचय
@@ -113,9 +109,3 @@ A4: .NET के लिए Aspose.PSD विभिन्न आकारों �
 ### प्रश्न 5: मैं अतिरिक्त समर्थन या सहायता कैसे प्राप्त कर सकता हूं?
 
  A5: हमारी वेबसाइट पर जाएँ[मंच](https://forum.aspose.com/c/psd/34) सामुदायिक सहायता के लिए या देखें[प्रलेखन](https://reference.aspose.com/psd/net/) विस्तृत जानकारी के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD에서 사진 필터 조정 레이어 관리 - Java
 
 ## 소개
@@ -158,10 +154,3 @@ Aspose.PSD는 PSD 파일을 생성, 편집 및 변환하기 위한 .NET 및 Java
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

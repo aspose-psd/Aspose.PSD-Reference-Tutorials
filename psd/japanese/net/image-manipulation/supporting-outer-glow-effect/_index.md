@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で外側のグロー効果をサポート
 
 ## 導入
@@ -120,9 +116,3 @@ A1: はい、Aspose.PSD は幅広い .NET フレームワークをサポート�
 ### Q5: Aspose.PSD for .NET を購入できますか?
 
  A5: はい、ライセンスオプションを検討して購入してください[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

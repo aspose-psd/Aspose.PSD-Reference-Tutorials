@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Rechtecken in Aspose.PSD für .NET
 
 ## Einführung
@@ -100,9 +96,3 @@ A4: Die Verwendung von 32 Bpp ermöglicht eine sattere Farbdarstellung und somit
 ### F5: Gibt es eine kostenlose Testversion für Aspose.PSD?
 
  A5: Ja, Sie können Aspose.PSD mit einer kostenlosen Testversion erkunden. Laden Sie es herunter[Hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

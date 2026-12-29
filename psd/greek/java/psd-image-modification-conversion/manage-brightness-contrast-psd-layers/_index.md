@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση Φωτεινότητας PSD Java – Διαχείριση Φωτεινότητας & Αντίθεσης
 
 ## Εισαγωγή
@@ -161,10 +157,3 @@ A: Μπορείτε να λάβετε υποστήριξη για το Aspose.PS
 **Τελευταία Ενημέρωση:** 2026-03-28  
 **Δοκιμάστηκε Με:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

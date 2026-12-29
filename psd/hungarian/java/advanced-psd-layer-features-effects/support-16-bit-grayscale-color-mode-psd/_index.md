@@ -73,10 +73,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-color
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportálja a PSD-t PNG formátumba 16‑bit szürkeárnyalatos színmóddal Java-ban
 
 ## Bevezetés
@@ -272,10 +268,3 @@ A: Licencet vásárolhat a [Aspose vásárlási oldalon](https://purchase.aspose
 - [PSD konvertálása PNG‑re meghatározott bitmélységgel az Aspose.PSD for Java használatával](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [PSD exportálása PNG‑re réteghatásokkal az Aspose.PSD for Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD mentése JPEG‑ként és RGB szín támogatása az Aspose.PSD Java használatával](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

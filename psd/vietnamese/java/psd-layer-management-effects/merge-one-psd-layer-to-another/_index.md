@@ -13,10 +13,6 @@ url: /vi/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Gộp một lớp PSD vào lớp khác
 
 ## Giới thiệu
@@ -145,10 +141,3 @@ Bằng cách thực hiện các bước trên, bạn đã học cách **merge PS
 **Cập nhật lần cuối:** 2026-04-03  
 **Kiểm tra với:** Aspose.PSD for Java (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

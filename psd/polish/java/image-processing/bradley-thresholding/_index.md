@@ -69,10 +69,6 @@ url: /pl/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak binarizować obraz w Javie przy użyciu progowania Bradley'a
 
 ## Wprowadzenie
@@ -196,15 +192,8 @@ A: Odwiedź [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) po pomoc społ
 **Testowano z:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Samouczek przetwarzania obrazu w Javie - Regulacja jasności obrazu przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak regulować gamma w przetwarzaniu obrazu w Javie przy użyciu Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Biblioteka przetwarzania obrazu w Javie: Odwrócenie warstwy przy użyciu Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

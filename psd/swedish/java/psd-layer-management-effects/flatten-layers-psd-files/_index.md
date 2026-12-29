@@ -14,10 +14,6 @@ url: /sv/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minska PSD-filens storlek genom att platta ut lager – Aspose.PSD Java
 
 ## Introduktion
@@ -160,9 +156,3 @@ A: Aspose.PSD tillåter att slå ihop vilka lager som helst oavsett deras ordnin
 **Senast uppdaterad:** 2026-04-03  
 **Testat med:** Aspose.PSD 24.11 för Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

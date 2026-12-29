@@ -53,10 +53,6 @@ url: /pl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać zaawansowaną manipulację obrazem w Aspose.PSD
 
 W tym kompleksowym przewodniku dowiesz się, jak używać **Aspose.PSD advanced image manipulation**, aby konwertować, edytować i eksportować pliki Photoshop programowo. Niezależnie od tego, czy celujesz w .NET czy Java, API pozwala automatyzować konwersję PSD‑do‑PNG, eksport JPEG, korekty jasności, dodawanie efektów warstw oraz generowanie PDF bez uruchamiania Photoshopa.
@@ -88,9 +84,8 @@ Aspose.PSD zachowuje 100 % oryginalnej wierności PSD, jednocześnie oferując
 - **Konwersja wsadowa** – przetwarzaj duże foldery PSD w nocy w celu archiwizacji lub migracji.  
 
 ## Samouczki Aspose.PSD dla .NET
-{{% alert color="primary" %}}
-Odkryj dynamiczny świat Aspose.PSD dla .NET poprzez nasze zwięzłe i pouczające samouczki. Zaprojektowane dla programistów na każdym poziomie, te samouczki oferują praktyczne wskazówki, jak wykorzystać możliwości Aspose.PSD w aplikacjach .NET. Od podstawowych koncepcji po zaawansowane techniki, zdobędziesz wgląd w efektywne przetwarzanie, manipulację i konwersję obrazów. Niezależnie od tego, czy jesteś doświadczonym profesjonalistą, czy nowicjuszem, te samouczki zapewniają prostą ścieżkę do opanowania Aspose.PSD, umożliwiając płynne integrowanie potężnych funkcji edycji obrazów w projektach .NET. Rozpocznij swoją podróż, aby podnieść rozwój .NET z Aspose.PSD już dziś!
-{{% /alert %}}
+> [!NOTE]
+> Odkryj dynamiczny świat Aspose.PSD dla .NET poprzez nasze zwięzłe i pouczające samouczki. Zaprojektowane dla programistów na każdym poziomie, te samouczki oferują praktyczne wskazówki, jak wykorzystać możliwości Aspose.PSD w aplikacjach .NET. Od podstawowych koncepcji po zaawansowane techniki, zdobędziesz wgląd w efektywne przetwarzanie, manipulację i konwersję obrazów. Niezależnie od tego, czy jesteś doświadczonym profesjonalistą, czy nowicjuszem, te samouczki zapewniają prostą ścieżkę do opanowania Aspose.PSD, umożliwiając płynne integrowanie potężnych funkcji edycji obrazów w projektach .NET. Rozpocznij swoją podróż, aby podnieść rozwój .NET z Aspose.PSD już dziś!
 
 These are links to some useful resources:
  
@@ -130,9 +125,8 @@ Utwórz konkretny efekt, np. `new DropShadowEffect()` lub `new OuterGlowEffect()
 Wywołaj `psdImage.Save("output.pdf", new PdfOptions())`. Konwersja zachowuje warstwy tekstu wektorowego, osadza profile ICC i tworzy PDF gotowy do druku, który odzwierciedla oryginalny układ.
 
 ## Samouczki Aspose.PSD dla Java
-{{% alert color="primary" %}}
-Rozpocznij kreatywną podróż z Aspose.PSD dla Java! Nasze kompleksowe samouczki obejmują wszystko, od opanowania zaawansowanych filtrów przetwarzania obrazu po odkrywanie tajników konwersji PSD i zgłębianie zawiłości projektowania graficznego. Podnoś swoje umiejętności krok po kroku, niezależnie od tego, czy zagłębiasz się w magię edycji obrazu, zaawansowaną manipulację, czy podstawowe operacje projektowania graficznego. Aspose.PSD umożliwia realizację Twoich kreatywnych wizji, czyniąc przetwarzanie obrazów w Javie ekscytującym i satysfakcjonującym doświadczeniem. Zanurz się w naszych samouczkach, odkrywaj możliwości i uwolnij pełny potencjał w świecie projektowania graficznego i manipulacji obrazem!
-{{% /alert %}}
+> [!NOTE]
+> Rozpocznij kreatywną podróż z Aspose.PSD dla Java! Nasze kompleksowe samouczki obejmują wszystko, od opanowania zaawansowanych filtrów przetwarzania obrazu po odkrywanie tajników konwersji PSD i zgłębianie zawiłości projektowania graficznego. Podnoś swoje umiejętności krok po kroku, niezależnie od tego, czy zagłębiasz się w magię edycji obrazu, zaawansowaną manipulację, czy podstawowe operacje projektowania graficznego. Aspose.PSD umożliwia realizację Twoich kreatywnych wizji, czyniąc przetwarzanie obrazów w Javie ekscytującym i satysfakcjonującym doświadczeniem. Zanurz się w naszych samouczkach, odkrywaj możliwości i uwolnij pełny potencjał w świecie projektowania graficznego i manipulacji obrazem!
 
 These are links to some useful resources:
 
@@ -181,10 +175,3 @@ O: API obsługuje także TIFF, BMP, GIF i WebP, dając elastyczność w szerokim
 **Ostatnia aktualizacja:** 2026-12-23  
 **Testowano z:** Aspose.PSD 24.11 dla .NET / Aspose.PSD 24.11 dla Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

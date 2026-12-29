@@ -34,10 +34,6 @@ url: /ko/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스레드 안전 스트림 Java – Aspose.PSD와 루트 동기화
 
 ## 소개
@@ -167,15 +163,8 @@ A5: 임시 라이선스를 받으려면 [here](https://purchase.aspose.com/tempo
 **테스트 환경:** Aspose.PSD for Java (latest release)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용한 스트림에서 이미지 로드](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Aspose.PSD for Java를 사용한 스트림에 이미지 저장](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java에서 스트림을 사용해 이미지 생성](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

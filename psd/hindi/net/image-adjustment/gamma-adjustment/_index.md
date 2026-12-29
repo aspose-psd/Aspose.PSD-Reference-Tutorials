@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में गामा समायोजन लागू करना
 
 ## परिचय
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### प्रश्न 5: क्या मुझे अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: यदि आवश्यक हो, तो आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像を簡単にサイズ変更する
 
 ## 導入
@@ -95,9 +91,3 @@ A3: はい、購入前に Aspose.PSD for .NET の一時ライセンスを取得�
 ### Q5: Aspose.PSD for .NET のサポートを受けるには、どうすればいいですか? また、コミュニティに参加するにはどうすればよいですか?
 
  A5: 訪問[Aspose.PSD for .NET フォーラム](https://forum.aspose.com/c/psd/34)コミュニティのサポートとディスカッションのため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

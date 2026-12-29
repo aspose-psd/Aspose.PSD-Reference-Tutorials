@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中模糊图像
 
 ## 介绍
@@ -103,9 +99,3 @@ A4：当然！Aspose.PSD 提供了一套全面的功能，包括调整大小、�
 ### Q5：我可以在哪里寻求帮助或联系 Aspose.PSD 社区？
 
  A5：如有任何疑问或讨论，请访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

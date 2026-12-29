@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicación de filtros de mediana y Wiener en imágenes en color con Aspose.PSD para .NET
 
 ## Introducción
@@ -101,9 +97,3 @@ R2: Puede implementar bloques try-catch para manejar las excepciones que pueden 
 ### P5: ¿Cómo obtengo una licencia temporal para Aspose.PSD?
 
  R5: Puede obtener una licencia temporal de[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

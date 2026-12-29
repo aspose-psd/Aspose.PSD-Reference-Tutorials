@@ -57,10 +57,6 @@ url: /ko/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 이미지 그레이스케일 변환 방법
 
 ## 소개
@@ -185,13 +181,6 @@ A: Aspose.PSD 포럼 [here](https://forum.aspose.com/c/psd/34)를 방문하십�
 - [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 포맷으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD를 사용한 Java 이미지 처리에서 감마 조정 방법](/psd/java/advanced-techniques/adjust-gamma/)
 - [이미지 처리 Java 라이브러리: Aspose.PSD를 사용한 레이어 반전](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

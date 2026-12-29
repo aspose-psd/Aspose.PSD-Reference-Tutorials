@@ -83,10 +83,6 @@ url: /es/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar superposición de patrón en PSD con Aspose.PSD para Java
 
 Si necesita **agregar superposición de patrón** a archivos Photoshop (PSD) desde una aplicación Java, Aspose.PSD para Java hace que la tarea sea sencilla. En este tutorial aprenderá cómo cargar un PSD, editar sus configuraciones de superposición de patrón y guardar el resultado, todo con código claro y listo para producción. Al final comprenderá por qué las superposiciones de patrón son útiles para la marca, la creación de texturas y la generación dinámica de imágenes.
@@ -280,11 +276,3 @@ A: Sí, una licencia temporal está disponible a través de la [página de licen
 - [Superposición de patrón PSD: Agregar efectos con Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aplicar una superposición de color y establecer opacidad en Java con Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Cómo agregar relleno: Agregar capa de relleno de color a archivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

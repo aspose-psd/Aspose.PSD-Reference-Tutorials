@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementando ajuste de brilho em Aspose.PSD para .NET
 
 ## Introdução
@@ -103,9 +99,3 @@ Aspose.PSD for .NET simplifica o processo de implementação de ajustes de brilh
 ### P5: Como obtenho uma licença temporária do Aspose.PSD para .NET?
 
  A5: Você pode adquirir uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

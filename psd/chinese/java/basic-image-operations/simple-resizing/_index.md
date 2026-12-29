@@ -57,10 +57,6 @@ url: /zh/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 进行简单缩放 – Java 图像处理库
 
 ## 介绍
@@ -201,10 +197,3 @@ image.save(destName, new JpegOptions());
 - [在 Aspose.PSD for Java 中使用 Resize Type 枚举进行 Java 图像缩放](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [在 Aspose.PSD for Java 中使用双三次重采样器进行高质量图像缩放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为 PNG 并按比例缩放](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

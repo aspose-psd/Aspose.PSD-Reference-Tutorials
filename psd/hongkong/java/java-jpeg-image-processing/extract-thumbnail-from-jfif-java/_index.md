@@ -69,10 +69,6 @@ url: /zh-hant/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 JFIF 提取縮圖
 
 ## 介紹
@@ -198,11 +194,3 @@ A: 此函式庫為純 Java，能在 Windows、macOS 與 Linux 上執行，且不
 - [Java JPEG 圖像處理](/psd/java/java-jpeg-image-processing/)
 - [使用 Aspose.PSD for Java 重新調整圖像 – 繪製形狀與基本圖像操作](/psd/java/basic-image-operations/)
 - [如何使用 Aspose.PSD 執行簡易縮放 – Java 圖像操作函式庫](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

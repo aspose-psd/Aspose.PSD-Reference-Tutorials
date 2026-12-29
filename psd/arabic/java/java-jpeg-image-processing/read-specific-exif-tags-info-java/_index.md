@@ -66,10 +66,6 @@ url: /ar/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة معلومات وسوم EXIF المحددة في Java باستخدام Aspose (asp)
 
 ## مقدمة
@@ -185,11 +181,3 @@ if (image.getImageResources()[i] instanceof ThumbnailResource) {
 - [قراءة وتعديل وسوم Jpeg Exif Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [معالجة صور Jpeg في Java](/psd/java/java-jpeg-image-processing/)
 - [كيفية تدوير الصورة بزاوية محددة باستخدام Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

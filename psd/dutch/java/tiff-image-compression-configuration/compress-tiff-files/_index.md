@@ -7,10 +7,6 @@ weight: 10
 url: /nl/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprimeer TIFF-bestanden met Aspose.PSD voor Java
 
 ## Invoering
@@ -148,9 +144,3 @@ Aspose.PSD voor Java verwerkt voornamelijk PSD-bestanden, maar biedt uitgebreide
 ### Hoe beïnvloedt grijswaardencompressie de beeldkwaliteit?
 
 Grijswaardencompressie vermindert het aantal kleuren in de afbeelding, wat kan leiden tot een vermindering van de visuele details. Voor bepaalde soorten afbeeldingen is deze afweging echter minimaal en kan deze resulteren in een aanzienlijke verkleining van de bestandsgrootte.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

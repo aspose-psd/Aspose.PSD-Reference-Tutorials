@@ -15,10 +15,6 @@ url: /ko/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그라디언트 오버레이 Java 수정 – PSD에서 Java를 사용한 그라디언트 오버레이 효과 수정
 
 ## 소개
@@ -197,10 +193,3 @@ A: 테스트에는 무료 평가 라이선스로 충분하지만, 프로덕션 �
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.PSD for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

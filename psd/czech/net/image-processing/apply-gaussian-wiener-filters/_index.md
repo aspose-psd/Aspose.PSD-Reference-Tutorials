@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití Gaussových a Wienerových filtrů v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -116,10 +112,3 @@ A2: Velikost poloměru určuje oblast, na které filtr působí, zatímco hodnot
 ### Q5: Je k dispozici bezplatná zkušební verze Aspose.PSD?
 
  A5: Ano, můžete prozkoumat funkce Aspose.PSD stažením souboru[zkušební verze zdarma](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

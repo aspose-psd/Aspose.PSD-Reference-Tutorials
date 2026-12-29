@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल सहेजना और निर्यात करना
 
 ## परिचय
@@ -38,9 +34,3 @@ url: /hi/net/file-saving-and-exporting/
 .NET के लिए Aspose.PSD की शक्ति का अन्वेषण करें और जानें कि छवियों को आसानी से स्ट्रीम में कैसे सहेजा जाए। सहज एकीकरण के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [.NET के लिए Aspose.PSD में सेव इमेज वर्कर के साथ कार्य करना](./save-image-worker/)
 .NET के सेव इमेज वर्कर के लिए Aspose.PSD का उपयोग करना सीखें, ताकि रुकावट से निपटने के साथ सहज छवि प्रारूप रूपांतरण किया जा सके।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /de/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD in PNG konvertieren und Vektor-Maske in Java erstellen – Vmsk-Ressource in PSD-Dateien
 
 ## Einleitung
@@ -248,11 +244,3 @@ A: Eine kostenlose Evaluationslizenz funktioniert für Entwicklung und Tests. F�
 - [PSD nach PNG exportieren mit Ebenenmasken‑Unterstützung in Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Wie man PSD zu PNG konvertiert und proportional skaliert mit Aspose.PSD für Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [PSD zu PNG konvertieren mit Farbüberlagerung – Aspose.PSD für Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

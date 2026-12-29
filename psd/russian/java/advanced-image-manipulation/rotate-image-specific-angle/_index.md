@@ -75,10 +75,6 @@ url: /ru/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как повернуть изображение на определённый угол с помощью Aspose.PSD для Java
 
 Если вам нужно **как повернуть изображение** программно в Java‑приложении, Aspose.PSD for Java предлагает чистый, высокопроизводительный API, который берёт на себя всю тяжёлую работу. Независимо от того, создаёте ли вы фоторедактор, генерируете миниатюры или готовите ресурсы для веб‑сервиса, вращение изображения на точный угол — обычная задача. В этом руководстве мы пройдём весь процесс — от загрузки PSD‑файла до сохранения повернутого результата — с акцентом на лучшие практики, такие как кэширование и работа с фоном.
@@ -216,8 +212,6 @@ A: Да, посетите [Aspose.PSD forum](https://forum.aspose.com/c/psd/34),
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -227,8 +221,3 @@ image.save(destName, new JpegOptions());
 - [Масштабирование изображения высокого качества с бикубическим ресемплером в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Изменение размера изображения Java — использование перечисления Resize Type в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Размытие изображения Java с Aspose.PSD — добавить эффект размытия](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /vi/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo kiểu cho các phần văn bản trong tệp PSD bằng Java
 
 ## Giới thiệu
@@ -183,9 +179,3 @@ Mặc dù không được hỗ trợ trực tiếp nhưng bạn có thể đạt
 
 ### Có bất kỳ hạn chế nào về số lượng phần văn bản hoặc ký tự có thể được xử lý không?
 Những hạn chế thực tế phụ thuộc vào tài nguyên hệ thống và độ phức tạp của tệp PSD. Tuy nhiên, Aspose.PSD cho Java được thiết kế để xử lý các tệp PSD lớn một cách hiệu quả.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /vi/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thư viện chỉnh sửa ảnh Java: Cắt ảnh Java với Aspose.PSD
 
 ## Giới thiệu
@@ -178,8 +174,6 @@ A5: Có, bạn có thể khám phá Aspose.PSD với bản dùng thử miễn ph
 **Được kiểm tra với:** Aspose.PSD for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -189,8 +183,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Cách xoay ảnh 270 độ với Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Cách điều chỉnh Gamma trong xử lý ảnh Java với Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /ar/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية مائلة – تعديل وتحويل صور PSD
 
 ## مقدمة
@@ -163,10 +159,3 @@ A: جميع الإصدارات الحديثة (2023‑2025) تدعم Java 8+،
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.PSD 24.11 for Java  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

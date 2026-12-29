@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中新增漸層效果
 
 ## 介紹
@@ -154,9 +150,3 @@ A3：是的，您可以透過下載免費試用版來探索 Aspose.PSD for .NET 
 ### Q5：哪裡可以購買 Aspose.PSD for .NET？
 
 A5：您可以從以下網站購買該庫：[Aspose.PSD for .NET 購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

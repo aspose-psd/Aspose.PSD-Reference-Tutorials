@@ -7,10 +7,6 @@ weight: 15
 url: /tr/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.PSD'de Görüntüyü Dikdörtgenle Kırp
 
 ## giriiş
@@ -111,9 +107,3 @@ Cevap1: Evet, Aspose.PSD for Java, çeşitli Java çerçeveleriyle entegre edile
 ### S5: Aspose.PSD for Java'da kırpma için desteklenen görüntü formatları nelerdir?
 
 Cevap5: Aspose.PSD for Java, PSD, PNG, JPEG ve daha fazlasını içeren çeşitli görüntü formatlarını destekler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

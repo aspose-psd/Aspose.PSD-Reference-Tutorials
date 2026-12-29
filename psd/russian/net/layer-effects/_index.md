@@ -7,10 +7,6 @@ weight: 29
 url: /ru/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффекты слоя
 
 ## Введение
@@ -60,9 +56,3 @@ url: /ru/net/layer-effects/
 Узнайте, как настроить непрозрачность эффекта тени в Aspose.PSD для .NET, с помощью этого подробного руководства.
 ### [Работа с режимами наложения в Aspose.PSD для .NET](./working-with-blend-modes/)
 Исследуйте возможности режимов наложения в Aspose.PSD для .NET. В этом уроке вы научитесь применять различные режимы наложения с пошаговыми примерами.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

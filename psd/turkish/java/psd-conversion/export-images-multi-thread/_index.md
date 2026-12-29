@@ -11,10 +11,6 @@ url: /tr/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çok İş Parçacıklı Görüntü Dışa Aktarma Öğreticisi – Aspose.PSD for Java  
 
 Java uygulamanızın görüntü dışa aktarma yeteneklerini çok iş parçacıklı bir ortamda geliştirirken **geçici dosyaları silmeyi** mi arıyorsunuz? Aspose.PSD for Java, **PSD'yi rastera dönüştürmeyi**, **save pixels java** ile çalışmayı ve dosya sisteminizi düzenli tutmayı kolaylaştırır. Bu öğreticide, görüntüleri nasıl dışa aktaracağınızı, iş parçacıklarını güvenli bir şekilde yöneteceğinizi ve kalan dosyaları otomatik olarak nasıl temizleyeceğinizi gösteren eksiksiz, üretim‑hazır bir örnek üzerinden ilerleyeceğiz.
@@ -141,10 +137,3 @@ Bu öğreticide, Aspose.PSD for Java ile **çok iş parçacıklı** bir ortamda 
 **Son Güncelleme:** 2026-03-21  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

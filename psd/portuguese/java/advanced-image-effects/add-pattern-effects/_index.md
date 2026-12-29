@@ -83,10 +83,6 @@ url: /pt/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar sobreposição de padrão em PSD com Aspose.PSD para Java
 
 Se você precisa **adicionar sobreposição de padrão** a arquivos Photoshop (PSD) a partir de uma aplicação Java, o Aspose.PSD para Java torna a tarefa simples. Neste tutorial você aprenderá como carregar um PSD, editar suas configurações de sobreposição de padrão e salvar o resultado — tudo com código claro e pronto para produção. Ao final, você entenderá por que as sobreposições de padrão são úteis para branding, criação de texturas e geração dinâmica de imagens.
@@ -280,11 +276,3 @@ A: Sim, uma licença temporária está disponível na [página de licença tempo
 - [Sobreposição de Padrão PSD: Adicionar Efeitos com Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aplicar uma Sobreposição de Cor e Definir Opacidade em Java com Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Como Adicionar Preenchimento: Adicionar Camada de Preenchimento de Cor a Arquivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

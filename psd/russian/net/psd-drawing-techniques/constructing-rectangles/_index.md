@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Построение прямоугольников в Aspose.PSD для .NET
 
 ## Введение
@@ -100,9 +96,3 @@ A4: Использование разрешения 32 бит на пиксел�
 ### Вопрос 5: Существует ли бесплатная пробная версия Aspose.PSD?
 
  О5: Да, вы можете изучить Aspose.PSD с помощью бесплатной пробной версии. Загрузите это[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
