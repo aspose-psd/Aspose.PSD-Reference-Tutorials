@@ -181,9 +181,9 @@ Seguendo questi passaggi hai imparato **come disegnare una tela di immagine e ag
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-24  
+**Testato con:** Aspose.PSD for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

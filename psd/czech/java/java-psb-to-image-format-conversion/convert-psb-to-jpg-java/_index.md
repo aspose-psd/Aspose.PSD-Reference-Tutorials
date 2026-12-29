@@ -112,6 +112,6 @@ Gratulujeme! Právě jste se naučili, jak **convert psb jpg java** pomocí Aspo
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-27  
+**Testováno s:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

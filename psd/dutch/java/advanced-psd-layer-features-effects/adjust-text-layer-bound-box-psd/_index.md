@@ -201,9 +201,9 @@ Ja! Download een gratis proefversie van de [Aspose website](https://releases.asp
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-28  
+**Getest met:** Aspose.PSD for Java (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

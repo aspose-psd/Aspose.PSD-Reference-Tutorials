@@ -165,9 +165,9 @@ Most már rendelkezik egy teljes, vég‑től‑végig példával arra, **hogyan
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-28  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

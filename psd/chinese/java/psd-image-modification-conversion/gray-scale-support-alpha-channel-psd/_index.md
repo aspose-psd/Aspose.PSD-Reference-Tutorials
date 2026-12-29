@@ -142,6 +142,6 @@ A temporary license removes evaluation limits; otherwise, the free trial works b
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.PSD 24.12 for Java  
+**作者：** Aspose  

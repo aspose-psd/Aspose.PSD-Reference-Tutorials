@@ -127,6 +127,6 @@ A: You can apply for a temporary license [here](https://purchase.aspose.com/temp
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-07  
+**테스트 환경:** Aspose.PSD latest version (Java)  
+**작성자:** Aspose  

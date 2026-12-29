@@ -99,6 +99,6 @@ Aspose.PSD for Java는 뛰어난 성능과 안정적인 지원을 바탕으로 P
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-27  
+**테스트 환경:** Aspose.PSD for Java 24.12 (latest)  
+**작성자:** Aspose  

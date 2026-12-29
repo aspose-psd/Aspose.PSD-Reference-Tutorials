@@ -199,9 +199,9 @@ Anda kini telah melihat alur kerja lengkap **save psd as png** di Java—dari me
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-06  
+**Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

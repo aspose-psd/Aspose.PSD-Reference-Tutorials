@@ -134,6 +134,6 @@ A: हाँ, आप [Aspose.PSD रेफ़रेंस पेज](https://ref
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest)  
+**लेखक:** Aspose  

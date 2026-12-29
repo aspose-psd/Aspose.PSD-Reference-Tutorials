@@ -150,9 +150,9 @@ Durch die Nutzung des integrierten Floyd‑Steinberg‑Dithering von Aspose.PSD 
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-17  
+**Getestet mit:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

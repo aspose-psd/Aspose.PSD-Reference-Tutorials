@@ -150,6 +150,6 @@ Most már megtanulta, hogyan **hozzon létre képi vízjelet** egy PSD fájlban 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose  

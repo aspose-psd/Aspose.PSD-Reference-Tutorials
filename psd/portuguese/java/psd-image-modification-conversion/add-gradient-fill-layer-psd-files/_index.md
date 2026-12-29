@@ -202,6 +202,6 @@ O método `fillLayer.update()` aplica as alterações à camada de preenchimento
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-03-23  
+**Testado com:** Aspose.PSD for Java 24.11 (latest)  
+**Autor:** Aspose

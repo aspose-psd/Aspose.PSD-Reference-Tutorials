@@ -156,9 +156,9 @@ Sammanfattningsvis erbjuder Aspose.PSD for Java en kraftfull lösning för att a
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-18  
+**Testad med:** Aspose.PSD for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

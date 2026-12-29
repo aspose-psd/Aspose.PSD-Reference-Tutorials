@@ -124,6 +124,6 @@ Je weet nu hoe je **PSD opslaan als PNG** kunt doen terwijl je alle artistieke l
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-23  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose  

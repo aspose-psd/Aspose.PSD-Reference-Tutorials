@@ -188,9 +188,9 @@ Genom att följa den här guiden vet du nu **hur man skapar bild**‑filer med k
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-08  
+**Testad med:** Aspose.PSD for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

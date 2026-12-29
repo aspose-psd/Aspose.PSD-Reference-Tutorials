@@ -205,9 +205,9 @@ Ezeknek a lépéseknek a követésével **java read image metadata**-t tudsz kio
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-03  
+**Tesztelve:** Aspose.PSD for Java 24.5  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

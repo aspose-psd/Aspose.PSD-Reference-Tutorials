@@ -205,9 +205,9 @@ A: Die Klassen `LengthRecord` und `PathOperations` sind seit Aspose.PSD 20.10 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-23  
+**Getestet mit:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

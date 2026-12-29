@@ -232,6 +232,6 @@ im.save(psdPath);
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-22  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose  

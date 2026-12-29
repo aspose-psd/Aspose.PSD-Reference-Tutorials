@@ -136,8 +136,8 @@ Java でプログラム的に Photoshop ドキュメントに **fill を追加�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者:** Aspose  
 
 ---

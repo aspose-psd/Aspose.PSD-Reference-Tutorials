@@ -168,9 +168,9 @@ Ukończyłeś pełny **samouczek przetwarzania obrazów w Javie**, który pokazu
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

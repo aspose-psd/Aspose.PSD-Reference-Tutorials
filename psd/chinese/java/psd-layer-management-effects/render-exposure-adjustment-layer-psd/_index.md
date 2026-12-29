@@ -171,6 +171,6 @@ A: Aspose.PSD 通过相应的 `*Options` 类支持 JPEG、BMP、TIFF 以及其�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-04-05  
+**测试环境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose  

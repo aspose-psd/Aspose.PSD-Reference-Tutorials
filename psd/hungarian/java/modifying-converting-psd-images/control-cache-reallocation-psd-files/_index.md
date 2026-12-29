@@ -170,6 +170,6 @@ A cache újraelosztásának vezérlése a **create PSD image java** alkalmazáso
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-13  
+**Tesztelve:** Aspose.PSD for Java (latest release)  
+**Szerző:** Aspose  

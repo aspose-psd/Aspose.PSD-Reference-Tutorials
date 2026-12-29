@@ -158,6 +158,6 @@ Artık Java ile **görüntüyü PSD olarak kaydetmeyi**, **PSD renk modunu ayarl
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-23  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

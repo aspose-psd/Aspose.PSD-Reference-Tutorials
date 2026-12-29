@@ -198,9 +198,9 @@ A: Camadas de ajuste são rasterizadas durante o carregamento, portanto os filtr
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

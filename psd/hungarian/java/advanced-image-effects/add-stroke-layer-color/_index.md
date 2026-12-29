@@ -233,9 +233,9 @@ A: Természetesen! Szerezz egy [free trial](https://releases.aspose.com/) verzi�
 **Q: Hol szerezhetek ideiglenes licencet az Aspose.PSD-hez?**  
 A: Szerezd be a [temporary license](https://purchase.aspose.com/temporary-license/)‑t a könyvtár fejlesztői környezetben történő értékeléshez.
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-24  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

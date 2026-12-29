@@ -143,6 +143,6 @@ Agora você viu como é fácil **adicionar texto a PSD** em tempo de execução 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-03-07  
+**Testado com:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose

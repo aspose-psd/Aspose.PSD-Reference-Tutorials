@@ -113,6 +113,6 @@ A: Да, вы можете регулировать качество вывод�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-27  
+**Тестировано с:** Aspose.PSD for Java 24.12  
+**Автор:** Aspose  

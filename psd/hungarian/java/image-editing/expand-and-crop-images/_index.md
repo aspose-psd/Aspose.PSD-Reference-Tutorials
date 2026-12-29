@@ -174,9 +174,9 @@ A5: Yes, you can explore Aspose.PSD with a free trial. Download it [here](https:
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  
 
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);

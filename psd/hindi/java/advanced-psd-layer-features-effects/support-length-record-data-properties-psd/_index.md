@@ -205,9 +205,9 @@ psdImage.dispose();
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-23  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

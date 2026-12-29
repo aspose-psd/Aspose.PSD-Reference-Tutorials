@@ -170,6 +170,6 @@ Controlar a realocação de cache enquanto você **create PSD image java** aplic
 
 ---
 
-**Last Updated:** 2026-03-13  
+**Última atualização:** 2026-03-13  
 **Testado com:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Autor:** Aspose  

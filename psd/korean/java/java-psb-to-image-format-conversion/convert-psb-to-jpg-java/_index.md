@@ -112,6 +112,6 @@ A: 네, `JpegOptions` 객체의 `Quality` 속성을 설정하면 JPG 출력 품�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-27  
+**테스트 환경:** Aspose.PSD for Java 24.12  
+**작성자:** Aspose  

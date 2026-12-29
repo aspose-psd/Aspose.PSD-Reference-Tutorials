@@ -176,9 +176,9 @@ Door deze gids te volgen weet je nu hoe je **laagdoorzichtigheid instelt**, de a
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

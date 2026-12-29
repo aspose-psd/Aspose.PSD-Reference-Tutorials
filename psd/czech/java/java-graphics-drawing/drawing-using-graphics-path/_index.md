@@ -189,9 +189,9 @@ Po přečtení tohoto průvodce nyní víte **jak vytvořit obrázek** s komplex
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-08  
+**Testováno s:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

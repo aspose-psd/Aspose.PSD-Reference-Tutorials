@@ -173,9 +173,9 @@ A: Sí, puedes descargar una [prueba gratuita](https://releases.aspose.com/) par
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-10-08  
+**Probado con:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -128,6 +128,6 @@ Ahora has aprendido cómo **convertir psd a png** mientras controlas la profundi
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-18  
+**Probado con:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

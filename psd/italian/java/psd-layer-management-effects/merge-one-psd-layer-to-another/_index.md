@@ -138,6 +138,6 @@ Seguendo questi passaggi hai imparato a **unire i livelli PSD usando aspose psd 
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-03  
+**Testato con:** Aspose.PSD for Java (latest)  
+**Autore:** Aspose  

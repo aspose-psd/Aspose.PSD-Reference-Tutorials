@@ -212,9 +212,9 @@ image.save(outpath, saveOptions);
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-08  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

@@ -156,9 +156,9 @@ Podsumowując, użycie Aspose.PSD for Java zapewnia potężne rozwiązanie do au
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-18  
+**Testowano z:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

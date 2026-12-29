@@ -129,6 +129,6 @@ psdImage.save(dataDir + "SpecifyBitDepth_out.png", options);
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-18  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose  

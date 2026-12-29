@@ -189,9 +189,9 @@ Je hebt nu een volledige, productie‑klare workflow voor **ai to pdf conversion
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-22  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

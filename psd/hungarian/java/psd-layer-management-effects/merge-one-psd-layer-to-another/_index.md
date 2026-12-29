@@ -138,6 +138,6 @@ Ezekkel a lépésekkel megtanultad, hogyan **egyesíts PSD rétegeket aspose psd
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-03  
+**Tesztelve:** Aspose.PSD for Java (latest)  
+**Szerző:** Aspose  

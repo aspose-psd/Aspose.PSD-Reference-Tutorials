@@ -198,9 +198,9 @@ A: Justeringslager rasteriseras vid inläsning, så filter fungerar på den slut
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD för Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-17  
+**Testad med:** Aspose.PSD för Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

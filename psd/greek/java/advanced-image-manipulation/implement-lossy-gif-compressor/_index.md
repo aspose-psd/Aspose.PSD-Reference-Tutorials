@@ -188,9 +188,9 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη από τ�
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-29  
+**Δοκιμή με:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

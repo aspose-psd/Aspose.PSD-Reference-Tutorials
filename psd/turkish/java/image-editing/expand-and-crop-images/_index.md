@@ -173,9 +173,9 @@ A5: Evet, Aspose.PSD'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. İndir
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-08  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose  
 
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);

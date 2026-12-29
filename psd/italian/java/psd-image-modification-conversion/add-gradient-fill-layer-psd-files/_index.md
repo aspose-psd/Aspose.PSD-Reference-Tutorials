@@ -200,6 +200,6 @@ A: È richiesta una licenza valida di Aspose.PSD per le distribuzioni in produzi
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-23  
+**Testato con:** Aspose.PSD for Java 24.11 (latest)  
+**Autore:** Aspose

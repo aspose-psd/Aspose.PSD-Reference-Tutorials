@@ -265,9 +265,9 @@ A: Αν και το Aspose.PSD δεν διαχειρίζεται άμεσα anim
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-18  
+**Δοκιμή με:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.psd.Color;

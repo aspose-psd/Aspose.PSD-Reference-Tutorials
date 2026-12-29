@@ -264,9 +264,9 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **cre
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-03  
+**Testé avec :** Aspose.PSD for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

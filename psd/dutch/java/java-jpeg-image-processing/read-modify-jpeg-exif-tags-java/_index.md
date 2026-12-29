@@ -205,9 +205,9 @@ Door deze stappen te volgen kun je **java read image metadata** van elke JPEG le
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-03  
+**Getest met:** Aspose.PSD for Java 24.5  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

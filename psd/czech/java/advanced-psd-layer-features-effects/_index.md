@@ -159,6 +159,6 @@ Naučte se použít vlastní načítač surových dat v souborech PSD s Javou! T
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-04  
+**Testováno s:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose

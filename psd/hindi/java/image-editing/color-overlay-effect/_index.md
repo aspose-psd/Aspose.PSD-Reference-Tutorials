@@ -195,9 +195,9 @@ A: हाँ, निर्णय लेने से पहले [free trial](h
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-28  
+**परीक्षित संस्करण:** Aspose.PSD 24.11 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

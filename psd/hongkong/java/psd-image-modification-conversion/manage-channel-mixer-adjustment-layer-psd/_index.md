@@ -156,6 +156,6 @@ Aspose.PSD for Java 是一套函式庫，讓開發者在不安裝 Photoshop 的�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java latest version  
-**Author:** Aspose  
+**最後更新：** 2026-03-31  
+**測試環境：** Aspose.PSD for Java latest version  
+**作者：** Aspose  

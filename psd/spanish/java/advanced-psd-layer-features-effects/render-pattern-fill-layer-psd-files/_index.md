@@ -303,9 +303,9 @@ A: Puedes obtener el `IPatternFillSettings` actual de un `FillLayer` y clonar su
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Última actualización:** 2026-07-22  
+**Probado con:** Aspose.PSD for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

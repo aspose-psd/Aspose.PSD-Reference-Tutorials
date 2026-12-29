@@ -205,9 +205,9 @@ Postępując zgodnie z tymi krokami, możesz **java read image metadata** z dowo
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-03  
+**Testowano z:** Aspose.PSD for Java 24.5  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

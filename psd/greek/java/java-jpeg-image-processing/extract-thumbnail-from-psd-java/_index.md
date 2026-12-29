@@ -154,9 +154,9 @@ A: Ναι, το Aspose.PSD μπορεί να χρησιμοποιηθεί τόσ
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-03  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 

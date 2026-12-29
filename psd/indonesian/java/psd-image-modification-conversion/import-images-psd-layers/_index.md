@@ -144,6 +144,6 @@ A: Anda dapat membeli lisensi dengan mengunjungi [halaman pembelian Aspose](http
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-26  
+**Diuji Dengan:** Aspose.PSD for Java (latest release)  
+**Penulis:** Aspose  

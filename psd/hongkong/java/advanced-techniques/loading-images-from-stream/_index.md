@@ -152,9 +152,9 @@ A: 前往 [購買頁面](https://purchase.aspose.com/buy) 取得 Aspose.PSD for 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-05-29  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

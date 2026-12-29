@@ -157,6 +157,6 @@ Je hebt zojuist geleerd **hoe je PSD**‑bestanden maakt met een geïndexeerde k
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-15  
+**Getest met:** Aspose.PSD for Java 24.12 (latest)  
+**Auteur:** Aspose  

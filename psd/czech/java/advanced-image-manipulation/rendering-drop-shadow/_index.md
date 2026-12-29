@@ -225,9 +225,9 @@ Nyní víte, jak **save psd as png**, **export png with alpha**, **convert psd t
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-04  
+**Testováno s:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

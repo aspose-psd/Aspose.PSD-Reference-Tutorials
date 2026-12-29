@@ -233,9 +233,9 @@ Je hebt nu een volledige, productie‑klare workflow voor **hoe linked layers PS
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-23  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -144,6 +144,6 @@ A licencet a [Aspose vásárlási oldalán](https://purchase.aspose.com/buy) sze
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-26  
+**Tesztelve:** Aspose.PSD for Java (latest release)  
+**Szerző:** Aspose  

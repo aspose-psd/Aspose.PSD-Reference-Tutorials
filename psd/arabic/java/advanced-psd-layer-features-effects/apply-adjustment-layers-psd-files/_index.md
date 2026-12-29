@@ -218,9 +218,9 @@ img.save(exportPath2);
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-22  
+**تم الاختبار مع:** Aspose.PSD Java API (latest version)  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

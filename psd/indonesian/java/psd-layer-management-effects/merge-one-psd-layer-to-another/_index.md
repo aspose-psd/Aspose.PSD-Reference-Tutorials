@@ -138,6 +138,6 @@ Dengan mengikuti langkah‑langkah ini Anda telah belajar cara **menggabungkan l
 
 ---
 
-**Last Updated:** 2026-04-03  
+**Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
+**Penulis:** Aspose  

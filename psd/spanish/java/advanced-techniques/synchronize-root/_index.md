@@ -153,9 +153,9 @@ A5: Para obtener una licencia temporal, visite [aquí](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-06-08  
+**Probado con:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

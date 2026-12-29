@@ -155,9 +155,9 @@ C: Aspose.PSD for Java'yi edinmek için [satın alma sayfasını](https://purcha
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-29  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

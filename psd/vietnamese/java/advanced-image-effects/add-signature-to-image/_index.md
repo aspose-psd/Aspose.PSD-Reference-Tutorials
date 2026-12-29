@@ -184,9 +184,9 @@ Bằng cách thực hiện các bước trên, bạn đã học **cách vẽ can
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-24  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

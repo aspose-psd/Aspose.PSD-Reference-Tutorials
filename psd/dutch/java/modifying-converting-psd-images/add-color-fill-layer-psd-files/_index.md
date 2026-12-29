@@ -139,6 +139,6 @@ Je weet nu **how to add fill** aan een Photoshop‑document programmatically met
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-02  
+**Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose

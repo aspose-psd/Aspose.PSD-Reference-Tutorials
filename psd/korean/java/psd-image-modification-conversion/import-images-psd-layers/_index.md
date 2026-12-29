@@ -143,6 +143,6 @@ A: [Aspose 구매 페이지](https://purchase.aspose.com/buy)에서 라이선스
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.PSD for Java (latest release)  
+**작성자:** Aspose  

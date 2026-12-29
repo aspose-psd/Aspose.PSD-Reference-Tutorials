@@ -127,6 +127,6 @@ Aspose.PSD for Java 是一套功能強大的函式庫，讓開發人員能在不
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**最後更新：** 2026-03-26  
+**測試環境：** Aspose.PSD for Java 24.12 (latest)  
+**作者：** Aspose

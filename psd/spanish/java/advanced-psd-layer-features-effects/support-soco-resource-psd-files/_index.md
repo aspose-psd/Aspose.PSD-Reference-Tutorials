@@ -236,9 +236,9 @@ A: Exporta el `PsdImage` a un formato común como PNG (`im.save("preview.png")`)
 **Q: ¿Necesito cerrar la imagen manualmente?**  
 A: El bloque `finally` con `im.dispose()` asegura que todos los recursos nativos se liberen, incluso si ocurre una excepción.
 
-**Last updated:** 2026-08-06  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-08-06  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

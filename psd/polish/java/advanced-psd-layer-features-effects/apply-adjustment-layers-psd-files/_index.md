@@ -220,7 +220,7 @@ Gratulacje! Teraz wiesz, jak **convert PSD to image** i **apply adjustment layer
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Ostatnia aktualizacja:** 2026-07-22  
 **Testowano z:** Aspose.PSD Java API (latest version)  
 **Autor:** Aspose  
 

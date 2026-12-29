@@ -139,6 +139,6 @@ Puedes encontrar la documentación completa [aquí](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-01-27  
+**Última actualización:** 2026-01-27  
 **Probado con:** Aspose.PSD for Java (última versión)  
-**Author:** Aspose  
+**Autor:** Aspose  

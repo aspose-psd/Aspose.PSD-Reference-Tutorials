@@ -147,6 +147,6 @@ Vous pouvez consulter la documentation [here](https://reference.aspose.com/psd/j
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-04  
+**Testé avec :** Aspose.PSD 24.12 for Java  
+**Auteur :** Aspose  

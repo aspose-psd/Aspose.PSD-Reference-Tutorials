@@ -134,6 +134,6 @@ A: Ze garanderen consistente kleur over verschillende apparaten, vereenvoudigen 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-21  
+**Getest met:** Aspose.PSD for Java (latest)  
+**Auteur:** Aspose

@@ -184,9 +184,9 @@ Artık Aspose.PSD for Java kullanarak kırpma maskelerini koruyarak **PSD'yi PNG
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-23  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

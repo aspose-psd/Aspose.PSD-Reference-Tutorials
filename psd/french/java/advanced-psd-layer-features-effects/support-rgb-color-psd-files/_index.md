@@ -170,9 +170,9 @@ Chargez le PSD avec `Image image = Image.load("inRgb16.psd");`, créez un `JpegO
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-19  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ```java
 import com.aspose.psd.Image;

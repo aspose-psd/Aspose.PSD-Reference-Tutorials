@@ -151,9 +151,9 @@ Dengan memanfaatkan dithering Floyd‑Steinberg bawaan Aspose.PSD, Anda dapat **
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

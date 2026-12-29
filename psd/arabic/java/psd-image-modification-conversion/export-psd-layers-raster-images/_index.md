@@ -137,6 +137,6 @@ Aspose.PSD for Java هي مكتبة قوية تمكّن المطورين من إ
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-03-26  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12 (latest)  
+**المؤلف:** Aspose

@@ -112,6 +112,6 @@ A：可以，透過在 `JpegOptions` 物件中設定 `Quality` 屬性即可。�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-02-27  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose  

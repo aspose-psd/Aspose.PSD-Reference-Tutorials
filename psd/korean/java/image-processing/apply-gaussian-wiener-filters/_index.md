@@ -163,9 +163,9 @@ A5: 심층 API 레퍼런스와 추가 예제를 위해 **[documentation](https:/
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-17  
+**테스트 환경:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

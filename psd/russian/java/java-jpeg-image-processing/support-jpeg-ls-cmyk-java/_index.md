@@ -138,6 +138,6 @@ JPEG-LS — стандарт сжатия без потерь/почти без 
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-01-27  
+**Тестировано с:** Aspose.PSD for Java (latest release)  
+**Автор:** Aspose  

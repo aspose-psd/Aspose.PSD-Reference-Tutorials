@@ -172,9 +172,9 @@ A: Sim, você pode baixar um [free trial](https://releases.aspose.com/) para ava
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-10-08  
+**Testado com:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

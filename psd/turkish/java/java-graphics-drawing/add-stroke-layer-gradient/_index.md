@@ -264,9 +264,9 @@ You now have a complete, end‑to‑end solution for how to **create gradient st
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

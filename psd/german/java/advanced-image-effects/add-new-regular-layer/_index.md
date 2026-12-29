@@ -232,9 +232,9 @@ Sie wissen jetzt **wie man PSD in PNG konvertiert** und dabei **neue reguläre E
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-23  
+**Getestet mit:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

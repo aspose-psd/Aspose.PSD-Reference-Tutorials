@@ -156,6 +156,6 @@ img.save(psdPathAfterChange);
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.11 (latest as of 2026)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-28  
+**Δοκιμή με:** Aspose.PSD for Java 24.11 (latest as of 2026)  
+**Συγγραφέας:** Aspose  

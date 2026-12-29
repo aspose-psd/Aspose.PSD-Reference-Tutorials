@@ -192,9 +192,9 @@ A: Επισκεφθείτε τη [σελίδα προσωρινής άδειας
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-29  
+**Δοκιμή με:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

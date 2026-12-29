@@ -100,6 +100,6 @@ Aspose.PSD für Java bietet umfassende Funktionen zur PSD‑Manipulation mit her
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-27  
+**Getestet mit:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose  

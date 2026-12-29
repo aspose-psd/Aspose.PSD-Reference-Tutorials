@@ -171,6 +171,6 @@ Mengontrol realokasi cache saat Anda **create PSD image java** aplikasi dapat me
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-13  
+**Diuji Dengan:** Aspose.PSD for Java (latest release)  
+**Penulis:** Aspose  

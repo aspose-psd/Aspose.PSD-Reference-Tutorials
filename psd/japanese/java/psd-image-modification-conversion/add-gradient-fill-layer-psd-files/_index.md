@@ -198,6 +198,6 @@ A: 本番デプロイには有効な Aspose.PSD ライセンスが必要です�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest)  
+**作者:** Aspose

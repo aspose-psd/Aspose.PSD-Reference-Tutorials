@@ -134,9 +134,9 @@ weight: 25
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-13  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

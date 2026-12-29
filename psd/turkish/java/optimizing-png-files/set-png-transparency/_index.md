@@ -129,6 +129,6 @@ Yes, calling `psdImage.dispose()` and `pngImage.dispose()` releases native resou
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-18  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose  

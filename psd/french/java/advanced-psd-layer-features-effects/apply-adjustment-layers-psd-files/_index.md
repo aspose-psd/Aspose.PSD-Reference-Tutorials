@@ -220,9 +220,9 @@ Félicitations ! Vous savez maintenant comment **convert PSD to image** et **a
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-22  
+**Testé avec :** Aspose.PSD Java API (latest version)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -191,9 +191,9 @@ Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho môi trường 
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-28  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

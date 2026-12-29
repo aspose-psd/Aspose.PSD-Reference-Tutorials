@@ -185,9 +185,9 @@ A: 當然可以。將 `PngOptions` 換成 `JpegOptions`，並指定所需的品�
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-10-24  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

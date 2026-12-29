@@ -195,9 +195,9 @@ A: Vrstvy úprav jsou během načítání rasterizovány, takže filtry pracují
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-17  
+**Testováno s:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

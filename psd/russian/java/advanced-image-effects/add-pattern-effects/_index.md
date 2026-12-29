@@ -265,9 +265,9 @@ A: Да, временная лицензия доступна через стр�
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-24  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -209,9 +209,9 @@ A8: Mặc dù bạn có thể gọi `resize` nhiều lần, nhưng hiệu quả 
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-12-18  
+**Kiểm tra với:** Aspose.PSD for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

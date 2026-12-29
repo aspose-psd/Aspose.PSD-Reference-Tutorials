@@ -189,9 +189,9 @@ Wenn Sie dieser Schritt‑für‑Schritt‑Anleitung folgen, können Sie die **G
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD für Java 24.12 (zum Zeitpunkt der Erstellung aktuell)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-29  
+**Getestet mit:** Aspose.PSD für Java 24.12 (zum Zeitpunkt der Erstellung aktuell)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

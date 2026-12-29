@@ -136,6 +136,6 @@ A: 授權可透過 [Aspose Purchase page](https://purchase.aspose.com/buy) 購�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-03-02  
+**測試環境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose

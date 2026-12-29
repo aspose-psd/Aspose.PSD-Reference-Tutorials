@@ -162,9 +162,9 @@ A5: 詳細な API リファレンスと追加サンプルについては **[docu
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**最終更新日:** 2026-07-17  
+**テスト環境:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

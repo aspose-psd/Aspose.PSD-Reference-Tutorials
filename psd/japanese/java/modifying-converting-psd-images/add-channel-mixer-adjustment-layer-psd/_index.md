@@ -184,6 +184,6 @@ A: はい – [こちらから一時ライセンスをリクエスト](https://p
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest)  
+**作者:** Aspose  

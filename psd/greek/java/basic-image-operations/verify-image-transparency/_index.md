@@ -147,9 +147,9 @@ if (opacity == 0) {
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-18  
+**Δοκιμή με:** Aspose.PSD 24.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

@@ -152,9 +152,9 @@ image.save();
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-09-18  
+**テスト環境:** Aspose.PSD for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

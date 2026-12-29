@@ -147,6 +147,6 @@ Selamat, Anda telah berhasil menggunakan Aspose.PSD untuk Java untuk **create PN
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-26  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose  

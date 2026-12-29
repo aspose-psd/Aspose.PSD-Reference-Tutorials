@@ -207,9 +207,9 @@ Anda kini telah melihat cara **menambahkan inner shadow PSD** dan **menerapkan e
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

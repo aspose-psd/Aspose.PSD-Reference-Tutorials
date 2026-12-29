@@ -128,6 +128,6 @@ Most már megtanultad, hogyan **change layer blend mode** és **add gradient ove
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  

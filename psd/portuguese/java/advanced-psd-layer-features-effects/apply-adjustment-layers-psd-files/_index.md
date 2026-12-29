@@ -220,9 +220,9 @@ Parabéns! Agora você sabe como **convert PSD to image** e **apply adjustment l
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
+**Última atualização:** 2026-07-22  
+**Testado com:** Aspose.PSD Java API (latest version)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

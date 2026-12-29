@@ -210,7 +210,7 @@ A: Sì, visita il [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) per fare
 
 ---
 
-**Last Updated:** 2026-05-19  
+**Ultimo aggiornamento:** 2026-05-19  
 **Testato con:** Aspose.PSD per Java 24.11 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
 

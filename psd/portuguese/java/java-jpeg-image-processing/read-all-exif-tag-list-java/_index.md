@@ -147,9 +147,9 @@ A: Para assistência técnica, publique suas perguntas no fórum oficial [Aspose
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-10-03  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -195,9 +195,9 @@ A: Das Community‑Forum ist ein guter Ort, um Fragen zu stellen: [Aspose.PSD fo
 
 Sie haben nun einen vollständigen **PSD als PNG speichern**‑Arbeitsablauf in Java gesehen – vom Importieren der richtigen Klassen, über das Konfigurieren einer Ersatzschriftart, das Laden des PSD bis zum Export des korrigierten PNGs. Integrieren Sie dieses Muster in Ihre Bildverarbeitungs‑Pipelines, um eine konsistente Typografie über alle Ihre PSD‑Assets hinweg sicherzustellen und **fehlende Schriften in PSD** automatisch zu handhaben.
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-06  
+**Getestet mit:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -218,9 +218,9 @@ A: 可在 [Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34) 發問，社群
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**最後更新：** 2026-11-04  
+**測試環境：** Aspose.PSD 24.11 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

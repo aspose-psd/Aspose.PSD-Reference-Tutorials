@@ -113,6 +113,6 @@ Tebrikler! Aspose.PSD for Java kullanarak **psb jpg java** nasıl dönüştürü
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-27  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose  

@@ -266,9 +266,9 @@ Gratulálunk! Megtanulta, **hogyan hozhat létre radiális gradient java** hatá
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (legújabb a megírás időpontjában)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-18  
+**Tesztelve:** Aspose.PSD for Java 24.12 (legújabb a megírás időpontjában)  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.psd.Color;

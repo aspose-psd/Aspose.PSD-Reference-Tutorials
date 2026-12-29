@@ -278,9 +278,9 @@ Teraz wiesz, jak dodać wzór do warstwy w Javie przy użyciu Aspose.PSD. Postę
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-28  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

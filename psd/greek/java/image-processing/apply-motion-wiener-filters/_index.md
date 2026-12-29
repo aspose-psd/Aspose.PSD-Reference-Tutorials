@@ -196,9 +196,9 @@ image.save(destName, new GifOptions());
 **Ε: Η βιβλιοθήκη διαχειρίζεται αρχεία PSD με adjustment layers;**  
 Α: Τα adjustment layers rasterize κατά τη φόρτωση, έτσι τα φίλτρα λειτουργούν στα τελικά pixel δεδομένα.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-17  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

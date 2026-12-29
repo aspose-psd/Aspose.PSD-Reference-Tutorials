@@ -142,9 +142,9 @@ A: Jelajahi [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) untuk dukungan
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-03  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

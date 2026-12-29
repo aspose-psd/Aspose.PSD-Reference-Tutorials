@@ -142,6 +142,6 @@ PNG จะถูกบันทึกโดยไม่มีความโป�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose  

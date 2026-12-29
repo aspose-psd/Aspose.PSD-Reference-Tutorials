@@ -108,6 +108,6 @@ image.save(destName, pngOptions);
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-21  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  

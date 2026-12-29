@@ -232,6 +232,6 @@ Dengan memanfaatkan Aspose.PSD untuk Java, Anda dapat **save PSD as PNG**, **mem
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-22  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose  

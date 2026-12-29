@@ -154,9 +154,9 @@ A5: Để nhận giấy phép tạm thời, hãy truy cập [here](https://purch
 
 ---
 
-**Last Updated:** Cập nhật lần cuối: 2026-06-08  
-**Tested With:** Kiểm tra với: Aspose.PSD for Java (bản phát hành mới nhất)  
-**Author:** Tác giả: Aspose
+**Cập nhật lần cuối:** Cập nhật lần cuối: 2026-06-08  
+**Kiểm tra với:** Kiểm tra với: Aspose.PSD for Java (bản phát hành mới nhất)  
+**Tác giả:** Tác giả: Aspose
 
 ## Hướng dẫn liên quan
 

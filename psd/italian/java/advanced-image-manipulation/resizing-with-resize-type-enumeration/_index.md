@@ -201,9 +201,9 @@ A8: Sebbene tu possa chiamare `resize` più volte, è più efficiente calcolare 
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-12-18  
+**Testato con:** Aspose.PSD for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

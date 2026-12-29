@@ -152,9 +152,9 @@ Az Aspose.PSD beépített Floyd‑Steinberg ditheringjének kihasználásával *
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

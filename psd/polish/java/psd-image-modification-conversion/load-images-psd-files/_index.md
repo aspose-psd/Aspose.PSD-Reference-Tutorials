@@ -190,6 +190,6 @@ Kompletną dokumentację znajdziesz [tutaj](https://reference.aspose.com/psd/jav
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose  

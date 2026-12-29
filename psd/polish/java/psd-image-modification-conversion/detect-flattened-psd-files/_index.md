@@ -110,6 +110,6 @@ Teraz wiesz, jak **wykrywać spłaszczone pliki PSD** przy użyciu Aspose.PSD dl
 
 ---
 
-**Last Updated:** 2026-03-23  
+**Ostatnia aktualizacja:** 2026-03-23  
 **Testowane z:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  

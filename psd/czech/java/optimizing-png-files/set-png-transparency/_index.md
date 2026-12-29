@@ -130,6 +130,6 @@ A: Ano, volání `psdImage.dispose()` a `pngImage.dispose()` uvolní nativní zd
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-18  
+**Testováno s:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  

@@ -197,9 +197,9 @@ Aspose.PSD untuk Java membuat tugas **blur image java** menjadi mudah. Baik Anda
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-01  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

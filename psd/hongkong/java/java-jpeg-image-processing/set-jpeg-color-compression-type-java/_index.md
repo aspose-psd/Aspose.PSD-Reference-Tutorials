@@ -98,6 +98,6 @@ A: 適合，Aspose.PSD for Java 可整合至 Web 應用程式，於伺服器端�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-01-27  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose

@@ -184,9 +184,9 @@ You’ve now learned **how to export PSD to PNG** while preserving clipping mask
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-23  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

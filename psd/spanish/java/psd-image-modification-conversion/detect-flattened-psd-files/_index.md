@@ -110,6 +110,6 @@ You now know how to **detect flattened PSD** files using Aspose.PSD for Java. Th
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-23  
+**Probado con:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

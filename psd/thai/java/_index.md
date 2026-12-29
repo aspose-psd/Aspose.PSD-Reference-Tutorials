@@ -232,9 +232,9 @@ A: แม้ Aspose.PSD จะเน้นที่ PSD, คุณสามา�
 **Q: ขั้นตอนใดบ้างที่ช่วยเพิ่มประสิทธิภาพไฟล์ PNG ใน Java?**  
 A: ลดบิต‑เดพธ์, ใช้ฟิลเตอร์การบีบอัดที่เหมาะสม, และลบเมตาดาต้าทั้งหมด – ทั้งหมดนี้ทำได้ผ่านตัวเลือก PNG ของ Aspose.PSD.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-24  
+**ทดสอบด้วย:** Aspose.PSD for Java (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

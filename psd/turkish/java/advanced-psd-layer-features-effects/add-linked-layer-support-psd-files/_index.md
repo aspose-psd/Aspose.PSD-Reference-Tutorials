@@ -231,9 +231,9 @@ Artık Aspose.PSD for Java kullanarak **bağlantılı katmanlı PSD** dosyaları
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-23  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

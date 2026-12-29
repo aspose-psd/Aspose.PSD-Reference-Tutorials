@@ -168,9 +168,9 @@ Ahora sabes **cómo convertir PSD a TIFF** y realizar **ajuste de contraste de l
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-07-27  
+**Probado con:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

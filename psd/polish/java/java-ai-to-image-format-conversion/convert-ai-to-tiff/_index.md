@@ -173,9 +173,9 @@ Konwersja plików AI do TIFF przy użyciu **Aspose.PSD for Java** jest prosta i 
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-22  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

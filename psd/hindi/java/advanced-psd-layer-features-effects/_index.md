@@ -159,6 +159,6 @@ Java के साथ PSD फ़ाइलों में कस्टम रॉ
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-04  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest)  
+**लेखक:** Aspose

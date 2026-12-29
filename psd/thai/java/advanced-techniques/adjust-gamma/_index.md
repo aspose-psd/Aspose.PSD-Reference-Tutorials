@@ -148,9 +148,9 @@ A: เริ่มต้นด้วยค่า gamma ปานกลาง (�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-01  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

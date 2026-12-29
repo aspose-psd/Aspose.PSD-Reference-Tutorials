@@ -126,6 +126,6 @@ A: 使用 `TiffOptions.setColorDepth()` 與 `TiffOptions.setResolution()` 以根
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-21  
+**測試環境：** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**作者：** Aspose  

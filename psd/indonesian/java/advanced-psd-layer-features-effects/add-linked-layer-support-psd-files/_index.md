@@ -233,9 +233,9 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **cara membuat fil
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

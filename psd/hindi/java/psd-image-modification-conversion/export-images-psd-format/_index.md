@@ -158,6 +158,6 @@ A: सपोर्ट के लिए आप [Aspose फ़ोरम](https://f
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-23  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose  

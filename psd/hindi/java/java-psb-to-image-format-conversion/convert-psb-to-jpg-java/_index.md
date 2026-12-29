@@ -112,6 +112,6 @@ image.save(dataDir + "Simple_output.psb");
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-27  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose  

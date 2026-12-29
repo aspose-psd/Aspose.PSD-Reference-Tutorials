@@ -183,9 +183,9 @@ A: 前往 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) �
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-10-29  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

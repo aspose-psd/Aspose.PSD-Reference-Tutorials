@@ -191,9 +191,9 @@ Ora disponi di una soluzione completa, pronta per la produzione, per **come conv
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-28  
+**Testato con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

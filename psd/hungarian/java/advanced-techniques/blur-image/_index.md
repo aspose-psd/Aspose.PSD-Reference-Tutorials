@@ -196,9 +196,9 @@ Az Aspose.PSD for Java egyszerűvé teszi a **blur image java** feladatokat. Ak�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-01  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -128,6 +128,6 @@ A: Geçici lisans başvurusunu [buradan](https://purchase.aspose.com/temporary-l
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-07  
+**Test Edilen Versiyon:** Aspose.PSD latest version (Java)  
+**Yazar:** Aspose  

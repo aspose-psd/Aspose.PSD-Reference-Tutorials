@@ -201,9 +201,9 @@ Aspose.PSD รองรับรูปแบบเข้าและออกก
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-12  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -174,9 +174,9 @@ Je hebt nu een compleet, productie‑klaar patroon voor **resize image java** me
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-29  
+**Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

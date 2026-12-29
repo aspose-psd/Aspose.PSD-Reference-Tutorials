@@ -163,6 +163,6 @@ Feel free to explore more functionalities of Aspose.PSD by diving into [document
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-13  
+**Testováno s:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose

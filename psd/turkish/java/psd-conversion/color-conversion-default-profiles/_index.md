@@ -127,6 +127,6 @@ C: Evet, satın almadan önce tüm özellikleri keşfetmek için Aspose web site
 Tebrikler! Aspose.PSD for Java’da varsayılan renk profillerini kullanarak **rgb to cmyk java** dönüşüm iş akışını başarıyla tamamladınız. Bu yetenek, programatik olarak baskıya hazır varlıklar oluşturmanızı, toplu dönüşümleri kolaylaştırmanızı ve çeşitli çıkış cihazları arasında renk sadakatini korumanızı sağlar.
 
 ---  
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-21  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

@@ -303,9 +303,9 @@ A: Du kan hämta den aktuella `IPatternFillSettings` från ett `FillLayer` och k
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD för Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-22  
+**Testad med:** Aspose.PSD för Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

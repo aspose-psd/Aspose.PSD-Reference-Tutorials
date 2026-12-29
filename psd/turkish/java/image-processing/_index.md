@@ -135,9 +135,9 @@ A: Kütüphane Java 8'den Java 21'e kadar, tüm LTS sürümleri dahil olmak 
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-08  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -188,9 +188,9 @@ A: हाँ! आप [Aspose वेबसाइट](https://releases.aspose.com/
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-28  
+**परीक्षित संस्करण:** Aspose.PSD for Java (latest)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

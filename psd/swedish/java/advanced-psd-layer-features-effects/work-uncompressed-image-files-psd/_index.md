@@ -153,6 +153,6 @@ Glöm inte att titta på [dokumentationen](https://reference.aspose.com/psd/java
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-12  
+**Testad med:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  

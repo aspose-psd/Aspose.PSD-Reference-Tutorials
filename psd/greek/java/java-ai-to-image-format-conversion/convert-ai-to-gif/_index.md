@@ -202,9 +202,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-17  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

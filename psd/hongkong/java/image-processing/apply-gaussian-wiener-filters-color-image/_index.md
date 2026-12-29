@@ -191,9 +191,9 @@ A10: 可以——Aspose.PSD 能處理最高 10,000 × 10,000 像素的影像
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-07-08  
+**測試環境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -186,9 +186,9 @@ A: 请访问 [temporary license page](https://purchase.aspose.com/temporary-lice
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-10-29  
+**测试环境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

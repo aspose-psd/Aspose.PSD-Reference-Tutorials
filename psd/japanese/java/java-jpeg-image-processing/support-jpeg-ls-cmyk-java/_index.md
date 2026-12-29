@@ -136,6 +136,6 @@ JPEG‑LS は連続調画像向けのロスレス／ニアロスレス圧縮標�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-01-27  
+**テスト環境:** Aspose.PSD for Java (latest release)  
+**作者:** Aspose  

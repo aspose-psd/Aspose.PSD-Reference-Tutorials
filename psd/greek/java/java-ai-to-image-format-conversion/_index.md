@@ -156,9 +156,9 @@ weight: 21
 **Ε: Πώς διατηρώ τη διαφάνεια κατά τη μετατροπή σε PNG;**  
 Α: Βεβαιωθείτε ότι χρησιμοποιείτε το `PngOptions` με `ColorType = PngColorType.TrueColorWithAlpha`.
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-17  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

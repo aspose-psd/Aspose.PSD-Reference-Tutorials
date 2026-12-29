@@ -135,6 +135,6 @@ A: You can reach out to the [Aspose support forum](https://forum.aspose.com/c/ps
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-15  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

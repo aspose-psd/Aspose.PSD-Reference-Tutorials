@@ -204,9 +204,9 @@ A: คุณสามารถรับการสนับสนุนจา�
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-03  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.5  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

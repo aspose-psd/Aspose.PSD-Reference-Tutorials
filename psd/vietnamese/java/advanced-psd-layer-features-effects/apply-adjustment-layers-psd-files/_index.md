@@ -220,7 +220,7 @@ Chúc mừng! Bạn đã biết cách **convert PSD to image** và **apply adjus
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Cập nhật lần cuối:** 2026-07-22  
 **Được kiểm tra với:** Aspose.PSD Java API (latest version)  
 **Tác giả:** Aspose  
 

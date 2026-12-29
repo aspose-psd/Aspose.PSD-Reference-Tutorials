@@ -164,9 +164,9 @@ image.save(dataDir + "DrawingUsingGraphics_output.bmp", new BmpOptions());
 
 ---
 
-**Last updated:** 2026-09-13  
-**Tested with:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-13  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.10  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

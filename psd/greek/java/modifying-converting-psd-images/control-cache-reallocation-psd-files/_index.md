@@ -171,6 +171,6 @@ A: Η μη καταστροφή των αντικειμένων μπορεί ν�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-13  
+**Δοκιμή με:** Aspose.PSD for Java (latest release)  
+**Συγγραφέας:** Aspose  

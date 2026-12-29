@@ -128,6 +128,6 @@ Agora você aprendeu como **alterar o modo de mesclagem da camada** e **adiciona
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-03-07  
+**Testado com:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

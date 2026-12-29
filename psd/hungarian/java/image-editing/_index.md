@@ -134,9 +134,9 @@ Használja a streaming API-kat, gyorsan szabadítsa fel a köztes objektumokat, 
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-18  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -170,9 +170,9 @@ Zapisanie PSD jako PNG przy użyciu Aspose.PSD dla Javy to prosta, a jednocześn
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-03  
+**Testowano z:** Aspose.PSD 24.10 for Java  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

@@ -149,6 +149,6 @@ A: सपोर्ट के लिए आप उनके [सपोर्ट �
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-04  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  

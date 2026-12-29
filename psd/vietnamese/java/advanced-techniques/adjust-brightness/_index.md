@@ -215,9 +215,9 @@ Cuối cùng, lưu hình ảnh đã chỉnh sửa bằng `TiffOptions` đã ch�
 **H: Tôi có thể chuỗi nhiều điều chỉnh (ví dụ, độ tương phản, độ bão hòa) liên tiếp không?**  
 Đ: Chắc chắn. Sau khi điều chỉnh độ sáng, bạn có thể gọi `adjustContrast`, `adjustSaturation`, hoặc các phương thức chỉnh màu khác trên cùng một đối tượng `RasterImage`.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-28  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

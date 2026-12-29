@@ -190,9 +190,9 @@ A: Aspose.PSD for Java는 Java 8, 11, 17을 지원하며 최신 개발 환경�
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PSD 23.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-11  
+**테스트 환경:** Aspose.PSD 23.12 for Java  
+**작성자:** Aspose  
 
 ```java
 String destName = dataDir + "BinarizationWithFixedThreshold_out.jpg";

@@ -109,6 +109,6 @@ A: Tentu—Aspose.PSD dapat mengekspor hasil flatten ke BMP, TIFF, GIF, dan bany
 **Q: Apakah saya memerlukan lisensi untuk menggunakan fitur flattening dalam pengembangan?**  
 A: Lisensi percobaan dapat digunakan untuk evaluasi, tetapi lisensi komersial penuh diperlukan untuk penerapan produksi.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-31  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose  

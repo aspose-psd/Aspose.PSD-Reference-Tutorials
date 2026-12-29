@@ -169,9 +169,9 @@ Du vet nu **hur man konverterar PSD till TIFF** och utför **image contrast adju
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-27  
+**Testad med:** Aspose.PSD for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

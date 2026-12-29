@@ -123,6 +123,6 @@ A: 官方文件是很好的起點：[Aspose.PSD for Java documentation](https://
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-03-23  
+**測試環境：** Aspose.PSD 24.11 for Java  
+**作者：** Aspose  

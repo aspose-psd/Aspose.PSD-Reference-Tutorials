@@ -95,6 +95,6 @@ Thư viện hỗ trợ các tệp PSB lớn (lên tới 2 GB). Việc tiêu th
 ### Làm thế nào để xử lý các tệp PSB được bảo vệ bằng mật khẩu?
 Tải tệp bằng `Image.load(path, new LoadOptions(password))` để cung cấp mật khẩu cần thiết trước khi chuyển đổi.
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-02  
+**Kiểm tra với:** Aspose.PSD for Java 24.12  
+**Tác giả:** Aspose  

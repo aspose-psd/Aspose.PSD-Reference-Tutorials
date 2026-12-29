@@ -191,9 +191,9 @@ A: Ideiglenes licencet a teljes funkcionalitás kiértékeléséhez a [temporary
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java (latest version at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-24  
+**Tesztelve:** Aspose.PSD for Java (latest version at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

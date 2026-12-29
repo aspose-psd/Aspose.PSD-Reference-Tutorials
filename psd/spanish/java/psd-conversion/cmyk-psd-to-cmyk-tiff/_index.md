@@ -110,6 +110,6 @@ Aspose.PSD ofrece un conjunto amplio de características, incluyendo renderizado
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-03-18  
+**Probado con:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

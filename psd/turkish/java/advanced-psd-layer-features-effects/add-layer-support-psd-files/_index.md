@@ -205,9 +205,9 @@ Artık **extract PSD layers**, tam katman desteğini etkinleştirme ve Aspose.PS
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-22  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

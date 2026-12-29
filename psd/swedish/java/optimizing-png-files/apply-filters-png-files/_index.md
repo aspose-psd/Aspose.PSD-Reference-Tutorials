@@ -114,6 +114,6 @@ Du vet nu **hur man filtrerar PNG**‑filer med Aspose.PSD för Java, hur man **
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-15  
+**Testad med:** Aspose.PSD for Java 24.10  
+**Författare:** Aspose  

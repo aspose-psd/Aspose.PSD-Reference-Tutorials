@@ -144,9 +144,9 @@ Aspose.PSD for Java هي مكتبة جافا قوية للعمل مع ملفات
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-08  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

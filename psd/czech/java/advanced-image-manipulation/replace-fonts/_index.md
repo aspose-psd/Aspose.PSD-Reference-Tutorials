@@ -195,9 +195,9 @@ A: Komunitní fórum je skvělé místo pro kladení otázek: [Aspose.PSD fórum
 
 Nyní jste viděli kompletní pracovní postup **uložení PSD jako PNG** v Javě – od importu správných tříd, nastavení náhradního fontu, načtení PSD až po export opraveného PNG. Začleňte tento vzor do svých pipeline pro zpracování obrázků, abyste zajistili konzistentní typografii ve všech vašich PSD zdrojích a **automaticky zvládali chybějící fonty v PSD**.
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-06  
+**Testováno s:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

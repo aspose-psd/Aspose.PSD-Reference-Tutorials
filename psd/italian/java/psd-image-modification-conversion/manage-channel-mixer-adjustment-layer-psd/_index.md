@@ -155,6 +155,6 @@ Puoi cercare aiuto e supporto sul loro [forum](https://forum.aspose.com/c/psd/34
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java latest version  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-31  
+**Testato con:** Aspose.PSD for Java latest version  
+**Autore:** Aspose  

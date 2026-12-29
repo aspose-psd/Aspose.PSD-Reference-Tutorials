@@ -170,7 +170,7 @@ A: ได้, ตั้งค่า `PngOptions.setCompressionLevel(int level)` 
 
 ---
 
-**Last Updated:** 2026-06-03  
+**อัปเดตล่าสุด:** 2026-06-03  
 **ทดสอบด้วย:** Aspose.PSD 24.10 for Java  
 **ผู้เขียน:** Aspose
 

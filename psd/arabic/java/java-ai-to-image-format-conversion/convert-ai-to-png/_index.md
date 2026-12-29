@@ -157,9 +157,9 @@ Aspose.PSD هي مكتبة Java تمكّن المطورين من العمل مع
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-22  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

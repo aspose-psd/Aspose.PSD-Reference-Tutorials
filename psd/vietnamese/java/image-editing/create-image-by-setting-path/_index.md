@@ -219,9 +219,9 @@ Chúng tôi đã bao phủ mọi bước cần thiết để **create psd image 
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-03  
+**Kiểm tra với:** Aspose.PSD 24.12 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

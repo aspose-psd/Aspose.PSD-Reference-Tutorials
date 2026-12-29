@@ -194,9 +194,9 @@ im.save(psdPathAfterChange);
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -110,6 +110,6 @@ Bạn đã biết cách **detect flattened PSD** bằng Aspose.PSD cho Java. Ki�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-23  
+**Kiểm tra với:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

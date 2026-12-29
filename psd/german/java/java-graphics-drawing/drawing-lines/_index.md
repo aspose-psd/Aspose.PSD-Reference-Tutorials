@@ -147,9 +147,9 @@ Eine temporäre Lizenz erhalten Sie im Aspose‑Kaufportal [Aspose temporary lic
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

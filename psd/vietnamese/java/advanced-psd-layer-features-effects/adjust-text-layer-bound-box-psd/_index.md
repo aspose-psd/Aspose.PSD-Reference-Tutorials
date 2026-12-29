@@ -202,9 +202,9 @@ A: Bạn có thể nhận trợ giúp trên [Diễn đàn Aspose chính thức](
 **Hỏi: Có phiên bản dùng thử cho Aspose.PSD không?**  
 A: Có! Tải bản dùng thử miễn phí từ [trang web Aspose](https://releases.aspose.com/).
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.PSD for Java (latest)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

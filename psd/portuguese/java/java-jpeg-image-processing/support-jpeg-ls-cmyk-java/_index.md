@@ -140,6 +140,6 @@ Parabéns! Você aprendeu com sucesso como suportar JPEG‑LS com modo de cor CM
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Última atualização:** 2026-01-27  
+**Testado com:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

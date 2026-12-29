@@ -139,9 +139,9 @@ A: Destek için [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) adresini z
 
 ---
 
-**Last updated:** 2026-09-18  
-**Tested with:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-18  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.10  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

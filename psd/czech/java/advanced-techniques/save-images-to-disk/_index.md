@@ -170,9 +170,9 @@ Uložení PSD jako PNG s Aspose.PSD pro Java je přímočará, ale výkonná ope
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.PSD 24.10 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -123,6 +123,6 @@ image.save(exportPath, options);
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-23  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose  

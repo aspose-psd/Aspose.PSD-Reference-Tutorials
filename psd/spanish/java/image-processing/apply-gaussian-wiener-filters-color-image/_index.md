@@ -196,9 +196,9 @@ A9: Los archivos PSD grandes consumen más memoria. Libere los objetos `Image` r
 
 A10: Sí—Aspose.PSD puede manejar imágenes de hasta 10 000 × 10 000 píxeles, procesándolas eficientemente sin cargar todo el archivo en memoria.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-07-08  
+**Probado con:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

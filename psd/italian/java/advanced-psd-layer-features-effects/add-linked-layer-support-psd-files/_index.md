@@ -233,9 +233,9 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione per **cre
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-23  
+**Testato con:** Aspose.PSD 24.12 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

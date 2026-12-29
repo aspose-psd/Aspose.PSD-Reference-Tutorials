@@ -157,6 +157,6 @@ bmpImage.save(dataDir + "ExportImageToPSD_output.psd", psdOptions);
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-23  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose  

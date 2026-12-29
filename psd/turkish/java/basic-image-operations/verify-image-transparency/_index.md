@@ -155,9 +155,9 @@ C8: Kesinlikle. Yeni bir opaklık değeri `image.setImageOpacity(newOpacity)` il
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-18  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

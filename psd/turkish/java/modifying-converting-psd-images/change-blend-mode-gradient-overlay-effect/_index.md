@@ -128,6 +128,6 @@ Artık Aspose.PSD for Java kullanarak **katman karışım modunu değiştirmeyi*
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-07  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose  

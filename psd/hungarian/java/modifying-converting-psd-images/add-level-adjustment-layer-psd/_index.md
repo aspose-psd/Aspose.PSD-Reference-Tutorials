@@ -128,6 +128,6 @@ A: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) ig�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.PSD latest version (Java)  
+**Szerző:** Aspose  

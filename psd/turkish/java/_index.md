@@ -236,9 +236,9 @@ C: Bit derinliğini azaltın, uygun sıkıştırma filtrelerini uygulayın ve me
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-24  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

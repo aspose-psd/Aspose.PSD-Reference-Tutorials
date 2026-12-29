@@ -157,6 +157,6 @@ Právě jste se naučili **jak vytvořit PSD** soubory s indexovaným barevným 
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-15  
+**Testováno s:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose  

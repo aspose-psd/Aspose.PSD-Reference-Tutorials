@@ -270,9 +270,9 @@ A: Az Aspose.PSD for Java támogatja a Java 8, 11, 17 és újabb LTS kiadások
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-17  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

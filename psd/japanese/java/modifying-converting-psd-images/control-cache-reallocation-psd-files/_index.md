@@ -169,6 +169,6 @@ A: オブジェクトを破棄しないとメモリリークが発生し、ア�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-13  
+**テスト環境:** Aspose.PSD for Java (latest release)  
+**作者:** Aspose  

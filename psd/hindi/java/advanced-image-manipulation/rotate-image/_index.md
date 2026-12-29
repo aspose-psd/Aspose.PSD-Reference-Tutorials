@@ -185,9 +185,9 @@ image.save(destName, new JpegOptions());
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-12-06  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

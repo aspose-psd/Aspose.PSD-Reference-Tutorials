@@ -208,9 +208,9 @@ A: Да, посетите [Aspose.PSD forum](https://forum.aspose.com/c/psd/34),
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-19  
+**Тестировано с:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose  
 
 ```java
 image.save(destName, new JpegOptions());

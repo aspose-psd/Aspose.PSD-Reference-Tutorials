@@ -150,6 +150,6 @@ A: Untuk dukungan, Anda dapat mengunjungi [forum dukungan](https://forum.aspose.
 
 ---
 
-**Last Updated:** 2026-03-04  
+**Terakhir Diperbarui:** 2026-03-04  
 **Diuji Dengan:** Aspose.PSD for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  

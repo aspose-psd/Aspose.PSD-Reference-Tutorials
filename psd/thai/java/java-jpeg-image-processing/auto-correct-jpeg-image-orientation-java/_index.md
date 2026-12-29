@@ -154,9 +154,9 @@ A: วนลูปผ่านไดเรกทอรี, โหลดแต่
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-18  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

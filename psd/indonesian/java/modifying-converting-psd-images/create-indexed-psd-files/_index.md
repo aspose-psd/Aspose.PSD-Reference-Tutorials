@@ -158,6 +158,6 @@ Anda baru saja mempelajari **cara membuat PSD** dengan mode warna terindeks, men
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD untuk Java 24.12 (terbaru)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-15  
+**Diuji Dengan:** Aspose.PSD untuk Java 24.12 (terbaru)  
+**Penulis:** Aspose  

@@ -184,9 +184,9 @@ Ora sai **come esportare PSD in PNG** mantenendo le maschere di ritaglio usando 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-23  
+**Testato con:** Aspose.PSD 24.12 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -173,9 +173,9 @@ Genom att använda `JpegExifData`‑objektet kan du programatiskt hämta vilken 
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested with:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-08  
+**Testad med:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

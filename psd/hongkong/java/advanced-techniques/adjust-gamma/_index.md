@@ -146,9 +146,9 @@ A: 從適中的 gamma（約 2.0）開始，預覽結果後若圖像過亮，請�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-08-01  
+**測試環境：** Aspose.PSD 24.11 for Java  
+**作者：** Aspose  
 
 ## 相關教學
 

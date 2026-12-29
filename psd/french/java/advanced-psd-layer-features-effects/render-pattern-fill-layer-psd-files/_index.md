@@ -302,9 +302,9 @@ A : Vous pouvez récupérer le `IPatternFillSettings` actuel d'un `FillLayer` 
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-22  
+**Testé avec :** Aspose.PSD for Java 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

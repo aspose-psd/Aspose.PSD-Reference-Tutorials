@@ -191,9 +191,9 @@ A: Aspose.PSD for Java ทำงานร่วมกับ Java 8, 11, แล
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PSD 23.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-11  
+**ทดสอบด้วย:** Aspose.PSD 23.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ```java
 String destName = dataDir + "BinarizationWithFixedThreshold_out.jpg";

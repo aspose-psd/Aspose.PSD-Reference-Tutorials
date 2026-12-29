@@ -201,9 +201,9 @@ C: Evet! [Aspose web sitesinden](https://releases.aspose.com/) ücretsiz bir den
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-28  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -108,6 +108,6 @@ Aspose.PSD कई समृद्ध फीचर प्रदान करत�
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-18  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose  

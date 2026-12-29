@@ -205,9 +205,9 @@ Dengan mengikuti langkah‑langkah ini Anda dapat **java read image metadata** d
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-03  
+**Diuji Dengan:** Aspose.PSD for Java 24.5  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

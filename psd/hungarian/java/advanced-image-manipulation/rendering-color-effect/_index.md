@@ -228,9 +228,9 @@ Most már tudja, hogyan **exportáljon PNG‑t alfa csatornával**, miközben sz
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-04  
+**Tesztelve:** Aspose.PSD 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

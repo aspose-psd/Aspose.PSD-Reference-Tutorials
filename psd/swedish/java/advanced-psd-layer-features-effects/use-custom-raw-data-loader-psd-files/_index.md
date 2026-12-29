@@ -191,7 +191,7 @@ A: Du kan skaffa en tillfällig licens för att utvärdera alla funktioner genom
 
 ---
 
-**Last Updated:** 2026-05-24  
+**Senast uppdaterad:** 2026-05-24  
 **Testad med:** Aspose.PSD för Java (senaste versionen vid skrivande tidpunkt)  
 **Författare:** Aspose  
 

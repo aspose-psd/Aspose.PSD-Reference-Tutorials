@@ -198,9 +198,9 @@ Vous avez maintenant découvert un flux complet **enregistrer psd en png** en Ja
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-06  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

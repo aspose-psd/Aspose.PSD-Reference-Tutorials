@@ -217,6 +217,6 @@ image.save(outPsdFilePath);
 
 ---
 
-**Last Updated:** 2026-06-13  
+**Dernière mise à jour :** 2026-06-13  
 **Testé avec:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose

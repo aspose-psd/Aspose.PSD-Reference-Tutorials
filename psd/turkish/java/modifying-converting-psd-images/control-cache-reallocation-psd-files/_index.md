@@ -171,6 +171,6 @@ A: Nesneleri serbest bırakmamak bellek sızıntılarına yol açar ve uygulaman
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-13  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest release)  
+**Yazar:** Aspose  

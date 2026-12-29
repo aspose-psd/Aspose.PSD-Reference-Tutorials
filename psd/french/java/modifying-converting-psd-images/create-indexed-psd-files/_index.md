@@ -158,6 +158,6 @@ Vous venez d’apprendre **comment créer des PSD** avec un mode couleur indexé
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-15  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest)  
+**Auteur :** Aspose  

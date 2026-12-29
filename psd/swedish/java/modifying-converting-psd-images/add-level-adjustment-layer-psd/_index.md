@@ -127,6 +127,6 @@ A: Du kan ansöka om en tillfällig licens [here](https://purchase.aspose.com/te
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-07  
+**Testad med:** Aspose.PSD latest version (Java)  
+**Författare:** Aspose  

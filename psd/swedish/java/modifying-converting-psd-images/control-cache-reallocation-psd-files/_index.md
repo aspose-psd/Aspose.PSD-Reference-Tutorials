@@ -169,6 +169,6 @@ Att kontrollera cache‑omallokering när du **create PSD image java**‑applika
 
 ---
 
-**Last Updated:** 2026-03-13  
+**Senast uppdaterad:** 2026-03-13  
 **Testad med:** Aspose.PSD for Java (latest release)  
 **Författare:** Aspose  

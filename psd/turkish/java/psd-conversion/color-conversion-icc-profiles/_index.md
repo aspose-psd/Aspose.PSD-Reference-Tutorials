@@ -134,6 +134,6 @@ C: Farklı cihazlarda tutarlı renk garantisi verir, iş akışı otomasyonunu b
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-21  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest)  
+**Yazar:** Aspose

@@ -215,9 +215,9 @@ Gefeliciteerd! Je weet nu hoe je **convert PSD to image** en **apply adjustment 
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.PSD Java API (latest version)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

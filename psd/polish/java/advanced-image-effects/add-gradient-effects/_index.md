@@ -265,7 +265,7 @@ Gratulacje! Nauczyłeś się **tworzyć efekty radialnego gradientu w Javie** w 
 
 ---
 
-**Last Updated:** 2026-10-18  
+**Ostatnia aktualizacja:** 2026-10-18  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 

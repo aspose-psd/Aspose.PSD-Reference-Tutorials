@@ -151,9 +151,9 @@ A5: Untuk mendapatkan lisensi sementara, kunjungi [here](https://purchase.aspose
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-08  
+**Diuji Dengan:** Aspose.PSD for Java (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

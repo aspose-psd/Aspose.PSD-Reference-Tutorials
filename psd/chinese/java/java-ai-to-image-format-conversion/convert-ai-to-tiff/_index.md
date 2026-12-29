@@ -170,9 +170,9 @@ A: 访问 [Aspose.PSD Support Forum](https://forum.aspose.com/c/psd/34) 获取�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-08-22  
+**测试环境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -158,9 +158,9 @@ A: Certifique‑se de usar `PngOptions` com `ColorType = PngColorType.TrueColorW
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-08-17  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

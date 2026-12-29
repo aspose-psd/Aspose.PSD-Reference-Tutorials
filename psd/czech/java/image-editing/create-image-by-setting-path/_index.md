@@ -219,9 +219,9 @@ Prošli jsme všemi kroky potřebnými k **vytvoření psd image java** nastaven
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

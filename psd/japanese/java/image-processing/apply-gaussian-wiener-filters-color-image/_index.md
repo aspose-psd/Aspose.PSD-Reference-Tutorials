@@ -193,9 +193,9 @@ A10: はい、Aspose.PSD は最大 10,000 × 10,000 ピクセルの画像を
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最終更新日:** 2026-07-08  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -134,9 +134,9 @@ A: Biblioteket stöder Java 8 till Java 21, inklusive alla LTS‑utgåvor.
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-08  
+**Testad med:** Aspose.PSD 24.12 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

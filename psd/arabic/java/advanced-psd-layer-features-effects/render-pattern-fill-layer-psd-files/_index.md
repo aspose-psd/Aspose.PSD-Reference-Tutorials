@@ -304,9 +304,9 @@ finally {
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-22  
+**تم الاختبار مع:** Aspose.PSD for Java 24.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

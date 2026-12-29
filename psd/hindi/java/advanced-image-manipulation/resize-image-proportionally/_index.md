@@ -203,9 +203,9 @@ A: विस्तृत API दस्तावेज़ [Aspose.PSD Java API re
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-12  
+**परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

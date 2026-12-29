@@ -165,9 +165,9 @@ A: Kontakta Aspose.PSD‑gemenskapen på [supportforum](https://forum.aspose.com
 
 ---
 
-**Last updated:** 2026-09-13  
-**Tested with:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.PSD for Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

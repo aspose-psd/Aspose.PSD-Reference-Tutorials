@@ -190,9 +190,9 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **ai to p
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-22  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

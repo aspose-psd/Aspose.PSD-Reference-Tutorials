@@ -113,9 +113,9 @@ A: Java 8, 11, 17 y 21 son totalmente compatibles, con compatibilidad retroact
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-10-13  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

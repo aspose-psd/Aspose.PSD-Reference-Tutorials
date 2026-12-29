@@ -158,6 +158,6 @@ Anda kini tahu cara **menyimpan gambar sebagai PSD** dengan Java, cara **mengatu
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-23  
+**Diuji Dengan:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose  

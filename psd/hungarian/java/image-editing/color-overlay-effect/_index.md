@@ -195,9 +195,9 @@ A: Yes, explore the [free trial](https://releases.aspose.com/) version before de
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-28  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

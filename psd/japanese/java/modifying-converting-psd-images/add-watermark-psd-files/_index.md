@@ -148,6 +148,6 @@ A: 詳細な質問は [Aspose forums](https://forum.aspose.com/c/psd/34) また�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-03-07  
+**テスト環境:** Aspose.PSD for Java 24.11  
+**作者:** Aspose  

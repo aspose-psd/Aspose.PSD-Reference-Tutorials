@@ -115,6 +115,6 @@ Most már tudod, **how to filter PNG** fájlokat használni az Aspose.PSD for Ja
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-15  
+**Tesztelve:** Aspose.PSD for Java 24.10  
+**Szerző:** Aspose  

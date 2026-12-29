@@ -155,9 +155,9 @@ image.save();
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-18  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

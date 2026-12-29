@@ -153,9 +153,9 @@ A5: Ottieni una licenza temporanea [qui](https://purchase.aspose.com/temporary-l
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-13  
+**Testato con:** Aspose.PSD 24.12 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

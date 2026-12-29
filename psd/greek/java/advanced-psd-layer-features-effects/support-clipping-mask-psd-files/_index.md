@@ -184,9 +184,9 @@ Image.load(sourceFileName).save(exportPath, new PngOptions(){{
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-23  
+**Δοκιμή με:** Aspose.PSD 24.12 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

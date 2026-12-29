@@ -123,6 +123,6 @@ Bạn đã biết cách **lưu PSD dưới dạng PNG** trong khi bảo tồn t�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-23  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose  

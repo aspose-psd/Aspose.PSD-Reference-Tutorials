@@ -143,6 +143,6 @@ A: Ανατρέξτε στο σεμινάριο Set Fill Opacity for PSD Layers�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-23  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose  

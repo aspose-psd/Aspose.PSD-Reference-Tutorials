@@ -126,6 +126,6 @@ A: 필요에 따라 색상 정보를 보존하거나 수정하려면 `TiffOption
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose  

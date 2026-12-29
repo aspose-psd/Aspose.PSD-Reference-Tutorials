@@ -232,9 +232,9 @@ Je weet nu **hoe je PSD naar PNG converteert** terwijl je **nieuwe reguliere lag
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-23  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

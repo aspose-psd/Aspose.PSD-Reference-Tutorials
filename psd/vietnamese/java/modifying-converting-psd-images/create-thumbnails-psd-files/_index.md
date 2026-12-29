@@ -191,8 +191,8 @@ Có, Aspose.PSD sử dụng tải lười và quản lý bộ nhớ tối ưu đ
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-13  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ---

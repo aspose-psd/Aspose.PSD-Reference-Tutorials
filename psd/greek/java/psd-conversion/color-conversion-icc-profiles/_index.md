@@ -134,6 +134,6 @@ A: Εγγυώνται συνεπή χρώμα σε διαφορετικές συ
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-03-21  
+**Δοκιμή με:** Aspose.PSD for Java (latest)  
+**Συγγραφέας:** Aspose

@@ -235,9 +235,9 @@ A: Aspose.PSD for Java supports Java 8, 11, 17, and newer LTS releases.
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-17  
+**Testad med:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

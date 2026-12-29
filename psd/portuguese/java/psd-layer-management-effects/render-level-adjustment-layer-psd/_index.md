@@ -171,6 +171,6 @@ Ao dominar o fluxo de trabalho de **exportar PSD para PNG** e aprender **como aj
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose  

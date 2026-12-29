@@ -206,9 +206,9 @@ En suivant ces étapes, vous pouvez **java read image metadata** depuis n'import
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-03  
+**Testé avec :** Aspose.PSD for Java 24.5  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

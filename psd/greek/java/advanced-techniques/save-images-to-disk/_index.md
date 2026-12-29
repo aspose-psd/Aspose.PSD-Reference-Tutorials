@@ -170,9 +170,9 @@ psdImage.save(destName, new PngOptions());
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-03  
+**Δοκιμή με:** Aspose.PSD 24.10 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

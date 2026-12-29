@@ -153,9 +153,9 @@ for (int i = 0; i < image.getImageResources().length; i++) {
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-03  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

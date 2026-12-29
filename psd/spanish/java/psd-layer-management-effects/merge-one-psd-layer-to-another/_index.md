@@ -138,6 +138,6 @@ Al seguir estos pasos has aprendido a **fusionar capas PSD usando aspose psd jav
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-04-03  
+**Probado con:** Aspose.PSD for Java (latest)  
+**Autor:** Aspose  

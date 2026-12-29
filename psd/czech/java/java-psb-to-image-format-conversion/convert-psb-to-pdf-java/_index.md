@@ -97,6 +97,6 @@ You can request a temporary license for testing purposes from [here](https://pur
 ### What are the advantages of using Aspose.PSD for Java over other libraries?
 Aspose.PSD for Java offers comprehensive features for PSD manipulation with excellent performance and reliable support.
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-27  
+**Testováno s:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose  

@@ -96,6 +96,6 @@ Töltse be a fájlt a `Image.load(path, new LoadOptions(password))` használatá
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-02  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  

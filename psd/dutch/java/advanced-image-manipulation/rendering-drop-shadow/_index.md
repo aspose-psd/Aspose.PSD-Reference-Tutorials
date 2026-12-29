@@ -229,9 +229,9 @@ Je weet nu hoe je **psd opslaat als png**, **png met alpha exporteert**, **psd n
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

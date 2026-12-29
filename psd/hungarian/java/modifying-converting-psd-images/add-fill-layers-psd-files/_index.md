@@ -145,6 +145,6 @@ Most már megtanultad, hogyan **módosítsd programozott módon a PSD rétegeket
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-04  
+**Tesztelve:** Aspose.PSD for Java (latest release)  
+**Szerző:** Aspose  

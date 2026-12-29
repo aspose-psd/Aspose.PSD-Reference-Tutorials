@@ -126,6 +126,6 @@ A: Tak, możesz uzyskać darmową tymczasową licencję na stronie Aspose, aby w
 Gratulacje! Pomyślnie przejść przez przepływ konwersji **rgb to cmyk java** przy użyciu domyślnych profili kolorów w Aspose.PSD dla Javy. Ta funkcja umożliwia programowe tworzenie zasobów gotowych do druku, usprawnienie konwersji wsadowych oraz zachowanie wierności kolorów na różnych urządzeniach wyjściowych.
 
 ---  
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-21  
+**Testowano z:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

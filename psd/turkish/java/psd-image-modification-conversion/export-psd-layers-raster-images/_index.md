@@ -122,6 +122,6 @@ Aspose.PSD lisansını satın almak için [buradaki](https://purchase.aspose.com
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (latest)  
+**Yazar:** Aspose

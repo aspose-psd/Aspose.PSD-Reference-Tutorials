@@ -189,9 +189,9 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-22  
+**Kiểm tra với:** Aspose.PSD for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

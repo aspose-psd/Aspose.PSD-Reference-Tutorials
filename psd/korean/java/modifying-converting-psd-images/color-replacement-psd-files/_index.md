@@ -125,6 +125,6 @@ A: 스마트 오브젝트는 별도 레이어로 취급되므로, 배경 속성�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-13  
+**테스트 환경:** Aspose.PSD for Java (latest release)  
+**작성자:** Aspose  

@@ -132,6 +132,6 @@ Aspose.PSD는 Java 1.7 이상 버전과 호환됩니다.
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  

@@ -147,9 +147,9 @@ A: ส่งคำขอรับลิขสิทธิ์ชั่วคร�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-11-04  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ```java
 import com.aspose.psd.Image;

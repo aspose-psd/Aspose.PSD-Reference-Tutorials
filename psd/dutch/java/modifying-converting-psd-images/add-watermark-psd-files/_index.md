@@ -150,6 +150,6 @@ Je hebt nu geleerd hoe je **afbeeldingswatermerk maken** in een PSD‑bestand me
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-07  
+**Getest met:** Aspose.PSD for Java 24.11  
+**Auteur:** Aspose  

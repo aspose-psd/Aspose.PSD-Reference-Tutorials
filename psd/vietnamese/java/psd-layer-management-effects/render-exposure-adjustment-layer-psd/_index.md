@@ -173,6 +173,6 @@ A: Aspose.PSD hỗ trợ JPEG, BMP, TIFF và một số định dạng khác th�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-05  
+**Kiểm tra với:** Aspose.PSD for Java 24.10  
+**Tác giả:** Aspose  

@@ -170,9 +170,9 @@ Att spara PSD som PNG med Aspose.PSD för Java är en enkel men kraftfull operat
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-03  
+**Testad med:** Aspose.PSD 24.10 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

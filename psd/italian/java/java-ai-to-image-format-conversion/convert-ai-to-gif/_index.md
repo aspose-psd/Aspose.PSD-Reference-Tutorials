@@ -202,9 +202,9 @@ Seguendo questi passaggi potrai eseguire una conversione **aspose psd java conve
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-17  
+**Testato con:** Aspose.PSD for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -170,9 +170,9 @@ A: Ya, Anda dapat mengunduh [percobaan gratis](https://releases.aspose.com/) unt
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-08  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

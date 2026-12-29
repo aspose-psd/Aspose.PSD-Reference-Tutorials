@@ -108,6 +108,6 @@ Aspose.PSD biedt een uitgebreide set functies, waaronder high‑fidelity renderi
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-18  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose  

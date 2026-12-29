@@ -203,9 +203,9 @@ A: `Image.load` menangani stream file secara otomatis, tetapi jika Anda memuat d
 **Q: Versi Aspose.PSD apa yang diperlukan untuk API ini?**  
 A: Kelas `LengthRecord` dan `PathOperations` telah tersedia sejak Aspose.PSD 20.10. Menggunakan versi terbaru (24.11 pada saat penulisan) disarankan.
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-23  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

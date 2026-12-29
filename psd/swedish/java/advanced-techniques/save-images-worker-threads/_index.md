@@ -171,7 +171,7 @@ A: För att köpa Aspose.PSD för Java, besök [köpsida](https://purchase.aspos
 
 ---
 
-**Last Updated:** 2026-06-08  
+**Senast uppdaterad:** 2026-06-08  
 **Testad med:** Aspose.PSD for Java 24.10 (latest at time of writing)  
 **Författare:** Aspose
 

@@ -234,9 +234,9 @@ finally {
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-23  
+**Δοκιμή με:** Aspose.PSD 24.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Tutorials
 

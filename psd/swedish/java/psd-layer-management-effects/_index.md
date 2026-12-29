@@ -109,6 +109,6 @@ A: Absolut—Aspose.PSD kan exportera det plattade resultatet till BMP, TIFF, GI
 **Q: Behöver jag en licens för att använda plattningsfunktionerna i utvecklingsmiljö?**  
 A: En provlicens fungerar för utvärdering, men en fullständig kommersiell licens krävs för produktionsdistributioner.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-31  
+**Testad med:** Aspose.PSD for Java 24.12  
+**Författare:** Aspose  

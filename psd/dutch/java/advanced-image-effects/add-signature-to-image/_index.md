@@ -182,9 +182,9 @@ Door deze stappen te volgen heb je geleerd **how to draw image canvas and add a 
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose.PSD for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -185,9 +185,9 @@ rasterImage.filter(image.getBounds(), options);
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-17  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

@@ -193,6 +193,6 @@ Aspose.PSD for Java 可套用多種效果，如投影、內發光、外發光等
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-04-05  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose  

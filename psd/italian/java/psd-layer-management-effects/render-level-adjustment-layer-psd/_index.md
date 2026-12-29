@@ -172,6 +172,6 @@ Padroneggiando il flusso di lavoro **export PSD to PNG** e imparando **come rego
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-05  
+**Testato con:** Aspose.PSD 24.11 for Java  
+**Autore:** Aspose  

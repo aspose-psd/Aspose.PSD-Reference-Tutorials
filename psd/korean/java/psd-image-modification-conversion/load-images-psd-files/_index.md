@@ -181,6 +181,6 @@ A: 기본 EXIF 데이터는 유지되지만, 고급 Photoshop‑전용 메타데
 **Q: 레이어 불투명도를 프로그래밍 방식으로 설정할 방법이 있나요?**  
 A: 예, `Layer`를 만든 후 `layer.setOpacity(float opacity)`를 호출하면 되며, `opacity` 값은 0‑1 사이여야 합니다.
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose  

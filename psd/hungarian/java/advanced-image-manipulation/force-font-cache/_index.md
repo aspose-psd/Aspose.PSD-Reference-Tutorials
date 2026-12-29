@@ -186,8 +186,8 @@ Most már megtanulta, hogyan **PSD mentése betűtípusokkal** a betűtípus‑g
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Utoljára frissítve:** 2026-10-29  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
 ```java

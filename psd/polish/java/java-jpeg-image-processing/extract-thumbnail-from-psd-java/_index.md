@@ -155,9 +155,9 @@ A: Yes, Aspose.PSD can be used in both personal and commercial projects under it
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-03  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -208,9 +208,9 @@ A: De API is alleen server‑side. Voor live previews render je de geroteerde bi
 **Q: Is er een community‑forum voor Aspose.PSD waar ik hulp kan zoeken?**  
 A: Ja, bezoek het [Aspose.PSD‑forum](https://forum.aspose.com/c/psd/34) om vragen te stellen en ervaringen te delen.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 image.save(destName, new JpegOptions());

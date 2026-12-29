@@ -140,6 +140,6 @@ Selamat! Anda telah berhasil mempelajari cara mendukung JPEG‑LS dengan mode wa
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD untuk Java (rilis terbaru)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-27  
+**Diuji Dengan:** Aspose.PSD untuk Java (rilis terbaru)  
+**Penulis:** Aspose  

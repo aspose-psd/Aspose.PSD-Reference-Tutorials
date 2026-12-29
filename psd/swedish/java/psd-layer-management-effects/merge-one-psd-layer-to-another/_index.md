@@ -138,6 +138,6 @@ Genom att följa dessa steg har du lärt dig hur du **slår samman PSD‑lager m
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-03  
+**Testad med:** Aspose.PSD for Java (latest)  
+**Författare:** Aspose  

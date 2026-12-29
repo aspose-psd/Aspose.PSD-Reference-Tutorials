@@ -180,9 +180,9 @@ Tak, tymczasową licencję możesz uzyskać na stronie tymczasowych licencji Asp
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-11  
+**Testowano z:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -134,6 +134,6 @@ R : Des références API détaillées et des exemples supplémentaires sont di
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-15  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  

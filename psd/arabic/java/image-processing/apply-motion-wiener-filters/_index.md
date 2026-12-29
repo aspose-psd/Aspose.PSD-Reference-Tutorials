@@ -192,9 +192,9 @@ image.save(destName, new GifOptions());
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-17  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -164,9 +164,9 @@ Most befejezte a teljes **java képfeldolgozási útmutatót**, amely bemutatja,
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

@@ -110,6 +110,6 @@ Nyní víte, jak **detekovat zploštělé PSD** soubory pomocí Aspose.PSD pro J
 
 ---
 
-**Last Updated:** 2026-03-23  
+**Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.PSD for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  

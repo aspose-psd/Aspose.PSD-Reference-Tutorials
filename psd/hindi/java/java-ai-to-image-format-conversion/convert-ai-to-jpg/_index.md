@@ -201,9 +201,9 @@ A: बिल्कुल—कनवर्ज़न लॉजिक को ए�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-17  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

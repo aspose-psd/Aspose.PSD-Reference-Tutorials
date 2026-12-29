@@ -277,9 +277,9 @@ Bạn đã học cách thêm mẫu vào lớp trong Java bằng Aspose.PSD. Bằ
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-28  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

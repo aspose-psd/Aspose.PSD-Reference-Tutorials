@@ -185,9 +185,9 @@ A: 此函式庫為純 Java，能在 Windows、macOS 與 Linux 上執行，且不
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-10-08  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

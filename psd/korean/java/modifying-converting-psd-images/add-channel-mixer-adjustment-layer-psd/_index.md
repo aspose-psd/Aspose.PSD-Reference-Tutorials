@@ -181,6 +181,6 @@ A: 공식 [지원 포럼](https://forum.aspose.com/c/psd/34)에서 커뮤니티�
 **Q: 단기 프로젝트를 위한 임시 라이선스가 있나요?**  
 A: 네 – [여기에서](https://purchase.aspose.com/temporary-license/) 요청하실 수 있습니다.
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-02  
+**테스트 환경:** Aspose.PSD for Java 24.12 (latest)  
+**작성자:** Aspose  

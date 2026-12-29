@@ -196,9 +196,9 @@ A: Aspose.PSD for Java obsługuje JDK 8 i nowsze.
 **Q: Czy biblioteka obsługuje pliki PSD z warstwami korekcyjnymi?**  
 A: Warstwy korekcyjne są rasteryzowane podczas ładowania, więc filtry działają na ostatecznych danych pikseli.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

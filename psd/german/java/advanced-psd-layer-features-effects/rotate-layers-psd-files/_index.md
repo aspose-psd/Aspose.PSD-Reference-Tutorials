@@ -232,6 +232,6 @@ Durch den Einsatz von Aspose.PSD für Java können Sie **PSD als PNG speichern**
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-22  
+**Getestet mit:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  

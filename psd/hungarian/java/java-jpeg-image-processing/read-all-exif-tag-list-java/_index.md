@@ -148,9 +148,9 @@ A: Technikai segítségért tegye fel kérdéseit a hivatalos [Aspose.PSD forum]
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-03  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

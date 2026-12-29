@@ -265,9 +265,9 @@ Félicitations ! Vous avez appris **comment créer des effets de dégradé rad
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-18  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  
 
 ```java
 import com.aspose.psd.Color;

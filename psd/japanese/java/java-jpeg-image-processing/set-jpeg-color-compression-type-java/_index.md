@@ -99,6 +99,6 @@ A: はい、Aspose.PSD for Java はサーバーサイドで画像処理タスク
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-01-27  
+**テスト環境:** Aspose.PSD for Java 24.11  
+**作者:** Aspose

@@ -231,9 +231,9 @@ finally {
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-23  
+**Тестировано с:** Aspose.PSD 24.12 for Java  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

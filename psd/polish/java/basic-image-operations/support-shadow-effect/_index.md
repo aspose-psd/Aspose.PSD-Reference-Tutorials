@@ -195,9 +195,9 @@ Postępując zgodnie z tymi krokami, możesz **zmienić kolor cienia**, **ustawi
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-18  
+**Testowano z:** Aspose.PSD for Java 24.10  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

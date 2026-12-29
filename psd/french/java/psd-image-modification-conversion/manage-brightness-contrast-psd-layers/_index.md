@@ -154,6 +154,6 @@ R : Vous pouvez obtenir du support pour Aspose.PSD sur leur [support forum](ht
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-28  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  

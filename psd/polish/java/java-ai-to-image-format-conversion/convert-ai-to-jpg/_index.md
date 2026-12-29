@@ -199,9 +199,9 @@ A: JPEG nie obsługuje przezroczystości; użyj PNG (`PngOptions`), jeśli musis
 **Q: Czy mogę przetwarzać wsadowo wiele plików AI?**  
 A: Oczywiście — wystarczy opakować logikę konwersji w pętlę iterującą po katalogu z plikami AI.
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

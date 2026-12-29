@@ -278,9 +278,9 @@ You’ve now learned how to add pattern to layer in Java using Aspose.PSD. By fo
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

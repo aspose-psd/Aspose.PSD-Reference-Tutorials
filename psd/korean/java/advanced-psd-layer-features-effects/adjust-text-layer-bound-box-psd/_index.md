@@ -203,9 +203,9 @@ A: 예! [Aspose 웹사이트](https://releases.aspose.com/)에서 무료 체험�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.PSD for Java (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

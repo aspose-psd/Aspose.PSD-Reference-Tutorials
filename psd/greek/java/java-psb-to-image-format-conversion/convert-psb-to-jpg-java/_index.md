@@ -113,6 +113,6 @@ A: Ναι, μπορείτε να ρυθμίσετε την ποιότητα τη
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-27  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose  

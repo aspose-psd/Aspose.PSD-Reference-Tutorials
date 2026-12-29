@@ -186,9 +186,9 @@ A: Tham khảo [diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) đ�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

@@ -148,9 +148,9 @@ Gratulujeme! Úspěšně jste se naučili **how to adjust gamma** v **java image
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-01  
+**Testováno s:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

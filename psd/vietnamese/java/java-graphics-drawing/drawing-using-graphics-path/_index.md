@@ -188,9 +188,9 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách tạo hìn
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

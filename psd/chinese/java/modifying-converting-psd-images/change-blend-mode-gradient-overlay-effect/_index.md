@@ -126,6 +126,6 @@ A: 这取决于您需要的视觉效果——`Multiply` 使颜色变暗，`Scree
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-03-07  
+**测试环境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose  

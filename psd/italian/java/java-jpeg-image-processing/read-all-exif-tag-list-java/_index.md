@@ -146,9 +146,9 @@ A: Per assistenza tecnica, pubblica le tue domande sul [forum ufficiale di Aspos
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-03  
+**Testato con:** Aspose.PSD for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

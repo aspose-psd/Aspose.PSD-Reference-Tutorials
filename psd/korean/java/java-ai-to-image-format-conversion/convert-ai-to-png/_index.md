@@ -158,9 +158,9 @@ Aspose.PSD는 PSD, PSB, AI, PDF, JPEG, PNG, BMP, TIFF, GIF, SVG 등 **12개 이�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose.PSD for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

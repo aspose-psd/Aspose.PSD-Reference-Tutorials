@@ -184,6 +184,6 @@ Bạn có thể tìm tài liệu đầy đủ [tại đây](https://reference.as
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-26  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose  

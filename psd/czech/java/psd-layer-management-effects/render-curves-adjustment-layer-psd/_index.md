@@ -161,6 +161,6 @@ A: Rozhodně – zabalte načítací a úpravní logiku do smyčky přes seznam 
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-05  
+**Testováno s:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

@@ -114,6 +114,6 @@ A: Aspose フォーラムの [here](https://forum.aspose.com/c/psd/34) を訪れ
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2026-03-15  
+**テスト環境:** Aspose.PSD for Java 24.10  
+**作者:** Aspose  

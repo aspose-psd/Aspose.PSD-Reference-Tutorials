@@ -140,9 +140,9 @@ A: Hozz létre egy ciklust, amely betölti az egyes PSD‑ket, alkalmazza a `con
 **Q: Mely Java‑verziók kompatibilisek az Aspose.PSD‑vel?**  
 A: A könyvtár támogatja a Java 8‑tól a Java 21‑ig, beleértve az összes LTS kiadást.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.PSD 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

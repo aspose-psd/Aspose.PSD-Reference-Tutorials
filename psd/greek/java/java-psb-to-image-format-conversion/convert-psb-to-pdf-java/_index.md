@@ -98,6 +98,6 @@ try {
 ### Ποια είναι τα πλεονεκτήματα χρήσης του Aspose.PSD for Java σε σχέση με άλλες βιβλιοθήκες;
 Το Aspose.PSD for Java προσφέρει ολοκληρωμένες δυνατότητες διαχείρισης PSD με εξαιρετική απόδοση και αξιόπιστη υποστήριξη.
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-27  
+**Δοκιμή με:** Aspose.PSD for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  

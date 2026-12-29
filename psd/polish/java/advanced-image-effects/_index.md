@@ -191,7 +191,7 @@ Szczegółowe instrukcje znajdziesz w [Add Stroke Layer Color in Aspose.PSD for 
 **P:** Czy można przekonwertować końcowy PSD na inne formaty?  
 **O:** Aspose.PSD obsługuje eksport do PNG, JPEG, BMP, GIF i TIFF, umożliwiając generowanie gotowych do sieci zasobów bezpośrednio z edytowanego PSD.
 
-**Last Updated:** 2026-11-04  
+**Ostatnia aktualizacja:** 2026-11-04  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose
 

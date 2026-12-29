@@ -165,9 +165,9 @@ A: 예, 이 라이브러리는 고처리량 서버 환경을 위해 설계되었
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-28  
+**테스트 환경:** Aspose.PSD for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

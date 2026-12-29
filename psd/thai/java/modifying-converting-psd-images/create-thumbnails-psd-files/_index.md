@@ -191,8 +191,8 @@ Aspose.PSD รองรับ Java 8 ขึ้นไป แนะนำให�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-13  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ---

@@ -204,9 +204,9 @@ Je hebt nu geleerd **how to export PSD to PNG** terwijl je laagmaskers behoudt m
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-23  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

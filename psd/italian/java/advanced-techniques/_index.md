@@ -166,9 +166,9 @@ A: Visita la pagina di download del sito ufficiale Aspose o usa Maven Central pe
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-01  
+**Testato con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

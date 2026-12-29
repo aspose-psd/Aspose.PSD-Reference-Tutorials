@@ -187,9 +187,9 @@ Durch die Befolgung dieser Anleitung wissen Sie jetzt **wie man Bild erstellt** 
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

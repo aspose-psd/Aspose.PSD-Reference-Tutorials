@@ -180,9 +180,9 @@ Sim, você pode obter uma licença temporária na página de licença temporári
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-08-11  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

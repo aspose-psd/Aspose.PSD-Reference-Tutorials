@@ -277,9 +277,9 @@ A: Χρειάζεστε εγκατεστημένο JDK και IDE για ανά�
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-28  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

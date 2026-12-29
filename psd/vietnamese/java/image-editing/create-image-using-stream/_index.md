@@ -185,9 +185,9 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trường s�
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-17  
+**Kiểm tra với:** Aspose.PSD 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

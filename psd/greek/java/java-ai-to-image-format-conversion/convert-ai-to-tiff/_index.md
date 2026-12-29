@@ -173,9 +173,9 @@ A: Επισκεφθείτε το [Aspose.PSD Support Forum](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-22  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

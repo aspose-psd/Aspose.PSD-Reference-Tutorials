@@ -195,9 +195,9 @@ Java で **save psd as png** の完全なワークフロー（クラスのイン
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最終更新日:** 2026-12-06  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

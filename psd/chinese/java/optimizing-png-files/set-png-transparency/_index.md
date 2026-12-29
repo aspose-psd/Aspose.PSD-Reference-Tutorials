@@ -128,6 +128,6 @@ Aspose.PSD for Java 是一个库，允许开发者在 Java 应用程序中处理
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-03-18  
+**测试环境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose  

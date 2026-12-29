@@ -202,9 +202,9 @@ A: Подробная документация доступна в [Aspose.PSD J
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-12  
+**Тестировано с:** Aspose.PSD 24.12 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

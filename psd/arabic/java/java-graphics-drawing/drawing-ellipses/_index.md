@@ -165,9 +165,9 @@ image.save(outputPath, saveOptions);
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-28  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

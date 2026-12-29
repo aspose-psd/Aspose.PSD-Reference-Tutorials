@@ -218,9 +218,9 @@ We hebben elke stap behandeld die nodig is om **create psd image java** te maken
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

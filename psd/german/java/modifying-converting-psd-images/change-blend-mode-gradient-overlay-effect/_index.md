@@ -128,6 +128,6 @@ Sie haben nun gelernt, wie Sie **change layer blend mode** und **add gradient ov
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-07  
+**Getestet mit:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

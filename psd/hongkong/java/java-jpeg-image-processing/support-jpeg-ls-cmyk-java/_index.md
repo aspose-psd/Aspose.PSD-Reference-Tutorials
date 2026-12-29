@@ -138,6 +138,6 @@ JPEG-LS 是針對連續色調影像的無損/近無損壓縮標準。
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java（最新發行版）  
-**Author:** Aspose  
+**最後更新：** 2026-01-27  
+**測試環境：** Aspose.PSD for Java（最新發行版）  
+**作者：** Aspose  

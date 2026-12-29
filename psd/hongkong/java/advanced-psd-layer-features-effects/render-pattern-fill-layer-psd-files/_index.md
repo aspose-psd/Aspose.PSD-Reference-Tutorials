@@ -297,9 +297,9 @@ A: Aspose.PSD 能保留大多數圖層效果，但圖案填充僅適用於 `Fill
 **Q: 有沒有方法從 PSD 中讀取現有圖案並重複使用？**  
 A: 您可以從 `FillLayer` 取得目前的 `IPatternFillSettings`，在套用修改前先複製其屬性。
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**最後更新：** 2026-07-22  
+**測試環境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose
 
 ## 相關教學
 

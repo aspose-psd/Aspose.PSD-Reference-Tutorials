@@ -129,6 +129,6 @@ A: Aspose.PSD เน้นการทำงานกับไฟล์ PSD แ�
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-18  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

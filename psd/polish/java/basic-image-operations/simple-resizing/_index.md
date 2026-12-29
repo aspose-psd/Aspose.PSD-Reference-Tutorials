@@ -190,9 +190,9 @@ W tym samouczku pokazaliśmy, jak **java image manipulation library** taka jak A
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-13  
+**Testowano z:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

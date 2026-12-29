@@ -130,6 +130,6 @@ Aspose.PSD for Java поддерживает JDK 8‑21.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-18  
+**Тестировано с:** Aspose.PSD for Java 24.10  
+**Автор:** Aspose  

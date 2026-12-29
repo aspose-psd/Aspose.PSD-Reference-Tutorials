@@ -210,9 +210,9 @@ Aspose.PSD for Java 支持 JDK 8 及以上版本，包括所有 LTS 版本至 
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**最后更新：** 2026-08-01  
+**测试环境：** Aspose.PSD for Java (latest release)  
+**作者：** Aspose  
 
 ## 相关教程
 

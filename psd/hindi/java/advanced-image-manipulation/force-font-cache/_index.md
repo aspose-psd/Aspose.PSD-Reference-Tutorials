@@ -190,9 +190,9 @@ A: शॉर्ट‑टर्म लाइसेंस के लिए [tempor
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-10-29  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

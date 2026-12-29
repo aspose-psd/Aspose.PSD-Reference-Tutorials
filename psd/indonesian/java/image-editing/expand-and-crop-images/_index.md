@@ -174,9 +174,9 @@ A5: Ya, Anda dapat menjelajahi Aspose.PSD dengan versi percobaan gratis. Unduh d
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-08  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose  
 
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);

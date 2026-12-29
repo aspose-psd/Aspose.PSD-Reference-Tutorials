@@ -207,6 +207,6 @@ Aspose.PSD for Java एक लाइब्रेरी है जो डेव�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose  

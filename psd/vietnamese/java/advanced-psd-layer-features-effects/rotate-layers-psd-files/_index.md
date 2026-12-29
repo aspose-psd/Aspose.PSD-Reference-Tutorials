@@ -231,6 +231,6 @@ Bằng cách tận dụng Aspose.PSD cho Java, bạn có thể **lưu PSD dướ
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose  

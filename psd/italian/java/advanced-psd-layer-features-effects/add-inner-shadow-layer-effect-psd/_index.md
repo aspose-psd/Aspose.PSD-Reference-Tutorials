@@ -207,9 +207,9 @@ Ora hai visto come **add inner shadow PSD** e **applicare l'effetto livello PSD*
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-23  
+**Testato con:** Aspose.PSD 24.12 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

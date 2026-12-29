@@ -95,6 +95,6 @@ Aspose.PSD のような専門的なライブラリは、Photoshop 固有の構�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.12  
+**作者:** Aspose  

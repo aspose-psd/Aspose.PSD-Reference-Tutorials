@@ -212,9 +212,9 @@ Aspose.PSD für Java unterstützt JDK 8 und höher, einschließlich aller LTS�
 ### Wie gebe ich Ressourcen nach der Verarbeitung frei?
 Rufen Sie `psdImage.dispose()` auf und schließen Sie alle Streams (z. B. `ms.close()`), um nativen Speicher freizugeben und Lecks zu vermeiden.
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-01  
+**Getestet mit:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

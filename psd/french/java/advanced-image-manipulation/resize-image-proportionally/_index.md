@@ -204,9 +204,9 @@ Vous savez maintenant comment **convert PSD to PNG**, **redimensionner une image
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-12  
+**Testé avec :** Aspose.PSD 24.12 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

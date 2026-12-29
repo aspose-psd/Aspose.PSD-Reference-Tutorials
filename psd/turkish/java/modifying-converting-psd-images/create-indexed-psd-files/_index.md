@@ -157,6 +157,6 @@ Artık **indeksli renk moduyla PSD nasıl oluşturulur**, özel bir palet nasıl
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-15  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (latest)  
+**Yazar:** Aspose  

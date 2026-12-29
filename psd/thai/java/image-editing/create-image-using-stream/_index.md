@@ -187,9 +187,9 @@ A5: ดูที่ [documentation](https://reference.aspose.com/psd/java/) เ�
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-17  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

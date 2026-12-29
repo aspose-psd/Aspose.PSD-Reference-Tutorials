@@ -195,6 +195,6 @@ Una licencia de evaluación gratuita es suficiente para pruebas, pero se requier
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-04-05  
+**Probado con:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  

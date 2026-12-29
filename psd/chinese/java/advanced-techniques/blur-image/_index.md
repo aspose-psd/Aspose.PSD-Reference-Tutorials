@@ -199,9 +199,9 @@ Aspose.PSD for Java 让 **Java 模糊图像** 任务变得轻而易举。无论�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-08-01  
+**测试环境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

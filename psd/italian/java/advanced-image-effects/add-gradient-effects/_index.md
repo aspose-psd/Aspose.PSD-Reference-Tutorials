@@ -265,9 +265,9 @@ Congratulazioni! Hai imparato **come creare effetti di gradiente radiale java** 
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-18  
+**Testato con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.psd.Color;

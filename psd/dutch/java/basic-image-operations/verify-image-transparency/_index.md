@@ -155,9 +155,9 @@ A8: Absoluut. Je kunt een nieuwe opacity instellen met `image.setImageOpacity(ne
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

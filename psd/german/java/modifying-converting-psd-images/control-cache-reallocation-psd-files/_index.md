@@ -171,6 +171,6 @@ Controlling cache reallocation while you **create PSD image java** applications 
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-13  
+**Getestet mit:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

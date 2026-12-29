@@ -113,9 +113,9 @@ A: A Java 8, 11, 17 és 21 teljes mértékben támogatott, visszafelé kompati
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-13  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

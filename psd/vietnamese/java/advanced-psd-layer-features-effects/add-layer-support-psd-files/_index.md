@@ -202,9 +202,9 @@ Bạn đã học cách **extract PSD layers**, bật hỗ trợ lớp đầy đ�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

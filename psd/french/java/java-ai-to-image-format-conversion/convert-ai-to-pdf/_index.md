@@ -190,9 +190,9 @@ Vous disposez maintenant d’un flux de travail complet, prêt pour la productio
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-22  
+**Testé avec :** Aspose.PSD for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

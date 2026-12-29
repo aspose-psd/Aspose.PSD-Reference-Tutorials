@@ -201,9 +201,9 @@ A: 前往 [support forum](https://forum.aspose.com/c/psd/34) 向 Aspose 專家�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-09-23  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

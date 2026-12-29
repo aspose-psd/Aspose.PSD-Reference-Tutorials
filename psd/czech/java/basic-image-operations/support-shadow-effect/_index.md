@@ -195,9 +195,9 @@ A: Připojte se k komunitnímu fóru [zde](https://forum.aspose.com/c/psd/34) pr
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-18  
+**Testováno s:** Aspose.PSD for Java 24.10  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

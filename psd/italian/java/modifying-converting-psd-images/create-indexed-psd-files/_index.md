@@ -157,6 +157,6 @@ Hai appena imparato **come creare PSD** file con una modalità colore indicizzat
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-15  
+**Testato con:** Aspose.PSD for Java 24.12 (latest)  
+**Autore:** Aspose  

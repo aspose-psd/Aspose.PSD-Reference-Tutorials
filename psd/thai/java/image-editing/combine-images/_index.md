@@ -185,9 +185,9 @@ A: เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/34
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-28  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

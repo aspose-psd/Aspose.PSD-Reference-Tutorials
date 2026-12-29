@@ -147,6 +147,6 @@ Tebrikler, Aspose.PSD for Java kullanarak bir PSD dosyasından **şeffaf PNG olu
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose  

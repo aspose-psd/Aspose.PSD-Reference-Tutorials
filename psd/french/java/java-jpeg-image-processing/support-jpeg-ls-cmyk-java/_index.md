@@ -138,6 +138,6 @@ Félicitations ! Vous avez appris avec succès comment prendre en charge le JP
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-01-27  
+**Testé avec :** Aspose.PSD for Java (latest release)  
+**Auteur :** Aspose  

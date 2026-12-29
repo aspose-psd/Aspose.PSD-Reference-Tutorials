@@ -224,9 +224,9 @@ A: 只要啟用 `loadOptions.setLoadEffectsResource(true)`，且匯出至支援 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**最後更新：** 2026-11-04  
+**測試環境：** Aspose.PSD 24.12 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

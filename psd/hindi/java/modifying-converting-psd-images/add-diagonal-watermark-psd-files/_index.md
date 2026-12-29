@@ -147,6 +147,6 @@ Aspose.PSD एक Java लाइब्रेरी है जो Adobe Photoshop
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-04  
+**परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
+**लेखक:** Aspose  

@@ -232,9 +232,9 @@ Artık **Aspose.PSD for Java** kullanarak **PSD'yi PNG'ye nasıl dönüştürece
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-23  
+**Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

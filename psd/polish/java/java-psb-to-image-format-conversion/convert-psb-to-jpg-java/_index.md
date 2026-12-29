@@ -110,6 +110,6 @@ Gratulacje! Właśnie nauczyłeś się **convert psb jpg java** przy użyciu Asp
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-27  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

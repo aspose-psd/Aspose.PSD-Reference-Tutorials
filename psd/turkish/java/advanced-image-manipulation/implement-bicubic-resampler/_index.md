@@ -168,9 +168,9 @@ Artık Aspose.PSD’nin bikübik yeniden örnekleyicisini kullanarak **resize im
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-29  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

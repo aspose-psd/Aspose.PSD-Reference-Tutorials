@@ -189,9 +189,9 @@ Al seguir esta guía ahora sabes **cómo crear una imagen** con formas vectorial
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-08  
+**Probado con:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

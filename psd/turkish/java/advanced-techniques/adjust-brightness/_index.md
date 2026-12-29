@@ -217,7 +217,7 @@ Son olarak, belirtilen `TiffOptions` ile değiştirilmiş görüntüyü kaydedin
 
 ---
 
-**Last Updated:** 2026-09-28  
+**Son Güncelleme:** 2026-09-28  
 **Test Edilen:** Aspose.PSD for Java 24.12 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
 

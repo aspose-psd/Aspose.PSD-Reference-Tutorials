@@ -140,6 +140,6 @@ Gratulujeme! Úspěšně jste se naučili, jak podpořit JPEG‑LS s barevným r
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-01-27  
+**Testováno s:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

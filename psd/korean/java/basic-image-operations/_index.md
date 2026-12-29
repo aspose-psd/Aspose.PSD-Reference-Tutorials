@@ -132,9 +132,9 @@ A: The official Aspose.PSD documentation and API reference include advanced shap
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-13  
+**테스트 환경:** Aspose.PSD for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

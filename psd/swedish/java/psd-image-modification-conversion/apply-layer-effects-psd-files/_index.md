@@ -124,6 +124,6 @@ Du vet nu hur du **save PSD as PNG** samtidigt som du bevarar alla konstnärliga
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-23  
+**Testad med:** Aspose.PSD 24.11 for Java  
+**Författare:** Aspose  

@@ -301,9 +301,9 @@ finally {
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD cho Java 24.10  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.PSD cho Java 24.10  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

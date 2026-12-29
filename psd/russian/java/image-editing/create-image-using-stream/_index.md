@@ -189,9 +189,9 @@ image.save(desName);
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-17  
+**Тестировано с:** Aspose.PSD 24.12 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

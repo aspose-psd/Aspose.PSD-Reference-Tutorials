@@ -166,9 +166,9 @@ Du har nu ett komplett, end‑to‑end‑exempel på **hur man ritar en ellips**
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.PSD for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

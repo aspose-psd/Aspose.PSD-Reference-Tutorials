@@ -228,9 +228,9 @@ Agora você aprendeu como **exportar PNG com alfa** enquanto aplica um efeito de
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

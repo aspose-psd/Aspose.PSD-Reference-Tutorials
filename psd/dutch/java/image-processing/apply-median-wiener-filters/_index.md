@@ -192,9 +192,9 @@ In deze gids hebben we een **stapsgewijze filter**‑proces gedemonstreerd voor 
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-17  
+**Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

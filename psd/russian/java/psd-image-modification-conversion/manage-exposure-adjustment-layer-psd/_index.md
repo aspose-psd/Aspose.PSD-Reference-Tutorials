@@ -134,6 +134,6 @@ A: Да, образцы проектов и документацию можно 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-28  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest)  
+**Автор:** Aspose  

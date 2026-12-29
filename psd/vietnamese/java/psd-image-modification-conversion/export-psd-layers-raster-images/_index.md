@@ -121,6 +121,6 @@ Bạn có thể dễ dàng mua giấy phép cho Aspose.PSD từ trang mua hàng 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-26  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest)  
+**Tác giả:** Aspose

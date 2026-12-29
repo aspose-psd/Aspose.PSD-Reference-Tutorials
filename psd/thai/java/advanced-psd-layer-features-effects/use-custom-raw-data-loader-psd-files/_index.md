@@ -189,9 +189,9 @@ try {
 **ถาม: ฉันจะขอรับไลเซนส์ชั่วคราวสำหรับ Aspose.PSD อย่างไร?**  
 ตอบ: คุณสามารถขอรับไลเซนส์ชั่วคราวเพื่อประเมินคุณสมบัติทั้งหมดได้โดยไปที่ [temporary license page](https://purchase.aspose.com/temporary-license/)
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java (latest version at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-24  
+**ทดสอบด้วย:** Aspose.PSD for Java (latest version at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

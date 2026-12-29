@@ -171,6 +171,6 @@ Kiểm soát việc phân bổ lại bộ nhớ đệm khi bạn **create PSD im
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-13  
+**Kiểm tra với:** Aspose.PSD for Java (latest release)  
+**Tác giả:** Aspose  

@@ -201,9 +201,9 @@ Dodržením těchto kroků můžete provádět spolehlivý **aspose psd java con
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

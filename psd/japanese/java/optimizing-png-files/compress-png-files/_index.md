@@ -133,6 +133,6 @@ A: 詳細な API リファレンスと追加サンプルは [Aspose.PSD referenc
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-15  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者:** Aspose  

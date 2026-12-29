@@ -134,6 +134,6 @@ A: Můžete se obrátit na [Aspose support forum](https://forum.aspose.com/c/psd
 
 ---
 
-**Last Updated:** 2026-03-15  
+**Poslední aktualizace:** 2026-03-15  
 **Testováno s:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  

@@ -97,6 +97,6 @@ image.save(dataDir + "ConvertFromPsb_out.psd", options);
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-03-02  
+**测试环境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose  

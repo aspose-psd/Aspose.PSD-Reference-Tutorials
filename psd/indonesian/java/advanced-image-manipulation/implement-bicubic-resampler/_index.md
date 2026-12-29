@@ -170,9 +170,9 @@ Anda kini memiliki pola lengkap yang siap produksi untuk **resize image java** m
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-29  
+**Diuji Dengan:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -189,9 +189,9 @@ Bu kılavuzu izleyerek artık **görüntü oluşturma** dosyalarını, karmaşı
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-08  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

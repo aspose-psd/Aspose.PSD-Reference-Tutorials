@@ -170,9 +170,9 @@ Aspose.PSD for Java ile PSD'yi PNG olarak kaydetmek basit ama güçlü bir işle
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.PSD 24.10 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

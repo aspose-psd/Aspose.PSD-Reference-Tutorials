@@ -152,6 +152,6 @@ A: Aspose.PSD는 스택 순서와 관계없이 어떤 레이어든 병합할 수
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose  

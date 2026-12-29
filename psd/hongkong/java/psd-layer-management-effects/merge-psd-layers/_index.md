@@ -120,6 +120,6 @@ A: 可以 – 只需實例化 `TiffOptions`，然後呼叫 `psdImage.save("outpu
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-04-05  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

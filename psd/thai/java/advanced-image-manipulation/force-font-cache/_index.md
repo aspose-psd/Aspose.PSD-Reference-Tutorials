@@ -187,9 +187,9 @@ A: เยี่ยมชม [temporary license page](https://purchase.aspose.com
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-29  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

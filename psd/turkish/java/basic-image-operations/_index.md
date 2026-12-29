@@ -128,9 +128,9 @@ A: Resmi Aspose.PSD dokümantasyonu ve API referansı, gelişmiş şekil‑çizi
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-13  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

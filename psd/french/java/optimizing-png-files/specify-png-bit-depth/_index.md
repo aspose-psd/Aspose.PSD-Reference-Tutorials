@@ -131,6 +131,6 @@ Vous avez maintenant appris comment **convert psd to png** tout en contrôlant l
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-18  
+**Testé avec :** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose  

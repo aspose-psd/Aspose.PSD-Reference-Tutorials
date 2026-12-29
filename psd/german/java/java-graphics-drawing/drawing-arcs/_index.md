@@ -178,9 +178,9 @@ A: Ja, sie kann Dateien bis zu 2 GB verarbeiten und Bögen rendern, ohne das g
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-03  
+**Getestet mit:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

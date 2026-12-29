@@ -185,6 +185,6 @@ A: Yes – you can request one [here](https://purchase.aspose.com/temporary-lice
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-02  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest)  
+**Автор:** Aspose  

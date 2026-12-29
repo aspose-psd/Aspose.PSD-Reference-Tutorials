@@ -157,6 +157,6 @@ A: 您可以访问 [Aspose forum](https://forum.aspose.com/c/psd/34) 获取支�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-23  
+**测试环境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

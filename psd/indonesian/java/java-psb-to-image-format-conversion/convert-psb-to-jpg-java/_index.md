@@ -113,6 +113,6 @@ Selamat! Anda baru saja mempelajari cara **mengonversi psb jpg java** menggunaka
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-27  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose  

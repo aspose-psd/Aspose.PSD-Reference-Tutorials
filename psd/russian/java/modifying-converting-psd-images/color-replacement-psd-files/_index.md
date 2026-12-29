@@ -125,6 +125,6 @@ A: Smart objects рассматриваются как отдельные сло
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-13  
+**Тестировано с:** Aspose.PSD for Java (latest release)  
+**Автор:** Aspose  

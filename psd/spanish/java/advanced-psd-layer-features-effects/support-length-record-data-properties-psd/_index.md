@@ -205,9 +205,9 @@ Ahora tienes un ejemplo completo, de extremo a extremo, de cómo **modificar for
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-23  
+**Probado con:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

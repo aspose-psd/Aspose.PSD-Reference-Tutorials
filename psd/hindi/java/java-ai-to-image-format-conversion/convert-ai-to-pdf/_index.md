@@ -188,9 +188,9 @@ Aspose.PSD for Java **50+ इनपुट और आउटपुट फ़ॉर
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-22  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

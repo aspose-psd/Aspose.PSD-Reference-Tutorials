@@ -174,9 +174,9 @@ Je weet nu **hoe je PSD naar TIFF kunt converteren** en **beeldcontrastaanpassin
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-27  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

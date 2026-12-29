@@ -192,9 +192,9 @@ A: Természetesen. Egy `GradientFill`, `PatternFill` és `Stroke` is alkalmazhat
 **Q: Lehet-e a végső PSD‑t más formátumokra konvertálni?**  
 A: Az Aspose.PSD támogatja a PNG, JPEG, BMP, GIF és TIFF exportot, így közvetlenül generálhat web‑kész eszközöket a szerkesztett PSD‑ből.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-04  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

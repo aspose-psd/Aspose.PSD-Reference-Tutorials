@@ -157,6 +157,6 @@ A: For support, you can visit the [Aspose forum](https://forum.aspose.com/c/psd/
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-23  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

@@ -233,9 +233,9 @@ A: Všechny nedávné verze (2024‑2025) podporují Java 8 a vyšší, včetn
 **Q: Potřebuji licenci pro vývojové buildy?**  
 A: Bezplatná evaluační licence funguje pro vývoj a testování. Pro produkční nasazení je vyžadována komerční licence.
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

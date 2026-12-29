@@ -183,9 +183,9 @@ A: Επισκεφθείτε το [forum υποστήριξης Aspose.PSD](https
 **Q: Υπάρχει δωρεάν δοκιμή διαθέσιμη για το Aspose.PSD for Java;**  
 A: Ναι, μπορείτε να εξερευνήσετε τη δωρεάν έκδοση δοκιμής [εδώ](https://releases.aspose.com/).
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-27  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

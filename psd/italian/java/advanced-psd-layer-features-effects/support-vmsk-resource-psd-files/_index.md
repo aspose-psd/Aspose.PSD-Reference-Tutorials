@@ -235,9 +235,9 @@ R: Una licenza di valutazione gratuita funziona per sviluppo e test. Per le dist
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-03  
+**Testato con:** Aspose.PSD 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

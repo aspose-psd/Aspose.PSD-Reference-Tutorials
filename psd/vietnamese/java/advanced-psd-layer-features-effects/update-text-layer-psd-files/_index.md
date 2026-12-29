@@ -207,9 +207,9 @@ A: Bạn có thể đặt câu hỏi và nhận hỗ trợ trong **[diễn đàn
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-24  
+**Kiểm tra với:** Aspose.PSD for Java (latest release)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

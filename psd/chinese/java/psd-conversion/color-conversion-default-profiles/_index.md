@@ -125,6 +125,6 @@ A: 是的，您可以从 Aspose 官方网站获取免费临时许可证，以在
 恭喜！您已成功使用 Aspose.PSD for Java 的默认颜色配置文件完成 **rgb to cmyk java** 转换工作流。此功能让您能够以编程方式创建打印就绪资产、简化批量转换，并在各种输出设备间保持颜色忠实度。
 
 ---  
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-21  
+**测试环境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

@@ -189,9 +189,9 @@ image.save(destName, gifExport);
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-29  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Похожие руководства
 

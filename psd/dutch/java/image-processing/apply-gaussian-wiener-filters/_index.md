@@ -166,8 +166,8 @@ Je hebt nu een volledige **java-afbeeldingsverwerkingstutorial** afgerond die la
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD voor Java 23.12 (latest at time of writing)  
+**Laatst bijgewerkt:** 2026-07-17  
+**Getest met:** Aspose.PSD voor Java 23.12 (latest at time of writing)  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials

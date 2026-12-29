@@ -235,9 +235,9 @@ Teraz wiesz **jak przekonwertować PSD na PNG** jednocześnie **dodając nowe zw
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-23  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

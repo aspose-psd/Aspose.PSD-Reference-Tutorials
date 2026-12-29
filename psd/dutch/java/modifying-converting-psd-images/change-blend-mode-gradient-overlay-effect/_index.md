@@ -128,6 +128,6 @@ Je hebt nu geleerd hoe je **layer blend mode** kunt **wijzigen** en **gradient o
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-07  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose  

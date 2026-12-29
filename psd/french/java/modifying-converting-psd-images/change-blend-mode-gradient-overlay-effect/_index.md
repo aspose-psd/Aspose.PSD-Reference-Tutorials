@@ -128,6 +128,6 @@ Vous avez maintenant appris comment **modifier le mode de fusion du calque** et 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-07  
+**Testé avec :** Aspose.PSD for Java 24.12  
+**Auteur :** Aspose  

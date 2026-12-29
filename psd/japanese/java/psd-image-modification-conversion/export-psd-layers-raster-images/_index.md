@@ -121,6 +121,6 @@ Aspose コミュニティでサポートを受けられます。フォーラム�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest)  
+**作者:** Aspose

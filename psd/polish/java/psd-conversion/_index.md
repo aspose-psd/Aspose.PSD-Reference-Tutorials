@@ -79,8 +79,8 @@ A: Strona „Export Images in Multi‑Threaded Environment” zawiera szczegół
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-18  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  
 
 ---

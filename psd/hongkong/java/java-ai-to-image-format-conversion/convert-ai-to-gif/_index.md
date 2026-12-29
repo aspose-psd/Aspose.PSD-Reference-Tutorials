@@ -198,9 +198,9 @@ Aspose.PSD for Java 是一套 **java image conversion library**，讓開發人�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-08-17  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

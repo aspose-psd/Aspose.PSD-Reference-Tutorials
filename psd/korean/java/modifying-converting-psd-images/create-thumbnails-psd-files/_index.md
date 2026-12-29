@@ -192,6 +192,6 @@ Aspose.PSD는 Java 8 이상을 지원합니다. 최신 JDK를 사용하면 성
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-13  
+**테스트 환경:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**작성자:** Aspose

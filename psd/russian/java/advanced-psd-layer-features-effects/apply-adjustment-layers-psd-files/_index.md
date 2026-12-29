@@ -222,9 +222,9 @@ A: Конечно — оберните логику загрузки, объед
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-22  
+**Тестировано с:** Aspose.PSD Java API (latest version)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

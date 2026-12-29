@@ -156,6 +156,6 @@ Je kunt hulp en ondersteuning vinden op hun [forum](https://forum.aspose.com/c/p
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java latest version  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-31  
+**Getest met:** Aspose.PSD for Java latest version  
+**Auteur:** Aspose  

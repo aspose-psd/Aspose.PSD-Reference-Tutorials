@@ -163,8 +163,8 @@ Praca z grafiką programowo otwiera świat możliwości. Korzystanie z Aspose.PS
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-13  
+**Testowano z:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ---

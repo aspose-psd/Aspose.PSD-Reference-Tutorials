@@ -162,9 +162,9 @@ A: Aspose.PSD raadt miniaturen aan tot 160 × 120 pixels; grotere formaten
 **V: Is er een manier om meerdere afbeeldingen in batch te verwerken?**  
 A: Ja, u kunt over bestanden in een map itereren en dezelfde miniatuur‑invoeglogica programmatisch op elke afbeelding toepassen.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-28  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

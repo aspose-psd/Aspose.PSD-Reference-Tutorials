@@ -149,6 +149,6 @@ Bạn đã học cách **create image watermark** trong tệp PSD bằng Aspose.
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-07  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose  

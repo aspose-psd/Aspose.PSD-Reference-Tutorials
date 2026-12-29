@@ -98,6 +98,6 @@ A: 是的，Aspose.PSD for Java 可集成到 Web 应用程序中，在服务器�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-01-27  
+**测试环境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose

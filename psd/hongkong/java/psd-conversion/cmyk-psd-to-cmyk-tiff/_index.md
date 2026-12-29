@@ -109,6 +109,6 @@ Aspose.PSD 提供豐富功能，包括高保真度渲染、圖層操作以及支
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-03-18  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose  

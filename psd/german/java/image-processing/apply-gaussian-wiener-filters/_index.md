@@ -165,9 +165,9 @@ Sie haben nun ein vollständiges **java image processing tutorial** abgeschlosse
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-17  
+**Getestet mit:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

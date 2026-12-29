@@ -198,9 +198,9 @@ R : Les calques d’ajustement sont rasterisés lors du chargement, de sorte que
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-17  
+**Testé avec :** Aspose.PSD for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -185,9 +185,9 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí [here](h
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-27  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

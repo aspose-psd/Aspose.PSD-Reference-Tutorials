@@ -158,9 +158,9 @@ A: Ciklusba helyezze a könyvtárat, töltse be minden PSD‑t, alkalmazza az au
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-18  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -131,6 +131,6 @@ In this tutorial we explored how to **delete temporary files** while exporting i
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-21  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者:** Aspose  

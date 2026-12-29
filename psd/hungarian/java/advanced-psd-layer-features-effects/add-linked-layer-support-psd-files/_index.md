@@ -230,9 +230,9 @@ Most már rendelkezésedre áll egy teljes, termelésre kész munkafolyamat a **
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-23  
+**Tesztelve:** Aspose.PSD 24.12 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

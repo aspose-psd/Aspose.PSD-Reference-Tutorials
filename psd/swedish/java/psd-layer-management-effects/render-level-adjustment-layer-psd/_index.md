@@ -170,6 +170,6 @@ Genom att behärska **export PSD to PNG**‑arbetsflödet och lära dig **how to
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-05  
+**Testad med:** Aspose.PSD 24.11 for Java  
+**Författare:** Aspose  

@@ -191,9 +191,9 @@ Anda kini memiliki solusi lengkap yang siap produksi untuk **cara mengonversi AI
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-28  
+**Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

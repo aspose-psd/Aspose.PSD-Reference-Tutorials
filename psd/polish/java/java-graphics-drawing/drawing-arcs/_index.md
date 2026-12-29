@@ -177,7 +177,7 @@ A: Tak, może przetwarzać pliki do 2 GB i renderować łuki bez ładowania ca
 
 ---
 
-**Last Updated:** 2026-09-03  
+**Ostatnia aktualizacja:** 2026-09-03  
 **Testowano z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose
 

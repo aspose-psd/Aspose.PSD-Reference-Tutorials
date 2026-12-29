@@ -162,8 +162,8 @@ A: Aspose.PSD offers a free trial, but a license is required for long‑term use
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-13  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ---

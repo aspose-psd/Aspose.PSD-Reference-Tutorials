@@ -189,9 +189,9 @@ Dans ce tutoriel, nous avons démontré comment une **java image manipulation li
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-13  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

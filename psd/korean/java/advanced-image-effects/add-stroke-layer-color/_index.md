@@ -230,9 +230,9 @@ A: Certainly! Grab a [free trial](https://releases.aspose.com/) to explore all f
 **Q: Aspose.PSD의 임시 라이선스는 어디서 얻을 수 있나요?**  
 A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the library in your development environment.
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-24  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

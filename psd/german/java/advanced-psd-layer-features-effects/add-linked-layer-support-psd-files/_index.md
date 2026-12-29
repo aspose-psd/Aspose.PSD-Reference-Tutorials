@@ -234,9 +234,9 @@ Sie haben nun einen vollständigen, produktionsreifen Workflow für **wie man ve
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-23  
+**Getestet mit:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

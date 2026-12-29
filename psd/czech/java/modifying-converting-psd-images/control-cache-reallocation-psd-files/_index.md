@@ -170,6 +170,6 @@ A: Nepouvolnění objektů může vést k únikům paměti, což způsobí, že 
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-13  
+**Testováno s:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

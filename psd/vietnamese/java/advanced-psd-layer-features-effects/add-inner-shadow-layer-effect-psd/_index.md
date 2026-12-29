@@ -205,9 +205,9 @@ Bạn đã thấy cách **add inner shadow PSD** và **apply PSD layer effect** 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.PSD 24.12 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

@@ -128,6 +128,6 @@ Ora hai imparato come **change layer blend mode** e **add gradient overlay effec
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-07  
+**Testato con:** Aspose.PSD for Java 24.12  
+**Autore:** Aspose  

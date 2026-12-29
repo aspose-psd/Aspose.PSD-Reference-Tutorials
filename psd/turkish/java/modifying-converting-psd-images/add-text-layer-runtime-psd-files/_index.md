@@ -143,6 +143,6 @@ Artık Java ve Aspose.PSD kullanarak çalışma zamanında **PSD dosyalarına me
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-07  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose

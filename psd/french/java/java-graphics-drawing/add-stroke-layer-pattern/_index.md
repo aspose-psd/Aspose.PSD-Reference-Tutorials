@@ -278,9 +278,9 @@ Vous avez maintenant appris comment ajouter un motif à un calque en Java avec A
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.PSD 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

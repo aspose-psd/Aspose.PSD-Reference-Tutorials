@@ -163,6 +163,6 @@ A: 예. PDF로 저장하면 Aspose.PSD가 벡터 텍스트 레이어를 유지�
 **Q: PNG와 JPEG 외에 지원되는 이미지 변환 형식은 무엇인가요?**  
 A: API는 TIFF, BMP, GIF, WebP 등도 지원하므로 다양한 다운스트림 시나리오에 유연하게 대응할 수 있습니다.
 
-**Last updated:** 2026-12-23  
-**Tested with:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-23  
+**테스트 환경:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
+**작성자:** Aspose

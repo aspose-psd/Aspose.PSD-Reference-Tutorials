@@ -156,9 +156,9 @@ Sonuç olarak, Aspose.PSD for Java kullanmak, PSD dosyaları içinde JPEG görü
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-18  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

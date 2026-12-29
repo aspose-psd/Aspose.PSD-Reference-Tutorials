@@ -187,9 +187,9 @@ Azt a útmutatót követve most már tudja, **hogyan hozzunk létre képet** fá
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-08  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

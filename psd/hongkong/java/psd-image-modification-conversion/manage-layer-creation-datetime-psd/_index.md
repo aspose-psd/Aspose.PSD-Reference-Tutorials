@@ -130,6 +130,6 @@ Aspose.PSD 是一套功能強大的程式庫，可程式化操作 Photoshop (PSD
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**最後更新：** 2026-03-28  
+**測試環境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose  

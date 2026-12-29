@@ -138,6 +138,6 @@ A: Aspose.PSD 主要在 JPEG 输出时支持 RGB 和 CMYK。若需使用其他�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**最后更新：** 2026-01-27  
+**测试环境：** Aspose.PSD for Java (latest release)  
+**作者：** Aspose  

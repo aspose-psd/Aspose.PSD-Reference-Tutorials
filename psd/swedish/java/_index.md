@@ -233,9 +233,9 @@ A: Även om Aspose.PSD fokuserar på PSD, kan du först konvertera AI till PDF (
 **Q: Vilka steg optimerar PNG‑filer i Java?**  
 A: Minska bitdjupet, tillämpa lämpliga komprimeringsfilter och ta bort metadata – allt kan uppnås via Aspose.PSD:s PNG‑alternativ.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-24  
+**Testad med:** Aspose.PSD for Java (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

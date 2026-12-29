@@ -195,9 +195,9 @@ A: Ja, testen Sie die [free trial](https://releases.aspose.com/) Version, bevor 
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-28  
+**Getestet mit:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

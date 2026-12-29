@@ -127,6 +127,6 @@ Sì, chiamare `psdImage.dispose()` e `pngImage.dispose()` rilascia le risorse na
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-18  
+**Testato con:** Aspose.PSD for Java 24.11  
+**Autore:** Aspose  

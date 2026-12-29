@@ -185,6 +185,6 @@ Lisensi evaluasi gratis cukup untuk pengujian, tetapi lisensi berbayar diperluka
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-05  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose  

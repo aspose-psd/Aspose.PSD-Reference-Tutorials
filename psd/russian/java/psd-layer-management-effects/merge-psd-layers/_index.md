@@ -121,6 +121,6 @@ A: Yes – instantiate `TiffOptions` and call `psdImage.save("output.tiff", tiff
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-05  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  

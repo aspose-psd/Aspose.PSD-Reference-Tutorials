@@ -172,6 +172,6 @@ A: API:et stöder även TIFF, BMP, GIF och WebP, vilket ger dig flexibilitet fö
 
 ---
 
-**Last updated:** 2026-12-23  
-**Tested with:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
+**Författare:** Aspose

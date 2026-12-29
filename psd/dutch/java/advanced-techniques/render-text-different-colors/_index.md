@@ -145,9 +145,9 @@ A: PNG saved via Aspose.PSD retains full lossless quality, preserving all color 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-29  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

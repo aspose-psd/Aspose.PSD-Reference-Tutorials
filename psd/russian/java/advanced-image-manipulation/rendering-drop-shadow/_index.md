@@ -228,9 +228,9 @@ A: Опубликуйте вопрос на [форуме Aspose.PSD](https://fo
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-11-04  
+**Тестировано с:** Aspose.PSD 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

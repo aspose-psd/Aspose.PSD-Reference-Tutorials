@@ -144,6 +144,6 @@ A: Je kunt een licentie aanschaffen door de [Aspose‑aankooppagina](https://pur
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-26  
+**Getest met:** Aspose.PSD for Java (latest release)  
+**Auteur:** Aspose  

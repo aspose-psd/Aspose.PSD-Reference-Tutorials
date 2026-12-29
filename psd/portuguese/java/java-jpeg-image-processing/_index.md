@@ -163,9 +163,9 @@ A: Sim, você pode percorrer arquivos em um diretório, aplicando a mesma lógic
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-09-28  
+**Testado com:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

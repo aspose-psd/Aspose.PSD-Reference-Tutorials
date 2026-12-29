@@ -210,9 +210,9 @@ C: Evet, sorular sormak ve deneyimlerinizi paylaşmak için [Aspose.PSD forumunu
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ```java
 image.save(destName, new JpegOptions());

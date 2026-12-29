@@ -149,9 +149,9 @@ Selamat! Anda telah berhasil mempelajari **cara menyesuaikan gamma** dalam alur 
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-01  
+**Diuji Dengan:** Aspose.PSD 24.11 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -171,9 +171,9 @@ Most már egy teljes, termelésre kész munkafolyamatod van a **hogyan szürkeá
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-24  
+**Tesztelve:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

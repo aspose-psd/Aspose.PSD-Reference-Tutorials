@@ -108,6 +108,6 @@ Natürlich! Erkunden Sie die Funktionen der Bibliothek mit einer kostenlosen Tes
 
 ---
 
-**Last Updated:** 2026-03-21  
+**Zuletzt aktualisiert:** 2026-03-21  
 **Getestet mit:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  

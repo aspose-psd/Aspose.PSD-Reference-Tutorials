@@ -134,6 +134,6 @@ A: Mereka menjamin konsistensi warna di berbagai perangkat, menyederhanakan otom
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-21  
+**Diuji Dengan:** Aspose.PSD for Java (latest)  
+**Penulis:** Aspose

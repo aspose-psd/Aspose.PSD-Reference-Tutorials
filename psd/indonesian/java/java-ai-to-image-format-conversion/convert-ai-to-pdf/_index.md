@@ -189,9 +189,9 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **ai to pdf conver
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-22  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -143,6 +143,6 @@ A: Alla senaste releaser (2023‑2025) stödjer Java 8+, inklusive Java 11, 
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-02  
+**Testad med:** Aspose.PSD 24.11 for Java  
+**Författare:** Aspose

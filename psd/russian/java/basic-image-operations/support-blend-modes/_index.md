@@ -176,9 +176,9 @@ im.save(pngExportPath50, saveOptions);
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-18  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

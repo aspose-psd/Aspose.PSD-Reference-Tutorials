@@ -140,6 +140,6 @@ Gefeliciteerd! Je hebt met succes geleerd hoe je JPEG‑LS met CMYK‑kleermodus
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-27  
+**Getest met:** Aspose.PSD for Java (latest release)  
+**Auteur:** Aspose  

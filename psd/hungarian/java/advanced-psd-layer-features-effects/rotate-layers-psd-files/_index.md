@@ -232,6 +232,6 @@ Az Aspose.PSD for Java segítségével **PSD‑t PNG‑ként menthet**, **megőr
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-22  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose  

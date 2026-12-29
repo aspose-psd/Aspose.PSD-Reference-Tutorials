@@ -142,6 +142,6 @@ A: Refer to the Set Fill Opacity for PSD Layers tutorial; you can adjust opacity
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-23  
+**테스트 환경:** Aspose.PSD for Java 24.11  
+**작성자:** Aspose  

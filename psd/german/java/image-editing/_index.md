@@ -134,9 +134,9 @@ A: Nutzen Sie die Streaming‑APIs, entsorgen Sie Zwischenobjekte zügig und beg
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-18  
+**Getestet mit:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

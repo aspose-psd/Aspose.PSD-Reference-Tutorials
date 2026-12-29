@@ -191,6 +191,6 @@ Yes, Aspose.PSD uses lazy loading and optimized memory management to work with l
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-13  
+**Testad med:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**Författare:** Aspose

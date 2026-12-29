@@ -188,9 +188,9 @@ A: 完整的文档和代码示例可在[Aspose.PSD for Java documentation page](
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-08-28  
+**测试环境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

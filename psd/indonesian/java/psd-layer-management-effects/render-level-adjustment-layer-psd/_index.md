@@ -171,6 +171,6 @@ Dengan menguasai alur kerja **ekspor PSD ke PNG** dan mempelajari **cara menyesu
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-05  
+**Diuji Dengan:** Aspose.PSD 24.11 for Java  
+**Penulis:** Aspose  

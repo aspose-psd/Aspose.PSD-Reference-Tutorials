@@ -171,6 +171,6 @@ im.save(pngExportPath, saveOptions);
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-05  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose  

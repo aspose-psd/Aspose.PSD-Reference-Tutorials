@@ -206,6 +206,6 @@ Szczegółowe scenariusze użycia i referencje API znajdziesz w dokumentacji [he
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

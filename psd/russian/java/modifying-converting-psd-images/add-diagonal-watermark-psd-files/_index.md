@@ -147,6 +147,6 @@ Aspose.PSD — это Java‑библиотека для работы с PSD‑�
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-04  
+**Тестировано с:** Aspose.PSD 24.12 for Java  
+**Автор:** Aspose  

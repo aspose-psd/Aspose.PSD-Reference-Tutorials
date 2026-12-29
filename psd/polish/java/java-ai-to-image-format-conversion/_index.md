@@ -158,9 +158,9 @@ A: Upewnij się, że używasz `PngOptions` z `ColorType = PngColorType.TrueColor
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

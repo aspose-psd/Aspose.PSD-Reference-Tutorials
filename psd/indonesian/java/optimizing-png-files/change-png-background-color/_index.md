@@ -137,6 +137,6 @@ A: Anda dapat mengunjungi [Aspose support forum](https://forum.aspose.com/c/psd/
 
 ---
 
-**Last Updated:** 2026-03-15  
+**Terakhir Diperbarui:** 2026-03-15  
 **Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  

@@ -113,6 +113,6 @@ Gefeliciteerd! Je hebt zojuist geleerd hoe je **convert psb jpg java** kunt gebr
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-27  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose  

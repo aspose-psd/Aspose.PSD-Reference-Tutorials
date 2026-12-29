@@ -146,6 +146,6 @@ Aprenda como usar um carregador de dados brutos personalizado em arquivos PSD co
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-05-04  
+**Testado com:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose

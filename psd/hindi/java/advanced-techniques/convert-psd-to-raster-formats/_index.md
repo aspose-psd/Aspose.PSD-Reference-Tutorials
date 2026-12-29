@@ -161,6 +161,6 @@ image.save(destName + ".jp2", jpeg2000Options);
 
 **उत्तर:** समर्थन, चर्चा और समुदाय के इंटरैक्शन के लिए [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) पर जाएँ।
 
-**Last Updated:** 2026-05-04  
+**अंतिम अपडेट:** 2026-05-04  
 **परिक्षण किया गया:** Aspose.PSD for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  

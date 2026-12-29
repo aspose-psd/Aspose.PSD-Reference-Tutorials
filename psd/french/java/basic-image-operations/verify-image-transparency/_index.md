@@ -155,9 +155,9 @@ R8: Absolument. Vous pouvez définir une nouvelle opacité avec `image.setImageO
 
 ---
 
-**Last Updated:** 2026-06-18  
+**Dernière mise à jour :** 2026-06-18  
 **Testé avec:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

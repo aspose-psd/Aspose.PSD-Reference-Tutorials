@@ -154,9 +154,9 @@ A: 디렉터리를 순회하면서 각 PSD를 로드하고 자동 회전 단계�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-18  
+**테스트 환경:** Aspose.PSD for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

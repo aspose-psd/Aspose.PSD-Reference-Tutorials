@@ -130,6 +130,6 @@ Aspose.PSD 是一个强大的库，可用于以编程方式处理 Photoshop (PSD
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-03-28  
+**测试环境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose  

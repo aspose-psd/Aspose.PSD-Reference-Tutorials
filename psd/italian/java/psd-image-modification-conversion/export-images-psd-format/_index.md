@@ -158,6 +158,6 @@ Ora sai come **salvare un'immagine come PSD** con Java, come **impostare la moda
 
 ---
 
-**Last Updated:** 2026-03-23  
+**Ultimo aggiornamento:** 2026-03-23  
 **Testato con:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autore:** Aspose  

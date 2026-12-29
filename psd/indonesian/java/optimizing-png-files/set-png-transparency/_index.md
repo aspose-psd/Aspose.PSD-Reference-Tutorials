@@ -129,6 +129,6 @@ Ya, memanggil `psdImage.dispose()` dan `pngImage.dispose()` melepaskan sumber da
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-18  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose  

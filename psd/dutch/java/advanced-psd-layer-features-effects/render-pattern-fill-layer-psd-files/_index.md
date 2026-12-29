@@ -301,9 +301,9 @@ A: Aspose.PSD behoudt de meeste laageffecten, maar aangepaste pattern fills word
 **Q: Is er een manier om een bestaand patroon uit een PSD te lezen en opnieuw te gebruiken?**  
 A: Je kunt de huidige `IPatternFillSettings` van een `FillLayer` ophalen en de eigenschappen klonen voordat je wijzigingen toepast.
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.PSD for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

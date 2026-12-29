@@ -151,9 +151,9 @@ Sfruttando il dithering Floyd‑Steinberg integrato in Aspose.PSD, puoi **miglio
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-17  
+**Testato con:** Aspose.PSD for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

@@ -163,9 +163,9 @@ A: Đảm bảo bạn sử dụng `PngOptions` với `ColorType = PngColorType.T
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-17  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

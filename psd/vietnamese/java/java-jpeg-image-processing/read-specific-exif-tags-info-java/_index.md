@@ -173,7 +173,7 @@ Bằng cách sử dụng đối tượng `JpegExifData`, bạn có thể lập t
 
 ---
 
-**Last Updated:** 2026-10-08  
+**Cập nhật lần cuối:** 2026-10-08  
 **Được kiểm tra với:** Aspose.PSD for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose
 

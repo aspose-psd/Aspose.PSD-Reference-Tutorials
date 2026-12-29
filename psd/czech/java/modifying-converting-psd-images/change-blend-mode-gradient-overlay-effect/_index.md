@@ -128,6 +128,6 @@ Nyní jste se naučili, jak **změnit režim prolnutí vrstvy** a **přidat efek
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-07  
+**Testováno s:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

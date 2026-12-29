@@ -172,9 +172,9 @@ Learn how to create complex graphics in Java using Aspose.PSD's Graphics Path cl
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-22  
+**Getest met:** Aspose.PSD for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -193,6 +193,6 @@ Igen, az Aspose.PSD lusta betöltést és optimalizált memória kezelést alkal
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-13  
+**Tesztelve:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**Szerző:** Aspose

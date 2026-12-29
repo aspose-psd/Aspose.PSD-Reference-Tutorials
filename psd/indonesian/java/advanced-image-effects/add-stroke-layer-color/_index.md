@@ -234,9 +234,9 @@ A: Dapatkan [temporary license](https://purchase.aspose.com/temporary-license/) 
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-24  
+**Diuji Dengan:** Aspose.PSD 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

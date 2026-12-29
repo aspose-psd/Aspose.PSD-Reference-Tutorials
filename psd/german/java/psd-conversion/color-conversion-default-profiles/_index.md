@@ -127,6 +127,6 @@ A: Ja, Sie können eine kostenlose temporäre Lizenz von der Aspose‑Website er
 Herzlichen Glückwunsch! Sie haben den **rgb to cmyk java**‑Konvertierungs‑Workflow mithilfe von default color profiles in Aspose.PSD für Java erfolgreich durchlaufen. Diese Fähigkeit ermöglicht es Ihnen, programmgesteuert druckfertige Assets zu erstellen, Batch‑Konvertierungen zu optimieren und die Farbtreue über verschiedene Ausgabegeräte hinweg zu bewahren.
 
 ---  
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD für Java 24.11 (zum Zeitpunkt der Erstellung die neueste)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-21  
+**Getestet mit:** Aspose.PSD für Java 24.11 (zum Zeitpunkt der Erstellung die neueste)  
+**Autor:** Aspose  

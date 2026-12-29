@@ -128,6 +128,6 @@ A: Aspose.PSD 主要處理 PSD 檔，但也支援轉換為 PNG、JPEG、TIFF 等
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-18  
+**測試環境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

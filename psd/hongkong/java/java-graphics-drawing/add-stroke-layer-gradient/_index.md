@@ -260,9 +260,9 @@ A: 完整文件可於 [Aspose.PSD Java API reference](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

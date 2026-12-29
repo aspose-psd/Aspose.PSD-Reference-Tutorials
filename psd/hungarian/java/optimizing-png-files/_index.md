@@ -106,6 +106,6 @@ A: Mivel a PNG veszteségmentes, a tömörítési arány az kép összetettség�
 **Q: Szükségem van licencre az Aspose.PSD használatához éles környezetben?**  
 A: Igen, egy érvényes Aspose.PSD licenc szükséges a kereskedelmi telepítésekhez. Ingyenes próbaverzió elérhető értékeléshez.
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD 2026.1 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-15  
+**Tesztelve:** Aspose.PSD 2026.1 for Java  
+**Szerző:** Aspose  

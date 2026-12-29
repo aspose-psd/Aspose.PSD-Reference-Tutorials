@@ -230,9 +230,9 @@ finally {
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-06-23  
+**测试环境：** Aspose.PSD 24.12 for Java  
+**作者：** Aspose  
 
 ## 相关教程
 

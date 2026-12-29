@@ -190,9 +190,9 @@ In diesem Tutorial haben wir gezeigt, wie eine **java image manipulation library
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-13  
+**Getestet mit:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

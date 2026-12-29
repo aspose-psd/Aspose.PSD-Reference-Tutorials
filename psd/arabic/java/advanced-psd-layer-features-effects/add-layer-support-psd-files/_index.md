@@ -199,9 +199,9 @@ System.out.println("PSD Layers have been successfully converted to PNG!");
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-22  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

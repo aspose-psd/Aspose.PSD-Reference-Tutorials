@@ -145,6 +145,6 @@ Teraz wiesz, jak **modyfikować warstwy PSD programowo** poprzez dodawanie róż
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-04  
+**Testowano z:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

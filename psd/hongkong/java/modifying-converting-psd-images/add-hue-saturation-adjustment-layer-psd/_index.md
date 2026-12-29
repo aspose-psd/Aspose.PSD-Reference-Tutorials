@@ -161,8 +161,8 @@ A: Aspose.PSD 提供免費試用，但長期使用需購買授權。您可在此
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-13  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ---

@@ -187,7 +187,7 @@ A: Ja, du kan utforska den gratis provversionen [here](https://releases.aspose.c
 
 **Senast uppdaterad:** 2026-07-27  
 **Testad med:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

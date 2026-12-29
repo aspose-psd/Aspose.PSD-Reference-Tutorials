@@ -265,9 +265,9 @@ Gefeliciteerd! Je hebt geleerd **hoe radiale gradient java**‑effecten aan je a
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-18  
+**Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 import com.aspose.psd.Color;

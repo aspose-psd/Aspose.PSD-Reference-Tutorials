@@ -235,9 +235,9 @@ A: Egy ingyenes értékelő licenc működik fejlesztéshez és teszteléshez. T
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

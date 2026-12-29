@@ -227,9 +227,9 @@ Je hebt nu geleerd hoe je **PNG met alfa** kunt exporteren terwijl je een render
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

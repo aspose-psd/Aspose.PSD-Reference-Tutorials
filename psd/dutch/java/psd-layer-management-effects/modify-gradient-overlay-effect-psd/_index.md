@@ -186,6 +186,6 @@ Een gratis evaluatielicentie is voldoende voor testen, maar een aangeschafte lic
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-05  
+**Getest met:** Aspose.PSD for Java 24.11  
+**Auteur:** Aspose  

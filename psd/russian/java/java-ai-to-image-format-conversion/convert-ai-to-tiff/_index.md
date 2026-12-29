@@ -171,9 +171,9 @@ A: Посетите [Aspose.PSD Support Forum](https://forum.aspose.com/c/psd/34
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-22  
+**Тестировано с:** Aspose.PSD for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -232,9 +232,9 @@ Henüz bir stroke efekti olmayan bir katmana yeni bir stroke eklemek için bir `
 **S: Aspose.PSD için geçici bir lisansı nereden alabilirim?**  
 **C:** Kütüphaneyi geliştirme ortamınızda değerlendirmek için bir [temporary license](https://purchase.aspose.com/temporary-license/) edinin.
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-24  
+**Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

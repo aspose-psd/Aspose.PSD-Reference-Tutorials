@@ -110,6 +110,6 @@ A: Absolutamente—Aspose.PSD puede exportar el resultado aplanado a BMP, TIFF, 
 **Q: ¿Necesito una licencia para usar las funciones de aplanado en desarrollo?**  
 A: Una licencia de prueba funciona para evaluación, pero se requiere una licencia comercial completa para despliegues en producción.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-03-31  
+**Probado con:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

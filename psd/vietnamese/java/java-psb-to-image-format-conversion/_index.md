@@ -113,9 +113,9 @@ A: Java 8, 11, 17 và 21 đều được hỗ trợ đầy đủ, với khả 
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-13  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

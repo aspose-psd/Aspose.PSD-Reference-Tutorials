@@ -203,9 +203,9 @@ A: I když můžete volat `resize` vícekrát, je efektivnější vypočítat ko
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-12-18  
+**Testováno s:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

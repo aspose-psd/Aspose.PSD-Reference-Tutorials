@@ -148,9 +148,9 @@ Grattis! Du har framgångsrikt lärt dig **how to adjust gamma** i ett **java im
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-01  
+**Testad med:** Aspose.PSD 24.11 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

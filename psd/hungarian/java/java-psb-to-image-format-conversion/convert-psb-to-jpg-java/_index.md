@@ -113,6 +113,6 @@ Gratulálunk! Most megtanulta, hogyan **convert psb jpg java** az Aspose.PSD for
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-27  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  

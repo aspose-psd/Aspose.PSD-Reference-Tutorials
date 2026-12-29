@@ -112,6 +112,6 @@ A: Sí, puedes ajustar la calidad del JPG de salida configurando la propiedad `Q
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-02-27  
+**Probado con:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose  

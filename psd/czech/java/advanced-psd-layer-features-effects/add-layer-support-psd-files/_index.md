@@ -205,9 +205,9 @@ Nyní jste se naučili, jak **extract PSD layers**, povolit plnou podporu vrstev
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-22  
+**Testováno s:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

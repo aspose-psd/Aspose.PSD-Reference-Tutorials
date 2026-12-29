@@ -198,9 +198,9 @@ A: JPEG는 투명도를 지원하지 않으므로, 알파 채널을 유지하려
 **Q: 여러 AI 파일을 일괄 처리할 수 있나요?**  
 A: 물론입니다—디렉터리의 AI 파일들을 순회하도록 변환 로직을 루프로 감싸면 됩니다.
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-17  
+**테스트 환경:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

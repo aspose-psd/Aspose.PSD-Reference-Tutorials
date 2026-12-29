@@ -134,6 +134,6 @@ A: Có, bạn có thể tìm các dự án mẫu và tài liệu trên [Aspose.P
 
 ---
 
-**Last Updated:** 2026-03-28  
+**Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.PSD for Java 24.12 (latest)  
 **Tác giả:** Aspose  

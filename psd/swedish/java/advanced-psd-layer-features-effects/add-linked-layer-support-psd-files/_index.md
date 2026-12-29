@@ -229,9 +229,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to create linke
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-23  
+**Testad med:** Aspose.PSD 24.12 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

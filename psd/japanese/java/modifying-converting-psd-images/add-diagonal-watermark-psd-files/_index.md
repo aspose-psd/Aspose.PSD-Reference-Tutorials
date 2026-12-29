@@ -146,6 +146,6 @@ Aspose.PSD は Adobe Photoshop を必要とせずに PSD ファイルの操作�
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-04  
+**テスト環境:** Aspose.PSD 24.12 for Java  
+**作者:** Aspose  

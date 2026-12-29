@@ -204,9 +204,9 @@ Artık **Aspose.PSD Java API** kullanarak katman maskelerini koruyarak **PSD'yi 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-23  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

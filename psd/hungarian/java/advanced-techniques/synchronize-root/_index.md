@@ -159,9 +159,9 @@ A5: Ideiglenes licencért látogasson el [ide](https://purchase.aspose.com/tempo
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-08  
+**Tesztelve:** Aspose.PSD for Java (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

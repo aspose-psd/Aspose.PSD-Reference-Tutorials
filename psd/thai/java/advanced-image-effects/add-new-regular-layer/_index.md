@@ -234,9 +234,9 @@ A: ไลบรารีสามารถประมวลผลไฟล์�
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-23  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

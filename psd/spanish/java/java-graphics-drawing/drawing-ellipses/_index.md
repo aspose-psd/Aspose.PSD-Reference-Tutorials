@@ -166,9 +166,9 @@ Ahora tienes un ejemplo completo, de extremo a extremo, de **cómo dibujar una e
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-09-28  
+**Probado con:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

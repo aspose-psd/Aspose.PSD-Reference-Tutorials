@@ -131,9 +131,9 @@ Gratulujeme, úspěšně jste využili Aspose.PSD pro Java k **vytvoření PNG s
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-26  
+**Testováno s:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  
 
 ## Často kladené otázky
 

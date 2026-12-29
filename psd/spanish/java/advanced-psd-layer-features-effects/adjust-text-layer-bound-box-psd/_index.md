@@ -202,9 +202,9 @@ A: Puedes obtener ayuda en el oficial [Aspose Forum](https://forum.aspose.com/c/
 **Q: ¿Hay una versión de prueba disponible para Aspose.PSD?**  
 A: ¡Sí! Descarga una prueba gratuita desde el [Aspose website](https://releases.aspose.com/).
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-06-28  
+**Probado con:** Aspose.PSD for Java (latest)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

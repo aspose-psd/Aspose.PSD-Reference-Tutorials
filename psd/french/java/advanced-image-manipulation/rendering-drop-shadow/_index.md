@@ -228,9 +228,9 @@ Vous savez maintenant comment **save psd as png**, **export png with alpha**, **
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-04  
+**Testé avec :** Aspose.PSD 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

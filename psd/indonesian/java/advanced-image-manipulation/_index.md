@@ -267,7 +267,7 @@ A: Tidak. Aspose.PSD menyertakan API bawaan untuk mengganti font, memudahkan imp
 **Q: Versi Java mana yang secara resmi didukung?**  
 A: Aspose.PSD untuk Java mendukung Java 8, 11, 17, dan rilis LTS yang lebih baru.
 
-**Last Updated:** 2026-11-17  
+**Terakhir Diperbarui:** 2026-11-17  
 **Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose
 

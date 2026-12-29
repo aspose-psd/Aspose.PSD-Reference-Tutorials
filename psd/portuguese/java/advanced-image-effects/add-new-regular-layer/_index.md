@@ -232,9 +232,9 @@ Agora você sabe **como converter PSD para PNG** enquanto **adiciona novas camad
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-12-23  
+**Testado com:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

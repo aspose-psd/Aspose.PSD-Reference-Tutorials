@@ -190,9 +190,9 @@ Agora você aprendeu como **salvar PSD com fontes** após forçar o cache de fon
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-10-29  
+**Testado com:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";

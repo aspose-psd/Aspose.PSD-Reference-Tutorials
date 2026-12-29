@@ -200,6 +200,6 @@ A: Érvényes Aspose.PSD licenc szükséges a termelési környezetben való has
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-23  
+**Tesztelve:** Aspose.PSD for Java 24.11 (latest)  
+**Szerző:** Aspose

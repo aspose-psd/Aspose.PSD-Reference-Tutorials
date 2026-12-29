@@ -128,6 +128,6 @@ A: Använd `TiffOptions.setColorDepth()` och `TiffOptions.setResolution()` för 
 
 ---
 
-**Last Updated:** 2026-03-21  
+**Senast uppdaterad:** 2026-03-21  
 **Testad med:** Aspose.PSD för Java 23.12 (senaste vid skrivande)  
-**Author:** Aspose  
+**Författare:** Aspose  

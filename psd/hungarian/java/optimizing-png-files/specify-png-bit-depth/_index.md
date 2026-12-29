@@ -131,6 +131,6 @@ You’ve now learned how to **convert psd to png** while controlling the PNG bit
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-18  
+**Tesztelve:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose  

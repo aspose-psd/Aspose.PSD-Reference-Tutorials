@@ -173,9 +173,9 @@ rasterCachedImage.grayscale();
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-24  
+**Тестировано с:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

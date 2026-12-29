@@ -241,9 +241,9 @@ Per **modificare in batch i file PSD**, avvolgi semplicemente l'intero blocco pa
 
 ---
 
-**Last updated:** 2026-08-06  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-06  
+**Testato con:** Aspose.PSD 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

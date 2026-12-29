@@ -157,6 +157,6 @@ Erfahren Sie, wie Sie einen benutzerdefinierten Rohdaten‑Lader in PSD-Dateien 
 **Q:** Wie gehe ich mit großen PSD-Dateien um, um Speicherprobleme zu vermeiden?  
 **A:** Verwenden Sie die Überladung `Load` der Klasse `PsdImage` mit einem `FileStream` und aktivieren Sie bei Bedarf Lazy Loading.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-04  
+**Getestet mit:** Aspose.PSD for Java 24.12 (latest)  
+**Autor:** Aspose

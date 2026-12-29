@@ -241,9 +241,9 @@ A: Blok `finally` s `im.dispose()` zajišťuje uvolnění všech nativních zdro
 
 ---
 
-**Last updated:** 2026-08-06  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-06  
+**Testováno s:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

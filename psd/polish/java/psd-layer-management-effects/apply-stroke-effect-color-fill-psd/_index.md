@@ -147,6 +147,6 @@ A: Tak. Użyj `effect.setWidth(float)` i `effect.setPosition(StrokeEffect.Positi
 **Q: Czy biblioteka Aspose.PSD for Java jest darmowa?**  
 A: Dostępna jest darmowa wersja próbna do oceny. Pełna funkcjonalność wymaga zakupionej licencji. Zobacz [opcje zakupu](https://purchase.aspose.com/buy) po szczegóły.
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-03  
+**Testowano z:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  

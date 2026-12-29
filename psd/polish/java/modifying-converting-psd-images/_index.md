@@ -143,6 +143,6 @@ A: Wszystkie najnowsze wydania (2023‑2025) obsługują Java 8+, w tym Java�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-02  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose

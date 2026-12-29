@@ -191,6 +191,6 @@ Aspose.PSD Java 8 और उसके बाद के संस्करण�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-13  
+**परीक्षित संस्करण:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**लेखक:** Aspose

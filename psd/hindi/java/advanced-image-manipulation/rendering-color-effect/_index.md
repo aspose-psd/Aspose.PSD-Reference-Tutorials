@@ -221,9 +221,9 @@ A: मास्क को संरक्षित किया जाता ह
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-11-04  
+**परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -127,6 +127,6 @@ A: Вы можете запросить временную лицензию [з�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.PSD latest version (Java)  
+**Автор:** Aspose  

@@ -247,9 +247,9 @@ try (PsdImage psdImage = (PsdImage) Image.load("input.psd")) {
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-24  
+**परीक्षित संस्करण:** Aspose.PSD for Java (latest release)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

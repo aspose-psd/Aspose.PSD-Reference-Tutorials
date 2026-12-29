@@ -149,9 +149,9 @@ Gefeliciteerd! Je hebt met succes **hoe gamma aan te passen** geleerd in een **j
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-01  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

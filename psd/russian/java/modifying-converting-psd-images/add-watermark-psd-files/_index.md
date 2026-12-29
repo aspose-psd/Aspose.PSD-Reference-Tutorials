@@ -150,6 +150,6 @@ A: Для подробных вопросов посетите [Aspose forums](h
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.PSD for Java 24.11  
+**Автор:** Aspose  

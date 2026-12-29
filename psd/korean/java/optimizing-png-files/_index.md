@@ -107,6 +107,6 @@ A: 네, 상업적 배포를 위해서는 유효한 Aspose.PSD 라이선스가 �
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD 2026.1 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-15  
+**테스트 환경:** Aspose.PSD 2026.1 for Java  
+**작성자:** Aspose  

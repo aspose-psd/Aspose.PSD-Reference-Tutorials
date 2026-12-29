@@ -183,9 +183,9 @@ Sie haben nun gelernt, **wie man PSD nach PNG exportiert** und dabei Schnittmask
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-23  
+**Getestet mit:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

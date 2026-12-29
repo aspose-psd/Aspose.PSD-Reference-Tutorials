@@ -184,6 +184,6 @@ A: Sí, después de crear el `Layer` puedes ajustar `layer.setOpacity(float opac
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-26  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose  

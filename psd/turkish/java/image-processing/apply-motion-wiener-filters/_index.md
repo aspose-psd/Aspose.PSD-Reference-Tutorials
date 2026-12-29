@@ -196,9 +196,9 @@ C: Aspose.PSD for Java JDK 8 ve üzeri sürümleri destekler.
 **S: Kütüphane ayarlama katmanlı PSD dosyalarını işleyebiliyor mu?**  
 C: Ayarlama katmanları yükleme sırasında rasterleştirilir, bu yüzden filtreler son piksel verisi üzerinde çalışır.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-17  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

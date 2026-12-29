@@ -98,6 +98,6 @@ Aspose.PSD for Java предоставляет комплексные возмо
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-27  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest)  
+**Автор:** Aspose  

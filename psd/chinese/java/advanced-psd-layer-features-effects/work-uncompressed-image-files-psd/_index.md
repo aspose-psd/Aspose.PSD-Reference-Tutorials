@@ -152,6 +152,6 @@ A: 相同方法适用于 .NET 和 C++ 版本的 Aspose.PSD，只需调整语言�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-04-12  
+**测试环境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

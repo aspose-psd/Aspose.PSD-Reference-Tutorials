@@ -184,9 +184,9 @@ Anda kini telah mempelajari **cara mengekspor PSD ke PNG** sambil mempertahankan
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-23  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

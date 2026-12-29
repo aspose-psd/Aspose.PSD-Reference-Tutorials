@@ -177,9 +177,9 @@ A: استكشف الوثائق والأمثلة في [Aspose.PSD Java Documentat
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-03  
+**تم الاختبار مع:** Aspose.PSD 24.11 for Java  
+**المؤلف:** Aspose  
 
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";

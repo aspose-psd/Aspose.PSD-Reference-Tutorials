@@ -150,6 +150,6 @@ Agora você aprendeu a **create image watermark** em um arquivo PSD usando Aspos
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-03-07  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  

@@ -110,6 +110,6 @@ Az Aspose.PSD gazdag funkciókészletet kínál, többek között magas hűség�
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-18  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  

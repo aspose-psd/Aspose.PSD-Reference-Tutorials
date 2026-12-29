@@ -154,9 +154,9 @@ A: हाँ, Aspose.PSD को उसके लाइसेंस शर्त�
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-03  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

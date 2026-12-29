@@ -128,6 +128,6 @@ Silakan kunjungi [forum dukungan](https://forum.aspose.com/c/psd/34) untuk bantu
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-28  
+**Diuji Dengan:** Aspose.PSD for Java 24.10  
+**Penulis:** Aspose  
