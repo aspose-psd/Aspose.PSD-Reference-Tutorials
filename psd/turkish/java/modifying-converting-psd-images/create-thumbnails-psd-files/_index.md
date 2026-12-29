@@ -175,22 +175,20 @@ Hayır, Aspose.PSD Photoshop'tan bağımsız çalışır.
 ### Aspose.PSD hakkında daha fazla bilgi nereden bulunur?
 Daha fazla detay, öğretici ve kaynak için [Aspose.PSD belgelerine](https://reference.aspose.com/psd/java/) göz atabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Şifre‑korumalı bir PSD'den küçük resimleri nasıl çıkarırım?
+Şifre parametresi kabul eden `Image.load` metodunun uygun aşırı yüklemesini kullanarak PSD'yi yükleyin.
 
-**S: Şifre‑korumalı bir PSD'den küçük resimleri nasıl çıkarırım?**  
-C: Şifre parametresi kabul eden `Image.load` metodunun uygun aşırı yüklemesini kullanarak PSD'yi yükleyin.
+### BMP yerine PNG formatında küçük resimler oluşturabilir miyim?
+Kesinlikle. `save` metodundaki dosya uzantısını değiştirin, Aspose.PSD dönüşümü gerçekleştirecektir.
 
-**S: BMP yerine PNG formatında küçük resimler oluşturabilir miyim?**  
-C: Kesinlikle. `save` metodundaki dosya uzantısını değiştirin, Aspose.PSD dönüşümü gerçekleştirecektir.
+### Birden fazla PSD dosyasını toplu‑işlem yapmak mümkün mü?
+PSD dosyalarının bulunduğu bir dizini döngüyle gezerek kodu sarmalayın, her dosya için aynı çıkarma mantığını yeniden kullanın.
 
-**S: Birden fazla PSD dosyasını toplu‑işlem yapmak mümkün mü?**  
-C: PSD dosyalarının bulunduğu bir dizini döngüyle gezerek kodu sarmalayın, her dosya için aynı çıkarma mantığını yeniden kullanın.
+### Hangi Java sürümü gereklidir?
+Aspose.PSD, Java 8 ve üzerini destekler. Performans ve güvenlik için en yeni JDK kullanılması önerilir.
 
-**S: Hangi Java sürümü gereklidir?**  
-C: Aspose.PSD, Java 8 ve üzerini destekler. Performans ve güvenlik için en yeni JDK kullanılması önerilir.
-
-**S: Kütüphane büyük PSD dosyalarını verimli bir şekilde yönetiyor mu?**  
-C: Evet, Aspose.PSD tembel yükleme ve optimize edilmiş bellek yönetimi kullanarak büyük dosyaları heap alanını tüketmeden işler.
+### Kütüphane büyük PSD dosyalarını verimli bir şekilde yönetiyor mu?
+Evet, Aspose.PSD tembel yükleme ve optimize edilmiş bellek yönetimi kullanarak büyük dosyaları heap alanını tüketmeden işler.
 
 ---
 

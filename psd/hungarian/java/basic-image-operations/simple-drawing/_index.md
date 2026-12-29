@@ -187,19 +187,17 @@ A4: Licencet a [Aspose.PSD vásárlási oldalról](https://purchase.aspose.com/b
 **Q5: Elérhetők ideiglenes licencek az Aspose.PSD for Java-hoz?**  
 A5: Igen, ideiglenes licencet szerezhet [innen](https://purchase.aspose.com/temporary-license/).
 
-## További gyakran feltett kérdések
+**Q6: Rajzolhatok más alakzatokat is a téglalapok mellett?**  
+A6: Igen, a `Graphics` osztály támogatja az ellipszisek, vonalak és egyedi útvonalak (`drawPath` metódus) rajzolását is.
 
-**K: Rajzolhatok más alakzatokat is a téglalapok mellett?**  
-A: Igen, a `Graphics` osztály támogatja az ellipszisek, vonalak és egyedi útvonalak (`drawPath` metódus) rajzolását is.
+**Q7: Támogatja az Aspose.PSD a rajzolt alakzatok átlátszóságát?**  
+A7: Természetesen; a `SolidBrush`-t ARGB színnel használva alfa átlátszóságot adhat hozzá, lehetővé téve a félig átlátszó átfedéseket.
 
-**K: Támogatja az Aspose.PSD a rajzolt alakzatok átlátszóságát?**  
-A: Természetesen; a `SolidBrush`-t ARGB színnel használva alfa átlátszóságot adhat hozzá, lehetővé téve a félig átlátszó átfedéseket.
+**Q8: Lehetséges a réteg átlátszóságának szerkesztése?**  
+A8: Igen, minden `Layer` objektumnak van egy `setOpacity` metódusa, amely 0‑255 közötti értéket fogad, így finomhangolt vezérlést biztosít a réteg átlátszósága felett.
 
-**K: Lehetséges a réteg átlátszóságának szerkesztése?**  
-A: Igen, minden `Layer` objektumnak van egy `setOpacity` metódusa, amely 0‑255 közötti értéket fogad, így finomhangolt vezérlést biztosít a réteg átlátszósága felett.
-
-**K: Hogyan tölthetek be egy meglévő PSD fájlt az új létrehozása helyett?**  
-A: Használja a `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kifejezést a rétegek manipulálása előtt. A betöltött kép megtartja az összes eredeti réteget és maszkot.
+**Q9: Hogyan tölthetek be egy meglévő PSD fájlt az új létrehozása helyett?**  
+A9: Használja a `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kifejezést a rétegek manipulálása előtt. A betöltött kép megtartja az összes eredeti réteget és maszkot.
 
 ## Összegzés
 

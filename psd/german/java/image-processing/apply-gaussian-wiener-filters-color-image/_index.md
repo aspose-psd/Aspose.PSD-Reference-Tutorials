@@ -156,36 +156,34 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie man **PSD in GIF kon
 ## FAQ
 
 ### Q1: Kann ich diese Filter für Schwarz‑und‑Weiß‑Bilder verwenden?
-A: Ja, Gauß‑ und Wiener‑Filter funktionieren genauso gut bei Graustufen‑Bildern und helfen, Körnung zu unterdrücken, ohne den Kontrast zu beeinträchtigen.
+A1: Ja, Gauß‑ und Wiener‑Filter funktionieren genauso gut bei Graustufen‑Bildern und helfen, Körnung zu unterdrücken, ohne den Kontrast zu beeinträchtigen.
 
 ### Q2: Gibt es weitere Filteroptionen in Aspose.PSD?
-A: Aspose.PSD bietet eine Reihe von Filtern, darunter Median, Schärfen und Sobel‑Kantendetektoren, die Ihnen Flexibilität für verschiedene Bildverarbeitungs‑Szenarien geben.
+A2: Aspose.PSD bietet eine Reihe von Filtern, darunter Median, Schärfen und Sobel‑Kantendetektoren, die Ihnen Flexibilität für verschiedene Bildverarbeitungs‑Szenarien geben.
 
 ### Q3: Wie kann ich Ausnahmen bei der Bildverarbeitung behandeln?
-A: Umgeben Sie Ihren Code mit try‑catch‑Blöcken, um `IOException`, `UnsupportedFormatException` oder `RuntimeException` abzufangen. Detaillierte Fehlerinformationen finden Sie in der Ausnahmemeldung, und Sie können die [Aspose.PSD‑Dokumentation](https://reference.aspose.com/psd/java/) für spezifische Fehlercodes konsultieren.
+A3: Umgeben Sie Ihren Code mit try‑catch‑Blöcken, um `IOException`, `UnsupportedFormatException` oder `RuntimeException` abzufangen. Detaillierte Fehlerinformationen finden Sie in der Ausnahmemeldung, und Sie können die [Aspose.PSD‑Dokumentation](https://reference.aspose.com/psd/java/) für spezifische Fehlercodes konsultieren.
 
 ### Q4: Kann ich mehrere Filter nacheinander anwenden?
-A: Absolut. Sie können Filter verketten, indem Sie auf derselben `RasterImage`‑Instanz nacheinander Filtermethoden aufrufen, sodass Sie Rauschreduktion mit Schärfung für benutzerdefinierte Effekte kombinieren können.
+A4: Absolut. Sie können Filter verketten, indem Sie auf derselben `RasterImage`‑Instanz nacheinander Filtermethoden aufrufen, sodass Sie Rauschreduktion mit Schärfung für benutzerdefinierte Effekte kombinieren können.
 
 ### Q5: Wo kann ich Unterstützung für Aspose.PSD‑bezogene Anfragen erhalten?
-A: Besuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34) für Community‑Unterstützung oder eröffnen Sie ein Support‑Ticket über das Aspose‑Portal für direkte Hilfe vom Produktteam.
+A5: Besuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34) für Community‑Unterstützung oder eröffnen Sie ein Support‑Ticket über das Aspose‑Portal für direkte Hilfe vom Produktteam.
 
-## Weitere häufig gestellte Fragen
+### Q6: Behält das Konvertieren von PSD zu GIF die Ebenentransparenz bei?
+A6: Das GIF‑Format unterstützt binäre Transparenz. Ebenen, die transparente Pixel enthalten, werden im Ausgabegif zu einer einzigen transparenten Ebene zusammengeführt, wodurch die visuelle Absicht erhalten bleibt.
 
-**Q: Behält das Konvertieren von PSD zu GIF die Ebenentransparenz bei?**  
-A: Das GIF‑Format unterstützt binäre Transparenz. Ebenen, die transparente Pixel enthalten, werden im Ausgabegif zu einer einzigen transparenten Ebene zusammengeführt, wodurch die visuelle Absicht erhalten bleibt.
+### Q7: Kann ich die Farbpalette des resultierenden GIFs steuern?
+A7: Ja – verwenden Sie `GifOptions`, um die gewünschte Farbtiefe (z. B. 8‑Bit) festzulegen oder vor dem Speichern eine benutzerdefinierte Palette bereitzustellen.
 
-**Q: Kann ich die Farbpalette des resultierenden GIFs steuern?**  
-A: Ja – verwenden Sie `GifOptions`, um die gewünschte Farbtiefe (z. B. 8‑Bit) festzulegen oder vor dem Speichern eine benutzerdefinierte Palette bereitzustellen.
+### Q8: Ist es möglich, mehrere PSD‑Dateien stapelweise zu verarbeiten?
+A8: Absolut. Umgeben Sie den Code mit einer Schleife, die über ein Verzeichnis von PSD‑Dateien iteriert und für jede Datei programmgesteuert identische Filtereinstellungen anwendet.
 
-**Q: Ist es möglich, mehrere PSD‑Dateien stapelweise zu verarbeiten?**  
-A: Absolut. Umgeben Sie den Code mit einer Schleife, die über ein Verzeichnis von PSD‑Dateien iteriert und für jede Datei programmgesteuert identische Filtereinstellungen anwendet.
+### Q9: Welche Leistungsaspekte sollte ich beachten?
+A9: Große PSD‑Dateien verbrauchen mehr Speicher. Entsorgen Sie `Image`‑Objekte umgehend (`image.dispose()`), wenn Sie viele Dateien verarbeiten, und erwägen Sie Streaming‑APIs für Dateien größer als 200 MB, um OutOfMemory‑Fehler zu vermeiden.
 
-**Q: Welche Leistungsaspekte sollte ich beachten?**  
-A: Große PSD‑Dateien verbrauchen mehr Speicher. Entsorgen Sie `Image`‑Objekte umgehend (`image.dispose()`), wenn Sie viele Dateien verarbeiten, und erwägen Sie Streaming‑APIs für Dateien größer als 200 MB, um OutOfMemory‑Fehler zu vermeiden.
-
-**Q: Unterstützt Aspose.PSD hochauflösende Bilder?**  
-A: Ja – Aspose.PSD kann Bilder bis zu 10.000 × 10.000 Pixel verarbeiten und tut dies effizient, ohne die gesamte Datei in den Speicher zu laden.
+### Q10: Unterstützt Aspose.PSD hochauflösende Bilder?
+A10: Ja – Aspose.PSD kann Bilder bis zu 10.000 × 10.000 Pixel verarbeiten und tut dies effizient, ohne die gesamte Datei in den Speicher zu laden.
 
 ---
 

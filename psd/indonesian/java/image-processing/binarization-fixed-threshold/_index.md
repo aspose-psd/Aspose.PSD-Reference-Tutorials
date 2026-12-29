@@ -175,8 +175,6 @@ A: Anda dapat membeli perpustakaan Aspose.PSD **[halaman pembelian Aspose.PSD](h
 **Q: Apakah ada versi percobaan gratis yang tersedia?**  
 A: Ya, Anda dapat menjelajahi kemampuan Aspose.PSD dengan versi percobaan gratis **[halaman rilis Aspose.PSD](https://releases.aspose.com/)**.
 
-## FAQ Tambahan (baru)
-
 **Q: Apakah proses binarisasi memengaruhi metadata gambar?**  
 A: Tidak. Aspose.PSD mempertahankan metadata EXIF dan XMP saat Anda menyimpan JPEG output, kecuali Anda secara eksplisit memodifikasinya.
 

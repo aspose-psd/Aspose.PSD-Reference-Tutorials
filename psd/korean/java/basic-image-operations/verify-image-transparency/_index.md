@@ -144,16 +144,17 @@ A4: 지원을 받으려면 [support forum](https://forum.aspose.com/c/psd/34)에
 
 A5: 라이브러리를 테스트하는 경우 [here](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 얻을 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: 전체 이미지가 아니라 특정 레이어의 투명도를 확인할 수 있나요?
 
-**Q: 전체 이미지가 아니라 특정 레이어의 투명도를 확인할 수 있나요?**  
-A: 네. `PsdImage.getLayers()`를 사용해 레이어를 순회하고 각 `Layer` 객체에서 `layer.getOpacity()`를 호출하면 됩니다.
+A6: 네. `PsdImage.getLayers()`를 사용해 레이어를 순회하고 각 `Layer` 객체에서 `layer.getOpacity()`를 호출하면 됩니다.
 
-**Q: 불투명도 값에 레이어 마스크가 반영됩니까?**  
-A: `getImageOpacity()` 메서드는 전체 이미지 불투명도를 반환하며, 이는 합성 이미지에 적용된 마스크 효과를 포함합니다.
+### Q7: 불투명도 값에 레이어 마스크가 반영됩니까?
 
-**Q: 확인 후에 불투명도를 수정할 방법이 있나요?**  
-A: 물론입니다. `image.setImageOpacity(newOpacity)`로 새로운 불투명도를 설정한 뒤 파일을 저장하면 됩니다.
+A7: `getImageOpacity()` 메서드는 전체 이미지 불투명도를 반환하며, 이는 합성 이미지에 적용된 마스크 효과를 포함합니다.
+
+### Q8: 확인 후에 불투명도를 수정할 방법이 있나요?
+
+A8: 물론입니다. `image.setImageOpacity(newOpacity)`로 새로운 불투명도를 설정한 뒤 파일을 저장하면 됩니다.
 
 **마지막 업데이트:** 2026-06-18  
 **테스트 환경:** Aspose.PSD 24.12 for Java  

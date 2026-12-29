@@ -244,8 +244,6 @@ A: Yes, you can get a free trial [here](https://releases.aspose.com/).
 **Q: Where can I purchase a license for Aspose.PSD for Java?**  
 A: Visit the [purchase page](https://purchase.aspose.com/buy) for licensing information.
 
-## Additional FAQs
-
 **Q: Can I change the gradient direction programmatically?**  
 A: Yes. Use the `GradientOverlayEffect.setAngle(float angle)` method to set the gradient angle in degrees. For radial gradients the angle is ignored, but the method must still be called.
 

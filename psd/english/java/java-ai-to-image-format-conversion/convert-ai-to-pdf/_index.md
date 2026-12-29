@@ -170,8 +170,6 @@ A: The PDF contains a rendered image; text extraction requires OCR, which is out
 **Q: How do I handle password‑protected AI files?**  
 A: Aspose.PSD currently does not open encrypted AI files; decrypt them before processing.
 
-## Frequently asked questions
-
 **Q: Do I need a license for commercial projects?**  
 A: Yes, a paid Aspose.PSD license is required for production use; a free trial is available for evaluation.
 

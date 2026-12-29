@@ -109,33 +109,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 | **Bestand niet gevonden‑fout** | Pad `dataDir` is onjuist of mist een afsluitende slash. | Controleer of de mapstring naar een bestaande folder wijst en de juiste scheidingstekens bevat. |
 | **Out‑of‑memory voor grote PSD’s** | Het laden van enorme PSD‑bestanden verbruikt veel heap. | Verhoog de JVM‑heap‑grootte (`-Xmx2g`) of gebruik streaming‑API’s indien beschikbaar. |
 
-## Veelgestelde vragen (toegevoegd)
-
-**V: Kan ik meerdere PSD‑bestanden in één run naar PNG converteren?**  
-A: Ja, plaats simpelweg de laad‑, optie‑instellings‑ en opsla‑code binnen een lus die over je bestandscollectie iterereert.
-
-**V: Ondersteunt Aspose.PSD andere uitvoerformaten met alpha?**  
-A: Absoluut – je kunt exporteren naar TIFF, BMP en zelfs PDF terwijl je transparantie behoudt door de overeenkomstige optie‑klassen te gebruiken.
-
-**V: Is er een manier om het grijswaarden‑conversie‑algoritme aan te passen?**  
-A: Aspose.PSD volgt de standaardconversie van Photoshop. Voor aangepaste algoritmen moet je pixeldata handmatig manipuleren na het laden.
-
-**V: Wat als mijn PSD geen alpha‑kanaal heeft?**  
-A: De PNG wordt opgeslagen zonder transparantie. Je kunt desgewenst programmatically een alpha‑kanaal toevoegen.
-
-**V: Heb ik een licentie nodig voor ontwikkel‑builds?**  
-A: Een tijdelijke licentie verwijdert evaluatielimieten; anders werkt de gratis proefversie, maar voegt watermerken toe aan bepaalde functies.
-
-## Conclusie
-
-Gefeliciteerd, je hebt succesvol Aspose.PSD voor Java gebruikt om **PNG met transparantie te maken** vanuit een PSD‑bestand! Dit proces vergroot niet alleen je vermogen om afbeeldingsbestanden in Java te verwerken, maar geeft je ook een extra voorsprong bij grafische verwerkings‑taken. Of je nu artwork verbetert, assets voorbereidt voor apps, of gewoon experimenteert, je hebt nu de tools om het te realiseren.
-
----
-
-**Laatst bijgewerkt:** 2026-03-26  
-**Getest met:** Aspose.PSD 24.12 voor Java  
-**Auteur:** Aspose  
-
 ## FAQ's
 
 ### Wat is Aspose.PSD?
@@ -152,3 +125,28 @@ Ja, Aspose biedt een gratis proefversie aan via [deze link](https://releases.asp
 
 ### Waar vind ik ondersteuning voor Aspose.PSD‑problemen?
 Je kunt hulp zoeken op het Aspose‑ondersteuningsforum: [Aspose PSD support](https://forum.aspose.com/c/psd/34).
+
+### Kan ik meerdere PSD‑bestanden in één run naar PNG converteren?
+Ja, plaats simpelweg de laad‑, optie‑instellings‑ en opsla‑code binnen een lus die over je bestandscollectie iterereert.
+
+### Ondersteunt Aspose.PSD andere uitvoerformaten met alpha?
+Absoluut – je kunt exporteren naar TIFF, BMP en zelfs PDF terwijl je transparantie behoudt door de overeenkomstige optie‑klassen te gebruiken.
+
+### Is er een manier om het grijswaarden‑conversie‑algoritme aan te passen?
+Aspose.PSD volgt de standaardconversie van Photoshop. Voor aangepaste algoritmen moet je pixeldata handmatig manipuleren na het laden.
+
+### Wat als mijn PSD geen alpha‑kanaal heeft?
+De PNG wordt opgeslagen zonder transparantie. Je kunt desgewenst programmatically een alpha‑kanaal toevoegen.
+
+### Heb ik een licentie nodig voor ontwikkel‑builds?
+Een tijdelijke licentie verwijdert evaluatielimieten; anders werkt de gratis proefversie, maar voegt watermerken toe aan bepaalde functies.
+
+## Conclusie
+
+Gefeliciteerd, je hebt succesvol Aspose.PSD voor Java gebruikt om **PNG met transparantie te maken** vanuit een PSD‑bestand! Dit proces vergroot niet alleen je vermogen om afbeeldingsbestanden in Java te verwerken, maar geeft je ook een extra voorsprong bij grafische verwerkings‑taken. Of je nu artwork verbetert, assets voorbereidt voor apps, of gewoon experimenteert, je hebt nu de tools om het te realiseren.
+
+---
+
+**Laatst bijgewerkt:** 2026-03-26  
+**Getest met:** Aspose.PSD 24.12 voor Java  
+**Auteur:** Aspose  

@@ -187,19 +187,17 @@ A4: Lisansı [Aspose.PSD Purchase Page](https://purchase.aspose.com/buy) üzerin
 **Q5: Aspose.PSD for Java için geçici lisanslar mevcut mu?**  
 A5: Evet, geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) temin edebilirsiniz.
 
-## Ek Sık Sorulan Sorular
+**Q6: Dikdörtgen dışında başka şekiller çizebilir miyim?**  
+A6: Evet, `Graphics` sınıfı ayrıca `drawPath` yöntemiyle elips, çizgi ve özel yollar çizmeyi destekler.
 
-**Q: Dikdörtgen dışında başka şekiller çizebilir miyim?**  
-A: Evet, `Graphics` sınıfı ayrıca `drawPath` yöntemiyle elips, çizgi ve özel yollar çizmeyi destekler.
+**Q7: Aspose.PSD çizilen şekillerde şeffaflığı destekliyor mu?**  
+A7: Kesinlikle; `SolidBrush` ile ARGB renk kullanarak alfa şeffaflığı ekleyebilir, yarı şeffaf kaplamalar oluşturabilirsiniz.
 
-**Q: Aspose.PSD çizilen şekillerde şeffaflığı destekliyor mu?**  
-A: Kesinlikle; `SolidBrush` ile ARGB renk kullanarak alfa şeffaflığı ekleyebilir, yarı şeffaf kaplamalar oluşturabilirsiniz.
+**Q8: Bir katmanın opaklığını düzenlemek mümkün mü?**  
+A8: Evet, her `Layer` nesnesinin `setOpacity` yöntemi 0‑255 arasında bir değer alır ve katman şeffaflığını hassas bir şekilde kontrol etmenizi sağlar.
 
-**Q: Bir katmanın opaklığını düzenlemek mümkün mü?**  
-A: Evet, her `Layer` nesnesinin `setOpacity` yöntemi 0‑255 arasında bir değer alır ve katman şeffaflığını hassas bir şekilde kontrol etmenizi sağlar.
-
-**Q: Yeni bir şey oluşturmak yerine mevcut bir PSD dosyasını nasıl yüklerim?**  
-A: Katmanları manipüle etmeden önce `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kodunu kullanın. Yüklenen görüntü tüm orijinal katmanları ve maskeleri korur.
+**Q9: Yeni bir şey oluşturmak yerine mevcut bir PSD dosyasını nasıl yüklerim?**  
+A9: Katmanları manipüle etmeden önce `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kodunu kullanın. Yüklenen görüntü tüm orijinal katmanları ve maskeleri korur.
 
 ## Sonuç
 

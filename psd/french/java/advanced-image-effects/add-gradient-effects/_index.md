@@ -244,22 +244,20 @@ R : Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://rele
 **Q : Où puis‑je acheter une licence pour Aspose.PSD for Java ?**  
 R : Consultez la [page d’achat](https://purchase.aspose.com/buy) pour les informations de licence.
 
-## FAQ supplémentaires
+**Q: Puis‑je changer la direction du dégradé par programmation ?**  
+R: Oui. Utilisez la méthode `GradientOverlayEffect.setAngle(float angle)` pour définir l’angle du dégradé en degrés. Pour les dégradés radiaux, l’angle est ignoré, mais la méthode doit tout de même être appelée.
 
-**Q : Puis‑je changer la direction du dégradé par programmation ?**  
-R : Oui. Utilisez la méthode `GradientOverlayEffect.setAngle(float angle)` pour définir l’angle du dégradé en degrés. Pour les dégradés radiaux, l’angle est ignoré, mais la méthode doit tout de même être appelée.
+**Q: Aspose.PSD prend‑il en charge les dégradés radiaux ?**  
+R: Absolument. Réglez le style du dégradé sur `GradientStyle.Radial` via les propriétés de `GradientOverlayEffect`.
 
-**Q : Aspose.PSD prend‑il en charge les dégradés radiaux ?**  
-R : Absolument. Réglez le style du dégradé sur `GradientStyle.Radial` via les propriétés de `GradientOverlayEffect`.
+**Q: Les superpositions de dégradé sont‑elles conservées lors de la conversion du PSD vers d’autres formats (ex. : PNG) ?**  
+R: Lorsque vous rasterisez le PSD (par ex. en l’enregistrant en PNG), le rendu visuel du dégradé est conservé, mais l’effet lui‑même devient partie intégrante des données pixel.
 
-**Q : Les superpositions de dégradé sont‑elles conservées lors de la conversion du PSD vers d’autres formats (ex. : PNG) ?**  
-R : Lorsque vous rasterisez le PSD (par ex. en l’enregistrant en PNG), le rendu visuel du dégradé est conservé, mais l’effet lui‑même devient partie intégrante des données pixel.
+**Q: Comment supprimer une superposition de dégradé d’un calque ?**  
+R: Récupérez les `BlendingOptions` du calque, localisez le `GradientOverlayEffect` dans la collection `Effects` et retirez‑le avec `remove(effect)`.
 
-**Q : Comment supprimer une superposition de dégradé d’un calque ?**  
-R : Récupérez les `BlendingOptions` du calque, localisez le `GradientOverlayEffect` dans la collection `Effects` et retirez‑le avec `remove(effect)`.
-
-**Q : Est‑il possible d’animer les changements de dégradé ?**  
-R : Bien qu’Aspose.PSD ne gère pas directement l’animation, vous pouvez générer une séquence de fichiers PSD avec des paramètres de dégradé variables, puis les assembler en vidéo ou GIF à l’aide d’une autre bibliothèque.
+**Q: Est‑il possible d’animer les changements de dégradé ?**  
+R: Bien qu’Aspose.PSD ne gère pas directement l’animation, vous pouvez générer une séquence de fichiers PSD avec des paramètres de dégradé variables, puis les assembler en vidéo ou GIF à l’aide d’une autre bibliothèque.
 
 ## Conclusion
 

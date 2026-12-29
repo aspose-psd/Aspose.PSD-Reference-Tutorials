@@ -176,22 +176,20 @@ Tidak, Aspose.PSD berfungsi secara independen dari Photoshop.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PSD?
 Anda dapat melihat [dokumentasi Aspose.PSD](https://reference.aspose.com/psd/java/) untuk detail lebih lanjut, tutorial, dan sumber daya.
 
-## Frequently Asked Questions
+### Bagaimana cara mengekstrak thumbnail dari PSD yang dilindungi kata sandi?
+Muat PSD dengan overload yang sesuai dari `Image.load` yang menerima parameter kata sandi.
 
-**Q: Bagaimana cara mengekstrak thumbnail dari PSD yang dilindungi kata sandi?**  
-A: Muat PSD dengan overload yang sesuai dari `Image.load` yang menerima parameter kata sandi.
+### Bisakah saya menghasilkan thumbnail dalam PNG alih-alih BMP?
+Tentu saja. Ubah ekstensi file dalam metode `save` dan Aspose.PSD akan menangani konversinya.
 
-**Q: Bisakah saya menghasilkan thumbnail dalam PNG alih-alih BMP?**  
-A: Tentu saja. Ubah ekstensi file dalam metode `save` dan Aspose.PSD akan menangani konversinya.
+### Apakah ada cara untuk memproses batch beberapa file PSD?
+Bungkus kode dalam loop yang mengiterasi direktori berisi file PSD, menggunakan logika ekstraksi yang sama untuk setiap file.
 
-**Q: Apakah ada cara untuk memproses batch beberapa file PSD?**  
-A: Bungkus kode dalam loop yang mengiterasi direktori berisi file PSD, menggunakan logika ekstraksi yang sama untuk setiap file.
+### Versi Java apa yang diperlukan?
+Aspose.PSD mendukung Java 8 ke atas. Menggunakan JDK terbaru disarankan untuk kinerja dan keamanan.
 
-**Q: Versi Java apa yang diperlukan?**  
-A: Aspose.PSD mendukung Java 8 ke atas. Menggunakan JDK terbaru disarankan untuk kinerja dan keamanan.
-
-**Q: Apakah pustaka ini menangani file PSD besar secara efisien?**  
-A: Ya, Aspose.PSD menggunakan pemuatan malas dan manajemen memori yang dioptimalkan untuk bekerja dengan file besar tanpa menghabiskan ruang heap.
+### Apakah pustaka ini menangani file PSD besar secara efisien?
+Ya, Aspose.PSD menggunakan pemuatan malas dan manajemen memori yang dioptimalkan untuk bekerja dengan file besar tanpa menghabiskan ruang heap.
 
 ---
 

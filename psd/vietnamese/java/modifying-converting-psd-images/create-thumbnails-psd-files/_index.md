@@ -174,22 +174,20 @@ Không, Aspose.PSD hoạt động độc lập với Photoshop.
 ### Tôi có thể tìm thêm thông tin về Aspose.PSD ở đâu?
 Bạn có thể xem [tài liệu Aspose.PSD](https://reference.aspose.com/psd/java/) để biết chi tiết, hướng dẫn và các tài nguyên khác.
 
-## Frequently Asked Questions
+### Làm sao để trích xuất thumbnail từ PSD được bảo vệ bằng mật khẩu?
+Tải PSD bằng phương thức overload phù hợp của `Image.load` cho phép truyền tham số mật khẩu.
 
-**Q: Làm sao để trích xuất thumbnail từ PSD được bảo vệ bằng mật khẩu?**  
-A: Tải PSD bằng phương thức overload phù hợp của `Image.load` cho phép truyền tham số mật khẩu.
+### Tôi có thể tạo thumbnail ở định dạng PNG thay vì BMP không?
+Chắc chắn. Thay đổi phần mở rộng tệp trong phương thức `save` và Aspose.PSD sẽ tự động thực hiện chuyển đổi.
 
-**Q: Tôi có thể tạo thumbnail ở định dạng PNG thay vì BMP không?**  
-A: Chắc chắn. Thay đổi phần mở rộng tệp trong phương thức `save` và Aspose.PSD sẽ tự động thực hiện chuyển đổi.
+### Có cách nào để xử lý hàng loạt nhiều tệp PSD không?
+Đặt mã vào trong một vòng lặp duyệt qua thư mục chứa các tệp PSD, tái sử dụng logic trích xuất cho mỗi tệp.
 
-**Q: Có cách nào để xử lý hàng loạt nhiều tệp PSD không?**  
-A: Đặt mã vào trong một vòng lặp duyệt qua thư mục chứa các tệp PSD, tái sử dụng logic trích xuất cho mỗi tệp.
+### Yêu cầu phiên bản Java nào?
+Aspose.PSD hỗ trợ Java 8 trở lên. Sử dụng JDK mới nhất được khuyến nghị để có hiệu năng và bảo mật tốt hơn.
 
-**Q: Yêu cầu phiên bản Java nào?**  
-A: Aspose.PSD hỗ trợ Java 8 trở lên. Sử dụng JDK mới nhất được khuyến nghị để có hiệu năng và bảo mật tốt hơn.
-
-**Q: Thư viện có xử lý các tệp PSD lớn một cách hiệu quả không?**  
-A: Có, Aspose.PSD sử dụng tải lười và quản lý bộ nhớ tối ưu để làm việc với các tệp lớn mà không làm cạn kiệt heap.
+### Thư viện có xử lý các tệp PSD lớn một cách hiệu quả không?
+Có, Aspose.PSD sử dụng tải lười và quản lý bộ nhớ tối ưu để làm việc với các tệp lớn mà không làm cạn kiệt heap.
 
 ---
 

@@ -173,22 +173,25 @@ Aspose.PSD per Java ti consente di applicare vari effetti, come ombre esterne, b
 
 Se non hai ancora salvato il file, puoi semplicemente ricaricare il file PSD originale. Se lo hai già salvato, dovrai ripristinare da un backup o annullare le modifiche programmaticamente.
 
-## Domande Frequenti
+### Questo funziona con file PSD che contengono smart objects?
 
-**Q: Questo funziona con file PSD che contengono smart objects?**  
-A: Sì, ma gli smart objects sono trattati come livelli regolari; l'overlay gradiente influenzerà la rappresentazione rasterizzata.
+Sì, ma gli smart objects sono trattati come livelli regolari; l'overlay gradiente influenzerà la rappresentazione rasterizzata.
 
-**Q: Posso concatenare più gradient overlay con diverse modalità di fusione?**  
-A: Assolutamente. Ogni `GradientOverlayEffect` può avere la propria modalità di fusione, consentendo composizioni visive complesse.
+### Posso concatenare più gradient overlay con diverse modalità di fusione?
 
-**Q: Esiste un modo per leggere le impostazioni del gradiente corrente prima di modificarle?**  
-A: Sì. Usa `gradientOverlayEffect.getSettings()` per recuperare il `GradientFillSettings` esistente e ispezionarne le proprietà.
+Assolutamente. Ogni `GradientOverlayEffect` può avere la propria modalità di fusione, consentendo composizioni visive complesse.
 
-**Q: Il PSD modificato manterrà la compatibilità con Photoshop?**  
-A: Il file salvato aderisce alla specifica PSD, quindi Photoshop lo aprirà senza problemi, preservando l'overlay gradiente appena aggiunto o modificato.
+### Esiste un modo per leggere le impostazioni del gradiente corrente prima di modificarle?
 
-**Q: Ho bisogno di una licenza commerciale per le build di sviluppo?**  
-A: Una licenza di valutazione gratuita è sufficiente per i test, ma è necessaria una licenza acquistata per le distribuzioni in produzione.
+Sì. Usa `gradientOverlayEffect.getSettings()` per recuperare il `GradientFillSettings` esistente e ispezionarne le proprietà.
+
+### Il PSD modificato manterrà la compatibilità con Photoshop?
+
+Il file salvato aderisce alla specifica PSD, quindi Photoshop lo aprirà senza problemi, preservando l'overlay gradiente appena aggiunto o modificato.
+
+### Ho bisogno di una licenza commerciale per le build di sviluppo?
+
+Una licenza di valutazione gratuita è sufficiente per i test, ma è necessaria una licenza acquistata per le distribuzioni in produzione.
 
 ---
 

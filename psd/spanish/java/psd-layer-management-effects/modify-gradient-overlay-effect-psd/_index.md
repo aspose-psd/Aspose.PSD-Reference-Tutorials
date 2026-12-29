@@ -173,22 +173,25 @@ Aspose.PSD for Java te permite aplicar varios efectos, como sombras paralelas, b
 
 Si aún no has guardado el archivo, puedes simplemente recargar el archivo PSD original. Si ya lo has guardado, deberás restaurarlo desde una copia de seguridad o deshacer los cambios mediante código.
 
-## Preguntas frecuentes
+### ¿Esto funciona con archivos PSD que contienen objetos inteligentes?
 
-**Q: ¿Esto funciona con archivos PSD que contienen objetos inteligentes?**  
-**A:** Sí, pero los objetos inteligentes se tratan como capas normales; la superposición de degradado afectará la representación rasterizada.
+Sí, pero los objetos inteligentes se tratan como capas normales; la superposición de degradado afectará la representación rasterizada.
 
-**Q: ¿Puedo encadenar múltiples superposiciones de degradado con diferentes modos de fusión?**  
-**A:** Absolutamente. Cada `GradientOverlayEffect` puede tener su propio modo de fusión, lo que permite composiciones visuales complejas.
+### ¿Puedo encadenar múltiples superposiciones de degradado con diferentes modos de fusión?
 
-**Q: ¿Hay una forma de leer la configuración actual del degradado antes de modificarla?**  
-**A:** Sí. Usa `gradientOverlayEffect.getSettings()` para obtener el `GradientFillSettings` existente y examinar sus propiedades.
+Absolutamente. Cada `GradientOverlayEffect` puede tener su propio modo de fusión, lo que permite composiciones visuales complejas.
 
-**Q: ¿El PSD modificado mantendrá la compatibilidad con Photoshop?**  
-**A:** El archivo guardado se adhiere a la especificación PSD, por lo que Photoshop lo abrirá sin problemas, preservando la superposición de degradado recién añadida o editada.
+### ¿Hay una forma de leer la configuración actual del degradado antes de modificarla?
 
-**Q: ¿Necesito una licencia comercial para compilaciones de desarrollo?**  
-**A:** Una licencia de evaluación gratuita es suficiente para pruebas, pero se requiere una licencia comprada para implementaciones en producción.
+Sí. Usa `gradientOverlayEffect.getSettings()` para obtener el `GradientFillSettings` existente y examinar sus propiedades.
+
+### ¿El PSD modificado mantendrá la compatibilidad con Photoshop?
+
+El archivo guardado se adhiere a la especificación PSD, por lo que Photoshop lo abrirá sin problemas, preservando la superposición de degradado recién añadida o editada.
+
+### ¿Necesito una licencia comercial para compilaciones de desarrollo?
+
+Una licencia de evaluación gratuita es suficiente para pruebas, pero se requiere una licencia comprada para implementaciones en producción.
 
 ---
 

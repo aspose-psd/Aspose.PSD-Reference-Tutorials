@@ -136,16 +136,14 @@ A4: Bergabunglah dengan komunitas Aspose.PSD di [forum dukungan](https://forum.a
 ### Q5: Apakah saya memerlukan lisensi sementara untuk pengujian?
 A5: Jika Anda menguji perpustakaan, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bisakah saya memeriksa transparansi untuk lapisan tertentu alih-alih seluruh gambar?
+A6: Ya. Gunakan `PsdImage.getLayers()` untuk mengiterasi lapisan dan panggil `layer.getOpacity()` pada setiap objek `Layer`.
 
-**Q: Bisakah saya memeriksa transparansi untuk lapisan tertentu alih-alih seluruh gambar?**  
-A: Ya. Gunakan `PsdImage.getLayers()` untuk mengiterasi lapisan dan panggil `layer.getOpacity()` pada setiap objek `Layer`.
+### Q7: Apakah nilai opacity mempertimbangkan masker lapisan?
+A7: Metode `getImageOpacity()` mengembalikan opacity keseluruhan gambar, yang mencakup efek masker yang diterapkan pada gambar komposit.
 
-**Q: Apakah nilai opacity mempertimbangkan masker lapisan?**  
-A: Metode `getImageOpacity()` mengembalikan opacity keseluruhan gambar, yang mencakup efek masker yang diterapkan pada gambar komposit.
-
-**Q: Apakah ada cara untuk mengubah opacity setelah memeriksanya?**  
-A: Tentu saja. Anda dapat menetapkan opacity baru dengan `image.setImageOpacity(newOpacity)` dan kemudian menyimpan file.
+### Q8: Apakah ada cara untuk mengubah opacity setelah memeriksanya?
+A8: Tentu saja. Anda dapat menetapkan opacity baru dengan `image.setImageOpacity(newOpacity)` dan kemudian menyimpan file.
 
 ---
 

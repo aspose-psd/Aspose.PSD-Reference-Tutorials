@@ -169,22 +169,20 @@ Aspose.PSD for Java, gölge, iç parıltı, dış parıltı gibi çeşitli efekt
 ### PSD dosyasında yapılan değişiklikleri nasıl geri alırım?
 Dosyayı henüz kaydetmediyseniz, orijinal PSD dosyasını yeniden yükleyebilirsiniz. Zaten kaydettiyseniz, bir yedekten geri yüklemeniz veya değişiklikleri programlı olarak geri almanız gerekir.
 
-## Sık Sorulan Sorular
+### Bu, akıllı nesneler içeren PSD dosyalarıyla çalışır mı?
+Evet, ancak akıllı nesneler normal katmanlar gibi işlenir; gradient overlay rasterleştirilmiş temsili etkileyecektir.
 
-**S: Bu, akıllı nesneler içeren PSD dosyalarıyla çalışır mı?**  
-C: Evet, ancak akıllı nesneler normal katmanlar gibi işlenir; gradient overlay rasterleştirilmiş temsili etkileyecektir.
+### Farklı harman modlarına sahip birden fazla gradient overlay'i zincirleyebilir miyim?
+Kesinlikle. Her `GradientOverlayEffect` kendi harman moduna sahip olabilir, bu da karmaşık görsel kompozisyonlar sağlar.
 
-**S: Farklı harman modlarına sahip birden fazla gradient overlay'i zincirleyebilir miyim?**  
-C: Kesinlikle. Her `GradientOverlayEffect` kendi harman moduna sahip olabilir, bu da karmaşık görsel kompozisyonlar sağlar.
+### Mevcut gradient ayarlarını değiştirmeden önce okumanın bir yolu var mı?
+Evet. Mevcut `GradientFillSettings`'i almak ve özelliklerini incelemek için `gradientOverlayEffect.getSettings()` kullanın.
 
-**S: Mevcut gradient ayarlarını değiştirmeden önce okumanın bir yolu var mı?**  
-C: Evet. Mevcut `GradientFillSettings`'i almak ve özelliklerini incelemek için `gradientOverlayEffect.getSettings()` kullanın.
+### Değiştirilmiş PSD Photoshop ile uyumluluğunu korur mu?
+Kaydedilen dosya PSD spesifikasyonuna uyar, bu yüzden Photoshop sorunsuz açar ve yeni eklenen veya düzenlenen gradient overlay'i korur.
 
-**S: Değiştirilmiş PSD Photoshop ile uyumluluğunu korur mu?**  
-C: Kaydedilen dosya PSD spesifikasyonuna uyar, bu yüzden Photoshop sorunsuz açar ve yeni eklenen veya düzenlenen gradient overlay'i korur.
-
-**S: Geliştirme sürümleri için ticari lisans gerekli mi?**  
-C: Test için ücretsiz bir değerlendirme lisansı yeterlidir, ancak üretim dağıtımları için satın alınmış bir lisans gerekir.
+### Geliştirme sürümleri için ticari lisans gerekli mi?
+Test için ücretsiz bir değerlendirme lisansı yeterlidir, ancak üretim dağıtımları için satın alınmış bir lisans gerekir.
 
 ---
 

@@ -169,8 +169,6 @@ A: PDF berisi gambar yang dirender; ekstraksi teks memerlukan OCR, yang berada d
 **Q: Bagaimana cara menangani file AI yang dilindungi kata sandi?**  
 A: Aspose.PSD saat ini tidak dapat membuka file AI terenkripsi; dekripsi terlebih dahulu sebelum diproses.
 
-## Pertanyaan yang sering diajukan
-
 **Q: Apakah saya memerlukan lisensi untuk proyek komersial?**  
 A: Ya, lisensi Aspose.PSD berbayar diperlukan untuk penggunaan produksi; trial gratis tersedia untuk evaluasi.
 

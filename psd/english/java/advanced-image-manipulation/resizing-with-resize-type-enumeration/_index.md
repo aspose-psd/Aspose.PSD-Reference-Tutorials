@@ -202,16 +202,17 @@ A4: Yes, you can access a **free trial version** [free trial version](https://re
 
 A5: To obtain a temporary license, visit the **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: How do I programmatically convert a PSD file to JPEG without resizing?
 
-**Q: How do I programmatically convert a PSD file to JPEG without resizing?**  
-A: Load the PSD with `Image.load`, then call `image.save("output.jpg", new JpegOptions());`.
+A6: Load the PSD with `Image.load`, then call `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Is it possible to maintain the original DPI when resizing?**  
-A: Yes, you can set the `Resolution` property on the `Image` object before saving.
+### Q7: Is it possible to maintain the original DPI when resizing?
 
-**Q: Can I chain multiple resize operations?**  
-A: While you can call `resize` multiple times, it’s more efficient to calculate the final dimensions and resize once.
+A7: Yes, you can set the `Resolution` property on the `Image` object before saving.
+
+### Q8: Can I chain multiple resize operations?
+
+A8: While you can call `resize` multiple times, it’s more efficient to calculate the final dimensions and resize once.
 
 ---
 

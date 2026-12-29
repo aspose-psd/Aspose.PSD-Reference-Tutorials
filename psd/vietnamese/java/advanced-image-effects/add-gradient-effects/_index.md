@@ -244,8 +244,6 @@ A: Có, bạn có thể tải bản dùng thử miễn phí [tại đây](https:
 **Q: Tôi có thể mua giấy phép cho Aspose.PSD for Java ở đâu?**  
 A: Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để biết thông tin về giấy phép.
 
-## Câu hỏi thường gặp bổ sung
-
 **Q: Tôi có thể thay đổi hướng gradient bằng lập trình không?**  
 A: Có. Sử dụng phương thức `GradientOverlayEffect.setAngle(float angle)` để đặt góc gradient tính bằng độ. Đối với gradient dạng tròn, góc sẽ bị bỏ qua, nhưng phương thức vẫn cần được gọi.
 

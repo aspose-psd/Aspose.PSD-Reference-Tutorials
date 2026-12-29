@@ -196,22 +196,20 @@ Tentu saja! Forum dukungan Aspose menyediakan jawaban dari tim produk dan komuni
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PSD?
 Anda dapat meminta lisensi sementara langsung dari portal lisensi Aspose, yang menyediakan kunci terbatas waktu berlaku selama 30 hari. Ini memungkinkan Anda mengevaluasi seluruh fungsionalitas Aspose.PSD tanpa membeli lisensi komersial. Setelah masa percobaan berakhir, Anda harus mengganti kunci sementara dengan lisensi permanen untuk melanjutkan penggunaan pustaka dalam produksi. Kunjungi portal lisensi sementara untuk menghasilkan kunci terbatas waktu: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Bisakah saya menggunakan objek graphics untuk mengedit hanya satu lapisan tertentu?
+Ya. Setelah memuat PSD, ambil lapisan yang diinginkan melalui `psdImage.getLayers().get_Item(index)` dan berikan lapisan tersebut ke konstruktor `Graphics`.
 
-**Q: Bisakah saya menggunakan objek graphics untuk mengedit hanya satu lapisan tertentu?**  
-A: Ya. Setelah memuat PSD, ambil lapisan yang diinginkan melalui `psdImage.getLayers().get_Item(index)` dan berikan lapisan tersebut ke konstruktor `Graphics`.
+### Apakah metode kompresi Raw memengaruhi ukuran file?
+Raw menyimpan data piksel tanpa kompresi apa pun, sehingga file yang dihasilkan lebih besar daripada PSD terkompresi, tetapi menjamin kesetiaan piksel 100 %.
 
-**Q: Apakah metode kompresi Raw memengaruhi ukuran file?**  
-A: Raw menyimpan data piksel tanpa kompresi apa pun, sehingga file yang dihasilkan lebih besar daripada PSD terkompresi, tetapi menjamin kesetiaan piksel 100 %.
+### Apakah memungkinkan mengekspor PSD yang telah diedit ke format lain (misalnya PNG)?
+Tentu saja. Setelah penyuntingan, panggil `psdImage.save("output.png", new PngOptions())`—ini adalah cara standar untuk **export PSD to PNG** dengan kualitas lossless.
 
-**Q: Apakah memungkinkan mengekspor PSD yang telah diedit ke format lain (misalnya PNG)?**  
-A: Tentu saja. Setelah penyuntingan, panggil `psdImage.save("output.png", new PngOptions())`—ini adalah cara standar untuk **export PSD to PNG** dengan kualitas lossless.
+### Versi Java apa yang diperlukan?
+Aspose.PSD untuk Java mendukung JDK 8 dan yang lebih baru, termasuk semua rilis LTS hingga JDK 21.
 
-**Q: Versi Java apa yang diperlukan?**  
-A: Aspose.PSD untuk Java mendukung JDK 8 dan yang lebih baru, termasuk semua rilis LTS hingga JDK 21.
-
-**Q: Bagaimana cara melepaskan sumber daya setelah pemrosesan?**  
-A: Panggil `psdImage.dispose()` dan tutup semua aliran (misalnya, `ms.close()`) untuk membebaskan memori native dan menghindari kebocoran.
+### Bagaimana cara melepaskan sumber daya setelah pemrosesan?
+Panggil `psdImage.dispose()` dan tutup semua aliran (misalnya, `ms.close()`) untuk membebaskan memori native dan menghindari kebocoran.
 
 ---
 

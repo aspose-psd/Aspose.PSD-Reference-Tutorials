@@ -205,7 +205,6 @@ A: Visita la pagina della licenza temporanea [Aspose temporary license page](htt
 **Q: Esistono forum della community per il supporto di Aspose.PSD?**  
 A: Sì, partecipa alle discussioni sul forum della community Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Ulteriori domande frequenti
 **Q: La conversione da PSD a PNG preserva la trasparenza?**  
 A: Sì, l'esportazione PNG mantiene la trasparenza da tutti i livelli visibili, producendo un'immagine completamente composita con canale alfa quando appropriato.
 

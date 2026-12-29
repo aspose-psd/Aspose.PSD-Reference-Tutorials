@@ -85,15 +85,14 @@ Igen, az Aspose.PSD for Java zökkenőmentesen integrálható mind asztali, mind
 ### Hol találok további támogatást vagy segítséget az Aspose.PSD for Java-hoz?
 További segítségért látogasson el az [Aspose.PSD fórumra](https://forum.aspose.com/c/psd/34).
 
-## Gyakran Ismételt Kérdések
-**Q: Mi teszi a java image conversion library-t különbözővé az általános kép API-któl?**  
-A: Egy speciális könyvtár, mint az Aspose.PSD, érti a Photoshop‑specifikus struktúrákat (rétegek, csatornák, maszkok), és képes megőrizni őket a konverzió során, amit az általános API-k gyakran nem tudnak.
+### Mi teszi a java image conversion library-t különbözővé az általános kép API-któl?
+Egy speciális könyvtár, mint az Aspose.PSD, érti a Photoshop‑specifikus struktúrákat (rétegek, csatornák, maszkok), és képes megőrizni őket a konverzió során, amit az általános API-k gyakran nem tudnak.
 
-**Q: Van korlát a konvertálható PSB fájlok méretére?**  
-A: A könyvtár nagy PSB fájlokat támogat (akár 2 GB-ig). A memóriahasználat a JVM heap méretétől függ, ezért nagy fájlok esetén biztosítson elegendő memóriát.
+### Van korlát a konvertálható PSB fájlok méretére?
+A könyvtár nagy PSB fájlokat támogat (akár 2 GB-ig). A memóriahasználat a JVM heap méretétől függ, ezért nagy fájlok esetén biztosítson elegendő memóriát.
 
-**Q: Hogyan kezeljek jelszóval védett PSB fájlokat?**  
-A: Töltse be a fájlt a `Image.load(path, new LoadOptions(password))` használatával, hogy a konverzió előtt megadja a szükséges jelszót.
+### Hogyan kezeljek jelszóval védett PSB fájlokat?
+Töltse be a fájlt a `Image.load(path, new LoadOptions(password))` használatával, hogy a konverzió előtt megadja a szükséges jelszót.
 
 ---
 

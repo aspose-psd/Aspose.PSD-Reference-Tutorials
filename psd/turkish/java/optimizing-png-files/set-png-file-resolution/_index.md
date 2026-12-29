@@ -100,30 +100,33 @@ Daha derin bir keşif için resmi [Aspose.PSD Documentation](https://reference.a
 ## SSS
 ### Aspose.PSD for Java ile PSD dosyalarını hangi formatlara dönüştürebilirim?
 PNG, JPEG, BMP ve TIFF gibi formatlara dönüştürebilirsiniz.  
+
 ### Aspose.PSD for Java'ı kullanmak için lisansa ihtiyacım var mı?
 Evet, ücretsiz bir deneme sürümü mevcut, ancak değerlendirme sonrası devamlı kullanım için geçerli bir lisans gereklidir.  
+
 ### Bir programda çözünürlüğü birden fazla kez değiştirebilir miyim?
 Kesinlikle! Aynı uygulama içinde farklı dışa aktarma ayarları için birden fazla `PngOptions` örneği oluşturabilirsiniz.  
+
 ### PSD dosyam bozuk olursa ne olur?
 Aspose.PSD birçok yaygın sorunu halleder, ancak dosya ciddi şekilde bozuksa yüklenemeyebilir. Her zaman bir yedek tutun.  
+
 ### Aspose.PSD yüksek performanslı uygulamalar için uygun mu?
 Evet, büyük dosyaları verimli bir şekilde işlemek üzere tasarlanmıştır ve performans‑ağır görüntü işleme görevleri için uygundur.
 
-## Sık Sorulan Sorular
-**S: Yatay ve dikey eksenler için farklı DPI nasıl programatik olarak ayarlanır?**  
-C: PNG seçenekleri örneğinde gösterildiği gibi `new ResolutionSetting(horizontalDpi, verticalDpi)` kullanın.  
+### Yatay ve dikey eksenler için farklı DPI nasıl programatik olarak ayarlanır?
+PNG seçenekleri örneğinde gösterildiği gibi `new ResolutionSetting(horizontalDpi, verticalDpi)` kullanın.  
 
-**S: Tek bir çalıştırmada birden fazla PSD dosyasını toplu‑işlem yapabilir miyim?**  
-C: Evet—yükleme, seçenek yapılandırma ve kaydetme adımlarını dosya koleksiyonunuz üzerinde dönen bir döngüye yerleştirin.  
+### Tek bir çalıştırmada birden fazla PSD dosyasını toplu‑işlem yapabilir miyim?
+Evet—yükleme, seçenek yapılandırma ve kaydetme adımlarını dosya koleksiyonunuz üzerinde dönen bir döngüye yerleştirin.  
 
-**S: DPI değişikliği dosya boyutunu etkiler mi?**  
-C: Genellikle etkilemez; DPI bir meta veridir. Dosya boyutu yalnızca sıkıştırma veya piksel boyutları değiştirildiğinde değişir.  
+### DPI değişikliği dosya boyutunu etkiler mi?
+Genellikle etkilemez; DPI bir meta veridir. Dosya boyutu yalnızca sıkıştırma veya piksel boyutları değiştirildiğinde değişir.  
 
-**S: Mevcut bir PNG’nin mevcut DPI değerini okumanın bir yolu var mı?**  
-C: PNG’yi `Image.load()` ile yükleyin ve `image.getResolutionSettings()` metodunu inceleyin (PNG dosyaları için mevcuttur).  
+### Mevcut bir PNG’nin mevcut DPI değerini okumanın bir yolu var mı?
+PNG’yi `Image.load()` ile yükleyin ve `image.getResolutionSettings()` metodunu inceleyin (PNG dosyaları için mevcuttur).  
 
-**S: Hangi JDK sürümleri resmi olarak destekleniyor?**  
-C: Aspose.PSD for Java, JDK 8’den JDK 21’e kadar destek sağlar.
+### Hangi JDK sürümleri resmi olarak destekleniyor?
+Aspose.PSD for Java, JDK 8’den JDK 21’e kadar destek sağlar.
 
 ---
 

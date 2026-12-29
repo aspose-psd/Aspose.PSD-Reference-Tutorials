@@ -195,16 +195,17 @@ R4: Sim, você pode acessar uma **versão de avaliação gratuita** [versão de 
 
 R5: Para obter uma licença temporária, visite a **página de licença temporária** [página de licença temporária](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas frequentes
+### Q6: Como converter programaticamente um arquivo PSD para JPEG sem redimensionar?
 
-**P: Como converter programaticamente um arquivo PSD para JPEG sem redimensionar?**  
-R: Carregue o PSD com `Image.load`, então chame `image.save("output.jpg", new JpegOptions());`.
+R6: Carregue o PSD com `Image.load`, então chame `image.save("output.jpg", new JpegOptions());`.
 
-**P: É possível manter o DPI original ao redimensionar?**  
-R: Sim, você pode definir a propriedade `Resolution` no objeto `Image` antes de salvar.
+### Q7: É possível manter o DPI original ao redimensionar?
 
-**P: Posso encadear múltiplas operações de redimensionamento?**  
-R: Embora seja possível chamar `resize` várias vezes, é mais eficiente calcular as dimensões finais e redimensionar uma única vez.
+R7: Sim, você pode definir a propriedade `Resolution` no objeto `Image` antes de salvar.
+
+### Q8: Posso encadear múltiplas operações de redimensionamento?
+
+R8: Embora seja possível chamar `resize` várias vezes, é mais eficiente calcular as dimensões finais e redimensionar uma única vez.
 
 ---
 

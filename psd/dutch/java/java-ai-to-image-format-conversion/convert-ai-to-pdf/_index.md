@@ -169,8 +169,6 @@ A: De PDF bevat een gerenderde afbeelding; tekstextractie vereist OCR, wat buite
 **Q: Hoe ga ik om met met wachtwoord beveiligde AI‑bestanden?**  
 A: Aspose.PSD kan momenteel geen versleutelde AI‑bestanden openen; decodeer ze vóór verwerking.
 
-## Veelgestelde vragen
-
 **Q: Heb ik een licentie nodig voor commerciële projecten?**  
 A: Ja, een betaalde Aspose.PSD‑licentie is vereist voor productiegebruik; een gratis proefversie is beschikbaar voor evaluatie.
 

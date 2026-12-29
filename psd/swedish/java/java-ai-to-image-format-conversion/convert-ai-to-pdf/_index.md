@@ -169,8 +169,6 @@ A: PDF‑filen innehåller en renderad bild; textutdragning kräver OCR, vilket 
 **Q: Hur hanterar jag lösenordsskyddade AI‑filer?**  
 A: Aspose.PSD kan för närvarande inte öppna krypterade AI‑filer; dekryptera dem innan bearbetning.
 
-## Vanliga frågor
-
 **Q: Behöver jag en licens för kommersiella projekt?**  
 A: Ja, en betald Aspose.PSD‑licens krävs för produktionsanvändning; en gratis provversion finns tillgänglig för utvärdering.
 

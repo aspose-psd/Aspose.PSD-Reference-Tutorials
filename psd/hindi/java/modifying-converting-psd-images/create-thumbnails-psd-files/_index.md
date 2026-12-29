@@ -174,22 +174,20 @@ Aspose.PSD एक Java लाइब्रेरी है जो डेवलप
 ### Where can I find more information about Aspose.PSD?
 आप अधिक विवरण, ट्यूटोरियल और रिसोर्सेज़ के लिए [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) देख सकते हैं.
 
-## Frequently Asked Questions
+### How do I extract thumbnails from a password‑protected PSD?
+`Image.load` के उस ओवरलोड का उपयोग करें जो पासवर्ड पैरामीटर को स्वीकार करता है, ताकि पासवर्ड‑प्रोटेक्टेड PSD लोड किया जा सके.
 
-**Q: How do I extract thumbnails from a password‑protected PSD?**  
-A: `Image.load` के उस ओवरलोड का उपयोग करें जो पासवर्ड पैरामीटर को स्वीकार करता है, ताकि पासवर्ड‑प्रोटेक्टेड PSD लोड किया जा सके.
+### Can I generate thumbnails in PNG instead of BMP?
+बिल्कुल. `save` मेथड में फ़ाइल एक्सटेंशन बदल दें और Aspose.PSD स्वचालित रूप से कन्वर्ज़न संभालेगा.
 
-**Q: Can I generate thumbnails in PNG instead of BMP?**  
-A: बिल्कुल. `save` मेथड में फ़ाइल एक्सटेंशन बदल दें और Aspose.PSD स्वचालित रूप से कन्वर्ज़न संभालेगा.
+### Is there a way to batch‑process multiple PSD files?
+कोड को एक लूप में रखें जो PSD फ़ाइलों की डायरेक्टरी पर इटररेट करे, और प्रत्येक फ़ाइल के लिए वही एक्सट्रैक्शन लॉजिक दोहराएँ.
 
-**Q: Is there a way to batch‑process multiple PSD files?**  
-A: कोड को एक लूप में रखें जो PSD फ़ाइलों की डायरेक्टरी पर इटररेट करे, और प्रत्येक फ़ाइल के लिए वही एक्सट्रैक्शन लॉजिक दोहराएँ.
+### What Java version is required?
+Aspose.PSD Java 8 और उसके बाद के संस्करणों को सपोर्ट करता है. बेहतर परफ़ॉर्मेंस और सुरक्षा के लिए नवीनतम JDK उपयोग करने की सलाह दी जाती है.
 
-**Q: What Java version is required?**  
-A: Aspose.PSD Java 8 और उसके बाद के संस्करणों को सपोर्ट करता है. बेहतर परफ़ॉर्मेंस और सुरक्षा के लिए नवीनतम JDK उपयोग करने की सलाह दी जाती है.
-
-**Q: Does the library handle large PSD files efficiently?**  
-A: हाँ, Aspose.PSD लेज़ी लोडिंग और ऑप्टिमाइज़्ड मेमोरी मैनेजमेंट का उपयोग करता है ताकि बड़े फ़ाइलों को हीप स्पेस खत्म किए बिना प्रोसेस किया जा सके.
+### Does the library handle large PSD files efficiently?
+हाँ, Aspose.PSD लेज़ी लोडिंग और ऑप्टिमाइज़्ड मेमोरी मैनेजमेंट का उपयोग करता है ताकि बड़े फ़ाइलों को हीप स्पेस खत्म किए बिना प्रोसेस किया जा सके.
 
 ---
 

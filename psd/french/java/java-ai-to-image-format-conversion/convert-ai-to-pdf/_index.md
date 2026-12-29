@@ -170,22 +170,20 @@ R : Le PDF contient une image rendue ; l’extraction de texte nécessite un
 **Q : Comment gérer les fichiers AI protégés par mot de passe ?**  
 R : Aspose.PSD n’ouvre actuellement pas les fichiers AI chiffrés ; déchiffrez‑les avant le traitement.
 
-## Questions fréquentes
+**Q: Ai‑je besoin d’une licence pour des projets commerciaux ?**  
+R: Oui, une licence payante Aspose.PSD est requise pour une utilisation en production ; un essai gratuit est disponible pour l’évaluation.
 
-**Q : Ai‑je besoin d’une licence pour des projets commerciaux ?**  
-R : Oui, une licence payante Aspose.PSD est requise pour une utilisation en production ; un essai gratuit est disponible pour l’évaluation.
+**Q: Quelles versions de Java sont compatibles ?**  
+R: La bibliothèque fonctionne avec JDK 8, 11, 17 et les versions ultérieures.
 
-**Q : Quelles versions de Java sont compatibles ?**  
-R : La bibliothèque fonctionne avec JDK 8, 11, 17 et les versions ultérieures.
+**Q: Comment améliorer la vitesse de conversion pour de nombreux fichiers ?**  
+R: Réutilisez une seule instance `PdfOptions` et traitez les fichiers dans des threads parallèles, en veillant à ce que chaque thread dispose de son propre allocation de tas JVM.
 
-**Q : Comment améliorer la vitesse de conversion pour de nombreux fichiers ?**  
-R : Réutilisez une seule instance `PdfOptions` et traitez les fichiers dans des threads parallèles, en veillant à ce que chaque thread dispose de son propre allocation de tas JVM.
+**Q: Le PDF de sortie est‑il uniquement vectoriel lorsque le AI source ne contient que des vecteurs ?**  
+R: Oui, les fichiers AI purement vectoriels produisent des PDF uniquement vectoriels ; tout élément raster est incorporé comme image en respectant les paramètres de qualité.
 
-**Q : Le PDF de sortie est‑il uniquement vectoriel lorsque le AI source ne contient que des vecteurs ?**  
-R : Oui, les fichiers AI purement vectoriels produisent des PDF uniquement vectoriels ; tout élément raster est incorporé comme image en respectant les paramètres de qualité.
-
-**Q : Puis‑je intégrer des métadonnées personnalisées dans le PDF ?**  
-R : Utilisez `PdfOptions.getMetadata()` pour ajouter le titre, l’auteur et les mots‑clés avant d’appeler `save()`.
+**Q: Puis‑je intégrer des métadonnées personnalisées dans le PDF ?**  
+R: Utilisez `PdfOptions.getMetadata()` pour ajouter le titre, l’auteur et les mots‑clés avant d’appeler `save()`.
 
 ## Conclusion
 Vous disposez maintenant d’un flux de travail complet, prêt pour la production, pour **ai to pdf conversion** à l’aide de la bibliothèque **aspose psd java**. Les étapes couvrent la configuration de l’environnement, le chargement des fichiers AI, le réglage fin des options PDF et la gestion des problèmes courants. Explorez davantage en intégrant ce code dans des jobs batch, des services web ou des outils de bureau afin d’automatiser vos pipelines de conception vers document.

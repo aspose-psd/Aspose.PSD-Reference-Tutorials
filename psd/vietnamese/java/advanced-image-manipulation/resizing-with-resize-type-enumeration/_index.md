@@ -195,16 +195,17 @@ A4: Có, bạn có thể truy cập **free trial version** [free trial version](
 
 A5: Để nhận giấy phép tạm thời, hãy truy cập **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Câu hỏi thường gặp
+### Q6: Làm thế nào để tôi chuyển đổi một tệp PSD sang JPEG một cách lập trình mà không cần resize?
 
-**Q: Làm thế nào để tôi chuyển đổi một tệp PSD sang JPEG một cách lập trình mà không cần resize?**  
-A: Tải PSD bằng `Image.load`, sau đó gọi `image.save("output.jpg", new JpegOptions());`.
+A6: Tải PSD bằng `Image.load`, sau đó gọi `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Có thể giữ nguyên DPI gốc khi resize không?**  
-A: Có, bạn có thể đặt thuộc tính `Resolution` trên đối tượng `Image` trước khi lưu.
+### Q7: Có thể giữ nguyên DPI gốc khi resize không?
 
-**Q: Tôi có thể thực hiện nhiều lần resize liên tiếp không?**  
-A: Mặc dù bạn có thể gọi `resize` nhiều lần, nhưng hiệu quả hơn là tính toán kích thước cuối cùng và thực hiện resize một lần duy nhất.
+A7: Có, bạn có thể đặt thuộc tính `Resolution` trên đối tượng `Image` trước khi lưu.
+
+### Q8: Tôi có thể thực hiện nhiều lần resize liên tiếp không?
+
+A8: Mặc dù bạn có thể gọi `resize` nhiều lần, nhưng hiệu quả hơn là tính toán kích thước cuối cùng và thực hiện resize một lần duy nhất.
 
 ---
 

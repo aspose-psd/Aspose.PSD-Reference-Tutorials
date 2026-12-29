@@ -218,8 +218,6 @@ A: Kunjungi halaman lisensi sementara [Aspose temporary license page](https://pu
 **Q: Apakah ada forum komunitas untuk dukungan Aspose.PSD?**  
 A: Ya, bergabunglah dalam diskusi di forum komunitas Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Pertanyaan tambahan yang sering diajukan
-
 **Q: Apakah mengonversi PSD ke PNG mempertahankan transparansi?**  
 A: Ya, ekspor PNG mempertahankan transparansi dari semua lapisan yang terlihat, menghasilkan gambar yang sepenuhnya digabung dengan saluran alfa bila diperlukan.
 

@@ -158,40 +158,43 @@ Parabéns! Você aprendeu a **converter PSD para GIF** aplicando filtros Gaussia
 
 ### Q1: Posso usar esses filtros para imagens preto e branco?
 
-A: Sim, os filtros Gaussianos e Wiener funcionam igualmente bem em imagens em escala de cinza, ajudando a suprimir granulação sem sacrificar o contraste.
+A1: Sim, os filtros Gaussianos e Wiener funcionam igualmente bem em imagens em escala de cinza, ajudando a suprimir granulação sem sacrificar o contraste.
 
 ### Q2: Existem outras opções de filtro disponíveis no Aspose.PSD?
 
-A: Aspose.PSD oferece um conjunto de filtros, incluindo Mediano, Sharpen e detectores de borda Sobel, proporcionando flexibilidade para diversos cenários de processamento de imagem.
+A2: Aspose.PSD oferece um conjunto de filtros, incluindo Mediano, Sharpen e detectores de borda Sobel, proporcionando flexibilidade para diversos cenários de processamento de imagem.
 
 ### Q3: Como posso tratar exceções durante o processamento de imagens?
 
-A: Envolva seu código em blocos try‑catch para capturar `IOException`, `UnsupportedFormatException` ou `RuntimeException`. Informações detalhadas de erro estão disponíveis na mensagem da exceção, e você pode consultar a [documentação do Aspose.PSD](https://reference.aspose.com/psd/java/) para códigos de erro específicos.
+A3: Envolva seu código em blocos try‑catch para capturar `IOException`, `UnsupportedFormatException` ou `RuntimeException`. Informações detalhadas de erro estão disponíveis na mensagem da exceção, e você pode consultar a [documentação do Aspose.PSD](https://reference.aspose.com/psd/java/) para códigos de erro específicos.
 
 ### Q4: Posso aplicar múltiplos filtros sequencialmente?
 
-A: Absolutamente. Você pode encadear filtros chamando métodos de filtro sucessivos na mesma instância `RasterImage`, permitindo combinar redução de ruído com nitidez para efeitos personalizados.
+A4: Absolutamente. Você pode encadear filtros chamando métodos de filtro sucessivos na mesma instância `RasterImage`, permitindo combinar redução de ruído com nitidez para efeitos personalizados.
 
 ### Q5: Onde posso buscar suporte para dúvidas relacionadas ao Aspose.PSD?
 
-A: Visite o [fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) para assistência da comunidade, ou abra um ticket de suporte através do portal Aspose para ajuda direta da equipe do produto.
+A5: Visite o [fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) para assistência da comunidade, ou abra um ticket de suporte através do portal Aspose para ajuda direta da equipe do produto.
 
-## Perguntas Frequentes (Adicionais)
+### Q6: A conversão de PSD para GIF preserva a transparência das camadas?
 
-**Q: A conversão de PSD para GIF preserva a transparência das camadas?**  
-A: O formato GIF suporta transparência binária. Camadas que contêm pixels transparentes são mescladas em uma única camada transparente no GIF de saída, preservando a intenção visual.
+A6: O formato GIF suporta transparência binária. Camadas que contêm pixels transparentes são mescladas em uma única camada transparente no GIF de saída, preservando a intenção visual.
 
-**Q: Posso controlar a paleta de cores do GIF resultante?**  
-A: Sim—use `GifOptions` para especificar a profundidade de cor desejada (por exemplo, 8 bits) ou forneça uma paleta personalizada antes de salvar.
+### Q7: Posso controlar a paleta de cores do GIF resultante?
 
-**Q: É possível processar em lote vários arquivos PSD?**  
-A: Absolutamente. Envolva o código em um loop que itere sobre um diretório de arquivos PSD, aplicando as mesmas configurações de filtro a cada arquivo programaticamente.
+A7: Sim—use `GifOptions` para especificar a profundidade de cor desejada (por exemplo, 8 bits) ou forneça uma paleta personalizada antes de salvar.
 
-**Q: Quais considerações de desempenho devo ter em mente?**  
-A: Arquivos PSD grandes consomem mais memória. Libere objetos `Image` prontamente (`image.dispose()`) ao processar muitos arquivos e considere APIs de streaming para arquivos maiores que 200 MB para evitar erros de OutOfMemory.
+### Q8: É possível processar em lote vários arquivos PSD?
 
-**Q: O Aspose.PSD suporta imagens de alta resolução?**  
-A: Sim—Aspose.PSD pode lidar com imagens de até 10.000 × 10.000 pixels, processando-as eficientemente sem carregar todo o arquivo na memória.
+A8: Absolutamente. Envolva o código em um loop que itere sobre um diretório de arquivos PSD, aplicando as mesmas configurações de filtro a cada arquivo programaticamente.
+
+### Q9: Quais considerações de desempenho devo ter em mente?
+
+A9: Arquivos PSD grandes consomem mais memória. Libere objetos `Image` prontamente (`image.dispose()`) ao processar muitos arquivos e considere APIs de streaming para arquivos maiores que 200 MB para evitar erros de OutOfMemory.
+
+### Q10: O Aspose.PSD suporta imagens de alta resolução?
+
+A10: Sim—Aspose.PSD pode lidar com imagens de até 10.000 × 10.000 pixels, processando-as eficientemente sem carregar todo o arquivo na memória.
 
 ---
 

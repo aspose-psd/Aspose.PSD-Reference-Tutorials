@@ -245,8 +245,6 @@ A: Igen, ingyenes próbaverziót szerezhet [itt](https://releases.aspose.com/).
 **K: Hol vásárolhatok licencet az Aspose.PSD for Java-hoz?**  
 A: Látogassa meg a [purchase page](https://purchase.aspose.com/buy) oldalt a licencinformációkért.
 
-## További GYIK
-
 **K: Programozottan megváltoztathatom a gradient irányát?**  
 A: Igen. Használja a `GradientOverlayEffect.setAngle(float angle)` metódust a gradient szögének fokban történő beállításához. Radiális gradienteknél a szög figyelmen kívül marad, de a metódust mégis hívni kell.
 

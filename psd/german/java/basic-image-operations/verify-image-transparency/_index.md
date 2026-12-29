@@ -139,16 +139,17 @@ A4: Treten Sie der Aspose.PSD‑Community im [Support‑Forum](https://forum.asp
 
 A5: Wenn Sie die Bibliothek testen, können Sie eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## Häufig gestellte Fragen
+### Q6: Kann ich die Transparenz für eine bestimmte Ebene statt für das gesamte Bild prüfen?
 
-**Q: Kann ich die Transparenz für eine bestimmte Ebene statt für das gesamte Bild prüfen?**  
-A: Ja. Verwenden Sie `PsdImage.getLayers()`, um die Ebenen zu iterieren und rufen Sie `layer.getOpacity()` für jedes `Layer`‑Objekt auf.
+A6: Ja. Verwenden Sie `PsdImage.getLayers()`, um die Ebenen zu iterieren und rufen Sie `layer.getOpacity()` für jedes `Layer`‑Objekt auf.
 
-**Q: Berücksichtigt der Opazitätswert Ebenenmasken?**  
-A: Die Methode `getImageOpacity()` gibt die gesamte Bildopazität zurück, die den Effekt von auf das zusammengesetzte Bild angewendeten Masken einschließt.
+### Q7: Berücksichtigt der Opazitätswert Ebenenmasken?
 
-**Q: Gibt es eine Möglichkeit, die Opazität nach dem Prüfen zu ändern?**  
-A: Absolut. Sie können eine neue Opazität mit `image.setImageOpacity(newOpacity)` festlegen und anschließend die Datei speichern.
+A7: Die Methode `getImageOpacity()` gibt die gesamte Bildopazität zurück, die den Effekt von auf das zusammengesetzte Bild angewendeten Masken einschließt.
+
+### Q8: Gibt es eine Möglichkeit, die Opazität nach dem Prüfen zu ändern?
+
+A8: Absolut. Sie können eine neue Opazität mit `image.setImageOpacity(newOpacity)` festlegen und anschließend die Datei speichern.
 
 ---
 

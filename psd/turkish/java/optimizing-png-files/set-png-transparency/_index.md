@@ -112,21 +112,20 @@ You can visit the [Aspose Support Forum](https://forum.aspose.com/c/psd/34) for 
 ### Can I set multiple transparent colors?
 Currently, the library allows you to set one transparent color per PNG image. However, you can manipulate various layers in the PSD file before exporting if needed.
 
-## Frequently Asked Questions
-**Q: Does Aspose.PSD support Java 17?**  
-A: Yes, the library is compatible with Java 8 and newer, including Java 17.
+### Does Aspose.PSD support Java 17?
+Yes, the library is compatible with Java 8 and newer, including Java 17.
 
-**Q: Can I batch‑process multiple PSD files to PNG?**  
-A: Absolutely. Wrap the code in a loop and change the file name for each iteration.
+### Can I batch‑process multiple PSD files to PNG?
+Absolutely. Wrap the code in a loop and change the file name for each iteration.
 
-**Q: Is the transparent color setting retained when I later edit the PNG?**  
-A: The transparency becomes part of the PNG pixel data, so any standard image editor will preserve it.
+### Is the transparent color setting retained when I later edit the PNG?
+The transparency becomes part of the PNG pixel data, so any standard image editor will preserve it.
 
-**Q: What if my PSD contains layers with different opacity?**  
-A: The library flattens layers during conversion; you can adjust layer opacity before saving if needed.
+### What if my PSD contains layers with different opacity?
+The library flattens layers during conversion; you can adjust layer opacity before saving if needed.
 
-**Q: Do I need to call `dispose()` on the image objects?**  
-A: Yes, calling `psdImage.dispose()` and `pngImage.dispose()` releases native resources, especially important in long‑running applications.
+### Do I need to call `dispose()` on the image objects?
+Yes, calling `psdImage.dispose()` and `pngImage.dispose()` releases native resources, especially important in long‑running applications.
 
 ---
 

@@ -133,15 +133,13 @@ A4: Tham gia cộng đồng Aspose.PSD trên [diễn đàn hỗ trợ](https://f
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời để thử nghiệm không?
 A5: Nếu bạn đang thử nghiệm thư viện, bạn có thể lấy giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
-
-**Q: Tôi có thể kiểm tra độ trong suốt cho một lớp cụ thể thay vì toàn bộ hình ảnh không?**  
+### Tôi có thể kiểm tra độ trong suốt cho một lớp cụ thể thay vì toàn bộ hình ảnh không?
 A: Có. Sử dụng `PsdImage.getLayers()` để lặp qua các lớp và gọi `layer.getOpacity()` trên mỗi đối tượng `Layer`.
 
-**Q: Giá trị độ trong suốt có tính đến mặt nạ lớp không?**  
+### Giá trị độ trong suốt có tính đến mặt nạ lớp không?
 A: Phương thức `getImageOpacity()` trả về độ trong suốt tổng thể của hình ảnh, bao gồm ảnh hưởng của các mặt nạ được áp dụng lên hình ảnh tổng hợp.
 
-**Q: Có cách nào để chỉnh sửa độ trong suốt sau khi kiểm tra không?**  
+### Có cách nào để chỉnh sửa độ trong suốt sau khi kiểm tra không?
 A: Chắc chắn. Bạn có thể đặt độ trong suốt mới bằng `image.setImageOpacity(newOpacity)` và sau đó lưu tệp.
 
 ---

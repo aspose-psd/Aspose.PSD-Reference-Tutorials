@@ -112,21 +112,20 @@ Você pode visitar o [Fórum de Suporte da Aspose](https://forum.aspose.com/c/ps
 ### Posso definir várias cores transparentes?
 Atualmente, a biblioteca permite definir uma cor transparente por imagem PNG. No entanto, você pode manipular várias camadas no arquivo PSD antes de exportar, se necessário.
 
-## Perguntas Frequentes
-**Q: O Aspose.PSD suporta Java 17?**  
-A: Sim, a biblioteca é compatível com Java 8 e versões mais recentes, incluindo Java 17.
+### O Aspose.PSD suporta Java 17?
+Sim, a biblioteca é compatível com Java 8 e versões mais recentes, incluindo Java 17.
 
-**Q: Posso processar em lote vários arquivos PSD para PNG?**  
-A: Absolutamente. Envolva o código em um loop e altere o nome do arquivo a cada iteração.
+### Posso processar em lote vários arquivos PSD para PNG?
+Absolutamente. Envolva o código em um loop e altere o nome do arquivo a cada iteração.
 
-**Q: A configuração de cor transparente é mantida quando eu edito o PNG posteriormente?**  
-A: A transparência se torna parte dos dados de pixel do PNG, portanto, qualquer editor de imagem padrão a preservará.
+### A configuração de cor transparente é mantida quando eu edito o PNG posteriormente?
+A transparência se torna parte dos dados de pixel do PNG, portanto, qualquer editor de imagem padrão a preservará.
 
-**Q: E se o meu PSD contiver camadas com opacidades diferentes?**  
-A: A biblioteca achata as camadas durante a conversão; você pode ajustar a opacidade das camadas antes de salvar, se necessário.
+### E se o meu PSD contiver camadas com opacidades diferentes?
+A biblioteca achata as camadas durante a conversão; você pode ajustar a opacidade das camadas antes de salvar, se necessário.
 
-**Q: Preciso chamar `dispose()` nos objetos de imagem?**  
-A: Sim, chamar `psdImage.dispose()` e `pngImage.dispose()` libera recursos nativos, especialmente importante em aplicações de longa duração.
+### Preciso chamar `dispose()` nos objetos de imagem?
+Sim, chamar `psdImage.dispose()` e `pngImage.dispose()` libera recursos nativos, especialmente importante em aplicações de longa duração.
 
 ---
 

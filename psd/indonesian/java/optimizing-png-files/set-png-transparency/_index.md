@@ -112,21 +112,20 @@ Anda dapat mengunjungi [Aspose Support Forum](https://forum.aspose.com/c/psd/34)
 ### Bisakah saya menetapkan beberapa warna transparan?
 Saat ini, perpustakaan memungkinkan Anda menetapkan satu warna transparan per gambar PNG. Namun, Anda dapat memanipulasi berbagai lapisan dalam file PSD sebelum mengekspor jika diperlukan.
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apakah Aspose.PSD mendukung Java 17?**  
-A: Ya, perpustakaan ini kompatibel dengan Java 8 dan yang lebih baru, termasuk Java 17.
+### Apakah Aspose.PSD mendukung Java 17?
+Ya, perpustakaan ini kompatibel dengan Java 8 dan yang lebih baru, termasuk Java 17.
 
-**Q: Bisakah saya memproses batch banyak file PSD ke PNG?**  
-A: Tentu saja. Bungkus kode dalam loop dan ubah nama file untuk setiap iterasi.
+### Bisakah saya memproses batch banyak file PSD ke PNG?
+Tentu saja. Bungkus kode dalam loop dan ubah nama file untuk setiap iterasi.
 
-**Q: Apakah pengaturan warna transparan tetap dipertahankan saat saya mengedit PNG nanti?**  
-A: Transparansi menjadi bagian dari data piksel PNG, sehingga editor gambar standar akan mempertahankannya.
+### Apakah pengaturan warna transparan tetap dipertahankan saat saya mengedit PNG nanti?
+Transparansi menjadi bagian dari data piksel PNG, sehingga editor gambar standar akan mempertahankannya.
 
-**Q: Bagaimana jika PSD saya berisi lapisan dengan opasitas berbeda?**  
-A: Perpustakaan akan meratakan lapisan selama konversi; Anda dapat menyesuaikan opasitas lapisan sebelum menyimpan jika diperlukan.
+### Bagaimana jika PSD saya berisi lapisan dengan opasitas berbeda?
+Perpustakaan akan meratakan lapisan selama konversi; Anda dapat menyesuaikan opasitas lapisan sebelum menyimpan jika diperlukan.
 
-**Q: Apakah saya perlu memanggil `dispose()` pada objek gambar?**  
-A: Ya, memanggil `psdImage.dispose()` dan `pngImage.dispose()` melepaskan sumber daya native, terutama penting dalam aplikasi yang berjalan lama.
+### Apakah saya perlu memanggil `dispose()` pada objek gambar?
+Ya, memanggil `psdImage.dispose()` dan `pngImage.dispose()` melepaskan sumber daya native, terutama penting dalam aplikasi yang berjalan lama.
 
 ---
 

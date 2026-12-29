@@ -112,21 +112,20 @@ Sie können das [Aspose Support‑Forum](https://forum.aspose.com/c/psd/34) für
 ### Kann ich mehrere transparente Farben festlegen?
 Derzeit erlaubt die Bibliothek, pro PNG‑Bild eine transparente Farbe festzulegen. Sie können jedoch bei Bedarf verschiedene Ebenen in der PSD‑Datei vor dem Export manipulieren.
 
-## Häufig gestellte Fragen
-**F: Unterstützt Aspose.PSD Java 17?**  
-A: Ja, die Bibliothek ist kompatibel mit Java 8 und neuer, einschließlich Java 17.
+### Unterstützt Aspose.PSD Java 17?
+Ja, die Bibliothek ist kompatibel mit Java 8 und neuer, einschließlich Java 17.
 
-**F: Kann ich mehrere PSD‑Dateien stapelweise in PNG verarbeiten?**  
-A: Absolut. Wickeln Sie den Code in eine Schleife und ändern Sie den Dateinamen für jede Iteration.
+### Kann ich mehrere PSD‑Dateien stapelweise in PNG verarbeiten?
+Absolut. Wickeln Sie den Code in eine Schleife und ändern Sie den Dateinamen für jede Iteration.
 
-**F: Bleibt die Einstellung der transparenten Farbe erhalten, wenn ich das PNG später bearbeite?**  
-A: Die Transparenz wird Teil der PNG‑Pixel‑Daten, sodass jeder gängige Bildeditor sie beibehält.
+### Bleibt die Einstellung der transparenten Farbe erhalten, wenn ich das PNG später bearbeite?
+Die Transparenz wird Teil der PNG‑Pixel‑Daten, sodass jeder gängige Bildeditor sie beibehält.
 
-**F: Was ist, wenn mein PSD Ebenen mit unterschiedlicher Opazität enthält?**  
-A: Die Bibliothek flacht die Ebenen während der Konvertierung ab; Sie können die Ebenen‑Opazität vor dem Speichern bei Bedarf anpassen.
+### Was ist, wenn mein PSD Ebenen mit unterschiedlicher Opazität enthält?
+Die Bibliothek flacht die Ebenen während der Konvertierung ab; Sie können die Ebenen‑Opazität vor dem Speichern bei Bedarf anpassen.
 
-**F: Muss ich `dispose()` für die Bildobjekte aufrufen?**  
-A: Ja, das Aufrufen von `psdImage.dispose()` und `pngImage.dispose()` gibt native Ressourcen frei, was besonders in langlaufenden Anwendungen wichtig ist.
+### Muss ich `dispose()` für die Bildobjekte aufrufen?
+Ja, das Aufrufen von `psdImage.dispose()` und `pngImage.dispose()` gibt native Ressourcen frei, was besonders in langlaufenden Anwendungen wichtig ist.
 
 ---
 

@@ -173,22 +173,20 @@ No, Aspose.PSD works independently of Photoshop.
 ### Where can I find more information about Aspose.PSD?
 You can check out the [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) for more details, tutorials, and resources.
 
-## Frequently asked questions
+### How do I extract thumbnails from a password‑protected PSD?
+Load the PSD with the appropriate overload of `Image.load` that accepts a password parameter.
 
-**Q: How do I extract thumbnails from a password‑protected PSD?**  
-A: Load the PSD with the appropriate overload of `Image.load` that accepts a password parameter.
+### Can I generate thumbnails in PNG instead of BMP?
+Absolutely. Change the file extension in the `save` method and Aspose.PSD will handle the conversion.
 
-**Q: Can I generate thumbnails in PNG instead of BMP?**  
-A: Absolutely. Change the file extension in the `save` method and Aspose.PSD will handle the conversion.
+### Is there a way to batch‑process multiple PSD files?
+Wrap the code inside a loop that iterates over a directory of PSD files, reusing the same extraction logic for each file.
 
-**Q: Is there a way to batch‑process multiple PSD files?**  
-A: Wrap the code inside a loop that iterates over a directory of PSD files, reusing the same extraction logic for each file.
+### What Java version is required?
+Aspose.PSD supports Java 8 and later. Using the latest JDK is recommended for performance and security.
 
-**Q: What Java version is required?**  
-A: Aspose.PSD supports Java 8 and later. Using the latest JDK is recommended for performance and security.
-
-**Q: Does the library handle large PSD files efficiently?**  
-A: Yes, Aspose.PSD uses lazy loading and optimized memory management to work with large files without exhausting heap space.
+### Does the library handle large PSD files efficiently?
+Yes, Aspose.PSD uses lazy loading and optimized memory management to work with large files without exhausting heap space.
 
 ---
 

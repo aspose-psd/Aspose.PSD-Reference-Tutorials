@@ -175,8 +175,6 @@ A: Du kan köpa Aspose.PSD‑biblioteket **[Aspose.PSD purchase page](https://pu
 **Q: Finns en gratis provversion tillgänglig?**  
 A: Ja, du kan utforska funktionerna i Aspose.PSD med en gratis provversion **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Ytterligare FAQ (ny)
-
 **Q: Påverkar binäriseringsprocessen bildmetadata?**  
 A: Nej. Aspose.PSD bevarar EXIF‑ och XMP‑metadata när du sparar JPEG‑utdata, såvida du inte explicit ändrar dem.
 

@@ -195,22 +195,20 @@ Absolut! Aspose‑supportforumet ger svar från produktteamet och communityn: [A
 ### Hur kan jag få en tillfällig licens för Aspose.PSD?
 Du kan begära en tillfällig licens direkt via Asposes licensportal, som ger en tidsbegränsad nyckel giltig i 30 dagar. Detta låter dig utvärdera hela funktionaliteten i Aspose.PSD utan att köpa en kommersiell licens. Efter provperioden måste du ersätta den tillfälliga nyckeln med en permanent licens för att fortsätta använda biblioteket i produktion. Besök den tillfälliga licensportalen för att generera en tidsbegränsad nyckel: [tillfällig licenssida](https://purchase.aspose.com/temporary-license/).
 
-## Vanliga frågor
+### Kan jag använda graphics‑objektet för att redigera bara ett specifikt lager?
+Ja. Efter att ha laddat PSD:n, hämta önskat lager via `psdImage.getLayers().get_Item(index)` och skicka det lagret till `Graphics`‑konstruktorn.
 
-**Q: Kan jag använda graphics‑objektet för att redigera bara ett specifikt lager?**  
-A: Ja. Efter att ha laddat PSD:n, hämta önskat lager via `psdImage.getLayers().get_Item(index)` och skicka det lagret till `Graphics`‑konstruktorn.
+### Påverkar Raw‑komprimeringsmetoden filstorleken?
+Raw lagrar pixeldata utan någon komprimering, så den resulterande filen blir större än en komprimerad PSD, men den garanterar 100 % pixel‑fidelitet.
 
-**Q: Påverkar Raw‑komprimeringsmetoden filstorleken?**  
-A: Raw lagrar pixeldata utan någon komprimering, så den resulterande filen blir större än en komprimerad PSD, men den garanterar 100 % pixel‑fidelitet.
+### Är det möjligt att exportera den redigerade PSD:n till ett annat format (t.ex. PNG)?
+Absolut. Efter redigering, anropa `psdImage.save("output.png", new PngOptions())` — detta är standardmetoden för att **exportera PSD till PNG** med förlustfri kvalitet.
 
-**Q: Är det möjligt att exportera den redigerade PSD:n till ett annat format (t.ex. PNG)?**  
-A: Absolut. Efter redigering, anropa `psdImage.save("output.png", new PngOptions())` — detta är standardmetoden för att **exportera PSD till PNG** med förlustfri kvalitet.
+### Vilken Java‑version krävs?
+Aspose.PSD för Java stödjer JDK 8 och senare, inklusive alla LTS‑utgåvor upp till JDK 21.
 
-**Q: Vilken Java‑version krävs?**  
-A: Aspose.PSD för Java stödjer JDK 8 och senare, inklusive alla LTS‑utgåvor upp till JDK 21.
-
-**Q: Hur frigör jag resurser efter bearbetning?**  
-A: Anropa `psdImage.dispose()` och stäng eventuella strömmar (t.ex. `ms.close()`) för att frigöra native‑minne och undvika läckor.
+### Hur frigör jag resurser efter bearbetning?
+Anropa `psdImage.dispose()` och stäng eventuella strömmar (t.ex. `ms.close()`) för att frigöra native‑minne och undvika läckor.
 
 ---
 

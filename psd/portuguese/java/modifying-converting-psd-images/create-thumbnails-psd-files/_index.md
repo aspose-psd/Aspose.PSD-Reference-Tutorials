@@ -174,22 +174,20 @@ Não, o Aspose.PSD funciona de forma independente do Photoshop.
 ### Onde posso encontrar mais informações sobre o Aspose.PSD?
 Você pode consultar a [documentação do Aspose.PSD](https://reference.aspose.com/psd/java/) para mais detalhes, tutoriais e recursos.
 
-## Frequently Asked Questions
+### Como extraio miniaturas de um PSD protegido por senha?
+Carregue o PSD com a sobrecarga apropriada de `Image.load` que aceita um parâmetro de senha.
 
-**Q: Como extraio miniaturas de um PSD protegido por senha?**  
-A: Carregue o PSD com a sobrecarga apropriada de `Image.load` que aceita um parâmetro de senha.
+### Posso gerar miniaturas em PNG em vez de BMP?
+Absolutamente. Altere a extensão do arquivo no método `save` e o Aspose.PSD cuidará da conversão.
 
-**Q: Posso gerar miniaturas em PNG em vez de BMP?**  
-A: Absolutamente. Altere a extensão do arquivo no método `save` e o Aspose.PSD cuidará da conversão.
+### Existe uma forma de processar vários arquivos PSD em lote?
+Envolva o código dentro de um loop que itere sobre um diretório de arquivos PSD, reutilizando a mesma lógica de extração para cada arquivo.
 
-**Q: Existe uma forma de processar vários arquivos PSD em lote?**  
-A: Envolva o código dentro de um loop que itere sobre um diretório de arquivos PSD, reutilizando a mesma lógica de extração para cada arquivo.
+### Qual versão do Java é necessária?
+O Aspose.PSD suporta Java 8 e posteriores. Usar o JDK mais recente é recomendado para desempenho e segurança.
 
-**Q: Qual versão do Java é necessária?**  
-A: O Aspose.PSD suporta Java 8 e posteriores. Usar o JDK mais recente é recomendado para desempenho e segurança.
-
-**Q: A biblioteca lida eficientemente com arquivos PSD grandes?**  
-A: Sim, o Aspose.PSD usa carregamento preguiçoso e gerenciamento de memória otimizado para trabalhar com arquivos grandes sem esgotar o heap.
+### A biblioteca lida eficientemente com arquivos PSD grandes?
+Sim, o Aspose.PSD usa carregamento preguiçoso e gerenciamento de memória otimizado para trabalhar com arquivos grandes sem esgotar o heap.
 
 ---
 

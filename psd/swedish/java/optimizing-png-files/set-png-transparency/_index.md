@@ -112,21 +112,20 @@ Du kan besöka [Aspose Support Forum](https://forum.aspose.com/c/psd/34) för hj
 ### Kan jag ange flera transparenta färger?
 För närvarande tillåter biblioteket att ange en transparent färg per PNG‑bild. Du kan dock manipulera olika lager i PSD‑filen innan export om det behövs.
 
-## Vanliga frågor
-**Q: Stöder Aspose.PSD Java 17?**  
-A: Ja, biblioteket är kompatibelt med Java 8 och nyare, inklusive Java 17.
+### Stöder Aspose.PSD Java 17?
+Ja, biblioteket är kompatibelt med Java 8 och nyare, inklusive Java 17.
 
-**Q: Kan jag batch‑processa flera PSD‑filer till PNG?**  
-A: Absolut. Lägg koden i en loop och ändra filnamnet för varje iteration.
+### Kan jag batch‑processa flera PSD‑filer till PNG?
+Absolut. Lägg koden i en loop och ändra filnamnet för varje iteration.
 
-**Q: Behålls den transparenta färginställningen när jag senare redigerar PNG‑filen?**  
-A: Transparensen blir en del av PNG‑pixeldata, så vilken standard bildredigerare som helst kommer att bevara den.
+### Behålls den transparenta färginställningen när jag senare redigerar PNG‑filen?
+Transparensen blir en del av PNG‑pixeldata, så vilken standard bildredigerare som helst kommer att bevara den.
 
-**Q: Vad händer om min PSD innehåller lager med olika opacitet?**  
-A: Biblioteket plattar till lager under konverteringen; du kan justera lagrets opacitet innan du sparar om det behövs.
+### Vad händer om min PSD innehåller lager med olika opacitet?
+Biblioteket plattar till lager under konverteringen; du kan justera lagrets opacitet innan du sparar om det behövs.
 
-**Q: Måste jag anropa `dispose()` på bildobjekten?**  
-A: Ja, att anropa `psdImage.dispose()` och `pngImage.dispose()` frigör inhemska resurser, vilket är särskilt viktigt i långvariga applikationer.
+### Måste jag anropa `dispose()` på bildobjekten?
+Ja, att anropa `psdImage.dispose()` och `pngImage.dispose()` frigör inhemska resurser, vilket är särskilt viktigt i långvariga applikationer.
 
 ---
 

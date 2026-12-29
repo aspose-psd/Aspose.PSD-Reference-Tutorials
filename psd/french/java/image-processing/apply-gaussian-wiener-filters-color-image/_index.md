@@ -154,42 +154,45 @@ Félicitations ! Vous avez appris avec succès comment **convert PSD to GIF** 
 
 ## FAQ
 
-### Q1 : Puis‑je utiliser ces filtres pour des images noir et blanc ?
+### Q1: Puis‑je utiliser ces filtres pour des images noir et blanc ?
 
-R : Oui, les filtres gaussien et Wiener fonctionnent aussi bien sur les images en niveaux de gris, aidant à supprimer le grain sans sacrifier le contraste.
+R 1: Oui, les filtres gaussien et Wiener fonctionnent aussi bien sur les images en niveaux de gris, aidant à supprimer le grain sans sacrifier le contraste.
 
-### Q2 : Existe‑t‑il d’autres options de filtre disponibles dans Aspose.PSD ?
+### Q2: Existe‑t‑il d’autres options de filtre disponibles dans Aspose.PSD ?
 
-R : Aspose.PSD propose une suite de filtres, incluant Median, Sharpen et les détecteurs de contours Sobel, vous offrant une flexibilité pour divers scénarios de traitement d’image.
+R 2: Aspose.PSD propose une suite de filtres, incluant Median, Sharpen et les détecteurs de contours Sobel, vous offrant une flexibilité pour divers scénarios de traitement d’image.
 
-### Q3 : Comment gérer les exceptions lors du traitement d’image ?
+### Q3: Comment gérer les exceptions lors du traitement d’image ?
 
-R : Enveloppez votre code dans des blocs try‑catch pour capturer `IOException`, `UnsupportedFormatException` ou `RuntimeException`. Des informations détaillées sur l’erreur sont disponibles dans le message d’exception, et vous pouvez consulter la [documentation Aspose.PSD](https://reference.aspose.com/psd/java/) pour les codes d’erreur spécifiques.
+R 3: Enveloppez votre code dans des blocs try‑catch pour capturer `IOException`, `UnsupportedFormatException` ou `RuntimeException`. Des informations détaillées sur l’erreur sont disponibles dans le message d’exception, et vous pouvez consulter la [documentation Aspose.PSD](https://reference.aspose.com/psd/java/) pour les codes d’erreur spécifiques.
 
-### Q4 : Puis‑je appliquer plusieurs filtres séquentiellement ?
+### Q4: Puis‑je appliquer plusieurs filtres séquentiellement ?
 
-R : Absolument. Vous pouvez chaîner les filtres en appelant successivement les méthodes de filtrage sur la même instance `RasterImage`, ce qui vous permet de combiner réduction du bruit et netteté pour des effets personnalisés.
+R 4: Absolument. Vous pouvez chaîner les filtres en appelant successivement les méthodes de filtrage sur la même instance `RasterImage`, ce qui vous permet de combiner réduction du bruit et netteté pour des effets personnalisés.
 
-### Q5 : Où puis‑je obtenir du support pour les questions liées à Aspose.PSD ?
+### Q5: Où puis‑je obtenir du support pour les questions liées à Aspose.PSD ?
 
-R : Consultez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour l’assistance communautaire, ou ouvrez un ticket de support via le portail Aspose pour obtenir une aide directe de l’équipe produit.
+R 5: Consultez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour l’assistance communautaire, ou ouvrez un ticket de support via le portail Aspose pour obtenir une aide directe de l’équipe produit.
 
-## Questions fréquemment posées (supplémentaires)
+### Q6: La conversion de PSD en GIF préserve‑t‑elle la transparence des calques ?
 
-**Q : La conversion de PSD en GIF préserve‑t‑elle la transparence des calques ?**  
-R : Le format GIF prend en charge la transparence binaire. Les calques contenant des pixels transparents sont fusionnés en un seul calque transparent dans le GIF de sortie, préservant l’intention visuelle.
+R 6: Le format GIF prend en charge la transparence binaire. Les calques contenant des pixels transparents sont fusionnés en un seul calque transparent dans le GIF de sortie, préservant l’intention visuelle.
 
-**Q : Puis‑je contrôler la palette de couleurs du GIF résultant ?**  
-R : Oui—utilisez `GifOptions` pour spécifier la profondeur de couleur souhaitée (par ex., 8 bits) ou fournissez une palette personnalisée avant l’enregistrement.
+### Q7: Puis‑je contrôler la palette de couleurs du GIF résultant ?
 
-**Q : Est‑il possible de traiter par lots plusieurs fichiers PSD ?**  
-R : Absolument. Enveloppez le code dans une boucle qui parcourt un répertoire de fichiers PSD, en appliquant les mêmes paramètres de filtre à chaque fichier de manière programmatique.
+R 7: Oui—utilisez `GifOptions` pour spécifier la profondeur de couleur souhaitée (par ex., 8 bits) ou fournissez une palette personnalisée avant l’enregistrement.
 
-**Q : Quelles considérations de performance dois‑je garder à l’esprit ?**  
-R : Les gros fichiers PSD consomment plus de mémoire. Libérez rapidement les objets `Image` (`image.dispose()`) lors du traitement de nombreux fichiers, et envisagez les API de streaming pour les fichiers supérieurs à 200 Mo afin d’éviter les erreurs OutOfMemory.
+### Q8: Est‑il possible de traiter par lots plusieurs fichiers PSD ?
 
-**Q : Aspose.PSD prend‑il en charge les images haute résolution ?**  
-R : Oui—Aspose.PSD peut gérer des images jusqu’à 10 000 × 10 000 pixels, les traitant efficacement sans charger le fichier complet en mémoire.
+R 8: Absolument. Enveloppez le code dans une boucle qui parcourt un répertoire de fichiers PSD, en appliquant les mêmes paramètres de filtre à chaque fichier de manière programmatique.
+
+### Q9: Quelles considérations de performance dois‑je garder à l’esprit ?
+
+R 9: Les gros fichiers PSD consomment plus de mémoire. Libérez rapidement les objets `Image` (`image.dispose()`) lors du traitement de nombreux fichiers, et envisagez les API de streaming pour les fichiers supérieurs à 200 Mo afin d’éviter les erreurs OutOfMemory.
+
+### Q10: Aspose.PSD prend‑il en charge les images haute résolution ?
+
+R 10: Oui—Aspose.PSD peut gérer des images jusqu’à 10 000 × 10 000 pixels, les traitant efficacement sans charger le fichier complet en mémoire.
 
 ---
 

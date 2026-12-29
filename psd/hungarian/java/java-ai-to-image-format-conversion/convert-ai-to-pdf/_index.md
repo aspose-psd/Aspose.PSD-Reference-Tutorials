@@ -170,8 +170,6 @@ A: A PDF egy renderelt képet tartalmaz; a szövegkinyeréshez OCR szükséges, 
 **Q: Hogyan kezeljem a jelszóval védett AI fájlokat?**  
 A: Az Aspose.PSD jelenleg nem nyit meg titkosított AI fájlokat; előtte dekódolja őket.
 
-## Gyakran ismételt kérdések
-
 **Q: Szükség van licencre kereskedelmi projektekhez?**  
 A: Igen, egy fizetett Aspose.PSD licenc szükséges a termelési használathoz; ingyenes próba elérhető értékeléshez.
 

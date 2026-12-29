@@ -240,8 +240,6 @@ A: 有，您可以在 [here](https://releases.aspose.com/) 获取免费试用。
 **Q: 我在哪里可以购买 Aspose.PSD for Java 的许可证？**  
 A: 请访问 [purchase page](https://purchase.aspose.com/buy) 获取许可信息。
 
-## 其他常见问答
-
 **Q: 我可以通过代码改变渐变方向吗？**  
 A: 可以。使用 `GradientOverlayEffect.setAngle(float angle)` 方法以度数设置渐变角度。对于径向渐变，角度会被忽略，但仍需调用该方法。
 

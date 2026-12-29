@@ -175,15 +175,13 @@ Ve işte bu kadar—Aspose.PSD for Java kullanarak sabit eşik ikilemesi uygulay
 **Q:** Ücretsiz deneme sürümü mevcut mu?  
 **A:** Evet, Aspose.PSD'nin yeteneklerini ücretsiz deneme sürümüyle **[Aspose.PSD releases page](https://releases.aspose.com/)** adresinden keşfedebilirsiniz.
 
-## Ek SSS (yeni)
-
-**Q:** İkileme işlemi görüntü meta verilerini etkiler mi?  
+**Q: İkileme işlemi görüntü meta verilerini etkiler mi?**  
 **A:** Hayır. Aspose.PSD, çıktıyı JPEG olarak kaydettiğinizde EXIF ve XMP meta verilerini korur, aksi takdirde açıkça değiştirilmediği sürece.
 
-**Q:** Tek bir çalıştırmada birden fazla PSD dosyasını toplu işleyebilir miyim?  
+**Q: Tek bir çalıştırmada birden fazla PSD dosyasını toplu işleyebilir miyim?**  
 **A:** Kesinlikle. Yukarıdaki adımları, bir dizindeki PSD dosyaları üzerinde dönen bir `for` döngüsü içinde sararak, aynı eşiği her görüntüye uygulayabilirsiniz.
 
-**Q:** Hangi Java sürümleri destekleniyor?  
+**Q: Hangi Java sürümleri destekleniyor?**  
 **A:** Aspose.PSD for Java, Java 8, 11 ve 17 ile çalışır ve modern geliştirme ortamlarıyla tam uyumluluk sağlar.
 
 ## Sonuç

@@ -176,8 +176,6 @@ A: You can purchase the Aspose.PSD library **[Aspose.PSD purchase page](https://
 **Q: Is there a free trial version available?**  
 A: Yes, you can explore the capabilities of Aspose.PSD with a free trial version **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Additional FAQ (new)
-
 **Q: Does the binarization process affect image metadata?**  
 A: No. Aspose.PSD preserves EXIF and XMP metadata when you save the output JPEG, unless you explicitly modify it.
 

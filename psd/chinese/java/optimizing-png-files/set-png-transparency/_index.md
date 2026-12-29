@@ -111,21 +111,20 @@ Aspose.PSD for Java 是一个库，允许开发者在 Java 应用程序中处理
 ### Can I set multiple transparent colors?
 目前库一次只能为 PNG 图像设置一种透明颜色。不过，您可以在导出前对 PSD 文件的各个图层进行操作，以实现更复杂的效果。
 
-## Frequently Asked Questions
-**Q: Does Aspose.PSD support Java 17?**  
-A: 是的，库兼容 Java 8 及以上版本，包括 Java 17。
+### Does Aspose.PSD support Java 17?
+是的，库兼容 Java 8 及以上版本，包括 Java 17。
 
-**Q: Can I batch‑process multiple PSD files to PNG?**  
-A: 完全可以。将代码放入循环并在每次迭代中更改文件名即可。
+### Can I batch‑process multiple PSD files to PNG?
+完全可以。将代码放入循环并在每次迭代中更改文件名即可。
 
-**Q: Is the transparent color setting retained when I later edit the PNG?**  
-A: 透明度已成为 PNG 像素数据的一部分，任何标准图像编辑器都会保留它。
+### Is the transparent color setting retained when I later edit the PNG?
+透明度已成为 PNG 像素数据的一部分，任何标准图像编辑器都会保留它。
 
-**Q: What if my PSD contains layers with different opacity?**  
-A: 转换时库会将图层合并；如果需要，您可以在保存前调整图层的透明度。
+### What if my PSD contains layers with different opacity?
+转换时库会将图层合并；如果需要，您可以在保存前调整图层的透明度。
 
-**Q: Do I need to call `dispose()` on the image objects?**  
-A: 需要，调用 `psdImage.dispose()` 和 `pngImage.dispose()` 可释放本机资源，尤其在长时间运行的应用中尤为重要。
+### Do I need to call `dispose()` on the image objects?
+需要，调用 `psdImage.dispose()` 和 `pngImage.dispose()` 可释放本机资源，尤其在长时间运行的应用中尤为重要。
 
 ---
 

@@ -112,21 +112,20 @@ Vous pouvez visiter le [Aspose Support Forum](https://forum.aspose.com/c/psd/34)
 ### Can I set multiple transparent colors?
 Actuellement, la bibliothèque vous permet de définir une seule couleur transparente par image PNG. Cependant, vous pouvez manipuler plusieurs calques du fichier PSD avant l’exportation si nécessaire.
 
-## Frequently Asked Questions
-**Q : Aspose.PSD prend‑il en charge Java 17 ?**  
-R : Oui, la bibliothèque est compatible avec Java 8 et les versions ultérieures, y compris Java 17.
+### Aspose.PSD prend‑il en charge Java 17 ?
+Oui, la bibliothèque est compatible avec Java 8 et les versions ultérieures, y compris Java 17.
 
-**Q : Puis‑je traiter par lots plusieurs fichiers PSD en PNG ?**  
-R : Absolument. Enveloppez le code dans une boucle et changez le nom de fichier à chaque itération.
+### Puis‑je traiter par lots plusieurs fichiers PSD en PNG ?
+Absolument. Enveloppez le code dans une boucle et changez le nom de fichier à chaque itération.
 
-**Q : Le réglage de la couleur transparente est‑il conservé lorsque j’édite plus tard le PNG ?**  
-R : La transparence devient partie des données de pixels du PNG, ainsi tout éditeur d’image standard la préservera.
+### Le réglage de la couleur transparente est‑il conservé lorsque j’édite plus tard le PNG ?
+La transparence devient partie des données de pixels du PNG, ainsi tout éditeur d’image standard la préservera.
 
-**Q : Que se passe‑t‑il si mon PSD contient des calques avec des opacités différentes ?**  
-R : La bibliothèque aplatit les calques lors de la conversion ; vous pouvez ajuster l’opacité des calques avant l’enregistrement si nécessaire.
+### Que se passe‑t‑il si mon PSD contient des calques avec des opacités différentes ?
+La bibliothèque aplatit les calques lors de la conversion ; vous pouvez ajuster l’opacité des calques avant l’enregistrement si nécessaire.
 
-**Q : Dois‑je appeler `dispose()` sur les objets image ?**  
-R : Oui, appeler `psdImage.dispose()` et `pngImage.dispose()` libère les ressources natives, ce qui est particulièrement important dans les applications de longue durée.
+### Dois‑je appeler `dispose()` sur les objets image ?
+Oui, appeler `psdImage.dispose()` et `pngImage.dispose()` libère les ressources natives, ce qui est particulièrement important dans les applications de longue durée.
 
 ---
 

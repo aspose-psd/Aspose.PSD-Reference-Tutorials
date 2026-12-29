@@ -197,22 +197,20 @@ Absolut! Das Aspose‑Support‑Forum liefert Antworten vom Produktteam und der 
 ### Wie kann ich eine temporäre Lizenz für Aspose.PSD erhalten?
 Sie können eine temporäre Lizenz direkt über Asposes Lizenz‑Portal anfordern, das einen zeitlich begrenzten Schlüssel (30 Tage) bereitstellt. Damit können Sie die volle Funktionalität von Aspose.PSD evaluieren, ohne eine kommerzielle Lizenz zu erwerben. Nach Ablauf der Testphase müssen Sie den temporären Schlüssel durch eine permanente Lizenz ersetzen, um die Bibliothek weiterhin in der Produktion zu nutzen. Besuchen Sie die temporäre Lizenz‑Seite, um einen zeitlich begrenzten Schlüssel zu generieren: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Häufig gestellte Fragen
+### Kann ich das Graphics‑Objekt verwenden, um nur eine bestimmte Ebene zu bearbeiten?
+Ja. Nachdem Sie das PSD geladen haben, rufen Sie die gewünschte Ebene über `psdImage.getLayers().get_Item(index)` ab und übergeben Sie diese Ebene dem `Graphics`‑Konstruktor.
 
-**Q: Kann ich das Graphics‑Objekt verwenden, um nur eine bestimmte Ebene zu bearbeiten?**  
-A: Ja. Nachdem Sie das PSD geladen haben, rufen Sie die gewünschte Ebene über `psdImage.getLayers().get_Item(index)` ab und übergeben Sie diese Ebene dem `Graphics`‑Konstruktor.
+### Beeinflusst die Raw‑Komprimierungsmethode die Dateigröße?
+Raw speichert Pixeldaten ohne Kompression, sodass die resultierende Datei größer ist als ein komprimiertes PSD, dafür jedoch 100 % pixelgenaue Treue garantiert.
 
-**Q: Beeinflusst die Raw‑Komprimierungsmethode die Dateigröße?**  
-A: Raw speichert Pixeldaten ohne Kompression, sodass die resultierende Datei größer ist als ein komprimiertes PSD, dafür jedoch 100 % pixelgenaue Treue garantiert.
+### Ist es möglich, das bearbeitete PSD in ein anderes Format zu exportieren (z. B. PNG)?
+Absolut. Nach der Bearbeitung rufen Sie `psdImage.save("output.png", new PngOptions())` auf – dies ist der Standardweg, um **PSD nach PNG** mit verlustfreier Qualität zu exportieren.
 
-**Q: Ist es möglich, das bearbeitete PSD in ein anderes Format zu exportieren (z. B. PNG)?**  
-A: Absolut. Nach der Bearbeitung rufen Sie `psdImage.save("output.png", new PngOptions())` auf – dies ist der Standardweg, um **PSD nach PNG** mit verlustfreier Qualität zu exportieren.
+### Welche Java‑Version wird benötigt?
+Aspose.PSD für Java unterstützt JDK 8 und höher, einschließlich aller LTS‑Versionen bis JDK 21.
 
-**Q: Welche Java‑Version wird benötigt?**  
-A: Aspose.PSD für Java unterstützt JDK 8 und höher, einschließlich aller LTS‑Versionen bis JDK 21.
-
-**Q: Wie gebe ich Ressourcen nach der Verarbeitung frei?**  
-A: Rufen Sie `psdImage.dispose()` auf und schließen Sie alle Streams (z. B. `ms.close()`), um nativen Speicher freizugeben und Lecks zu vermeiden.
+### Wie gebe ich Ressourcen nach der Verarbeitung frei?
+Rufen Sie `psdImage.dispose()` auf und schließen Sie alle Streams (z. B. `ms.close()`), um nativen Speicher freizugeben und Lecks zu vermeiden.
 
 **Last Updated:** 2026-08-01  
 **Tested With:** Aspose.PSD for Java (latest release)  

@@ -244,8 +244,6 @@ A: Evet, ücretsiz bir deneme sürümünü [buradan](https://releases.aspose.com
 **Q: Aspose.PSD for Java için lisansı nereden satın alabilirim?**  
 A: Lisans bilgileri için [purchase page](https://purchase.aspose.com/buy) adresini ziyaret edin.
 
-## Ek SSS
-
 **Q: Gradient yönünü programlı olarak değiştirebilir miyim?**  
 A: Evet. Gradient açısını derece cinsinden ayarlamak için `GradientOverlayEffect.setAngle(float angle)` metodunu kullanın. Radial gradient'lerde açı göz ardı edilir, ancak metod yine de çağrılmalıdır.
 

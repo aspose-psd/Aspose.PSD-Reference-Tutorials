@@ -111,21 +111,20 @@ Aspose.PSD for Java は、Java アプリケーションで Photoshop (PSD) フ�
 ### Can I set multiple transparent colors?
 現在のところ、PNG 画像につき 1 つの透明色しか設定できません。ただし、必要に応じて PSD 内の複数レイヤーを操作し、エクスポート前に調整することは可能です。
 
-## Frequently Asked Questions
-**Q: Does Aspose.PSD support Java 17?**  
-A: はい、ライブラリは Java 8 以降、Java 17 も含めて対応しています。
+### Does Aspose.PSD support Java 17?
+はい、ライブラリは Java 8 以降、Java 17 も含めて対応しています。
 
-**Q: Can I batch‑process multiple PSD files to PNG?**  
-A: もちろんです。コードをループで囲み、各イテレーションでファイル名を変更すれば複数ファイルを一括処理できます。
+### Can I batch‑process multiple PSD files to PNG?
+もちろんです。コードをループで囲み、各イテレーションでファイル名を変更すれば複数ファイルを一括処理できます。
 
-**Q: Is the transparent color setting retained when I later edit the PNG?**  
-A: 透明色は PNG のピクセルデータに組み込まれるため、標準的な画像エディタで編集しても保持されます。
+### Is the transparent color setting retained when I later edit the PNG?
+透明色は PNG のピクセルデータに組み込まれるため、標準的な画像エディタで編集しても保持されます。
 
-**Q: What if my PSD contains layers with different opacity?**  
-A: 変換時にレイヤーはフラット化されます。必要に応じて保存前にレイヤーの不透明度を調整してください。
+### What if my PSD contains layers with different opacity?
+変換時にレイヤーはフラット化されます。必要に応じて保存前にレイヤーの不透明度を調整してください。
 
-**Q: Do I need to call `dispose()` on the image objects?**  
-A: はい、`psdImage.dispose()` と `pngImage.dispose()` を呼び出してネイティブリソースを解放することが、長時間実行するアプリケーションでは特に重要です。
+### Do I need to call `dispose()` on the image objects?
+はい、`psdImage.dispose()` と `pngImage.dispose()` を呼び出してネイティブリソースを解放することが、長時間実行するアプリケーションでは特に重要です。
 
 ---
 

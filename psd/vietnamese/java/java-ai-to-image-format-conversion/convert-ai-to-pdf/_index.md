@@ -169,8 +169,6 @@ A: PDF chứa một hình ảnh đã render; việc trích xuất văn bản yê
 **Q: Làm sao xử lý các tệp AI được bảo vệ bằng mật khẩu?**  
 A: Aspose.PSD hiện không mở được các tệp AI được mã hóa; cần giải mã trước khi xử lý.
 
-## Câu hỏi thường gặp
-
 **Q: Tôi có cần giấy phép cho các dự án thương mại không?**  
 A: Có, cần giấy phép Aspose.PSD trả phí cho việc sử dụng trong môi trường sản xuất; có bản dùng thử miễn phí để đánh giá.
 

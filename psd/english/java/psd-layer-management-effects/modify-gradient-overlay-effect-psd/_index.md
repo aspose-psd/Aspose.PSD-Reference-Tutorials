@@ -166,22 +166,20 @@ Aspose.PSD for Java allows you to apply various effects, such as drop shadows, i
 ### How do I revert the changes made to a PSD file?  
 If you haven’t saved the file yet, you can simply reload the original PSD file. If you’ve already saved it, you’d need to restore from a backup or undo the changes programmatically.
 
-## Frequently Asked Questions
+### Does this work with PSD files that contain smart objects?
+Yes, but smart objects are treated as regular layers; the gradient overlay will affect the rasterized representation.
 
-**Q: Does this work with PSD files that contain smart objects?**  
-A: Yes, but smart objects are treated as regular layers; the gradient overlay will affect the rasterized representation.
+### Can I chain multiple gradient overlays with different blend modes?
+Absolutely. Each `GradientOverlayEffect` can have its own blend mode, allowing complex visual compositions.
 
-**Q: Can I chain multiple gradient overlays with different blend modes?**  
-A: Absolutely. Each `GradientOverlayEffect` can have its own blend mode, allowing complex visual compositions.
+### Is there a way to read the current gradient settings before modifying them?
+Yes. Use `gradientOverlayEffect.getSettings()` to retrieve the existing `GradientFillSettings` and inspect its properties.
 
-**Q: Is there a way to read the current gradient settings before modifying them?**  
-A: Yes. Use `gradientOverlayEffect.getSettings()` to retrieve the existing `GradientFillSettings` and inspect its properties.
+### Will the modified PSD retain compatibility with Photoshop?
+The saved file adheres to the PSD specification, so Photoshop will open it without issues, preserving the newly added or edited gradient overlay.
 
-**Q: Will the modified PSD retain compatibility with Photoshop?**  
-A: The saved file adheres to the PSD specification, so Photoshop will open it without issues, preserving the newly added or edited gradient overlay.
-
-**Q: Do I need a commercial license for development builds?**  
-A: A free evaluation license is sufficient for testing, but a purchased license is required for production deployments.
+### Do I need a commercial license for development builds?
+A free evaluation license is sufficient for testing, but a purchased license is required for production deployments.
 
 ---
 

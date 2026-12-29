@@ -217,8 +217,6 @@ A: Truy cập trang giấy phép tạm thời của Aspose [trang giấy phép t
 **Q: Có diễn đàn cộng đồng nào hỗ trợ Aspose.PSD không?**  
 A: Có, tham gia thảo luận trên diễn đàn cộng đồng Aspose PSD [diễn đàn cộng đồng Aspose PSD](https://forum.aspose.com/c/psd/34).
 
-## Các câu hỏi thường gặp bổ sung
-
 **Q: Việc chuyển đổi PSD sang PNG có giữ độ trong suốt không?**  
 A: Có, xuất PNG giữ lại độ trong suốt từ bất kỳ lớp hiển thị nào, tạo ra một hình ảnh đã hợp nhất đầy đủ với kênh alpha khi cần thiết.
 

@@ -167,22 +167,20 @@ Aspose.PSD for Java cho phép bạn áp dụng nhiều hiệu ứng khác nhau, 
 ### Làm sao để hoàn tác các thay đổi đã thực hiện trên tệp PSD?  
 Nếu bạn chưa lưu tệp, bạn có thể đơn giản tải lại tệp PSD gốc. Nếu đã lưu, bạn sẽ cần khôi phục từ bản sao lưu hoặc hoàn tác các thay đổi bằng cách lập trình.
 
-## Câu hỏi thường gặp
+### Điều này có hoạt động với các tệp PSD chứa smart objects không?
+Có, nhưng smart objects được xử lý như các lớp thông thường; lớp phủ gradient sẽ ảnh hưởng đến biểu diễn rasterized của chúng.
 
-**Q: Điều này có hoạt động với các tệp PSD chứa smart objects không?**  
-A: Có, nhưng smart objects được xử lý như các lớp thông thường; lớp phủ gradient sẽ ảnh hưởng đến biểu diễn rasterized của chúng.
+### Tôi có thể xâu chuỗi nhiều lớp phủ gradient với các chế độ hòa trộn khác nhau không?
+Chắc chắn. Mỗi `GradientOverlayEffect` có thể có chế độ hòa trộn riêng, cho phép tạo ra các bố cục hình ảnh phức tạp.
 
-**Q: Tôi có thể xâu chuỗi nhiều lớp phủ gradient với các chế độ hòa trộn khác nhau không?**  
-A: Chắc chắn. Mỗi `GradientOverlayEffect` có thể có chế độ hòa trộn riêng, cho phép tạo ra các bố cục hình ảnh phức tạp.
+### Có cách nào để đọc các cài đặt gradient hiện tại trước khi sửa đổi không?
+Có. Sử dụng `gradientOverlayEffect.getSettings()` để lấy `GradientFillSettings` hiện có và kiểm tra các thuộc tính của nó.
 
-**Q: Có cách nào để đọc các cài đặt gradient hiện tại trước khi sửa đổi không?**  
-A: Có. Sử dụng `gradientOverlayEffect.getSettings()` để lấy `GradientFillSettings` hiện có và kiểm tra các thuộc tính của nó.
+### PSD đã sửa đổi sẽ vẫn tương thích với Photoshop không?
+Tệp đã lưu tuân thủ chuẩn PSD, vì vậy Photoshop sẽ mở nó mà không gặp vấn đề, giữ nguyên lớp phủ gradient mới được thêm hoặc chỉnh sửa.
 
-**Q: PSD đã sửa đổi sẽ vẫn tương thích với Photoshop không?**  
-A: Tệp đã lưu tuân thủ chuẩn PSD, vì vậy Photoshop sẽ mở nó mà không gặp vấn đề, giữ nguyên lớp phủ gradient mới được thêm hoặc chỉnh sửa.
-
-**Q: Tôi có cần giấy phép thương mại cho các bản dựng phát triển không?**  
-A: Giấy phép đánh giá miễn phí đủ cho việc thử nghiệm, nhưng cần mua giấy phép thương mại cho các triển khai sản xuất.
+### Tôi có cần giấy phép thương mại cho các bản dựng phát triển không?
+Giấy phép đánh giá miễn phí đủ cho việc thử nghiệm, nhưng cần mua giấy phép thương mại cho các triển khai sản xuất.
 
 ---
 

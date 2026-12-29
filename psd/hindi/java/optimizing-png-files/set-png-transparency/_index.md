@@ -112,21 +112,20 @@ Aspose.PSD for Java एक लाइब्रेरी है जो डेव�
 ### Can I set multiple transparent colors?
 वर्तमान में, लाइब्रेरी प्रति PNG इमेज केवल एक पारदर्शी रंग सेट करने की अनुमति देती है। हालांकि, आप निर्यात से पहले PSD फ़ाइल में विभिन्न लेयर्स को मैनीपुलेट कर सकते हैं यदि आवश्यकता हो।
 
-## Frequently Asked Questions
-**Q: Does Aspose.PSD support Java 17?**  
-A: हाँ, लाइब्रेरी Java 8 और उससे ऊपर, जिसमें Java 17 भी शामिल है, के साथ संगत है।
+### Does Aspose.PSD support Java 17?
+हाँ, लाइब्रेरी Java 8 और उससे ऊपर, जिसमें Java 17 भी शामिल है, के साथ संगत है।
 
-**Q: Can I batch‑process multiple PSD files to PNG?**  
-A: बिल्कुल। कोड को एक लूप में रखें और प्रत्येक इटरेशन के लिए फ़ाइल नाम बदलें।
+### Can I batch‑process multiple PSD files to PNG?
+बिल्कुल। कोड को एक लूप में रखें और प्रत्येक इटरेशन के लिए फ़ाइल नाम बदलें।
 
-**Q: Is the transparent color setting retained when I later edit the PNG?**  
-A: पारदर्शिता PNG पिक्सेल डेटा का हिस्सा बन जाती है, इसलिए कोई भी मानक इमेज एडिटर इसे संरक्षित रखेगा।
+### Is the transparent color setting retained when I later edit the PNG?
+पारदर्शिता PNG पिक्सेल डेटा का हिस्सा बन जाती है, इसलिए कोई भी मानक इमेज एडिटर इसे संरक्षित रखेगा।
 
-**Q: What if my PSD contains layers with different opacity?**  
-A: लाइब्रेरी रूपांतरण के दौरान लेयर्स को फ्लैट कर देती है; यदि आवश्यक हो तो आप सेव करने से पहले लेयर की अपारदर्शिता को समायोजित कर सकते हैं।
+### What if my PSD contains layers with different opacity?
+लाइब्रेरी रूपांतरण के दौरान लेयर्स को फ्लैट कर देती है; यदि आवश्यक हो तो आप सेव करने से पहले लेयर की अपारदर्शिता को समायोजित कर सकते हैं।
 
-**Q: Do I need to call `dispose()` on the image objects?**  
-A: हाँ, `psdImage.dispose()` और `pngImage.dispose()` को कॉल करने से नेटिव रिसोर्सेज़ रिलीज़ होते हैं, जो लंबे समय तक चलने वाले एप्लिकेशन में विशेष रूप से महत्वपूर्ण है।
+### Do I need to call `dispose()` on the image objects?
+हाँ, `psdImage.dispose()` और `pngImage.dispose()` को कॉल करने से नेटिव रिसोर्सेज़ रिलीज़ होते हैं, जो लंबे समय तक चलने वाले एप्लिकेशन में विशेष रूप से महत्वपूर्ण है।
 
 ---
 

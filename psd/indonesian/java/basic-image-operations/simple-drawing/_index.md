@@ -187,19 +187,17 @@ A4: Anda dapat membeli lisensi dari [Aspose.PSD Purchase Page](https://purchase.
 **Q5: Apakah lisensi sementara tersedia untuk Aspose.PSD untuk Java?**  
 A5: Ya, Anda dapat memperoleh lisensi sementara dari [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
+**Q6: Bisakah saya menggambar bentuk lain selain persegi panjang?**  
+A6: Ya, kelas `Graphics` juga mendukung menggambar elips, garis, dan jalur khusus melalui metode `drawPath`.
 
-**Q: Bisakah saya menggambar bentuk lain selain persegi panjang?**  
-A: Ya, kelas `Graphics` juga mendukung menggambar elips, garis, dan jalur khusus melalui metode `drawPath`.
+**Q7: Apakah Aspose.PSD mendukung transparansi pada bentuk yang digambar?**  
+A7: Tentu saja; Anda dapat menggunakan `SolidBrush` dengan warna ARGB untuk menyertakan transparansi alfa, memungkinkan lapisan semi‑transparent.
 
-**Q: Apakah Aspose.PSD mendukung transparansi pada bentuk yang digambar?**  
-A: Tentu saja; Anda dapat menggunakan `SolidBrush` dengan warna ARGB untuk menyertakan transparansi alfa, memungkinkan lapisan semi‑transparent.
+**Q8: Apakah memungkinkan mengedit opasitas sebuah lapisan?**  
+A8: Ya, setiap objek `Layer` memiliki metode `setOpacity` yang menerima nilai dari 0 hingga 255, memungkinkan kontrol halus atas transparansi lapisan.
 
-**Q: Apakah memungkinkan mengedit opasitas sebuah lapisan?**  
-A: Ya, setiap objek `Layer` memiliki metode `setOpacity` yang menerima nilai dari 0 hingga 255, memungkinkan kontrol halus atas transparansi lapisan.
-
-**Q: Bagaimana cara memuat file PSD yang ada alih-alih membuat yang baru?**  
-A: Gunakan `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` sebelum memanipulasi lapisan. Gambar yang dimuat mempertahankan semua lapisan dan masker asli.
+**Q9: Bagaimana cara memuat file PSD yang ada alih-alih membuat yang baru?**  
+A9: Gunakan `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` sebelum memanipulasi lapisan. Gambar yang dimuat mempertahankan semua lapisan dan masker asli.
 
 ## Kesimpulan
 

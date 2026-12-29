@@ -120,36 +120,37 @@ if (opacity == 0) {
 
 ## 常見問答
 
-### Q1：我可以將 Aspose.PSD for Java 與其他 Java 函式庫一起使用嗎？
+### Q1: 我可以將 Aspose.PSD for Java 與其他 Java 函式庫一起使用嗎？
 
-A1：可以，Aspose.PSD for Java 設計上能與其他 Java 函式庫無縫整合，為您的專案提供彈性。
+A1: 可以，Aspose.PSD for Java 設計上能與其他 Java 函式庫無縫整合，為您的專案提供彈性。
 
-### Q2：有提供免費試用嗎？
+### Q2: 有提供免費試用嗎？
 
-A2：有，您可以透過免費試用來體驗 Aspose.PSD for Java。請前往[此連結](https://releases.aspose.com/)開始使用。
+A2: 有，您可以透過免費試用來體驗 Aspose.PSD for Java。請前往[此連結](https://releases.aspose.com/)開始使用。
 
-### Q3：在哪裡可以找到詳細文件？
+### Q3: 在哪裡可以找到詳細文件？
 
-A3：請參考[文件說明](https://reference.aspose.com/psd/java/)，以取得使用 Aspose.PSD for Java 的完整資訊。
+A3: 請參考[文件說明](https://reference.aspose.com/psd/java/)，以取得使用 Aspose.PSD for Java 的完整資訊。
 
-### Q4：如何取得支援？
+### Q4: 如何取得支援？
 
-A4：加入 Aspose.PSD 社群的[支援論壇](https://forum.aspose.com/c/psd/34)，以尋求協助並與其他開發者交流。
+A4: 加入 Aspose.PSD 社群的[支援論壇](https://forum.aspose.com/c/psd/34)，以尋求協助並與其他開發者交流。
 
-### Q5：測試是否需要臨時授權？
+### Q5: 測試是否需要臨時授權？
 
-A5：如果您在測試此函式庫，可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
+A5: 如果您在測試此函式庫，可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
 
-## 常見問題
+### Q6: 我可以檢查特定圖層的透明度，而不是整張圖像嗎？
 
-**Q：我可以檢查特定圖層的透明度，而不是整張圖像嗎？**  
-A：可以。使用 `PsdImage.getLayers()` 迭代圖層，並對每個 `Layer` 物件呼叫 `layer.getOpacity()`。
+A6: 可以。使用 `PsdImage.getLayers()` 迭代圖層，並對每個 `Layer` 物件呼叫 `layer.getOpacity()`。
 
-**Q：透明度值是否考慮圖層遮色片？**  
-A：`getImageOpacity()` 方法回傳整體圖像透明度，已包含套用於合成圖像的遮色片效果。
+### Q7: 透明度值是否考慮圖層遮色片？
 
-**Q：檢查完透明度後，是否可以修改它？**  
-A：當然可以。您可以使用 `image.setImageOpacity(newOpacity)` 設定新透明度，然後儲存檔案。
+A7: `getImageOpacity()` 方法回傳整體圖像透明度，已包含套用於合成圖像的遮色片效果。
+
+### Q8: 檢查完透明度後，是否可以修改它？
+
+A8: 當然可以。您可以使用 `image.setImageOpacity(newOpacity)` 設定新透明度，然後儲存檔案。
 
 ---
 

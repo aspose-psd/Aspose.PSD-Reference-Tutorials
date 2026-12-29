@@ -141,16 +141,17 @@ C4: Diğer geliştiricilerle iletişime geçmek ve yardım almak için Aspose.PS
 
 C5: Kütüphaneyi test ediyorsanız, geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### S6: Tüm görüntü yerine belirli bir katmanın şeffaflığını kontrol edebilir miyim?
 
-**S: Tüm görüntü yerine belirli bir katmanın şeffaflığını kontrol edebilir miyim?**  
-C: Evet. `PsdImage.getLayers()` ile katmanları döngüye alıp her `Layer` nesnesinde `layer.getOpacity()` çağırabilirsiniz.
+C6: Evet. `PsdImage.getLayers()` ile katmanları döngüye alıp her `Layer` nesnesinde `layer.getOpacity()` çağırabilirsiniz.
 
-**S: Opaklık değeri katman maskelerini dikkate alıyor mu?**  
-C: `getImageOpacity()` yöntemi, bileşik görüntüye uygulanan maskelerin etkisini de içeren genel görüntü opaklığını döndürür.
+### S7: Opaklık değeri katman maskelerini dikkate alıyor mu?
 
-**S: Opaklığı kontrol ettikten sonra değiştirme imkanı var mı?**  
-C: Kesinlikle. Yeni bir opaklık değeri `image.setImageOpacity(newOpacity)` ile ayarlanabilir ve ardından dosya kaydedilebilir.
+C7: `getImageOpacity()` yöntemi, bileşik görüntüye uygulanan maskelerin etkisini de içeren genel görüntü opaklığını döndürür.
+
+### S8: Opaklığı kontrol ettikten sonra değiştirme imkanı var mı?
+
+C8: Kesinlikle. Yeni bir opaklık değeri `image.setImageOpacity(newOpacity)` ile ayarlanabilir ve ardından dosya kaydedilebilir.
 
 ---
 

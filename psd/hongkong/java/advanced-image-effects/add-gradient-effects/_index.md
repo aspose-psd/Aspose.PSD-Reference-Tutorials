@@ -240,8 +240,6 @@ A: 有，您可以在 [here](https://releases.aspose.com/) 取得免費試用。
 **Q: Where can I purchase a license for Aspose.PSD for Java?**  
 A: 請前往 [purchase page](https://purchase.aspose.com/buy) 了解授權資訊。
 
-## 其他常見問答
-
 **Q: Can I change the gradient direction programmatically?**  
 A: 可以。使用 `GradientOverlayEffect.setAngle(float angle)` 方法設定漸層角度（單位為度）。對於徑向漸層，此角度會被忽略，但仍需呼叫該方法。
 

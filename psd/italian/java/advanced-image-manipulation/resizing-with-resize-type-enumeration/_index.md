@@ -190,16 +190,14 @@ A4: Sì, puoi accedere a una **free trial version** [free trial version](https:/
 ### Q5: Come posso ottenere una licenza temporanea per Aspose.PSD per Java?
 A5: Per ottenere una licenza temporanea, visita la **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
+### Q6: Come posso convertire programmaticamente un file PSD in JPEG senza ridimensionarlo?
+A6: Carica il PSD con `Image.load`, poi chiama `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Come posso convertire programmaticamente un file PSD in JPEG senza ridimensionarlo?**  
-A: Carica il PSD con `Image.load`, poi chiama `image.save("output.jpg", new JpegOptions());`.
+### Q7: È possibile mantenere il DPI originale durante il ridimensionamento?
+A7: Sì, puoi impostare la proprietà `Resolution` sull'oggetto `Image` prima di salvare.
 
-**Q: È possibile mantenere il DPI originale durante il ridimensionamento?**  
-A: Sì, puoi impostare la proprietà `Resolution` sull'oggetto `Image` prima di salvare.
-
-**Q: Posso concatenare più operazioni di ridimensionamento?**  
-A: Sebbene tu possa chiamare `resize` più volte, è più efficiente calcolare le dimensioni finali e ridimensionare una sola volta.
+### Q8: Posso concatenare più operazioni di ridimensionamento?
+A8: Sebbene tu possa chiamare `resize` più volte, è più efficiente calcolare le dimensioni finali e ridimensionare una sola volta.
 
 ---
 

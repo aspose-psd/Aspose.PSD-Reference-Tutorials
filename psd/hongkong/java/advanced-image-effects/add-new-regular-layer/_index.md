@@ -214,8 +214,6 @@ A: 前往臨時授權頁面 [Aspose temporary license page](https://purchase.asp
 **Q: 有社群論壇可以支援 Aspose.PSD 嗎？**  
 A: 有，請加入 Aspose PSD 社群論壇 [Aspose PSD community forum](https://forum.aspose.com/c/psd/34)。  
 
-## 其他常見問答
-
 **Q: 轉換 PSD 為 PNG 時會保留透明度嗎？**  
 A: 會，PNG 匯出會保留任何可見圖層的透明資訊，產生帶有 alpha 通道的完整合成影像。
 

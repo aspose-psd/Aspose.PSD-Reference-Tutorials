@@ -169,22 +169,20 @@ Aspose.PSD för Java låter dig applicera olika effekter, såsom skuggor, innerg
 ### Hur återställer jag ändringarna i en PSD‑fil?  
 Om du ännu inte har sparat filen kan du helt enkelt ladda om den ursprungliga PSD‑filen. Om du redan har sparat den måste du återställa från en säkerhetskopia eller ångra ändringarna programmässigt.
 
-## Vanliga frågor
+### Fungerar detta med PSD‑filer som innehåller smarta objekt?
+Ja, men smarta objekt behandlas som vanliga lager; gradient overlay kommer att påverka den rasteriserade representationen.
 
-**Q: Fungerar detta med PSD‑filer som innehåller smarta objekt?**  
-A: Ja, men smarta objekt behandlas som vanliga lager; gradient overlay kommer att påverka den rasteriserade representationen.
+### Kan jag kedja flera gradient overlays med olika blandningslägen?
+Absolut. Varje `GradientOverlayEffect` kan ha sitt eget blandningsläge, vilket möjliggör komplexa visuella sammansättningar.
 
-**Q: Kan jag kedja flera gradient overlays med olika blandningslägen?**  
-A: Absolut. Varje `GradientOverlayEffect` kan ha sitt eget blandningsläge, vilket möjliggör komplexa visuella sammansättningar.
+### Finns det ett sätt att läsa de aktuella gradientinställningarna innan de modifieras?
+Ja. Använd `gradientOverlayEffect.getSettings()` för att hämta de befintliga `GradientFillSettings` och inspektera dess egenskaper.
 
-**Q: Finns det ett sätt att läsa de aktuella gradientinställningarna innan de modifieras?**  
-A: Ja. Använd `gradientOverlayEffect.getSettings()` för att hämta de befintliga `GradientFillSettings` och inspektera dess egenskaper.
+### Kommer den modifierade PSD‑filen att behålla kompatibilitet med Photoshop?
+Den sparade filen följer PSD‑specifikationen, så Photoshop öppnar den utan problem och bevarar den nyss tillagda eller redigerade gradient overlay.
 
-**Q: Kommer den modifierade PSD‑filen att behålla kompatibilitet med Photoshop?**  
-A: Den sparade filen följer PSD‑specifikationen, så Photoshop öppnar den utan problem och bevarar den nyss tillagda eller redigerade gradient overlay.
-
-**Q: Behöver jag en kommersiell licens för utvecklingsbyggen?**  
-A: En gratis utvärderingslicens räcker för testning, men en köpt licens krävs för produktionsdistributioner.
+### Behöver jag en kommersiell licens för utvecklingsbyggen?
+En gratis utvärderingslicens räcker för testning, men en köpt licens krävs för produktionsdistributioner.
 
 ---
 

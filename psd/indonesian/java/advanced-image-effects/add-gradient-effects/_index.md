@@ -245,8 +245,6 @@ A: Ya, Anda dapat memperoleh percobaan gratis [di sini](https://releases.aspose.
 **Q: Di mana saya dapat membeli lisensi untuk Aspose.PSD for Java?**  
 A: Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk informasi lisensi.
 
-## FAQ tambahan
-
 **Q: Bisakah saya mengubah arah gradien secara programatis?**  
 A: Ya. Gunakan metode `GradientOverlayEffect.setAngle(float angle)` untuk mengatur sudut gradien dalam derajat. Untuk gradien radial sudut diabaikan, tetapi metode tetap harus dipanggil.
 

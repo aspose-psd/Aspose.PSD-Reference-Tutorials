@@ -174,22 +174,20 @@ Aspose.PSD เป็นไลบรารี Java ที่ช่วยให้
 ### Where can I find more information about Aspose.PSD?
 คุณสามารถดูรายละเอียดเพิ่มเติมใน [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) เพื่อเรียนรู้เพิ่มเติมเกี่ยวกับบทเรียนและทรัพยากรอื่น ๆ
 
-## Frequently Asked Questions
+### How do I extract thumbnails from a password‑protected PSD?
+โหลด PSD ด้วย overload ของ `Image.load` ที่รับพารามิเตอร์รหัสผ่าน
 
-**Q: How do I extract thumbnails from a password‑protected PSD?**  
-A: โหลด PSD ด้วย overload ของ `Image.load` ที่รับพารามิเตอร์รหัสผ่าน
+### Can I generate thumbnails in PNG instead of BMP?
+แน่นอน เพียงเปลี่ยนนามสกุลไฟล์ในเมธอด `save` แล้ว Aspose.PSD จะทำการแปลงให้เอง
 
-**Q: Can I generate thumbnails in PNG instead of BMP?**  
-A: แน่นอน เพียงเปลี่ยนนามสกุลไฟล์ในเมธอด `save` แล้ว Aspose.PSD จะทำการแปลงให้เอง
+### Is there a way to batch‑process multiple PSD files?
+ห่อโค้ดภายในลูปที่วนผ่านไดเรกทอรีของไฟล์ PSD เพื่อใช้ตรรกะการสกัดภาพย่อซ้ำสำหรับแต่ละไฟล์
 
-**Q: Is there a way to batch‑process multiple PSD files?**  
-A: ห่อโค้ดภายในลูปที่วนผ่านไดเรกทอรีของไฟล์ PSD เพื่อใช้ตรรกะการสกัดภาพย่อซ้ำสำหรับแต่ละไฟล์
+### What Java version is required?
+Aspose.PSD รองรับ Java 8 ขึ้นไป แนะนำให้ใช้ JDK เวอร์ชันล่าสุดเพื่อประสิทธิภาพและความปลอดภัย
 
-**Q: What Java version is required?**  
-A: Aspose.PSD รองรับ Java 8 ขึ้นไป แนะนำให้ใช้ JDK เวอร์ชันล่าสุดเพื่อประสิทธิภาพและความปลอดภัย
-
-**Q: Does the library handle large PSD files efficiently?**  
-A: ใช่, Aspose.PSD ใช้การโหลดแบบ lazy และการจัดการหน่วยความจำที่ปรับแต่งเพื่อทำงานกับไฟล์ขนาดใหญ่โดยไม่ทำให้ heap เต็ม
+### Does the library handle large PSD files efficiently?
+ใช่, Aspose.PSD ใช้การโหลดแบบ lazy และการจัดการหน่วยความจำที่ปรับแต่งเพื่อทำงานกับไฟล์ขนาดใหญ่โดยไม่ทำให้ heap เต็ม
 
 ---
 

@@ -140,16 +140,17 @@ A4: Join the Aspose.PSD community on the [support forum](https://forum.aspose.co
 
 A5: If you're testing the library, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Can I check transparency for a specific layer instead of the whole image?
 
-**Q: Can I check transparency for a specific layer instead of the whole image?**  
-A: Yes. Use `PsdImage.getLayers()` to iterate layers and call `layer.getOpacity()` on each `Layer` object.
+A6: Yes. Use `PsdImage.getLayers()` to iterate layers and call `layer.getOpacity()` on each `Layer` object.
 
-**Q: Does the opacity value consider layer masks?**  
-A: The `getImageOpacity()` method returns the overall image opacity, which includes the effect of masks applied to the composite image.
+### Q7: Does the opacity value consider layer masks?
 
-**Q: Is there a way to modify the opacity after checking it?**  
-A: Absolutely. You can set a new opacity with `image.setImageOpacity(newOpacity)` and then save the file.
+A7: The `getImageOpacity()` method returns the overall image opacity, which includes the effect of masks applied to the composite image.
+
+### Q8: Is there a way to modify the opacity after checking it?
+
+A8: Absolutely. You can set a new opacity with `image.setImageOpacity(newOpacity)` and then save the file.
 
 ---
 

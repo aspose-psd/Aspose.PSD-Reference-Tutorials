@@ -86,15 +86,14 @@ image.save(dataDir + "ConvertFromPsb_out.psd", options);
 ### 在哪里可以找到 Aspose.PSD for Java 的进一步支持或帮助？
 如需进一步帮助，请访问 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34)。
 
-## 常见问答
-**问：Java 图像转换库与通用图像 API 有何不同？**  
-答： 像 Aspose.PSD 这样的专用库了解 Photoshop 特有的结构（图层、通道、蒙版），并能在转换过程中保留这些信息，而通用的图像 API 往往无法做到。
+### Java 图像转换库与通用图像 API 有何不同？
+像 Aspose.PSD 这样的专用库了解 Photoshop 特有的结构（图层、通道、蒙版），并能在转换过程中保留这些信息，而通用的图像 API 往往无法做到。
 
-**问：我可以转换的 PSB 文件大小是否有限制？**  
-答： 该库支持大型 PSB 文件（最高可达 2 GB）。内存消耗取决于 JVM 堆大小，处理超大文件时请分配足够的内存。
+### 我可以转换的 PSB 文件大小是否有限制？
+该库支持大型 PSB 文件（最高可达 2 GB）。内存消耗取决于 JVM 堆大小，处理超大文件时请分配足够的内存。
 
-**问：如何处理受密码保护的 PSB 文件？**  
-答： 使用 `Image.load(path, new LoadOptions(password))` 加载文件，在转换前提供所需的密码。
+### 如何处理受密码保护的 PSB 文件？
+使用 `Image.load(path, new LoadOptions(password))` 加载文件，在转换前提供所需的密码。
 
 ---
 

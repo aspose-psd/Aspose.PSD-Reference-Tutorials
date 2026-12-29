@@ -174,22 +174,20 @@ Nee, Aspose.PSD werkt onafhankelijk van Photoshop.
 ### Waar vind ik meer informatie over Aspose.PSD?
 Je kunt de [Aspose.PSD documentatie](https://reference.aspose.com/psd/java/) raadplegen voor meer details, tutorials en bronnen.
 
-## Frequently Asked Questions
+### Hoe haal ik thumbnails uit een met wachtwoord beveiligde PSD?
+Laad de PSD met de juiste overload van `Image.load` die een wachtwoordparameter accepteert.
 
-**V: Hoe haal ik thumbnails uit een met wachtwoord beveiligde PSD?**  
-A: Laad de PSD met de juiste overload van `Image.load` die een wachtwoordparameter accepteert.
+### Kan ik thumbnails genereren in PNG in plaats van BMP?
+Absoluut. Verander de bestandsextensie in de `save`‑methode en Aspose.PSD regelt de conversie.
 
-**V: Kan ik thumbnails genereren in PNG in plaats van BMP?**  
-A: Absoluut. Verander de bestandsextensie in de `save`‑methode en Aspose.PSD regelt de conversie.
+### Is er een manier om meerdere PSD‑bestanden batch‑gewijs te verwerken?
+Plaats de code in een lus die over een map met PSD‑bestanden iterereert, en hergebruik dezelfde extractielogica voor elk bestand.
 
-**V: Is er een manier om meerdere PSD‑bestanden batch‑gewijs te verwerken?**  
-A: Plaats de code in een lus die over een map met PSD‑bestanden iterereert, en hergebruik dezelfde extractielogica voor elk bestand.
+### Welke Java‑versie is vereist?
+Aspose.PSD ondersteunt Java 8 en later. Het gebruik van de nieuwste JDK wordt aanbevolen voor prestaties en beveiliging.
 
-**V: Welke Java‑versie is vereist?**  
-A: Aspose.PSD ondersteunt Java 8 en later. Het gebruik van de nieuwste JDK wordt aanbevolen voor prestaties en beveiliging.
-
-**V: Handelt de bibliotheek grote PSD‑bestanden efficiënt?**  
-A: Ja, Aspose.PSD maakt gebruik van lazy loading en geoptimaliseerd geheugengebruik om met grote bestanden te werken zonder de heap‑ruimte uit te putten.
+### Handelt de bibliotheek grote PSD‑bestanden efficiënt?
+Ja, Aspose.PSD maakt gebruik van lazy loading en geoptimaliseerd geheugengebruik om met grote bestanden te werken zonder de heap‑ruimte uit te putten.
 
 ---
 

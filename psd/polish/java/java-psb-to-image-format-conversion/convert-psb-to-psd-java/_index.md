@@ -86,15 +86,14 @@ Tak, Aspose.PSD for Java może być płynnie zintegrowany zarówno z aplikacjami
 ### Gdzie mogę znaleźć dodatkowe wsparcie lub pomoc dotyczącą Aspose.PSD for Java?
 Po dalszą pomoc odwiedź [forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
 
-## Najczęściej zadawane pytania
-**P: Co wyróżnia java image conversion library w porównaniu do ogólnych API obrazów?**  
-O: Specjalistyczna biblioteka, taka jak Aspose.PSD, rozumie struktury specyficzne dla Photoshopa (warstwy, kanały, maski) i potrafi je zachować podczas konwersji, czego ogólne API zazwyczaj nie potrafią.
+### Co wyróżnia java image conversion library w porównaniu do ogólnych API obrazów?
+Specjalistyczna biblioteka, taka jak Aspose.PSD, rozumie struktury specyficzne dla Photoshopa (warstwy, kanały, maski) i potrafi je zachować podczas konwersji, czego ogólne API zazwyczaj nie potrafią.
 
-**P: Czy istnieje limit rozmiaru plików PSB, które mogę konwertować?**  
-O: Biblioteka obsługuje duże pliki PSB (do 2 GB). Zużycie pamięci zależy od rozmiaru sterty JVM, więc przy bardzo dużych plikach przydziel odpowiednią ilość pamięci.
+### Czy istnieje limit rozmiaru plików PSB, które mogę konwertować?
+Biblioteka obsługuje duże pliki PSB (do 2 GB). Zużycie pamięci zależy od rozmiaru sterty JVM, więc przy bardzo dużych plikach przydziel odpowiednią ilość pamięci.
 
-**P: Jak obsłużyć pliki PSB zabezpieczone hasłem?**  
-O: Załaduj plik przy użyciu `Image.load(path, new LoadOptions(password))`, aby podać wymagane hasło przed konwersją.
+### Jak obsłużyć pliki PSB zabezpieczone hasłem?
+Załaduj plik przy użyciu `Image.load(path, new LoadOptions(password))`, aby podać wymagane hasło przed konwersją.
 
 ---
 

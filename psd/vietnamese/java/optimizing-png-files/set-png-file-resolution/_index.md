@@ -100,30 +100,33 @@ Bạn vừa học cách **thay đổi độ phân giải PNG java** bằng Aspos
 ## Câu hỏi thường gặp
 ### Các định dạng nào tôi có thể chuyển đổi tệp PSD sang bằng Aspose.PSD for Java?
 Bạn có thể chuyển đổi PSD sang các định dạng như PNG, JPEG, BMP và TIFF.  
+
 ### Tôi có cần giấy phép để sử dụng Aspose.PSD for Java không?
 Có, mặc dù có bản dùng thử miễn phí, nhưng cần giấy phép hợp lệ để tiếp tục sử dụng sau khi đánh giá.  
+
 ### Tôi có thể thay đổi độ phân giải nhiều hơn một lần trong một chương trình không?
 Chắc chắn! Bạn có thể tạo các thể hiện `PngOptions` khác nhau cho các thiết lập xuất khác nhau trong cùng một ứng dụng.  
+
 ### Nếu tệp PSD của tôi bị hỏng thì sao?
 Aspose.PSD xử lý nhiều vấn đề phổ biến, nhưng nếu tệp bị hỏng nặng, có thể không tải được. Luôn giữ bản sao lưu.  
+
 ### Aspose.PSD có phù hợp cho các ứng dụng hiệu năng cao không?
 Có, nó được thiết kế để xử lý các tệp lớn một cách hiệu quả và phù hợp với các tác vụ xử lý ảnh đòi hỏi hiệu năng cao.
 
-## Các câu hỏi thường gặp
-**H: Làm thế nào để lập trình đặt DPI khác nhau cho trục ngang và dọc?**  
-Đ: Sử dụng `new ResolutionSetting(horizontalDpi, verticalDpi)` như trong ví dụ cấu hình PNG.  
+### Làm thế nào để lập trình đặt DPI khác nhau cho trục ngang và dọc?
+Sử dụng `new ResolutionSetting(horizontalDpi, verticalDpi)` như trong ví dụ cấu hình PNG.  
 
-**H: Tôi có thể xử lý hàng loạt nhiều tệp PSD trong một lần chạy không?**  
-Đ: Có — hãy đặt các bước tải, cấu hình tùy chọn và lưu trong một vòng lặp duyệt qua bộ sưu tập tệp của bạn.  
+### Tôi có thể xử lý hàng loạt nhiều tệp PSD trong một lần chạy không?
+Có — hãy đặt các bước tải, cấu hình tùy chọn và lưu trong một vòng lặp duyệt qua bộ sưu tập tệp của bạn.  
 
-**H: Thay đổi DPI có ảnh hưởng đến kích thước tệp không?**  
-Đ: Thông thường không; DPI là siêu dữ liệu. Kích thước tệp chỉ thay đổi nếu bạn thay đổi nén hoặc kích thước pixel.  
+### Thay đổi DPI có ảnh hưởng đến kích thước tệp không?
+Thông thường không; DPI là siêu dữ liệu. Kích thước tệp chỉ thay đổi nếu bạn thay đổi nén hoặc kích thước pixel.  
 
-**H: Có cách nào để đọc DPI hiện tại của một PNG đã tồn tại không?**  
-Đ: Tải PNG bằng `Image.load()` và kiểm tra `image.getResolutionSettings()` (có sẵn cho tệp PNG).  
+### Có cách nào để đọc DPI hiện tại của một PNG đã tồn tại không?
+Tải PNG bằng `Image.load()` và kiểm tra `image.getResolutionSettings()` (có sẵn cho tệp PNG).  
 
-**H: Những phiên bản JDK nào được hỗ trợ chính thức?**  
-Đ: Aspose.PSD for Java hỗ trợ JDK 8 tới JDK 21.
+### Những phiên bản JDK nào được hỗ trợ chính thức?
+Aspose.PSD for Java hỗ trợ JDK 8 tới JDK 21.
 
 ---
 

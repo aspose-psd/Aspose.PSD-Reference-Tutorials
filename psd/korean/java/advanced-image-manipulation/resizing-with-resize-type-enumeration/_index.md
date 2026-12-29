@@ -194,16 +194,17 @@ A4: 네, **free trial version**을 이용할 수 있습니다. [free trial versi
 
 A5: 임시 라이선스를 받으려면 **temporary license page**를 방문하십시오. [temporary license page](https://purchase.aspose.com/temporary-license/)
 
-## 자주 묻는 질문
+### Q6: 크기 조정 없이 PSD 파일을 프로그래밍 방식으로 JPEG로 변환하려면 어떻게 해야 하나요?
 
-**Q: 크기 조정 없이 PSD 파일을 프로그래밍 방식으로 JPEG로 변환하려면 어떻게 해야 하나요?**  
-A: `Image.load`로 PSD를 로드한 뒤 `image.save("output.jpg", new JpegOptions());`를 호출합니다.
+A6: `Image.load`로 PSD를 로드한 뒤 `image.save("output.jpg", new JpegOptions());`를 호출합니다.
 
-**Q: 크기 조정 시 원본 DPI를 유지할 수 있나요?**  
-A: 예, 저장하기 전에 `Image` 객체의 `Resolution` 속성을 설정하면 됩니다.
+### Q7: 크기 조정 시 원본 DPI를 유지할 수 있나요?
 
-**Q: 여러 번의 resize 작업을 연속으로 수행할 수 있나요?**  
-A: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 계산하고 한 번만 크기 조정하는 것이 더 효율적입니다.
+A7: 예, 저장하기 전에 `Image` 객체의 `Resolution` 속성을 설정하면 됩니다.
+
+### Q8: 여러 번의 resize 작업을 연속으로 수행할 수 있나요?
+
+A8: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 계산하고 한 번만 크기 조정하는 것이 더 효율적입니다.
 
 **마지막 업데이트:** 2026-12-18  
 **테스트 환경:** Aspose.PSD for Java 24.12  

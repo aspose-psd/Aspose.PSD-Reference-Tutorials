@@ -216,8 +216,6 @@ A: 임시 라이선스 페이지인 [Aspose temporary license page](https://purc
 **Q: Aspose.PSD 지원을 위한 커뮤니티 포럼이 있나요?**  
 A: 네, Aspose PSD 커뮤니티 포럼 [Aspose PSD community forum](https://forum.aspose.com/c/psd/34)에서 토론에 참여하십시오.
 
-## 추가 자주 묻는 질문
-
 **Q: PSD를 PNG로 변환할 때 투명성이 유지되나요?**  
 A: 예, PNG 내보내기는 보이는 레이어의 투명성을 유지하여 필요할 경우 알파 채널이 포함된 완전 합성 이미지를 생성합니다.
 

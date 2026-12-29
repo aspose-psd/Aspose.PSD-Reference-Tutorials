@@ -85,15 +85,14 @@ Yes, Aspose.PSD for Java can be seamlessly integrated into both desktop and web-
 ### Where can I find further support or assistance for Aspose.PSD for Java?
 For further assistance, visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-## Frequently Asked Questions
-**Q: What makes a java image conversion library different from generic image APIs?**  
-A: A specialized library like Aspose.PSD understands Photoshop‑specific structures (layers, channels, masks) and can preserve them during conversion, which generic APIs often cannot.
+### What makes a java image conversion library different from generic image APIs?
+A specialized library like Aspose.PSD understands Photoshop‑specific structures (layers, channels, masks) and can preserve them during conversion, which generic APIs often cannot.
 
-**Q: Is there a limit on the size of PSB files I can convert?**  
-A: The library supports large PSB files (up to 2 GB). Memory consumption depends on the JVM heap size, so allocate sufficient memory for very large files.
+### Is there a limit on the size of PSB files I can convert?
+The library supports large PSB files (up to 2 GB). Memory consumption depends on the JVM heap size, so allocate sufficient memory for very large files.
 
-**Q: How do I handle password‑protected PSB files?**  
-A: Load the file with `Image.load(path, new LoadOptions(password))` to supply the required password before conversion.
+### How do I handle password‑protected PSB files?
+Load the file with `Image.load(path, new LoadOptions(password))` to supply the required password before conversion.
 
 ---
 

@@ -244,8 +244,6 @@ R: Sì, puoi ottenere una prova gratuita [qui](https://releases.aspose.com/).
 **D: Dove posso acquistare una licenza per Aspose.PSD per Java?**  
 R: Visita la [purchase page](https://purchase.aspose.com/buy) per informazioni sulla licenza.
 
-## FAQ aggiuntive
-
 **D: Posso cambiare la direzione del gradiente programmaticamente?**  
 R: Sì. Usa il metodo `GradientOverlayEffect.setAngle(float angle)` per impostare l'angolo del gradiente in gradi. Per i gradienti radiali l'angolo è ignorato, ma il metodo deve comunque essere chiamato.
 

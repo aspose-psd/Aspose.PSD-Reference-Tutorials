@@ -98,30 +98,33 @@ psdImage.save(dataDir + "SettingResolution_output.png", options);
 ## 常見問答
 ### 使用 Aspose.PSD for Java 我可以將 PSD 檔案轉換為哪些格式？
 你可以將 PSD 檔案轉換為 PNG、JPEG、BMP 與 TIFF 等格式。  
+
 ### 使用 Aspose.PSD for Java 是否需要授權？
 是的，雖然提供免費試用版，但評估後若要持續使用必須擁有有效授權。  
+
 ### 我可以在同一程式中多次更改解析度嗎？
 當然可以！你可以在同一應用程式中建立不同的 `PngOptions` 實例，以設定各種匯出設定。  
+
 ### 如果我的 PSD 檔案損毀該怎麼辦？
 Aspose.PSD 能處理許多常見問題，但若檔案嚴重損毀，可能無法載入。請務必保留備份。  
+
 ### Aspose.PSD 適用於高效能應用程式嗎？
 是的，它設計用於有效處理大型檔案，適合對效能有高要求的影像處理任務。
 
-## 常見問題
-**Q: 我該如何以程式方式為水平與垂直軸設定不同的 DPI？**  
-A: 使用 `new ResolutionSetting(horizontalDpi, verticalDpi)`，如 PNG 選項範例所示。  
+### 我該如何以程式方式為水平與垂直軸設定不同的 DPI？
+使用 `new ResolutionSetting(horizontalDpi, verticalDpi)`，如 PNG 選項範例所示。  
 
-**Q: 我可以在一次執行中批次處理多個 PSD 檔案嗎？**  
-A: 可以——將載入、選項設定與儲存步驟包在迴圈中，對你的檔案集合逐一處理。  
+### 我可以在一次執行中批次處理多個 PSD 檔案嗎？
+可以——將載入、選項設定與儲存步驟包在迴圈中，對你的檔案集合逐一處理。  
 
-**Q: 更改 DPI 會影響檔案大小嗎？**  
-A: 通常不會；DPI 只是中繼資料。只有在修改壓縮或像素尺寸時檔案大小才會變化。  
+### 更改 DPI 會影響檔案大小嗎？
+通常不會；DPI 只是中繼資料。只有在修改壓縮或像素尺寸時檔案大小才會變化。  
 
-**Q: 有沒有方法讀取現有 PNG 的目前 DPI？**  
-A: 使用 `Image.load()` 載入 PNG，然後檢查 `image.getResolutionSettings()`（適用於 PNG 檔案）。  
+### 有沒有方法讀取現有 PNG 的目前 DPI？
+使用 `Image.load()` 載入 PNG，然後檢查 `image.getResolutionSettings()`（適用於 PNG 檔案）。  
 
-**Q: 官方支援哪些 JDK 版本？**  
-A: Aspose.PSD for Java 支援 JDK 8 至 JDK 21。  
+### 官方支援哪些 JDK 版本？
+Aspose.PSD for Java 支援 JDK 8 至 JDK 21。  
 
 **最後更新：** 2026-03-18  
 **測試版本：** Aspose.PSD for Java 24.10  

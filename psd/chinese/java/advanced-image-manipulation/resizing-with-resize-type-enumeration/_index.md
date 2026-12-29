@@ -194,16 +194,17 @@ A4: 是的，您可以获取 **免费试用版** [free trial version](https://re
 
 A5: 要获取临时许可证，请访问 **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## 常见问题
+### Q6: 如何在不调整大小的情况下以编程方式将 PSD 文件转换为 JPEG？
 
-**Q: 如何在不调整大小的情况下以编程方式将 PSD 文件转换为 JPEG？**  
-A: 使用 `Image.load` 加载 PSD，然后调用 `image.save("output.jpg", new JpegOptions());`。
+A6: 使用 `Image.load` 加载 PSD，然后调用 `image.save("output.jpg", new JpegOptions());`。
 
-**Q: 在调整大小时是否可以保持原始 DPI？**  
-A: 可以，在保存之前可以在 `Image` 对象上设置 `Resolution` 属性。
+### Q7: 在调整大小时是否可以保持原始 DPI？
 
-**Q: 我可以链式调用多次 resize 吗？**  
-A: 虽然可以多次调用 `resize`，但更高效的做法是先计算最终尺寸并一次性完成缩放。
+A7: 可以，在保存之前可以在 `Image` 对象上设置 `Resolution` 属性。
+
+### Q8: 我可以链式调用多次 resize 吗？
+
+A8: 虽然可以多次调用 `resize`，但更高效的做法是先计算最终尺寸并一次性完成缩放。
 
 ---
 

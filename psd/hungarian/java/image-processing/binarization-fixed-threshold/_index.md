@@ -175,8 +175,6 @@ A: Megvásárolhatod az Aspose.PSD könyvtárat a **[Aspose.PSD vásárlási old
 **Q: Elérhető ingyenes próbaverzió?**  
 A: Igen, felfedezheted az Aspose.PSD képességeit egy ingyenes próbaverzióval a **[Aspose.PSD kiadási oldalon](https://releases.aspose.com/)**.
 
-## További GYIK (új)
-
 **Q: Befolyásolja a binarizációs folyamat a kép metaadatait?**  
 A: Nem. Az Aspose.PSD megőrzi az EXIF és XMP metaadatokat, amikor a kimeneti JPEG-et mented, hacsak nem módosítod őket kifejezetten.
 

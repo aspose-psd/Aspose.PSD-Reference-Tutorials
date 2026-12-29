@@ -215,8 +215,6 @@ A: 一時ライセンスページ [Aspose temporary license page](https://purcha
 **Q: Aspose.PSD のサポート用コミュニティフォーラムはありますか？**  
 A: はい、Aspose PSD コミュニティフォーラム [Aspose PSD community forum](https://forum.aspose.com/c/psd/34) で議論に参加できます。
 
-## 追加のよくある質問
-
 **Q: PSD を PNG に変換すると透明性は保持されますか？**  
 A: はい、PNG エクスポートは可視レイヤーからの透明性を保持し、必要に応じてアルファチャンネル付きの完全に合成された画像を生成します。
 

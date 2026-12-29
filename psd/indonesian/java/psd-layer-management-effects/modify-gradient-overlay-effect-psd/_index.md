@@ -168,22 +168,20 @@ Aspose.PSD for Java memungkinkan Anda menerapkan berbagai efek, seperti drop sha
 ### Bagaimana cara mengembalikan perubahan yang dibuat pada file PSD?
 Jika Anda belum menyimpan file, Anda cukup memuat ulang file PSD asli. Jika sudah disimpan, Anda perlu memulihkan dari cadangan atau membatalkan perubahan secara programatik.
 
-## Pertanyaan yang Sering Diajukan
+### Apakah ini bekerja dengan file PSD yang berisi smart objects?
+Ya, tetapi smart objects diperlakukan sebagai lapisan biasa; overlay gradien akan memengaruhi representasi rasternya.
 
-**Q: Apakah ini bekerja dengan file PSD yang berisi smart objects?**  
-A: Ya, tetapi smart objects diperlakukan sebagai lapisan biasa; overlay gradien akan memengaruhi representasi rasternya.
+### Bisakah saya menggabungkan beberapa overlay gradien dengan blend mode yang berbeda?
+Tentu. Setiap `GradientOverlayEffect` dapat memiliki blend mode sendiri, memungkinkan komposisi visual yang kompleks.
 
-**Q: Bisakah saya menggabungkan beberapa overlay gradien dengan blend mode yang berbeda?**  
-A: Tentu. Setiap `GradientOverlayEffect` dapat memiliki blend mode sendiri, memungkinkan komposisi visual yang kompleks.
+### Apakah ada cara untuk membaca pengaturan gradien saat ini sebelum memodifikasinya?
+Ya. Gunakan `gradientOverlayEffect.getSettings()` untuk mengambil `GradientFillSettings` yang ada dan memeriksa propertinya.
 
-**Q: Apakah ada cara untuk membaca pengaturan gradien saat ini sebelum memodifikasinya?**  
-A: Ya. Gunakan `gradientOverlayEffect.getSettings()` untuk mengambil `GradientFillSettings` yang ada dan memeriksa propertinya.
+### Apakah PSD yang dimodifikasi akan tetap kompatibel dengan Photoshop?
+File yang disimpan mematuhi spesifikasi PSD, sehingga Photoshop akan membukanya tanpa masalah, mempertahankan overlay gradien yang baru ditambahkan atau diedit.
 
-**Q: Apakah PSD yang dimodifikasi akan tetap kompatibel dengan Photoshop?**  
-A: File yang disimpan mematuhi spesifikasi PSD, sehingga Photoshop akan membukanya tanpa masalah, mempertahankan overlay gradien yang baru ditambahkan atau diedit.
-
-**Q: Apakah saya memerlukan lisensi komersial untuk build pengembangan?**  
-A: Lisensi evaluasi gratis cukup untuk pengujian, tetapi lisensi berbayar diperlukan untuk penyebaran produksi.
+### Apakah saya memerlukan lisensi komersial untuk build pengembangan?
+Lisensi evaluasi gratis cukup untuk pengujian, tetapi lisensi berbayar diperlukan untuk penyebaran produksi.
 
 ---
 

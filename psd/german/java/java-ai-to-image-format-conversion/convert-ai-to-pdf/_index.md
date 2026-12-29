@@ -170,8 +170,6 @@ A: Das PDF enthält ein gerendertes Bild; Textextraktion erfordert OCR, das nich
 **F: Wie gehe ich mit passwortgeschützten AI‑Dateien um?**  
 A: Aspose.PSD kann derzeit verschlüsselte AI‑Dateien nicht öffnen; entschlüsseln Sie sie vor der Verarbeitung.
 
-## Häufig gestellte Fragen
-
 **F: Benötige ich eine Lizenz für kommerzielle Projekte?**  
 A: Ja, für den Produktionseinsatz ist eine kostenpflichtige Aspose.PSD‑Lizenz erforderlich; eine kostenlose Testversion steht zur Evaluierung bereit.
 

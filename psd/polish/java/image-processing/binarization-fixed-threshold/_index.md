@@ -175,8 +175,6 @@ A: Możesz zakupić bibliotekę Aspose.PSD na **[Aspose.PSD purchase page](https
 **Q: Czy dostępna jest darmowa wersja próbna?**  
 A: Tak, możesz zapoznać się z możliwościami Aspose.PSD w darmowej wersji próbnej **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Dodatkowe FAQ (nowe)
-
 **Q: Czy proces binaryzacji wpływa na metadane obrazu?**  
 A: Nie. Aspose.PSD zachowuje metadane EXIF i XMP przy zapisywaniu wyjściowego JPEG, chyba że wyraźnie je zmodyfikujesz.
 

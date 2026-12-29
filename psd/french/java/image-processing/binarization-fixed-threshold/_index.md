@@ -175,16 +175,14 @@ R : Vous pouvez acheter la bibliothèque Aspose.PSD sur la **[page d’achat A
 **Q : Existe‑t‑il une version d’essai gratuite ?**  
 R : Oui, vous pouvez explorer les capacités d’Aspose.PSD avec une version d’essai gratuite sur la **[page des versions Aspose.PSD](https://releases.aspose.com/)**.
 
-## FAQ supplémentaires (nouveau)
+**Q: Le processus de binarisation affecte‑t‑il les métadonnées de l’image ?**  
+R: Non. Aspose.PSD préserve les métadonnées EXIF et XMP lors de l’enregistrement du JPEG de sortie, sauf si vous les modifiez explicitement.
 
-**Q : Le processus de binarisation affecte‑t‑il les métadonnées de l’image ?**  
-R : Non. Aspose.PSD préserve les métadonnées EXIF et XMP lors de l’enregistrement du JPEG de sortie, sauf si vous les modifiez explicitement.
+**Q: Puis‑je traiter en lot plusieurs fichiers PSD en une seule exécution ?**  
+R: Absolument. Enveloppez les étapes ci‑dessus dans une boucle `for` qui parcourt un répertoire de fichiers PSD, en appliquant le même seuil à chaque image.
 
-**Q : Puis‑je traiter en lot plusieurs fichiers PSD en une seule exécution ?**  
-R : Absolument. Enveloppez les étapes ci‑dessus dans une boucle `for` qui parcourt un répertoire de fichiers PSD, en appliquant le même seuil à chaque image.
-
-**Q : Quelles versions de Java sont prises en charge ?**  
-R : Aspose.PSD pour Java fonctionne avec Java 8, 11 et 17, offrant une compatibilité complète avec les environnements de développement modernes.
+**Q: Quelles versions de Java sont prises en charge ?**  
+R: Aspose.PSD pour Java fonctionne avec Java 8, 11 et 17, offrant une compatibilité complète avec les environnements de développement modernes.
 
 ## Conclusion
 

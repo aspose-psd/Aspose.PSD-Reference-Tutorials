@@ -241,8 +241,6 @@ A: はい、無料トライアルは [here](https://releases.aspose.com/) から
 **Q: Aspose.PSD for Java のライセンスはどこで購入できますか？**  
 A: ライセンス情報は [purchase page](https://purchase.aspose.com/buy) をご覧ください。
 
-## 追加のFAQ
-
 **Q: プログラムからグラデーションの方向を変更できますか？**  
 A: はい。`GradientOverlayEffect.setAngle(float angle)` メソッドで角度（度）を設定します。放射状グラデーションでは角度は無視されますが、メソッドは呼び出す必要があります。
 

@@ -187,19 +187,17 @@ A4: Puoi acquistare una licenza dalla [Aspose.PSD Purchase Page](https://purchas
 **Q5: Sono disponibili licenze temporanee per Aspose.PSD per Java?**  
 A5: Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/).
 
-## Altre domande frequenti
+**Q6: Posso disegnare altre forme oltre ai rettangoli?**  
+A6: Sì, la classe `Graphics` supporta anche il disegno di ellissi, linee e percorsi personalizzati tramite il metodo `drawPath`.
 
-**Q: Posso disegnare altre forme oltre ai rettangoli?**  
-A: Sì, la classe `Graphics` supporta anche il disegno di ellissi, linee e percorsi personalizzati tramite il metodo `drawPath`.
+**Q7: Aspose.PSD supporta la trasparenza nelle forme disegnate?**  
+A7: Assolutamente; puoi usare `SolidBrush` con un colore ARGB per includere la trasparenza alfa, consentendo sovrapposizioni semi‑trasparenti.
 
-**Q: Aspose.PSD supporta la trasparenza nelle forme disegnate?**  
-A: Assolutamente; puoi usare `SolidBrush` con un colore ARGB per includere la trasparenza alfa, consentendo sovrapposizioni semi‑trasparenti.
+**Q8: È possibile modificare l'opacità di un livello?**  
+A8: Sì, ogni oggetto `Layer` dispone del metodo `setOpacity` che accetta un valore da 0 a 255, permettendo un controllo fine sulla trasparenza del livello.
 
-**Q: È possibile modificare l'opacità di un livello?**  
-A: Sì, ogni oggetto `Layer` dispone del metodo `setOpacity` che accetta un valore da 0 a 255, permettendo un controllo fine sulla trasparenza del livello.
-
-**Q: Come carico un file PSD esistente invece di crearne uno nuovo?**  
-A: Usa `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` prima di manipolare i livelli. L'immagine caricata conserva tutti i livelli e le maschere originali.
+**Q9: Come carico un file PSD esistente invece di crearne uno nuovo?**  
+A9: Usa `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` prima di manipolare i livelli. L'immagine caricata conserva tutti i livelli e le maschere originali.
 
 ## Conclusione
 

@@ -190,16 +190,14 @@ A4: Ja, je kunt een **free trial version** [free trial version](https://releases
 ### Q5: Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.PSD for Java?
 A5: Om een tijdelijke licentie te verkrijgen, bezoek de **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Q6: Hoe kan ik een PSD‑bestand programmatisch naar JPEG converteren zonder te schalen?
+A6: Laad de PSD met `Image.load`, en roep vervolgens `image.save("output.jpg", new JpegOptions());` aan.
 
-**Q: Hoe kan ik een PSD‑bestand programmatisch naar JPEG converteren zonder te schalen?**  
-A: Laad de PSD met `Image.load`, en roep vervolgens `image.save("output.jpg", new JpegOptions());` aan.
+### Q7: Is het mogelijk de originele DPI te behouden bij het schalen?
+A7: Ja, je kunt de `Resolution`‑eigenschap op het `Image`‑object instellen vóór het opslaan.
 
-**Q: Is het mogelijk de originele DPI te behouden bij het schalen?**  
-A: Ja, je kunt de `Resolution`‑eigenschap op het `Image`‑object instellen vóór het opslaan.
-
-**Q: Kan ik meerdere resize‑operaties achter elkaar uitvoeren?**  
-A: Hoewel je `resize` meerdere keren kunt aanroepen, is het efficiënter om de uiteindelijke afmetingen te berekenen en één keer te schalen.
+### Q8: Kan ik meerdere resize‑operaties achter elkaar uitvoeren?
+A8: Hoewel je `resize` meerdere keren kunt aanroepen, is het efficiënter om de uiteindelijke afmetingen te berekenen en één keer te schalen.
 
 ---
 

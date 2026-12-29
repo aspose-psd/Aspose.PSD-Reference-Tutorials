@@ -244,21 +244,19 @@ Gradienty radialne dodają głębi i uwagi projektom, sprawiając, że elementy 
 **Q:** Gdzie mogę kupić licencję na Aspose.PSD for Java?  
 **A:** Odwiedź [stronę zakupu](https://purchase.aspose.com/buy) po informacje o licencjonowaniu.
 
-## Dodatkowe FAQ
-
-**Q:** Czy mogę programowo zmienić kierunek gradientu?  
+**Q: Czy mogę programowo zmienić kierunek gradientu?**  
 **A:** Tak. Użyj metody `GradientOverlayEffect.setAngle(float angle)`, aby ustawić kąt gradientu w stopniach. Dla gradientów radialnych kąt jest ignorowany, ale metoda musi być wywołana.
 
-**Q:** Czy Aspose.PSD obsługuje gradienty radialne?  
+**Q: Czy Aspose.PSD obsługuje gradienty radialne?**  
 **A:** Zdecydowanie. Ustaw styl gradientu na `GradientStyle.Radial` poprzez właściwości `GradientOverlayEffect`.
 
-**Q:** Czy nakładki gradientu są zachowywane przy konwersji PSD do innych formatów (np. PNG)?  
+**Q: Czy nakładki gradientu są zachowywane przy konwersji PSD do innych formatów (np. PNG)?**  
 **A:** Gdy rasteryzujesz PSD (np. zapisując jako PNG), wizualny rezultat nakładki gradientu jest zachowany, ale sam efekt staje się częścią danych pikseli.
 
-**Q:** Jak usunąć nakładkę gradientu z warstwy?  
+**Q: Jak usunąć nakładkę gradientu z warstwy?**  
 **A:** Pobierz `BlendingOptions` warstwy, znajdź `GradientOverlayEffect` w kolekcji `Effects` i usuń go przy pomocy `remove(effect)`.
 
-**Q:** Czy można animować zmiany gradientu?  
+**Q: Czy można animować zmiany gradientu?**  
 **A:** Chociaż Aspose.PSD nie obsługuje animacji bezpośrednio, możesz wygenerować sekwencję plików PSD z różnymi parametrami gradientu, a następnie połączyć je w wideo lub GIF przy użyciu innej biblioteki.
 
 ## Podsumowanie

@@ -175,8 +175,6 @@ A: **[Aspose.PSD 구매 페이지](https://purchase.aspose.com/buy)**에서 구�
 **Q: 무료 체험 버전이 있나요?**  
 A: 예, 무료 체험 버전은 **[Aspose.PSD 릴리스 페이지](https://releases.aspose.com/)**에서 확인할 수 있습니다.
 
-## 추가 FAQ (새로운)
-
 **Q: 이진화 과정이 이미지 메타데이터에 영향을 줍니까?**  
 A: 아니요. 별도로 수정하지 않는 한 Aspose.PSD는 출력 JPEG를 저장할 때 EXIF 및 XMP 메타데이터를 그대로 보존합니다.
 

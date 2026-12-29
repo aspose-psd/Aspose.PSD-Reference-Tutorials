@@ -169,21 +169,19 @@ A: Chắc chắn. Bạn có thể xâu chuỗi các bộ lọc bằng cách gọ
 ### Câu hỏi 5: Tôi có thể tìm hỗ trợ cho các câu hỏi liên quan đến Aspose.PSD ở đâu?
 A: Truy cập [diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) để nhận trợ giúp từ cộng đồng, hoặc mở ticket hỗ trợ qua cổng Aspose để nhận sự giúp đỡ trực tiếp từ đội ngũ sản phẩm.
 
-## Câu hỏi thường gặp (Bổ sung)
-
-**Q: Việc chuyển đổi PSD sang GIF có bảo toàn độ trong suốt của lớp không?**  
+### Việc chuyển đổi PSD sang GIF có bảo toàn độ trong suốt của lớp không?
 A: Định dạng GIF hỗ trợ độ trong suốt nhị phân. Các lớp chứa pixel trong suốt sẽ được hợp nhất thành một lớp trong suốt duy nhất trong GIF đầu ra, bảo toàn ý định hiển thị.
 
-**Q: Tôi có thể kiểm soát bảng màu của GIF kết quả không?**  
+### Tôi có thể kiểm soát bảng màu của GIF kết quả không?
 A: Có — sử dụng `GifOptions` để chỉ định độ sâu màu mong muốn (ví dụ: 8‑bit) hoặc cung cấp một bảng màu tùy chỉnh trước khi lưu.
 
-**Q: Có thể xử lý hàng loạt nhiều tệp PSD không?**  
+### Có thể xử lý hàng loạt nhiều tệp PSD không?
 A: Hoàn toàn có thể. Đặt mã trong một vòng lặp duyệt qua thư mục chứa các tệp PSD, áp dụng cùng một cài đặt bộ lọc cho mỗi tệp một cách tự động.
 
-**Q: Những lưu ý về hiệu năng tôi cần ghi nhớ là gì?**  
+### Những lưu ý về hiệu năng tôi cần ghi nhớ là gì?
 A: Các tệp PSD lớn tiêu tốn nhiều bộ nhớ. Hủy bỏ các đối tượng `Image` kịp thời (`image.dispose()`) khi xử lý nhiều tệp, và cân nhắc sử dụng API streaming cho các tệp lớn hơn 200 MB để tránh lỗi OutOfMemory.
 
-**Q: Aspose.PSD có hỗ trợ ảnh độ phân giải cao không?**  
+### Aspose.PSD có hỗ trợ ảnh độ phân giải cao không?
 A: Có — Aspose.PSD có thể xử lý ảnh lên tới 10.000 × 10.000 pixel, thực hiện hiệu quả mà không cần tải toàn bộ tệp vào bộ nhớ.
 
 ---

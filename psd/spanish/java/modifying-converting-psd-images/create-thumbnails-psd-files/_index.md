@@ -174,22 +174,20 @@ No, Aspose.PSD funciona de forma independiente de Photoshop.
 ### ¿Dónde puedo encontrar más información sobre Aspose.PSD?
 Puedes consultar la [documentación de Aspose.PSD](https://reference.aspose.com/psd/java/) para obtener más detalles, tutoriales y recursos.
 
-## Frequently Asked Questions
+### ¿Cómo extraigo miniaturas de un PSD protegido con contraseña?
+Carga el PSD con la sobrecarga adecuada de `Image.load` que acepta un parámetro de contraseña.
 
-**P: ¿Cómo extraigo miniaturas de un PSD protegido con contraseña?**  
-R: Carga el PSD con la sobrecarga adecuada de `Image.load` que acepta un parámetro de contraseña.
+### ¿Puedo generar miniaturas en PNG en lugar de BMP?
+Por supuesto. Cambia la extensión del archivo en el método `save` y Aspose.PSD se encargará de la conversión.
 
-**P: ¿Puedo generar miniaturas en PNG en lugar de BMP?**  
-R: Por supuesto. Cambia la extensión del archivo en el método `save` y Aspose.PSD se encargará de la conversión.
+### ¿Existe una forma de procesar por lotes varios archivos PSD?
+Envuelve el código dentro de un bucle que itere sobre un directorio de archivos PSD, reutilizando la misma lógica de extracción para cada archivo.
 
-**P: ¿Existe una forma de procesar por lotes varios archivos PSD?**  
-R: Envuelve el código dentro de un bucle que itere sobre un directorio de archivos PSD, reutilizando la misma lógica de extracción para cada archivo.
+### ¿Qué versión de Java se requiere?
+Aspose.PSD es compatible con Java 8 y posteriores. Se recomienda usar el JDK más reciente para obtener mejor rendimiento y seguridad.
 
-**P: ¿Qué versión de Java se requiere?**  
-R: Aspose.PSD es compatible con Java 8 y posteriores. Se recomienda usar el JDK más reciente para obtener mejor rendimiento y seguridad.
-
-**P: ¿La biblioteca maneja archivos PSD grandes de manera eficiente?**  
-R: Sí, Aspose.PSD utiliza carga diferida y gestión de memoria optimizada para trabajar con archivos grandes sin agotar el espacio del heap.
+### ¿La biblioteca maneja archivos PSD grandes de manera eficiente?
+Sí, Aspose.PSD utiliza carga diferida y gestión de memoria optimizada para trabajar con archivos grandes sin agotar el espacio del heap.
 
 ---
 

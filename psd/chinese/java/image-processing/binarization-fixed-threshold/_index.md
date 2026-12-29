@@ -172,8 +172,6 @@ A: 您可以在 **[Aspose.PSD purchase page](https://purchase.aspose.com/buy)** 
 **Q: 是否有免费试用版？**  
 A: 有，您可以通过免费试用版 **[Aspose.PSD releases page](https://releases.aspose.com/)** 探索 Aspose.PSD 的功能。
 
-## 附加常见问答（新）
-
 **Q: 二值化过程会影响图像元数据吗？**  
 A: 不会。除非您显式修改，否则 Aspose.PSD 在保存输出 JPEG 时会保留 EXIF 和 XMP 元数据。
 

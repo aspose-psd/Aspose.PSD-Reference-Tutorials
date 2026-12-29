@@ -185,19 +185,17 @@ A4: 您可於 [Aspose.PSD 購買頁面](https://purchase.aspose.com/buy) 購買�
 **Q5: 是否提供 Aspose.PSD for Java 的臨時授權？**  
 A5: 有，您可從 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-## 其他常見問與答
+**Q6: 我可以繪製除矩形外的其他形狀嗎？**  
+A6: 可以，`Graphics` 類別亦支援繪製橢圓、直線，以及透過 `drawPath` 方法的自訂路徑。
 
-**Q: 我可以繪製除矩形外的其他形狀嗎？**  
-A: 可以，`Graphics` 類別亦支援繪製橢圓、直線，以及透過 `drawPath` 方法的自訂路徑。
+**Q7: Aspose.PSD 是否支援繪製形狀的透明度？**  
+A7: 當然支援；您可使用帶有 ARGB 顏色的 `SolidBrush` 來加入 alpha 透明度，實現半透明覆蓋層。
 
-**Q: Aspose.PSD 是否支援繪製形狀的透明度？**  
-A: 當然支援；您可使用帶有 ARGB 顏色的 `SolidBrush` 來加入 alpha 透明度，實現半透明覆蓋層。
+**Q8: 是否可以編輯圖層的透明度？**  
+A8: 可以，每個 `Layer` 物件都有 `setOpacity` 方法，可接受 0 至 255 的數值，讓您細緻控制圖層透明度。
 
-**Q: 是否可以編輯圖層的透明度？**  
-A: 可以，每個 `Layer` 物件都有 `setOpacity` 方法，可接受 0 至 255 的數值，讓您細緻控制圖層透明度。
-
-**Q: 我要如何載入既有的 PSD 檔案而不是建立新檔案？**  
-A: 在操作圖層之前，使用 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` 載入檔案。載入的影像會保留所有原始圖層與遮色片。
+**Q9: 我要如何載入既有的 PSD 檔案而不是建立新檔案？**  
+A9: 在操作圖層之前，使用 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` 載入檔案。載入的影像會保留所有原始圖層與遮色片。
 
 ## 結論
 

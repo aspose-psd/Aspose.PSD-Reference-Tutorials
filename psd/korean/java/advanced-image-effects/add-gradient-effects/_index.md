@@ -242,8 +242,6 @@ A: 예, 무료 체험판을 [여기](https://releases.aspose.com/)에서 받을 
 **Q: Aspose.PSD for Java 라이선스는 어디서 구매하나요?**  
 A: 라이선스 정보는 [purchase page](https://purchase.aspose.com/buy)에서 확인하십시오.
 
-## 추가 FAQ
-
 **Q: 프로그래밍 방식으로 그라디언트 방향을 바꿀 수 있나요?**  
 A: 예. `GradientOverlayEffect.setAngle(float angle)` 메서드를 사용해 각도를 설정합니다. 방사형 그라디언트에서는 각도가 무시되지만 메서드 호출은 필요합니다.
 

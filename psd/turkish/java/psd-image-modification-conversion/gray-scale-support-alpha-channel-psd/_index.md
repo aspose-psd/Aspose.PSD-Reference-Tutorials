@@ -109,33 +109,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 | **Dosya bulunamadı hatası** | `dataDir` yolu hatalı veya son slash eksik. | Dizin dizesinin mevcut bir klasöre işaret ettiğini ve doğru ayırıcıları içerdiğini doğrulayın. |
 | **Büyük PSD'lerde bellek yetersizliği** | Çok büyük PSD'lerin yüklenmesi heap'i tüketir. | JVM heap boyutunu artırın (`-Xmx2g`) veya mevcutsa akış (streaming) API'lerini kullanın. |
 
-## Sıkça Sorulan Sorular (Eklendi)
-
-**S: Bir çalıştırmada birden fazla PSD dosyasını PNG'ye dönüştürebilir miyim?**  
-C: Evet, yükleme, seçenek ayarı ve kaydetme kodlarını dosya koleksiyonunuz üzerinde dönen bir döngüye yerleştirmeniz yeterlidir.
-
-**S: Aspose.PSD alfa desteğiyle diğer çıktı formatlarını da destekliyor mu?**  
-C: Kesinlikle – TIFF, BMP ve hatta PDF gibi formatlara da şeffaflığı koruyarak dışa aktarabilirsiniz; ilgili seçenek sınıflarını kullanmanız yeterlidir.
-
-**S: Gri ton dönüşüm algoritmasını değiştirmek mümkün mü?**  
-C: Aspose.PSD, Photoshop'un standart dönüşümünü izler. Özel algoritmalar için, yükleme sonrası piksel verisini manuel olarak manipüle etmeniz gerekir.
-
-**S: PSD dosyamda alfa kanalı yoksa ne olur?**  
-C: PNG şeffaflık olmadan kaydedilir. Gerekirse programatik olarak bir alfa kanalı ekleyebilirsiniz.
-
-**S: Geliştirme sürümleri için lisansa ihtiyacım var mı?**  
-C: Geçici bir lisans değerlendirme sınırlamalarını kaldırır; aksi takdirde ücretsiz deneme sürümü bazı özelliklerde filigran ekler.
-
-## Sonuç
-
-Tebrikler, Aspose.PSD for Java kullanarak bir PSD dosyasından **şeffaf PNG oluşturmayı** başarıyla gerçekleştirdiniz! Bu süreç, Java'da görüntü dosyalarını işleme yeteneğinizi artırmakla kalmaz, aynı zamanda grafik işleme görevlerinde size ekstra bir avantaj sağlar. Artık sanat eserlerinizi iyileştiriyor, uygulamalar için varlıklar hazırlıyor ya da sadece deneme yapıyor olun, bunu gerçekleştirecek araçlara sahipsiniz.
-
----
-
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
 ## SSS
 
 ### Aspose.PSD nedir?
@@ -152,3 +125,28 @@ Evet, Aspose ücretsiz deneme seçeneği sunar; bu bağlantıdan ulaşabilirsini
 
 ### Aspose.PSD sorunları için nereden destek bulabilirim?
 Aspose destek forumundan yardım alabilirsiniz: [Aspose PSD support](https://forum.aspose.com/c/psd/34).
+
+### Bir çalıştırmada birden fazla PSD dosyasını PNG'ye dönüştürebilir miyim?
+Evet, yükleme, seçenek ayarı ve kaydetme kodlarını dosya koleksiyonunuz üzerinde dönen bir döngüye yerleştirmeniz yeterlidir.
+
+### Aspose.PSD alfa desteğiyle diğer çıktı formatlarını da destekliyor mu?
+Kesinlikle – TIFF, BMP ve hatta PDF gibi formatlara da şeffaflığı koruyarak dışa aktarabilirsiniz; ilgili seçenek sınıflarını kullanmanız yeterlidir.
+
+### Gri ton dönüşüm algoritmasını değiştirmek mümkün mü?
+Aspose.PSD, Photoshop'un standart dönüşümünü izler. Özel algoritmalar için, yükleme sonrası piksel verisini manuel olarak manipüle etmeniz gerekir.
+
+### PSD dosyamda alfa kanalı yoksa ne olur?
+PNG şeffaflık olmadan kaydedilir. Gerekirse programatik olarak bir alfa kanalı ekleyebilirsiniz.
+
+### Geliştirme sürümleri için lisansa ihtiyacım var mı?
+Geçici bir lisans değerlendirme sınırlamalarını kaldırır; aksi takdirde ücretsiz deneme sürümü bazı özelliklerde filigran ekler.
+
+## Sonuç
+
+Tebrikler, Aspose.PSD for Java kullanarak bir PSD dosyasından **şeffaf PNG oluşturmayı** başarıyla gerçekleştirdiniz! Bu süreç, Java'da görüntü dosyalarını işleme yeteneğinizi artırmakla kalmaz, aynı zamanda grafik işleme görevlerinde size ekstra bir avantaj sağlar. Artık sanat eserlerinizi iyileştiriyor, uygulamalar için varlıklar hazırlıyor ya da sadece deneme yapıyor olun, bunu gerçekleştirecek araçlara sahipsiniz.
+
+---
+
+**Last Updated:** 2026-03-26  
+**Tested With:** Aspose.PSD 24.12 for Java  
+**Author:** Aspose  

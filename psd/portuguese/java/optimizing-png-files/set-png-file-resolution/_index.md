@@ -100,30 +100,33 @@ Para exploração mais profunda, consulte a oficial [Documentação do Aspose.PS
 ## Perguntas Frequentes
 ### Quais formatos posso converter arquivos PSD usando Aspose.PSD para Java?
 Você pode converter arquivos PSD para formatos como PNG, JPEG, BMP e TIFF.  
+
 ### Preciso de licença para usar Aspose.PSD para Java?
 Sim, embora haja uma versão de avaliação gratuita, uma licença válida é necessária para uso contínuo após a avaliação.  
+
 ### Posso alterar a resolução mais de uma vez em um programa?
 Absolutamente! Você pode criar diferentes instâncias de `PngOptions` para várias configurações de exportação dentro da mesma aplicação.  
+
 ### E se meu arquivo PSD estiver corrompido?
 Aspose.PSD lida com muitos problemas comuns, mas se um arquivo estiver gravemente corrompido, pode não ser carregado. Sempre mantenha um backup.  
+
 ### O Aspose.PSD é adequado para aplicações de alto desempenho?
 Sim, ele foi projetado para lidar com arquivos grandes de forma eficiente e é adequado para tarefas de processamento de imagem intensivas em desempenho.
 
-## Perguntas Frequentes
-**Q: Como eu programaticamente defino um DPI diferente para os eixos horizontal e vertical?**  
-A: Use `new ResolutionSetting(horizontalDpi, verticalDpi)` conforme mostrado no exemplo de opções PNG.  
+### Como eu programaticamente defino um DPI diferente para os eixos horizontal e vertical?
+Use `new ResolutionSetting(horizontalDpi, verticalDpi)` conforme mostrado no exemplo de opções PNG.  
 
-**Q: Posso processar vários arquivos PSD em lote em uma única execução?**  
-A: Sim—envolva as etapas de carregamento, configuração de opções e salvamento dentro de um loop que itere sobre sua coleção de arquivos.  
+### Posso processar vários arquivos PSD em lote em uma única execução?
+Sim—envolva as etapas de carregamento, configuração de opções e salvamento dentro de um loop que itere sobre sua coleção de arquivos.  
 
-**Q: Alterar o DPI afeta o tamanho do arquivo?**  
-A: Normalmente não; DPI é metadado. O tamanho do arquivo só muda se você modificar a compressão ou as dimensões dos pixels.  
+### Alterar o DPI afeta o tamanho do arquivo?
+Normalmente não; DPI é metadado. O tamanho do arquivo só muda se você modificar a compressão ou as dimensões dos pixels.  
 
-**Q: Existe uma maneira de ler o DPI atual de um PNG existente?**  
-A: Carregue o PNG com `Image.load()` e inspecione `image.getResolutionSettings()` (disponível para arquivos PNG).  
+### Existe uma maneira de ler o DPI atual de um PNG existente?
+Carregue o PNG com `Image.load()` e inspecione `image.getResolutionSettings()` (disponível para arquivos PNG).  
 
-**Q: Quais versões do JDK são oficialmente suportadas?**  
-A: Aspose.PSD for Java suporta JDK 8 até JDK 21.  
+### Quais versões do JDK são oficialmente suportadas?
+Aspose.PSD for Java suporta JDK 8 até JDK 21.  
 
 **Última atualização:** 2026-03-18  
 **Testado com:** Aspose.PSD for Java 24.10  

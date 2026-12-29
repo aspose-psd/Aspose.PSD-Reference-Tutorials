@@ -196,16 +196,17 @@ A4: はい、**free trial version** にアクセスできます。[free trial ve
 
 A5: 一時ライセンスを取得するには、**temporary license page** をご覧ください。[temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## よくある質問
+### Q6: リサイズせずにプログラムで PSD ファイルを JPEG に変換するには？
 
-**Q: リサイズせずにプログラムで PSD ファイルを JPEG に変換するには？**  
-A: `Image.load` で PSD をロードし、`image.save("output.jpg", new JpegOptions());` を呼び出します。
+A6: `Image.load` で PSD をロードし、`image.save("output.jpg", new JpegOptions());` を呼び出します。
 
-**Q: リサイズ時に元の DPI を保持できますか？**  
-A: はい、保存する前に `Image` オブジェクトの `Resolution` プロパティを設定できます。
+### Q7: リサイズ時に元の DPI を保持できますか？
 
-**Q: 複数のリサイズ操作を連鎖させることはできますか？**  
-A: `resize` を複数回呼び出すことは可能ですが、最終的な寸法を計算して一度だけリサイズする方が効率的です。
+A7: はい、保存する前に `Image` オブジェクトの `Resolution` プロパティを設定できます。
+
+### Q8: 複数のリサイズ操作を連鎖させることはできますか？
+
+A8: `resize` を複数回呼び出すことは可能ですが、最終的な寸法を計算して一度だけリサイズする方が効率的です。
 
 ---
 

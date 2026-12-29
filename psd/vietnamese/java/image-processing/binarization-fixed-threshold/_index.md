@@ -175,8 +175,6 @@ A: Bạn có thể mua thư viện Aspose.PSD tại **[Aspose.PSD purchase page]
 **Q: Có phiên bản dùng thử miễn phí không?**  
 A: Có, bạn có thể khám phá khả năng của Aspose.PSD với phiên bản dùng thử miễn phí tại **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Câu hỏi thường gặp bổ sung (mới)
-
 **Q: Quá trình nhị phân có ảnh hưởng đến siêu dữ liệu hình ảnh không?**  
 A: Không. Aspose.PSD giữ nguyên siêu dữ liệu EXIF và XMP khi bạn lưu JPEG đầu ra, trừ khi bạn tự ý chỉnh sửa chúng.
 

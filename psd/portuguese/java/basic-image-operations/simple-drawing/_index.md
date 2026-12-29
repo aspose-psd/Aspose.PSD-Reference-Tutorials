@@ -187,19 +187,17 @@ A4: Você pode adquirir uma licença na [Página de Compra do Aspose.PSD](https:
 **Q5: Licenças temporárias estão disponíveis para Aspose.PSD para Java?**  
 A5: Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas frequentes adicionais
+**Q6: Posso desenhar outras formas além de retângulos?**  
+A6: Sim, a classe `Graphics` também suporta desenho de elipses, linhas e caminhos personalizados via o método `drawPath`.
 
-**Q: Posso desenhar outras formas além de retângulos?**  
-A: Sim, a classe `Graphics` também suporta desenho de elipses, linhas e caminhos personalizados via o método `drawPath`.
+**Q7: O Aspose.PSD suporta transparência em formas desenhadas?**  
+A7: Absolutamente; você pode usar `SolidBrush` com uma cor ARGB para incluir transparência alfa, permitindo sobreposições semitransparentes.
 
-**Q: O Aspose.PSD suporta transparência em formas desenhadas?**  
-A: Absolutamente; você pode usar `SolidBrush` com uma cor ARGB para incluir transparência alfa, permitindo sobreposições semitransparentes.
+**Q8: É possível editar a opacidade de uma camada?**  
+A8: Sim, cada objeto `Layer` possui um método `setOpacity` que aceita um valor de 0 a 255, permitindo controle granular da transparência da camada.
 
-**Q: É possível editar a opacidade de uma camada?**  
-A: Sim, cada objeto `Layer` possui um método `setOpacity` que aceita um valor de 0 a 255, permitindo controle granular da transparência da camada.
-
-**Q: Como carregar um arquivo PSD existente em vez de criar um novo?**  
-A: Use `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` antes de manipular camadas. A imagem carregada mantém todas as camadas e máscaras originais.
+**Q9: Como carregar um arquivo PSD existente em vez de criar um novo?**  
+A9: Use `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` antes de manipular camadas. A imagem carregada mantém todas as camadas e máscaras originais.
 
 ## Conclusão
 

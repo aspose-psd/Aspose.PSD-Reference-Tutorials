@@ -194,22 +194,20 @@ Aspose.PSD 是一套 Java 函式庫，讓開發者能在不安裝 Adobe Photosho
 ### 如何取得 Aspose.PSD 的臨時授權？
 您可直接於 Aspose 授權入口申請臨時授權，系統會產生有效期 30 天的金鑰，讓您在不購買正式授權的情況下完整評估功能。試用期結束後，請以永久授權取代臨時金鑰以持續在生產環境使用。前往臨時授權頁面產生金鑰：[temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## 常見問題
+### 我可以使用 graphics 物件僅編輯特定圖層嗎？
+可以。載入 PSD 後，透過 `psdImage.getLayers().get_Item(index)` 取得目標圖層，並將該圖層傳入 `Graphics` 建構子即可。
 
-**Q: 我可以使用 graphics 物件僅編輯特定圖層嗎？**  
-A: 可以。載入 PSD 後，透過 `psdImage.getLayers().get_Item(index)` 取得目標圖層，並將該圖層傳入 `Graphics` 建構子即可。
+### Raw 壓縮方式會影響檔案大小嗎？
+Raw 會以未壓縮方式儲存像素資料，檔案大小會大於使用壓縮的 PSD，但可保證 100 % 的像素忠實度。
 
-**Q: Raw 壓縮方式會影響檔案大小嗎？**  
-A: Raw 會以未壓縮方式儲存像素資料，檔案大小會大於使用壓縮的 PSD，但可保證 100 % 的像素忠實度。
+### 是否能將編輯後的 PSD 匯出為其他格式（例如 PNG）？
+完全可以。編輯完成後，呼叫 `psdImage.save("output.png", new PngOptions())`——這是 **export PSD to PNG** 的標準做法，且可確保無損品質。
 
-**Q: 是否能將編輯後的 PSD 匯出為其他格式（例如 PNG）？**  
-A: 完全可以。編輯完成後，呼叫 `psdImage.save("output.png", new PngOptions())`——這是 **export PSD to PNG** 的標準做法，且可確保無損品質。
+### 需要哪個 Java 版本？
+Aspose.PSD for Java 支援 JDK 8 及以上版本，涵蓋所有長期支援（LTS）版本至 JDK 21。
 
-**Q: 需要哪個 Java 版本？**  
-A: Aspose.PSD for Java 支援 JDK 8 及以上版本，涵蓋所有長期支援（LTS）版本至 JDK 21。
-
-**Q: 處理完畢後如何釋放資源？**  
-A: 呼叫 `psdImage.dispose()`，並關閉任何串流（例如 `ms.close()`），以釋放本機記憶體並避免記憶體洩漏。
+### 處理完畢後如何釋放資源？
+呼叫 `psdImage.dispose()`，並關閉任何串流（例如 `ms.close()`），以釋放本機記憶體並避免記憶體洩漏。
 
 **最後更新：** 2026-08-01  
 **測試環境：** Aspose.PSD for Java（最新版本）  

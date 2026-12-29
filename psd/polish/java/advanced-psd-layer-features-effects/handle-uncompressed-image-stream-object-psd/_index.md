@@ -196,22 +196,20 @@ Oczywiście! Forum wsparcia Aspose zapewnia odpowiedzi od zespołu produktu i sp
 ### Jak mogę uzyskać tymczasową licencję dla Aspose.PSD?
 Możesz poprosić o tymczasową licencję bezpośrednio w portalu licencjonowania Aspose, który generuje klucz ważny przez 30 dni. Umożliwia to ocenę pełnej funkcjonalności Aspose.PSD bez zakupu licencji komercyjnej. Po okresie próbnym należy wymienić klucz tymczasowy na stałą licencję, aby kontynuować używanie biblioteki w produkcji. Odwiedź stronę tymczasowej licencji, aby wygenerować klucz ograniczony czasowo: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Najczęściej zadawane pytania
+### Czy mogę używać obiektu graficznego do edycji tylko jednej konkretnej warstwy?
+Tak. Po wczytaniu PSD pobierz żądaną warstwę za pomocą `psdImage.getLayers().get_Item(index)` i przekaż tę warstwę do konstruktora `Graphics`.
 
-**P: Czy mogę używać obiektu graficznego do edycji tylko jednej konkretnej warstwy?**  
-O: Tak. Po wczytaniu PSD pobierz żądaną warstwę za pomocą `psdImage.getLayers().get_Item(index)` i przekaż tę warstwę do konstruktora `Graphics`.
+### Czy metoda kompresji Raw wpływa na rozmiar pliku?
+Raw przechowuje dane pikseli bez żadnej kompresji, więc wynikowy plik jest większy niż skompresowany PSD, ale zapewnia 100 % wierność pikseli.
 
-**P: Czy metoda kompresji Raw wpływa na rozmiar pliku?**  
-O: Raw przechowuje dane pikseli bez żadnej kompresji, więc wynikowy plik jest większy niż skompresowany PSD, ale zapewnia 100 % wierność pikseli.
+### Czy można wyeksportować edytowany PSD do innego formatu (np. PNG)?
+Absolutnie. Po edycji wywołaj `psdImage.save("output.png", new PngOptions())` — to standardowy sposób **eksportu PSD do PNG** z jakością bezstratną.
 
-**P: Czy można wyeksportować edytowany PSD do innego formatu (np. PNG)?**  
-O: Absolutnie. Po edycji wywołaj `psdImage.save("output.png", new PngOptions())` — to standardowy sposób **eksportu PSD do PNG** z jakością bezstratną.
+### Jaka wersja Javy jest wymagana?
+Aspose.PSD for Java obsługuje JDK 8 i nowsze, w tym wszystkie wersje LTS aż do JDK 21.
 
-**P: Jaka wersja Javy jest wymagana?**  
-O: Aspose.PSD for Java obsługuje JDK 8 i nowsze, w tym wszystkie wersje LTS aż do JDK 21.
-
-**P: Jak zwolnić zasoby po przetworzeniu?**  
-O: Wywołaj `psdImage.dispose()` oraz zamknij wszystkie strumienie (np. `ms.close()`), aby zwolnić pamięć natywną i uniknąć wycieków.
+### Jak zwolnić zasoby po przetworzeniu?
+Wywołaj `psdImage.dispose()` oraz zamknij wszystkie strumienie (np. `ms.close()`), aby zwolnić pamięć natywną i uniknąć wycieków.
 
 ---
 

@@ -206,8 +206,6 @@ A: Látogassa meg az ideiglenes licenc oldalt: [Aspose temporary license page](h
 **Q: Vannak közösségi fórumok az Aspose.PSD támogatásához?**  
 A: Igen, csatlakozzon a beszélgetésekhez az Aspose PSD közösségi fórumon: [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## További gyakran ismételt kérdések
-
 **Q: A PSD PNG‑re konvertálása megőrzi az átlátszóságot?**  
 A: Igen, a PNG export megőrzi a látható rétegek átlátszóságát, és megfelelő esetben alfa csatornával ellátott teljesen összerakott képet hoz létre.
 

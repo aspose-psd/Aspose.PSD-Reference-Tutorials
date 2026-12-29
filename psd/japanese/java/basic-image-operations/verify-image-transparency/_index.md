@@ -141,16 +141,17 @@ A4: Aspose.PSD コミュニティの [サポートフォーラム](https://forum
 
 A5: テスト目的であれば、[こちら](https://purchase.aspose.com/temporary-license/) から一時ライセンスを取得できます。
 
-## よくある質問
+### Q6: 画像全体ではなく特定のレイヤーの透明性をチェックできますか？
 
-**Q: 画像全体ではなく特定のレイヤーの透明性をチェックできますか？**  
-A: はい。`PsdImage.getLayers()` でレイヤーを列挙し、各 `Layer` オブジェクトの `layer.getOpacity()` を呼び出します。
+A6: はい。`PsdImage.getLayers()` でレイヤーを列挙し、各 `Layer` オブジェクトの `layer.getOpacity()` を呼び出します。
 
-**Q: 不透明度の値はレイヤーマスクを考慮しますか？**  
-A: `getImageOpacity()` は合成画像全体の不透明度を返すため、マスクの影響も含まれます。
+### Q7: 不透明度の値はレイヤーマスクを考慮しますか？
 
-**Q: 取得後に不透明度を変更する方法はありますか？**  
-A: もちろん可能です。`image.setImageOpacity(newOpacity)` で新しい不透明度を設定し、ファイルを保存できます。
+A7: `getImageOpacity()` は合成画像全体の不透明度を返すため、マスクの影響も含まれます。
+
+### Q8: 取得後に不透明度を変更する方法はありますか？
+
+A8: もちろん可能です。`image.setImageOpacity(newOpacity)` で新しい不透明度を設定し、ファイルを保存できます。
 
 ---
 

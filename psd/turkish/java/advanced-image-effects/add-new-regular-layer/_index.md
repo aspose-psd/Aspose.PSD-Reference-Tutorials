@@ -217,8 +217,6 @@ A: Geçici lisans sayfasını ziyaret edin [Aspose temporary license page](https
 **Q: Aspose.PSD desteği için topluluk forumları var mı?**  
 A: Evet, Aspose PSD topluluk forumunda tartışmalara katılabilirsiniz [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Ek sıkça sorulan sorular
-
 **Q: PSD'yi PNG'ye dönüştürmek şeffaflığı korur mu?**  
 A: Evet, PNG dışa aktarımı herhangi bir görünür katmandan şeffaflığı korur ve uygun olduğunda alfa kanallı tam bir birleştirilmiş görüntü üretir.
 

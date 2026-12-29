@@ -171,8 +171,6 @@ C: PDF bir render edilmiş görüntü içerir; metin çıkarımı OCR gerektirir
 **S: Şifre korumalı AI dosyalarını nasıl ele alırım?**  
 C: Aspose.PSD şu anda şifreli AI dosyalarını açmaz; işlemden önce şifreyi çözün.
 
-## Sıkça Sorulan Sorular
-
 **S: Ticari projeler için lisansa ihtiyacım var mı?**  
 C: Evet, üretim kullanımı için ücretli bir Aspose.PSD lisansı gereklidir; değerlendirme için ücretsiz deneme mevcuttur.
 

@@ -196,22 +196,20 @@ Absolutamente! O fórum de suporte da Aspose fornece respostas da equipe de prod
 ### Como posso obter uma licença temporária para Aspose.PSD?
 Você pode solicitar uma licença temporária diretamente no portal de licenciamento da Aspose, que fornece uma chave limitada no tempo válida por 30 dias. Isso permite avaliar toda a funcionalidade do Aspose.PSD sem comprar uma licença comercial. Após o período de avaliação, substitua a chave temporária por uma licença permanente para continuar usando a biblioteca em produção. Visite a página de licença temporária para gerar uma chave limitada: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
+### Posso usar o objeto graphics para editar apenas uma camada específica?
+Sim. Após carregar o PSD, recupere a camada desejada via `psdImage.getLayers().get_Item(index)` e passe essa camada ao construtor `Graphics`.
 
-**Q: Posso usar o objeto graphics para editar apenas uma camada específica?**  
-A: Sim. Após carregar o PSD, recupere a camada desejada via `psdImage.getLayers().get_Item(index)` e passe essa camada ao construtor `Graphics`.
+### O método de compressão Raw afeta o tamanho do arquivo?
+Raw armazena os dados de pixel sem compressão, portanto o arquivo resultante é maior que um PSD compactado, mas garante fidelidade de 100 % dos pixels.
 
-**Q: O método de compressão Raw afeta o tamanho do arquivo?**  
-A: Raw armazena os dados de pixel sem compressão, portanto o arquivo resultante é maior que um PSD compactado, mas garante fidelidade de 100 % dos pixels.
+### É possível exportar o PSD editado para outro formato (por exemplo, PNG)?
+Absolutamente. Após a edição, chame `psdImage.save("output.png", new PngOptions())`—este é o modo padrão de **exportar PSD para PNG** com qualidade sem perdas.
 
-**Q: É possível exportar o PSD editado para outro formato (por exemplo, PNG)?**  
-A: Absolutamente. Após a edição, chame `psdImage.save("output.png", new PngOptions())`—este é o modo padrão de **exportar PSD para PNG** com qualidade sem perdas.
+### Qual versão do Java é necessária?
+Aspose.PSD para Java suporta JDK 8 e posteriores, incluindo todas as versões LTS até JDK 21.
 
-**Q: Qual versão do Java é necessária?**  
-A: Aspose.PSD para Java suporta JDK 8 e posteriores, incluindo todas as versões LTS até JDK 21.
-
-**Q: Como liberar recursos após o processamento?**  
-A: Invocar `psdImage.dispose()` e fechar quaisquer streams (por exemplo, `ms.close()`) para liberar memória nativa e evitar vazamentos.
+### Como liberar recursos após o processamento?
+Invocar `psdImage.dispose()` e fechar quaisquer streams (por exemplo, `ms.close()`) para liberar memória nativa e evitar vazamentos.
 
 ---
 

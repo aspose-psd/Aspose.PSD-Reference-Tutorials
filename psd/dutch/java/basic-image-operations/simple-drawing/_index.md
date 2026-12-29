@@ -187,19 +187,17 @@ A4: U kunt een licentie kopen via de [Aspose.PSD Purchase Page](https://purchase
 **Q5: Zijn tijdelijke licenties beschikbaar voor Aspose.PSD voor Java?**  
 A5: Ja, u kunt een tijdelijke licentie verkrijgen via [hier](https://purchase.aspose.com/temporary-license/).
 
-## Aanvullende veelgestelde vragen
+**Q6: Kan ik andere vormen tekenen naast rechthoeken?**  
+A6: Ja, de `Graphics`‑klasse ondersteunt ook het tekenen van ellipsen, lijnen en aangepaste paden via de `drawPath`‑methode.
 
-**Q: Kan ik andere vormen tekenen naast rechthoeken?**  
-A: Ja, de `Graphics`‑klasse ondersteunt ook het tekenen van ellipsen, lijnen en aangepaste paden via de `drawPath`‑methode.
+**Q7: Ondersteunt Aspose.PSD transparantie in getekende vormen?**  
+A7: Absoluut; u kunt `SolidBrush` gebruiken met een ARGB‑kleur om alfatransparantie toe te voegen, waardoor semi‑transparante overlays mogelijk zijn.
 
-**Q: Ondersteunt Aspose.PSD transparantie in getekende vormen?**  
-A: Absoluut; u kunt `SolidBrush` gebruiken met een ARGB‑kleur om alfatransparantie toe te voegen, waardoor semi‑transparante overlays mogelijk zijn.
+**Q8: Is het mogelijk de opacity van een laag te bewerken?**  
+A8: Ja, elk `Layer`‑object heeft een `setOpacity`‑methode die een waarde van 0 tot 255 accepteert, waardoor fijnmazige controle over laagtransparantie mogelijk is.
 
-**Q: Is het mogelijk de opacity van een laag te bewerken?**  
-A: Ja, elk `Layer`‑object heeft een `setOpacity`‑methode die een waarde van 0 tot 255 accepteert, waardoor fijnmazige controle over laagtransparantie mogelijk is.
-
-**Q: Hoe laad ik een bestaand PSD‑bestand in plaats van een nieuw te maken?**  
-A: Gebruik `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` voordat u lagen manipuleert. De geladen afbeelding behoudt alle originele lagen en maskers.
+**Q9: Hoe laad ik een bestaand PSD‑bestand in plaats van een nieuw te maken?**  
+A9: Gebruik `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` voordat u lagen manipuleert. De geladen afbeelding behoudt alle originele lagen en maskers.
 
 ## Conclusie
 

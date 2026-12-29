@@ -175,8 +175,6 @@ A: Je kunt de Aspose.PSD‑bibliotheek aanschaffen via de **[Aspose.PSD aankoopp
 **Q: Is er een gratis proefversie beschikbaar?**  
 A: Ja, je kunt de mogelijkheden van Aspose.PSD verkennen met een gratis proefversie via de **[Aspose.PSD releases pagina](https://releases.aspose.com/)**.
 
-## Aanvullende FAQ (nieuw)
-
 **Q: Heeft het binarisatieproces invloed op afbeeldingsmetadata?**  
 A: Nee. Aspose.PSD behoudt EXIF- en XMP-metadata bij het opslaan van de JPEG‑output, tenzij je deze expliciet wijzigt.
 

@@ -158,40 +158,43 @@ Gefeliciteerd! Je hebt succesvol geleerd hoe je **convert PSD to GIF** kunt uitv
 
 ### Q1: Kan ik deze filters gebruiken voor zwart‑wit‑afbeeldingen?
 
-A: Ja, Gaussian- en Wiener-filters werken even goed op grijstinten, waardoor korrel wordt onderdrukt zonder contrast te verliezen.
+A1: Ja, Gaussian- en Wiener-filters werken even goed op grijstinten, waardoor korrel wordt onderdrukt zonder contrast te verliezen.
 
 ### Q2: Zijn er andere filteropties beschikbaar in Aspose.PSD?
 
-A: Aspose.PSD biedt een reeks filters, waaronder Median, Sharpen en Sobel‑randdetectoren, waardoor je flexibiliteit hebt voor diverse beeldverwerkingsscenario's.
+A2: Aspose.PSD biedt een reeks filters, waaronder Median, Sharpen en Sobel‑randdetectoren, waardoor je flexibiliteit hebt voor diverse beeldverwerkingsscenario's.
 
 ### Q3: Hoe kan ik uitzonderingen afhandelen tijdens beeldverwerking?
 
-A: Plaats je code in try‑catch‑blokken om `IOException`, `UnsupportedFormatException` of `RuntimeException` op te vangen. Gedetailleerde foutinformatie staat in het exceptiebericht, en je kunt de [Aspose.PSD‑documentatie](https://reference.aspose.com/psd/java/) raadplegen voor specifieke foutcodes.
+A3: Plaats je code in try‑catch‑blokken om `IOException`, `UnsupportedFormatException` of `RuntimeException` op te vangen. Gedetailleerde foutinformatie staat in het exceptiebericht, en je kunt de [Aspose.PSD‑documentatie](https://reference.aspose.com/psd/java/) raadplegen voor specifieke foutcodes.
 
 ### Q4: Kan ik meerdere filters opeenvolgend toepassen?
 
-A: Absoluut. Je kunt filters chainen door opeenvolgende filtermethoden aan te roepen op dezelfde `RasterImage`‑instantie, zodat je ruisreductie combineert met verscherping voor aangepaste effecten.
+A4: Absoluut. Je kunt filters chainen door opeenvolgende filtermethoden aan te roepen op dezelfde `RasterImage`‑instantie, zodat je ruisreductie combineert met verscherping voor aangepaste effecten.
 
 ### Q5: Waar kan ik ondersteuning vinden voor vragen over Aspose.PSD?
 
-A: Bezoek het [Aspose.PSD‑forum](https://forum.aspose.com/c/psd/34) voor community‑ondersteuning, of open een support‑ticket via het Aspose‑portaal voor directe hulp van het productteam.
+A5: Bezoek het [Aspose.PSD‑forum](https://forum.aspose.com/c/psd/34) voor community‑ondersteuning, of open een support‑ticket via het Aspose‑portaal voor directe hulp van het productteam.
 
-## Veelgestelde vragen (Aanvullend)
+### Q6: Behoudt het converteren van PSD naar GIF de transparantie van lagen?
 
-**Q: Behoudt het converteren van PSD naar GIF de transparantie van lagen?**  
-A: Het GIF‑formaat ondersteunt binaire transparantie. Lagen met transparante pixels worden samengevoegd tot één transparante laag in de uitvoer‑GIF, waardoor de visuele intentie behouden blijft.
+A6: Het GIF‑formaat ondersteunt binaire transparantie. Lagen met transparante pixels worden samengevoegd tot één transparante laag in de uitvoer‑GIF, waardoor de visuele intentie behouden blijft.
 
-**Q: Kan ik het kleurenpalet van de resulterende GIF controleren?**  
-A: Ja—gebruik `GifOptions` om de gewenste kleurdiepte (bijv. 8‑bit) op te geven of lever een aangepast palet vóór het opslaan.
+### Q7: Kan ik het kleurenpalet van de resulterende GIF controleren?
 
-**Q: Is het mogelijk om meerdere PSD‑bestanden batch‑matig te verwerken?**  
-A: Absoluut. Plaats de code in een lus die over een map met PSD‑bestanden itereren, en pas identieke filterinstellingen programmatic toe op elk bestand.
+A7: Ja—gebruik `GifOptions` om de gewenste kleurdiepte (bijv. 8‑bit) op te geven of lever een aangepast palet vóór het opslaan.
 
-**Q: Welke prestatie‑overwegingen moet ik in gedachten houden?**  
-A: Grote PSD‑bestanden verbruiken meer geheugen. Ruim `Image`‑objecten direct op (`image.dispose()`) wanneer je veel bestanden verwerkt, en overweeg streaming‑API's voor bestanden groter dan 200 MB om OutOfMemory‑fouten te voorkomen.
+### Q8: Is het mogelijk om meerdere PSD‑bestanden batch‑matig te verwerken?
 
-**Q: Ondersteunt Aspose.PSD hoge resoluties?**  
-A: Ja—Aspose.PSD kan afbeeldingen tot 10.000 × 10.000 pixels aan, en verwerkt ze efficiënt zonder het volledige bestand in het geheugen te laden.
+A8: Absoluut. Plaats de code in een lus die over een map met PSD‑bestanden itereren, en pas identieke filterinstellingen programmatic toe op elk bestand.
+
+### Q9: Welke prestatie‑overwegingen moet ik in gedachten houden?
+
+A9: Grote PSD‑bestanden verbruiken meer geheugen. Ruim `Image`‑objecten direct op (`image.dispose()`) wanneer je veel bestanden verwerkt, en overweeg streaming‑API's voor bestanden groter dan 200 MB om OutOfMemory‑fouten te voorkomen.
+
+### Q10: Ondersteunt Aspose.PSD hoge resoluties?
+
+A10: Ja—Aspose.PSD kan afbeeldingen tot 10.000 × 10.000 pixels aan, en verwerkt ze efficiënt zonder het volledige bestand in het geheugen te laden.
 
 ---
 

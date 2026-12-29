@@ -190,16 +190,14 @@ A4: Ya, Anda dapat mengakses **versi percobaan gratis** [versi percobaan gratis]
 ### Q5: Bagaimana saya dapat memperoleh lisensi sementara untuk Aspose.PSD untuk Java?
 A5: Untuk memperoleh lisensi sementara, kunjungi **halaman lisensi sementara** [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara saya secara programatik mengonversi file PSD ke JPEG tanpa mengubah ukuran?
+A6: Muat PSD dengan `Image.load`, lalu panggil `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Bagaimana cara saya secara programatik mengonversi file PSD ke JPEG tanpa mengubah ukuran?**  
-A: Muat PSD dengan `Image.load`, lalu panggil `image.save("output.jpg", new JpegOptions());`.
+### Q7: Apakah memungkinkan mempertahankan DPI asli saat mengubah ukuran?
+A7: Ya, Anda dapat mengatur properti `Resolution` pada objek `Image` sebelum menyimpan.
 
-**Q: Apakah memungkinkan mempertahankan DPI asli saat mengubah ukuran?**  
-A: Ya, Anda dapat mengatur properti `Resolution` pada objek `Image` sebelum menyimpan.
-
-**Q: Bisakah saya menggabungkan beberapa operasi resize?**  
-A: Meskipun Anda dapat memanggil `resize` berkali‑kali, lebih efisien menghitung dimensi akhir dan melakukan resize sekali saja.
+### Q8: Bisakah saya menggabungkan beberapa operasi resize?
+A8: Meskipun Anda dapat memanggil `resize` berkali‑kali, lebih efisien menghitung dimensi akhir dan melakukan resize sekali saja.
 
 ---
 

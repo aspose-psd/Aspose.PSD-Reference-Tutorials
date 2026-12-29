@@ -172,8 +172,6 @@ A: Aspose.PSD ライブラリは **[Aspose.PSD purchase page](https://purchase.a
 **Q: 無料トライアル版は利用できますか？**  
 A: はい、無料トライアル版で Aspose.PSD の機能を試すことができます。**[Aspose.PSD releases page](https://releases.aspose.com/)**
 
-## 追加FAQ（新規）
-
 **Q: 二値化プロセスは画像メタデータに影響しますか？**  
 A: いいえ。特に変更しない限り、Aspose.PSD は出力 JPEG を保存する際に EXIF および XMP メタデータを保持します。
 

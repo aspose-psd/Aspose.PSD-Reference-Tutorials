@@ -144,16 +144,17 @@ A4: Junte‑se à comunidade Aspose.PSD no [fórum de suporte](https://forum.asp
 
 A5: Se você estiver testando a biblioteca, pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
+### Q6: Posso verificar a transparência de uma camada específica em vez da imagem inteira?
 
-**Q: Posso verificar a transparência de uma camada específica em vez da imagem inteira?**  
-A: Sim. Use `PsdImage.getLayers()` para iterar as camadas e chamar `layer.getOpacity()` em cada objeto `Layer`.
+A6: Sim. Use `PsdImage.getLayers()` para iterar as camadas e chamar `layer.getOpacity()` em cada objeto `Layer`.
 
-**Q: O valor de opacidade considera máscaras de camada?**  
-A: O método `getImageOpacity()` retorna a opacidade geral da imagem, que inclui o efeito das máscaras aplicadas à imagem composta.
+### Q7: O valor de opacidade considera máscaras de camada?
 
-**Q: Existe uma maneira de modificar a opacidade após verificá‑la?**  
-A: Absolutamente. Você pode definir uma nova opacidade com `image.setImageOpacity(newOpacity)` e então salvar o arquivo.
+A7: O método `getImageOpacity()` retorna a opacidade geral da imagem, que inclui o efeito das máscaras aplicadas à imagem composta.
+
+### Q8: Existe uma maneira de modificar a opacidade após verificá‑la?
+
+A8: Absolutamente. Você pode definir uma nova opacidade com `image.setImageOpacity(newOpacity)` e então salvar o arquivo.
 
 ---
 

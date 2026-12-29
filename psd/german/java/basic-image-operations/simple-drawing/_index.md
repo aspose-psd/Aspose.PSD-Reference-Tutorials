@@ -187,19 +187,17 @@ A4: Sie können eine Lizenz über die [Aspose.PSD Purchase Page](https://purchas
 **Q5: Gibt es temporäre Lizenzen für Aspose.PSD für Java?**  
 A5: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## Weitere häufig gestellte Fragen
+**Q6: Kann ich neben Rechtecken auch andere Formen zeichnen?**  
+A6: Ja, die Klasse `Graphics` unterstützt ebenfalls das Zeichnen von Ellipsen, Linien und benutzerdefinierten Pfaden über die Methode `drawPath`.
 
-**Q: Kann ich neben Rechtecken auch andere Formen zeichnen?**  
-A: Ja, die Klasse `Graphics` unterstützt ebenfalls das Zeichnen von Ellipsen, Linien und benutzerdefinierten Pfaden über die Methode `drawPath`.
+**Q7: Unterstützt Aspose.PSD Transparenz bei gezeichneten Formen?**  
+A7: Absolut; Sie können `SolidBrush` mit einer ARGB‑Farbe verwenden, um Alpha‑Transparenz einzuschließen und halbtransparente Overlays zu ermöglichen.
 
-**Q: Unterstützt Aspose.PSD Transparenz bei gezeichneten Formen?**  
-A: Absolut; Sie können `SolidBrush` mit einer ARGB‑Farbe verwenden, um Alpha‑Transparenz einzuschließen und halbtransparente Overlays zu ermöglichen.
+**Q8: Ist es möglich, die Deckkraft einer Ebene zu bearbeiten?**  
+A8: Ja, jedes `Layer`‑Objekt verfügt über eine `setOpacity`‑Methode, die einen Wert von 0 bis 255 akzeptiert und eine feine Steuerung der Ebenentransparenz ermöglicht.
 
-**Q: Ist es möglich, die Deckkraft einer Ebene zu bearbeiten?**  
-A: Ja, jedes `Layer`‑Objekt verfügt über eine `setOpacity`‑Methode, die einen Wert von 0 bis 255 akzeptiert und eine feine Steuerung der Ebenentransparenz ermöglicht.
-
-**Q: Wie lade ich eine vorhandene PSD‑Datei, anstatt eine neue zu erstellen?**  
-A: Verwenden Sie `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` bevor Sie Ebenen manipulieren. Das geladene Bild behält alle ursprünglichen Ebenen und Masken bei.
+**Q9: Wie lade ich eine vorhandene PSD‑Datei, anstatt eine neue zu erstellen?**  
+A9: Verwenden Sie `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` bevor Sie Ebenen manipulieren. Das geladene Bild behält alle ursprünglichen Ebenen und Masken bei.
 
 ## Fazit
 

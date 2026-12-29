@@ -120,36 +120,37 @@ if (opacity == 0) {
 
 ## 常见问题
 
-### Q1：我可以将 Aspose.PSD for Java 与其他 Java 库一起使用吗？
+### Q1: 我可以将 Aspose.PSD for Java 与其他 Java 库一起使用吗？
 
 A1: 是的，Aspose.PSD for Java 设计为可与其他 Java 库无缝协作，为您的项目提供灵活性。
 
-### Q2：是否提供免费试用？
+### Q2: 是否提供免费试用？
 
 A2: 是的，您可以通过免费试用探索 Aspose.PSD for Java。访问[此链接](https://releases.aspose.com/)开始使用。
 
-### Q3：在哪里可以找到详细文档？
+### Q3: 在哪里可以找到详细文档？
 
 A3: 请参阅[文档](https://reference.aspose.com/psd/java/)获取关于使用 Aspose.PSD for Java 的完整信息。
 
-### Q4：如何获取支持？
+### Q4: 如何获取支持？
 
 A4: 加入 Aspose.PSD 社区的[支持论坛](https://forum.aspose.com/c/psd/34)，寻求帮助并与其他开发者交流。
 
-### Q5：测试是否需要临时许可证？
+### Q5: 测试是否需要临时许可证？
 
 A5: 如果您正在测试库，可以在[此处](https://purchase.aspose.com/temporary-license/)获取临时许可证。
 
-## 常见问答
+### Q6: 我可以检查特定图层的透明度而不是整个图像吗？
 
-**问：我可以检查特定图层的透明度而不是整个图像吗？**  
-**答：** 可以。使用 `PsdImage.getLayers()` 遍历图层，并对每个 `Layer` 对象调用 `layer.getOpacity()`。
+A6: 可以。使用 `PsdImage.getLayers()` 遍历图层，并对每个 `Layer` 对象调用 `layer.getOpacity()`。
 
-**问：透明度值是否考虑图层蒙版？**  
-**答：** `getImageOpacity()` 方法返回整体图像透明度，已包括应用于合成图像的蒙版效果。
+### Q7: 透明度值是否考虑图层蒙版？
 
-**问：检查后是否可以修改透明度？**  
-**答：** 当然。可以使用 `image.setImageOpacity(newOpacity)` 设置新透明度，然后保存文件。
+A7: `getImageOpacity()` 方法返回整体图像透明度，已包括应用于合成图像的蒙版效果。
+
+### Q8: 检查后是否可以修改透明度？
+
+A8: 当然。可以使用 `image.setImageOpacity(newOpacity)` 设置新透明度，然后保存文件。
 
 ---
 
