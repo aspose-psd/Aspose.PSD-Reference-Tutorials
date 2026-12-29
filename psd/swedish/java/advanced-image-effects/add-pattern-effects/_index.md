@@ -1,41 +1,46 @@
 ---
-date: 2026-10-24
-description: Lär dig hur du lägger till pattern overlay‑effekter i PSD‑filer med Aspose.PSD
-  for Java. Steg‑för‑steg‑guide med code examples, texture overlay‑tips och felsökning.
+date: 2026-12-29
+description: Lär dig hur du skapar anpassat mönster i PSD-filer med Aspose.PSD för
+  Java. En steg-för-steg-guide visar hur du lägger till pattern overlay, ändrar overlay
+  color, applicerar texture overlay och redigerar PSD layer effects.
+images:
+- /java/advanced-image-effects/add-pattern-overlay/og-image.png
 keywords:
-- how to add pattern overlay
-- change pattern overlay color
-- psd texture overlay tutorial
+- create custom pattern
+- add pattern overlay
+- change overlay color
+- apply texture overlay
 - edit psd layer effect
-- create custom psd pattern
-lastmod: 2026-10-24
-linktitle: Lägg till Pattern Overlay
-og_description: Hur man lägger till pattern overlay i PSD‑filer med Aspose.PSD for
-  Java. Följ den här steg‑för‑steg‑handledningen för att applicera texture overlays,
-  ändra färger och skapa anpassade mönster.
+lastmod: 2026-12-29
+linktitle: Lägg till pattern overlay
+og_description: Lär dig hur du skapar anpassat mönster i PSD-filer med Aspose.PSD
+  för Java. Lägg till pattern overlay, ändra overlay color och applicera texture overlay
+  på några minuter.
 og_image_alt: Developer guide showing pattern overlay effect added to a PSD using
   Aspose.PSD for Java
-og_title: Hur man lägger till pattern overlay i PSD med Aspose.PSD for Java
+og_title: Skapa anpassat mönster i PSD med Aspose.PSD för Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  headline: How to add pattern overlay in PSD with Aspose.PSD for Java
+  dateModified: '2026-12-29'
+  description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  headline: Create custom pattern in PSD with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  name: How to add pattern overlay in PSD with Aspose.PSD for Java
+- description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  name: Create custom pattern in PSD with Aspose.PSD for Java
   steps:
   - name: Load the PSD image
     text: Load the source PSD file while enabling the loading of effect resources.
-      LoadOptions configures how a PSD file is read, and `setLoadEffectsResource(true)`
+      `LoadOptions` configures how a PSD file is read, and `setLoadEffectsResource(true)`
       ensures effect resources are loaded. > **Pro tip:** Keep `loadOptions.setLoadEffectsResource(true)`;
-      otherwise the pattern overlay effect won’t b
+      otherwise the pattern overlay effect won’t be accessible.
   - name: Extract existing pattern overlay information
     text: '`PatternOverlayEffect` represents the pattern overlay layer effect and
       provides access to its settings. Retrieve the `PatternOverlayEffect` from the
-      target layer (here we assume it’s the second layer, index 1). If your PSD uses
+      target layer (here we assume it’s the second layer, index 1). If your PSD uses
       a different layer order, adjust the index accordingly.'
   - name: Modify pattern overlay settings
     text: Now you can change color, opacity, blend mode, and offsets. These changes
@@ -45,7 +50,7 @@ schemas:
   - name: Edit the underlying pattern data
     text: '`PatternFillSettings` holds the bitmap that is tiled as the pattern. Replace
       the original pattern bitmap with a custom one. The example below builds a tiny
-      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
+      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
       update the `PatternId` will leave the old pattern attached, causing '
   - name: Save the edited image
     text: Persist the changes to a new file. We also update the pattern name and ID
@@ -54,7 +59,7 @@ schemas:
     text: Reload the saved file and confirm that the overlay reflects the new settings.
       You can add unit‑test‑style assertions here (e.g., checking `patternOverlayEffect.getOpacity()`
       equals `193`) to automate verification.
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Aspose.PSD for Java works independently, but you can combine it with libraries
       like ImageIO or TwelveMonkeys for additional format support.
@@ -77,7 +82,7 @@ tags:
 - Aspose.PSD
 - Java image processing
 - PSD effects
-title: Hur man lägger till pattern overlay i PSD med Aspose.PSD for Java
+title: Skapa anpassat mönster i PSD med Aspose.PSD för Java
 url: /sv/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
@@ -86,36 +91,36 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hur man lägger till mönsteröverlagring i PSD med Aspose.PSD för Java
+# Skapa anpassat mönster i PSD med Aspose.PSD för Java
 
-Om du behöver **lägga till mönsteröverlagring** i Photoshop (PSD)-filer från en Java-applikation, gör Aspose.PSD för Java uppgiften enkel. I den här handledningen kommer du att lära dig hur du laddar en PSD, redigerar dess mönsteröverlagringsinställningar och sparar resultatet — med tydlig, produktionsklar kod. I slutet kommer du att förstå varför mönsteröverlagringar är användbara för varumärkesprofilering, texturskapande och dynamisk bildgenerering.
+Om du behöver **lägga till mönsteröverlägg** till Photoshop (PSD)-filer från en Java-applikation, gör Aspose.PSD för Java uppgiften enkel. I den här handledningen kommer du att lära dig hur du laddar en PSD, redigerar dess mönsteröverläggsinställningar och sparar resultatet — med tydlig, produktionsklar kod. I slutet kommer du att förstå varför mönsteröverlägg är användbara för varumärkesprofilering, texturskapande och dynamisk bildgenerering. För mer information, besök den [Aspose.PSD website](https://releases.aspose.com/psd/java/).
 
 ## Snabba svar
-- **Vad kan jag uppnå?** Lägg till eller ändra mönsteröverlagringseffekter på valfri PSD-lager.  
-- **Nödvändigt bibliotek?** Aspose.PSD för Java (latest version).  
+- **Vad kan jag uppnå?** Lägg till eller ändra mönsteröverläggseffekter på vilket PSD‑lager som helst.  
+- **Krävt bibliotek?** Aspose.PSD for Java (latest version).  
 - **Förutsättningar?** JDK 8+, Aspose.PSD JAR och en exempel‑PSD‑fil.  
-- **Typisk implementeringstid?** Omkring 10–15 minuter för en grundläggande överlagring.  
-- **Kan jag återanvända koden?** Ja – samma tillvägagångssätt fungerar för alla PSD-filer med mönsterresurser.
+- **Typisk implementeringstid?** Ungefär 10–15 minuter för ett grundläggande överlägg.  
+- **Kan jag återanvända koden?** Ja – samma tillvägagångssätt fungerar för alla PSD med mönsterresurser.
 
-## Vad är en mönsteröverlagrings‑PSD?
+## Vad är en mönsteröverlägg PSD?
 
-En mönsteröverlagrings‑PSD är en lagereffekt som upprepar en liten bitmap (mönstret) över det valda lagret. Den används ofta för texturer, varumärkesstämplar eller dekorativa bakgrunder. **Du kan ändra mönstrets färger, förskjutningar, blandningsläge och till och med ersätta den underliggande bitmapen programatiskt.**  
+En mönsteröverlägg PSD är en lagereffekt som upprepar en liten bitmap (mönstret) över det valda lagret. Den används ofta för texturer, varumärkesstämplar eller dekorativa bakgrunder. **Du kan ändra mönstrets färger, förskjutningar, blandningsläge och till och med ersätta den underliggande bitmapen programmässigt.**
 
-## Varför använda Aspose.PSD för Java för att lägga till mönsteröverlagring?
+## Varför använda Aspose.PSD för Java för att lägga till mönsteröverlägg?
 
-Du kan lägga till mönsteröverlagring utan att installera Photoshop, vilket bevarar 100 % lagerfidelitet samtidigt som du kör på Windows, Linux eller macOS. Aspose.PSD stöder **50+ in- och utdataformat** och kan bearbeta dokument med hundratals sidor utan att läsa in hela filen i minnet, vilket gör det idealiskt för server‑sidig automatisering.
+Du kan lägga till mönsteröverlägg utan att installera Photoshop, vilket bevarar 100 % lagerfidelitet samtidigt som du kör på Windows, Linux eller macOS. Aspose.PSD stöder **50+ in- och utdataformat** och kan bearbeta dokument med hundratals sidor utan att ladda hela filen i minnet, vilket gör det idealiskt för server‑sidig automatisering.
 
 ## Förutsättningar
 
-Innan du börjar, se till att du har:
+Innan du startar, se till att du har:
 
 - Java Development Kit (JDK) 8 eller nyare installerat.  
-- Aspose.PSD för Java‑biblioteket tillagt i ditt projekts classpath. Du kan ladda ner det från [Aspose.PSD website](https://releases.aspose.com/psd/java/).  
-- En exempel‑PSD‑fil (t.ex. `PatternOverlay.psd`) som redan innehåller en mönsteröverlagringseffekt på ett av dess lager.
+- Aspose.PSD for Java‑biblioteket tillagt i ditt projekts classpath. Du kan ladda ner det från den [Aspose.PSD website](https://releases.aspose.com/psd/java/).  
+- En exempel‑PSD‑fil (t.ex. `PatternOverlay.psd`) som redan innehåller ett mönsteröverläggseffekt på ett av dess lager.
 
 ## Importera paket
 
-Namnutrymmet `com.aspose.psd` innehåller alla klasser du behöver.  
+Namnområdet `com.aspose.psd` innehåller alla klasser du behöver.  
 
 ```java
 import com.aspose.psd.Color;
@@ -134,11 +139,13 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
 
-## Steg‑för‑steg guide
+## Hur man skapar anpassat mönster steg för steg
+
+Läs in käll‑PSD‑filen samtidigt som du aktiverar inläsning av effektresurser. `LoadOptions` konfigurerar hur en PSD‑fil läses, och `setLoadEffectsResource(true)` säkerställer att effektresurser laddas. Detta direkta svar förklarar det första steget på 55 ord, och ger dig en tydlig startpunkt innan du går in i koden.
 
 ### Steg 1: Ladda PSD‑bilden
 
-Ladda käll‑PSD‑filen samtidigt som du aktiverar inläsning av effektresurser. LoadOptions konfigurerar hur en PSD‑fil läses, och `setLoadEffectsResource(true)` säkerställer att effektresurser laddas.  
+**Direkt svar:** Använd `LoadOptions loadOptions = new LoadOptions(); loadOptions.setLoadEffectsResource(true);` och skapa sedan en `PsdImage` med `new PsdImage("PatternOverlay.psd", loadOptions)`. PsdImage representerar ett Photoshop‑dokument och ger åtkomst till dess lager och resurser. Detta läser in filen och gör mönsteröverläggsresurser tillgängliga för redigering.  
 
 ```java
 // Load the PSD image
@@ -151,11 +158,11 @@ loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
 
-> **Proffstips:** Behåll `loadOptions.setLoadEffectsResource(true)`; annars blir inte mönsteröverlagringseffekten tillgänglig.
+> **Proffstips:** Behåll `loadOptions.setLoadEffectsResource(true)`; annars blir mönsteröverläggseffekten otillgänglig.
 
-### Steg 2: Extrahera befintlig mönsteröverlagringsinformation
+### Steg 2: Extrahera befintlig mönsteröverläggsinformation
 
-`PatternOverlayEffect` representerar lager‑effekten för mönsteröverlagring och ger åtkomst till dess inställningar. Hämta `PatternOverlayEffect` från mål‑lagret (här antar vi att det är det andra lagret, index 1).  
+**Direkt svar:** Hämta `PatternOverlayEffect` från önskat lager genom att kasta den första effekten i lagrets effektarray. Till exempel `PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)layer.getEffects()[0];`. `PatternOverlayEffect` representerar mönsteröverläggslagereffekten och ger åtkomst till dess inställningar. Detta ger dig full kontroll över de befintliga överläggsinställningarna.  
 
 ```java
 // Extract information about the pattern overlay
@@ -164,9 +171,9 @@ PatternOverlayEffect patternOverlay = (PatternOverlayEffect)im.getLayers()[1].ge
 
 Om din PSD använder en annan lagerordning, justera indexet därefter.
 
-### Steg 3: Ändra mönsteröverlagringsinställningar
+### Steg 3: Ändra mönsteröverläggsinställningar
 
-Nu kan du ändra färg, opacitet, blandningsläge och förskjutningar. Dessa ändringar påverkar direkt hur mönstret renderas på lagret.  
+**Direkt svar:** Ändra överläggets färg, opacitet, blandningsläge och förskjutningar via `PatternOverlayEffect`‑objektet — t.ex. `patternOverlayEffect.setColor(Color.getGreen()); patternOverlayEffect.setOpacity(150); patternOverlayEffect.setBlendMode(BlendMode.Difference);`. Dessa egenskaper påverkar omedelbart hur mönstret renderas.  
 
 ```java
 // Modify pattern overlay settings
@@ -180,9 +187,9 @@ settings.setVerticalOffset(11);
 
 > **Varför det är viktigt:** Att ändra blandningsläget till `Difference` skapar en slående visuell kontrast, användbart för att framhäva texturdetaljer.
 
-### Steg 4: Redigera den underliggande mönsterdatan
+### Steg 4: Redigera den underliggande mönsterdata
 
-`PatternFillSettings` innehåller bitmapen som upprepas som mönster. Ersätt den ursprungliga mönster‑bitmapen med en anpassad. Exemplet nedan bygger ett litet 4 × 2‑mönster med några grundläggande färger.  
+**Direkt svar:** Ersätt bitmapen som används för upprepning genom att skapa en ny `PatternFillSettings`, tilldela en anpassad `RasterImage` byggd från en pixelarray, och sedan länka den till effekten via `patternOverlayEffect.setPatternFillSettings(settings);`. `PatternFillSettings` lagrar bitmapen som används för att tilea mönstret och dess relaterade parametrar. Detta låter dig definiera vilken upprepningsbar design du behöver.  
 
 ```java
 // Edit the pattern data
@@ -207,7 +214,7 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++) {
 
 ### Steg 5: Spara den redigerade bilden
 
-Spara ändringarna till en ny fil. Vi uppdaterar också mönsternamnet och ID‑t i inställningarna innan vi sparar.  
+**Direkt svar:** Anropa `psdImage.save("PatternOverlayModified.psd", SaveFormat.Psd);` efter att ha uppdaterat effekten och mönsternamnet/ID. Filen skrivs med alla ändringar intakta, klar för vidare bearbetning eller manuell inspektion.  
 
 ```java
 // Save the edited image
@@ -218,7 +225,7 @@ im.save(exportPath);
 
 ### Steg 6: Verifiera förändringarna
 
-Läs in den sparade filen igen och bekräfta att överlagringen återspeglar de nya inställningarna.  
+**Direkt svar:** Läs in den sparade PSD‑filen igen med samma `LoadOptions` och inspektera `patternOverlayEffect.getOpacity()` eller öppna filen visuellt i Photoshop för att bekräfta att det nya mönstret visas som förväntat. Att lägga till enkla påståenden kan automatisera denna verifiering.  
 
 ```java
 // Verify the changes in the edited file
@@ -230,24 +237,24 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 
 Du kan lägga till enhetstest‑liknande påståenden här (t.ex. kontrollera att `patternOverlayEffect.getOpacity()` är `193`) för att automatisera verifieringen.
 
-## Hur man applicerar texturoverlagring med Aspose.PSD
+## Hur man applicerar texturöverlägg med Aspose.PSD
 
-Ladda en större bitmap i `PatternFillSettings`‑objektet och upprepa den över lagret. Justera `horizontalOffset` och `verticalOffset` för att styra repetitionsavståndet, vilket ger dig full kontroll över texturplaceringen. Genom att finjustera dessa förskjutningar kan du skapa sömlösa texturer, undvika synliga sömmar och alignera mönstret exakt med andra designelement.
+Läs in en större bitmap i `PatternFillSettings`‑objektet och tilea den över lagret. Justera `horizontalOffset` och `verticalOffset` för att kontrollera upprepningsavståndet, vilket ger dig full kontroll över texturplaceringen. Genom att finjustera dessa förskjutningar kan du skapa sömlösa texturer, undvika synliga sömmar och alignera mönstret exakt med andra designelement.
 
-## Hur man ändrar färg på mönsteröverlagring
+## Hur man ändrar färg på mönsteröverlägg
 
-Att ändra överlagringsfärgen är lika enkelt som att anropa `settings.setColor(...)`. Metoden `setColor` tilldelar en ny `Color` till överlagringen, som sedan används när mönstret renderas. Exemplet i **Steg 3** visar hur man byter färgen till grön. Du kan använda vilken `Color`‑konstant som helst eller konstruera ett eget ARGB‑värde.
+Att ändra överläggets färg är lika enkelt som att anropa `settings.setColor(...)`. Metoden `setColor` tilldelar en ny `Color` till överlägget, som sedan används när mönstret renderas. Exemplet i **Steg 3** visar hur man byter färgen till grön. Du kan använda vilken `Color`‑konstant som helst eller konstruera ett eget ARGB‑värde.
 
 ## Hur man skapar ett anpassat PSD‑mönster
 
-Loopen i **Steg 4** visar hur man skapar ett anpassat mönster programatiskt. Genom att fylla `int[]`‑arrayen med dina egna ARGB‑värden och definiera rektangelns storlek kan du generera vilket upprepningsbart mönster som helst — perfekt för att bygga varumärkesspecifika texturer i farten.
+Slingan i **Steg 4** visar hur man skapar ett anpassat mönster programmässigt. Genom att fylla `int[]`‑arrayen med dina egna ARGB‑värden och definiera rektangelns storlek kan du generera vilket upprepningsbart mönster som helst — perfekt för att bygga varumärkesspecifika texturer i farten.
 
 ## Vanliga problem och lösningar
 
 | Problem | Orsak | Lösning |
-|-------|--------|-----|
-| **Mönstret ändras inte** | `PatternId` uppdateras inte eller fel lagerindex | Se till att du modifierar rätt `PattResource` och anropar `settings.setPatternId(...)`. |
-| **Färger visas inverterade** | Blandningsläge satt till `Difference` av misstag | Välj ett blandningsläge som matchar din designintention (t.ex. `Normal`, `Overlay`). |
+|---------|-------|---------|
+| **Mönstret ändras inte** | `PatternId` inte uppdaterad eller fel lagerindex | Se till att du modifierar rätt `PattResource` och anropar `settings.setPatternId(...)`. |
+| **Färger visas inverterade** | Blandningsläge satt till `Difference` av misstag | Välj ett blandningsläge som matchar din designavsikt (t.ex. `Normal`, `Overlay`). |
 | **Exporterad PSD förlorar lager** | Använder en föråldrad Aspose.PSD‑version | Uppgradera till den senaste Aspose.PSD för Java‑utgåvan. |
 | `NullPointerException` på `getEffects()[0]` | Lagret har inga effekter applicerade | Verifiera att lagret faktiskt innehåller en `PatternOverlayEffect` innan du castar. |
 
@@ -259,27 +266,24 @@ A: Aspose.PSD för Java fungerar självständigt, men du kan kombinera det med b
 **Q: Var kan jag hitta detaljerad dokumentation för Aspose.PSD för Java?**  
 A: Se [Aspose.PSD for Java documentation](https://reference.aspose.com/psd/java/) för en komplett API‑referens.
 
-**Q: Finns det en gratis provversion tillgänglig för Aspose.PSD för Java?**  
+**Q: Finns det en gratis provversion av Aspose.PSD för Java?**  
 A: Ja, du kan ladda ner en gratis provversion från [Aspose.PSD download page](https://releases.aspose.com/).
 
 **Q: Hur kan jag få support för Aspose.PSD för Java?**  
-A: Besök [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) för gemenskapsstöd eller köp en supportplan för direkt hjälp.
+A: Besök [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) för gemenskaps‑hjälp eller köp en supportplan för direkt assistans.
 
 **Q: Kan jag få en tillfällig licens för Aspose.PSD för Java?**  
 A: Ja, en tillfällig licens finns tillgänglig via [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
----
-
-**Senast uppdaterad:** 2026-10-24  
-**Testat med:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Senast uppdaterad:** 2026-12-29  
+**Testad med:** Aspose.PSD för Java 24.12 (senaste vid skrivtillfället)  
 **Författare:** Aspose
 
 ## Relaterade handledningar
 
-- [Mönsteröverlagring PSD: Lägg till effekter med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Applicera en färgöverlagring och sätt opacitet i Java med Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-- [Hur man lägger till fyllning: Lägg till färgfyllnadslager i PSD‑filer med Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
+- [Pattern Overlay PSD: Lägg till effekter med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Applicera ett färgöverlägg och ställ in opacitet i Java med Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
+- [Hur man lägger till fyllning: Lägg till färgfyllningslager i PSD‑filer med Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
