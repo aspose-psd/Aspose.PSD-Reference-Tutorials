@@ -38,8 +38,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
