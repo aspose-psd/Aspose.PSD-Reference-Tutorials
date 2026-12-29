@@ -146,8 +146,6 @@ image.save();
 
 Właściwość `Source` informuje Aspose.PSD, czy plik wyjściowy jest tymczasowym obszarem roboczym, czy produktem końcowym. Przekazując `false` dla flagi `isTemporary`, zapewniasz, że plik zostanie zapisany trwale w określonej lokalizacji, co czyni go od razu dostępnym dla innych procesów.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Krok 4: Ustaw właściwość Source
 
 Zdefiniuj właściwość source dla instancji PsdOptions, określając plik wyjściowy i czy jest tymczasowy.
@@ -156,13 +154,9 @@ Zdefiniuj właściwość source dla instancji PsdOptions, określając plik wyj�
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Jak utworzyć obraz PSD o określonych wymiarach?
 
 `Image.create` generuje nowe puste płótno przy użyciu podanych wymiarów, stosując opcje skonfigurowane w `PsdOptions`. Ta metoda zwraca obiekt `Image`, który możesz dalej modyfikować, dodawać warstwy lub bezpośrednio zapisać na dysku, gdy płótno jest gotowe.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Krok 5: Utwórz obraz
 
@@ -172,13 +166,9 @@ Utwórz instancję Image i wywołaj metodę Create, przekazując obiekt PsdOptio
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Jak mogę zapisać wygenerowany plik PSD na dysku?
 
 Wywołanie metody `save` na instancji `Image` zapisuje dane obrazu do wcześniej zdefiniowanej ścieżki. Metoda respektuje ustawienia kompresji i zapewnia prawidłowe zamknięcie pliku, co czyni go gotowym do natychmiastowego użycia lub dystrybucji.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Krok 6: Zapisz obraz
 

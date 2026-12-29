@@ -148,8 +148,6 @@ image.save();
 
 La propriété `Source` indique à Aspose.PSD si le fichier de sortie est un espace de travail temporaire ou un produit final. En passant `false` pour le drapeau `isTemporary`, vous vous assurez que le fichier est écrit de façon permanente à l'emplacement que vous avez spécifié, le rendant immédiatement disponible pour d'autres processus.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Étape 4 : Définir la propriété Source
 
 Définissez la propriété source pour l'instance PsdOptions, en spécifiant le fichier de sortie et s'il est temporaire.
@@ -158,13 +156,9 @@ Définissez la propriété source pour l'instance PsdOptions, en spécifiant le 
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Comment créer l'image PSD avec des dimensions spécifiques ?
 
 `Image.create` génère un nouveau canevas vierge en utilisant les dimensions que vous fournissez, en appliquant les options configurées dans `PsdOptions`. Cette méthode renvoie un objet `Image` que vous pouvez manipuler davantage, ajouter des calques, ou enregistrer directement sur le disque une fois le canevas prêt.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Étape 5 : Créer l'image
 
@@ -174,13 +168,9 @@ Créez une instance de Image et appelez la méthode Create en passant l'objet Ps
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Comment enregistrer le fichier PSD généré sur le disque ?
 
 Appeler la méthode `save` sur l'instance `Image` écrit les données de l'image vers le chemin défini précédemment. La méthode respecte les paramètres de compression et garantit que le fichier est correctement fermé, le rendant prêt à être utilisé ou distribué immédiatement.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Étape 6 : Enregistrer l'image
 

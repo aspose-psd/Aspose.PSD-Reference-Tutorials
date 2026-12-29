@@ -200,8 +200,6 @@ im.dispose();
 ## Clean Up Resources
 Finally, we need to ensure that we properly dispose of the image to free up resources.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - It’s always a good practice to dispose of any resources once you’re done. This helps to avoid memory leaks in your applications.
 
 ## Common Issues and Solutions

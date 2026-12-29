@@ -148,8 +148,6 @@ image.save();
 
 A `Source` tulajdonság megmondja az Aspose.PSD‑nek, hogy a kimeneti fájl ideiglenes munkaterület vagy végleges termék-e. Ha a `isTemporary` jelzőnek `false`‑t ad, biztosítja, hogy a fájl véglegesen a megadott helyre legyen írva, így azonnal elérhető más folyamatok számára.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 4. lépés: Source tulajdonság beállítása
 
 Határozza meg a source tulajdonságot a PsdOptions példányhoz, megadva a kimeneti fájlt és hogy ideiglenes-e.
@@ -158,13 +156,9 @@ Határozza meg a source tulajdonságot a PsdOptions példányhoz, megadva a kime
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Hogyan hozok létre PSD képet meghatározott méretekkel?
 
 Az `Image.create` egy új üres vásznat hoz létre a megadott méretekkel, alkalmazva a `PsdOptions`‑ban beállított opciókat. Ez a metódus egy `Image` objektumot ad vissza, amelyet tovább manipulálhat, rétegeket adhat hozzá, vagy közvetlenül lemezre menthet, amint a vászon készen áll.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## 5. lépés: Kép létrehozása
 
@@ -174,13 +168,9 @@ Hozzon létre egy Image példányt, és hívja meg a Create metódust a PsdOptio
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Hogyan menthetem el a generált PSD fájlt lemezre?
 
 A `save` metódus meghívása az `Image` példányon az előzőleg meghatározott útvonalra írja a kép adatokat. A metódus figyelembe veszi a tömörítési beállításokat, és biztosítja, hogy a fájl helyesen legyen lezárva, így azonnal használatra vagy terjesztésre készen áll.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 6. lépés: Kép mentése
 

@@ -204,8 +204,6 @@ im.dispose();
 ## Erőforrások felszabadítása
 Végül biztosítanunk kell, hogy megfelelően elengedjük a képet, hogy felszabadítsuk az erőforrásokat.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Mindig jó gyakorlat minden erőforrást elengedni, miután befejezted a használatukat. Ez segít elkerülni a memória‑szivárgásokat az alkalmazásaidban.
 
 ## Gyakori problémák és megoldások

@@ -204,8 +204,6 @@ im.dispose();
 ## Bersihkan Sumber Daya
 Akhirnya, kami perlu memastikan bahwa gambar dibuang dengan benar untuk membebaskan sumber daya.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Selalu merupakan praktik yang baik untuk membuang sumber daya apa pun setelah selesai. Ini membantu menghindari kebocoran memori dalam aplikasi Anda.
 
 ## Masalah Umum dan Solusinya

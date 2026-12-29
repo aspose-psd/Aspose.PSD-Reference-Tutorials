@@ -203,8 +203,6 @@ im.dispose();
 ## Dọn dẹp tài nguyên
 Cuối cùng, chúng ta cần đảm bảo giải phóng đúng cách hình ảnh để giải phóng tài nguyên.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Luôn là thực hành tốt để giải phóng bất kỳ tài nguyên nào sau khi hoàn thành. Điều này giúp tránh rò rỉ bộ nhớ trong ứng dụng của bạn.
 
 ## Các vấn đề thường gặp và giải pháp

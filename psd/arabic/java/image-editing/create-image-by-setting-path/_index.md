@@ -147,8 +147,6 @@ image.save();
 
 خاصية `Source` تخبر Aspose.PSD ما إذا كان ملف الإخراج مساحة عمل مؤقتة أم منتج نهائي. بتمرير `false` لعلامة `isTemporary`، تضمن كتابة الملف بشكل دائم إلى الموقع الذي حددته، مما يجعله متاحًا فورًا للعمليات الأخرى.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## الخطوة 4: تعيين خاصية Source
 
 حدد خاصية المصدر لكائن PsdOptions، مع تحديد ملف الإخراج وما إذا كان مؤقتًا.
@@ -157,13 +155,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## كيف يمكنني إنشاء صورة PSD بأبعاد محددة؟
 
 `Image.create` يولد قماشًا فارغًا جديدًا باستخدام الأبعاد التي تزوده بها، مع تطبيق الخيارات المكوَّنة في `PsdOptions`. تُعيد هذه الطريقة كائن `Image` يمكنك تعديلها لاحقًا، إضافة طبقات، أو حفظها مباشرةً على القرص بمجرد جاهزية القماش.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## الخطوة 5: إنشاء الصورة
 
@@ -173,13 +167,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## كيف يمكنني حفظ ملف PSD المُولَّد على القرص؟
 
 استدعاء طريقة `save` على كائن `Image` يكتب بيانات الصورة إلى المسار المحدد مسبقًا. تحترم الطريقة إعدادات الضغط وتضمن إغلاق الملف بشكل صحيح، مما يجعله جاهزًا للاستخدام الفوري أو التوزيع.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## الخطوة 6: حفظ الصورة
 

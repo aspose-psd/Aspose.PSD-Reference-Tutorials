@@ -203,8 +203,6 @@ im.dispose();
 ## Liberar recursos
 Finalmente, debemos asegurarnos de disponer correctamente de la imagen para liberar recursos.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Siempre es una buena práctica liberar cualquier recurso una vez que hayas terminado. Esto ayuda a evitar fugas de memoria en tus aplicaciones.
 
 ## Problemas comunes y soluciones

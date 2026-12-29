@@ -187,8 +187,6 @@ im.dispose();
 ## Rensa resurser
 Slutligen måste vi säkerställa att vi korrekt frigör bilden för att frigöra resurser.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Det är alltid en god praxis att frigöra alla resurser när du är klar. Detta hjälper till att undvika minnesläckor i dina applikationer.
 
 ## Vanliga problem och lösningar

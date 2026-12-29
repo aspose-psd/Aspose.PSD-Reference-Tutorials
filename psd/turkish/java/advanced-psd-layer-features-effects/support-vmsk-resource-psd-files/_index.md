@@ -203,8 +203,6 @@ im.dispose();
 ## Kaynakları Temizleme
 Son olarak, görüntüyü düzgün bir şekilde serbest bırakarak kaynakları temizlediğimizden emin olmalıyız.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - İşiniz bittiğinde her zaman kaynakları serbest bırakmak iyi bir uygulamadır. Bu, uygulamalarınızdaki bellek sızıntılarını önlemeye yardımcı olur.
 
 ## Yaygın Sorunlar ve Çözümler

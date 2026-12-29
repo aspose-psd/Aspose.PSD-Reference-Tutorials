@@ -204,8 +204,6 @@ im.dispose();
 ## Vyčištění zdrojů
 Nakonec musíme zajistit, že obrázek řádně uvolníme, aby se uvolnily prostředky.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Vždy je dobré po dokončení uvolnit všechny zdroje. Pomáhá to předcházet únikům paměti ve vašich aplikacích.
 
 ## Časté problémy a řešení

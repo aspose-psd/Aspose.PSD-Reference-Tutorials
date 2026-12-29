@@ -148,8 +148,6 @@ image.save();
 
 `Source` özelliği, Aspose.PSD’ye çıktının geçici bir çalışma alanı mı yoksa nihai bir ürün mü olduğunu bildirir. `isTemporary` bayrağı için `false` göndererek dosyanın belirttiğiniz konuma kalıcı olarak yazılmasını sağlarsınız; böylece diğer süreçler tarafından hemen kullanılabilir.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Adım 4: Source Özelliğini Ayarla
 
 `PsdOptions` örneği için source özelliğini tanımlayın, çıktı dosyasını ve geçici olup olmadığını belirleyin.
@@ -158,13 +156,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Belirli boyutlarla PSD görüntüsü nasıl oluşturulur?
 
 `Image.create` verilen boyutları kullanarak yeni bir boş tuval oluşturur ve `PsdOptions` içinde yapılandırılan ayarları uygular. Bu yöntem, tuval hazır olduğunda katman eklemek, düzenlemek veya doğrudan diske kaydetmek için kullanılabilecek bir `Image` nesnesi döndürür.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Adım 5: Görüntüyü Oluştur
 
@@ -174,13 +168,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Oluşturulan PSD dosyasını diske nasıl kaydederim?
 
 `Image` örneği üzerindeki `save` metodunu çağırmak, daha önce tanımlanan yola görüntü verilerini yazar. Metod, sıkıştırma ayarlarını dikkate alır ve dosyanın doğru şekilde kapatılmasını sağlar; böylece hemen kullanım veya dağıtım için hazır olur.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Adım 6: Görüntüyü Kaydet
 

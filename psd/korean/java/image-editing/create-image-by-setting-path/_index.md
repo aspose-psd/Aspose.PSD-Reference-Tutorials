@@ -147,8 +147,6 @@ image.save();
 
 `Source` 속성은 Aspose.PSD에게 출력 파일이 임시 작업 공간인지 최종 결과물인지를 알려줍니다. `isTemporary` 플래그에 `false`를 전달하면 지정한 위치에 파일이 영구적으로 기록되어 다른 프로세스에서 즉시 사용할 수 있습니다.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 4단계: Source 속성 설정
 
 `PsdOptions` 인스턴스의 source 속성을 정의하고, 출력 파일 및 임시 여부를 지정합니다.
@@ -157,13 +155,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## 특정 크기로 PSD 이미지를 어떻게 생성하나요?
 
 `Image.create`는 제공된 차원을 사용해 새로운 빈 캔버스를 생성하고, `PsdOptions`에 구성된 옵션을 적용합니다. 이 메서드는 이후 레이어를 추가하거나 캔버스가 준비되면 바로 디스크에 저장할 수 있는 `Image` 객체를 반환합니다.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## 5단계: 이미지 생성
 
@@ -173,13 +167,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## 생성된 PSD 파일을 디스크에 어떻게 저장하나요?
 
 `Image` 인스턴스의 `save` 메서드를 호출하면 앞서 정의한 경로에 이미지 데이터가 기록됩니다. 이 메서드는 압축 설정을 반영하고 파일을 올바르게 닫아 즉시 사용하거나 배포할 수 있도록 합니다.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 6단계: 이미지 저장
 

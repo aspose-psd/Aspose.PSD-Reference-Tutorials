@@ -146,8 +146,6 @@ image.save();
 
 `Source` 屬性告訴 Aspose.PSD 輸出檔案是暫存工作區還是最終產品。將 `isTemporary` 旗標設為 `false`，即可確保檔案永久寫入您指定的位置，並立即供其他程序使用。
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 步驟 4：設定 Source 屬性
 
 為 PsdOptions 實例定義 source 屬性，指定輸出檔案及其是否為暫存檔案。
@@ -156,13 +154,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## 如何使用特定尺寸建立 PSD 圖像？
 
 `Image.create` 會根據您提供的尺寸產生新的空白畫布，並套用 `PsdOptions` 中的設定。此方法會回傳一個 `Image` 物件，您可以進一步操作、加入圖層，或在畫布準備好後直接儲存至磁碟。
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## 步驟 5：建立影像
 
@@ -172,13 +166,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## 如何將產生的 PSD 檔案儲存至磁碟？
 
 在 `Image` 實例上呼叫 `save` 方法，會將影像資料寫入先前定義的路徑。此方法會遵循壓縮設定，並確保檔案正確關閉，使其可立即使用或分發。
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 步驟 6：儲存影像
 

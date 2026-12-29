@@ -204,8 +204,6 @@ im.dispose();
 ## Pulire le Risorse
 Infine, dobbiamo assicurarci di liberare correttamente l’immagine per rilasciare le risorse.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - È sempre una buona pratica eliminare le risorse una volta terminato. Questo aiuta a evitare perdite di memoria nelle tue applicazioni.
 
 ## Problemi Comuni e Soluzioni

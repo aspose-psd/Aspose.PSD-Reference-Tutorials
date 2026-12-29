@@ -148,8 +148,6 @@ image.save();
 
 Properti `Source` memberi tahu Aspose.PSD apakah file output merupakan ruang kerja sementara atau produk akhir. Dengan memberikan nilai `false` untuk flag `isTemporary`, Anda memastikan file ditulis secara permanen ke lokasi yang Anda tentukan, sehingga langsung tersedia untuk proses lain.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Langkah 4: Atur Properti Source
 
 Tentukan properti source untuk instance PsdOptions, menyebutkan file output dan apakah itu bersifat sementara.
@@ -158,13 +156,9 @@ Tentukan properti source untuk instance PsdOptions, menyebutkan file output dan 
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Bagaimana cara membuat gambar PSD dengan dimensi tertentu?
 
 `Image.create` menghasilkan kanvas kosong baru menggunakan dimensi yang Anda berikan, menerapkan opsi yang dikonfigurasi dalam `PsdOptions`. Metode ini mengembalikan objek `Image` yang dapat Anda manipulasi lebih lanjut, menambahkan lapisan, atau langsung menyimpannya ke disk setelah kanvas siap.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Langkah 5: Buat Gambar
 
@@ -174,13 +168,9 @@ Buat instance Image dan panggil metode Create dengan melewatkan objek PsdOptions
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Bagaimana cara menyimpan file PSD yang dihasilkan ke disk?
 
 Memanggil metode `save` pada instance `Image` menulis data gambar ke jalur yang telah ditentukan sebelumnya. Metode ini menghormati pengaturan kompresi dan memastikan file ditutup dengan benar, sehingga siap untuk langsung digunakan atau didistribusikan.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Langkah 6: Simpan Gambar
 

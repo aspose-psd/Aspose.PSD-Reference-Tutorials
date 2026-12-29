@@ -202,8 +202,6 @@ im.dispose();
 ## Ruim Resources op
 Tot slot moeten we ervoor zorgen dat we de afbeelding correct vrijgeven om resources te besparen.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Het is altijd een goede gewoonte om resources te disposen zodra je klaar bent. Dit helpt geheugenlekken in je applicaties te voorkomen.
 
 ## Veelvoorkomende problemen en oplossingen

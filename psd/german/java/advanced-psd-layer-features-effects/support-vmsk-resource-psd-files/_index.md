@@ -204,8 +204,6 @@ im.dispose();
 ## Ressourcen bereinigen
 Abschließend müssen wir sicherstellen, dass das Bild ordnungsgemäß freigegeben wird, um Ressourcen zu schonen.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Es ist immer eine gute Praxis, alle Ressourcen zu entsorgen, sobald Sie fertig sind. Dies hilft, Speicherlecks in Ihren Anwendungen zu vermeiden.
 
 ## Häufige Probleme und Lösungen

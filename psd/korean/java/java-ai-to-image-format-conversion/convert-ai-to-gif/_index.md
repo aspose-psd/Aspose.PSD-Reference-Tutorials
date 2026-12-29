@@ -39,7 +39,7 @@ schemas:
   - name: handle exceptions
     text: Wrap the entire flow in a try‑catch block to gracefully handle `FileNotFoundException`,
       `IOException`, or format‑specific errors. Proper error handling ensures your
-      application remains stable even when processing malformed AI files. CODE_BLOCK_PLACEHOLDER_7_END
+      application remains stable even when processing malformed AI files.
   type: HowTo
 - questions:
   - answer: Aspose.PSD for Java
@@ -165,8 +165,6 @@ try {
 
 ### 단계 5: 예외 처리
 전체 흐름을 try‑catch 블록으로 감싸 `FileNotFoundException`, `IOException` 또는 포맷별 오류를 우아하게 처리합니다. 적절한 오류 처리는 손상된 AI 파일을 처리할 때도 애플리케이션이 안정적으로 유지되도록 보장합니다.
-
-CODE_BLOCK_PLACEHOLDER_7_END
 
 ## 일반적인 문제와 해결책
 - **File not found** – `dataDir`가 올바른 폴더를 가리키는지, AI 파일 이름이 대소문자를 포함해 정확히 일치하는지 확인하세요.  

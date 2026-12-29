@@ -203,8 +203,6 @@ im.dispose();
 ## Limpar Recursos
 Finalmente, precisamos garantir que descartamos corretamente a imagem para liberar recursos.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - É sempre uma boa prática descartar quaisquer recursos assim que terminar. Isso ajuda a evitar vazamentos de memória em suas aplicações.
 
 ## Problemas Comuns e Soluções

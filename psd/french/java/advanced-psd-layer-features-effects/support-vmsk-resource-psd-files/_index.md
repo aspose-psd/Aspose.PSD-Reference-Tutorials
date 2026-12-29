@@ -190,8 +190,6 @@ im.dispose();
 ## Nettoyer les ressources
 Enfin, nous devons nous assurer de disposer correctement de l'image pour libérer les ressources.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Il est toujours recommandé de libérer toutes les ressources une fois que vous avez terminé. Cela aide à éviter les fuites de mémoire dans vos applications.
 
 ## Problèmes courants et solutions

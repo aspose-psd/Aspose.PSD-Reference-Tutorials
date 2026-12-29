@@ -203,8 +203,6 @@ im.dispose();
 ## Czyszczenie zasobów
 Na koniec musimy upewnić się, że prawidłowo zwalniamy obraz, aby zwolnić zasoby.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Zawsze warto zwolnić wszelkie zasoby po zakończeniu pracy. Pomaga to uniknąć wycieków pamięci w aplikacjach.
 
 ## Typowe problemy i rozwiązania
