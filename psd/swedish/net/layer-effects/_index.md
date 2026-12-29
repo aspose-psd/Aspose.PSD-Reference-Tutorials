@@ -19,7 +19,7 @@ Ge dina bilder en professionell touch genom att bemästra slageffekter med . Den
 
 ## [Lägga till Stroke Layer med solid färg](./adding-stroke-layer-solid-color/)
 
-Dyk djupare in i .NET-bildmanipulation när du lär dig att lägga till strecklager med solida färger med Aspose.PSD](./aspose-psd/). Lyft ditt designspel med den här steg-för-steg-guiden, berika din skicklighet med varje slag. Släpp loss de kreativa möjligheterna till hands.
+Dyk djupare in i .NET-bildmanipulation när du lär dig att lägga till strecklager med solida färger med Aspose.PSD. Lyft ditt designspel med den här steg-för-steg-guiden, berika din skicklighet med varje slag. Släpp loss de kreativa möjligheterna till hands.
 
 ## [Lägga till Stroke Layer med Gradient](./adding-stroke-layer-gradient/)
 

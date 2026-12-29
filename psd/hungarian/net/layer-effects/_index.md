@@ -19,7 +19,7 @@ Adjon professzionális hatást képeinek az ütéshatások elsajátításával a
 
 ## [Körvonalas réteg hozzáadása egyszínű színnel](./adding-stroke-layer-solid-color/)
 
-Merüljön el mélyebben a .NET-képkezelésben, miközben megtanulja, hogy az Aspose.PSD](./aspose-psd/) segítségével egyszínű körvonalrétegeket adjon hozzá. Emelje fel a tervezési játékot ezzel a lépésről-lépésre szóló útmutatóval, és minden mozdulattal gazdagítja képességeit. Engedd szabadjára a keze ügyében rejlő kreatív lehetőségeket.
+Merüljön el mélyebben a .NET-képkezelésben, miközben megtanulja, hogy az Aspose.PSD segítségével egyszínű körvonalrétegeket adjon hozzá. Emelje fel a tervezési játékot ezzel a lépésről-lépésre szóló útmutatóval, és minden mozdulattal gazdagítja képességeit. Engedd szabadjára a keze ügyében rejlő kreatív lehetőségeket.
 
 ## [Körvonalas réteg hozzáadása színátmenettel](./adding-stroke-layer-gradient/)
 

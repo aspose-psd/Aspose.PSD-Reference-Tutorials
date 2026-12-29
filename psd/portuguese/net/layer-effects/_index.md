@@ -19,7 +19,7 @@ Dê um toque profissional às suas imagens dominando os efeitos de traçado com 
 
 ## [Adicionando camada de traço com cor sólida](./adding-stroke-layer-solid-color/)
 
-Mergulhe mais fundo na manipulação de imagens .NET enquanto aprende a adicionar camadas de traços com cores sólidas usando Aspose.PSD](./aspose-psd/). Eleve seu jogo de design com este guia passo a passo, enriquecendo seu conjunto de habilidades a cada golpe. Liberte as possibilidades criativas ao seu alcance.
+Mergulhe mais fundo na manipulação de imagens .NET enquanto aprende a adicionar camadas de traços com cores sólidas usando Aspose.PSD. Eleve seu jogo de design com este guia passo a passo, enriquecendo seu conjunto de habilidades a cada golpe. Liberte as possibilidades criativas ao seu alcance.
 
 ## [Adicionando camada de traço com gradiente](./adding-stroke-layer-gradient/)
 

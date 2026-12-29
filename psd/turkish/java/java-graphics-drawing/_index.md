@@ -124,7 +124,7 @@ Aspose.PSD for Java kullanarak Java'da yayları nasıl çizeceğinizi öğrenin.
 ### [Java'da Bezier Eğrileri Çizme](./drawing-bezier-curves/)
 Aspose.PSD for Java kullanarak Java'da Bezier eğrileri nasıl çizeceğinizi öğrenin. Kod örnekleriyle adım adım rehberimizi izleyin.
 
-### [Java'da Elipsleri Çizme](./drawing-elipses/)
+### [Java'da Elipsleri Çizme](./drawing-ellipses/)
 Aspose.PSD for Java kullanarak Java'da elipsleri nasıl çizeceğinizi öğrenin. Kesin grafik tasarım ve görüntü işleme için adım adım öğreticiler.
 
 ### [Java'da Çizgileri Çizme](./drawing-lines/)
@@ -146,7 +146,7 @@ Aspose.PSD'nin Graphics Path sınıfını kullanarak Java'da karmaşık grafikle
 ### [Java'da Temel Çizim Özellikleri](./core-drawing-features/)
 ### [Java'da Yayları Çizme](./drawing-arcs/)
 ### [Java'da Bezier Eğrileri Çizme](./drawing-bezier-curves/)
-### [Java'da Elipsleri Çizme](./drawing-elipses/)
+### [Java'da Elipsleri Çizme](./drawing-ellipses/)
 ### [Java'da Çizgileri Çizme](./drawing-lines/)
 ### [Java'da Dikdörtgenleri Çizme](./drawing-rectangles/)
 ### [Java'da Grafik Kullanarak Çizme](./drawing-using-graphics/)

@@ -19,7 +19,7 @@ url: /zh-hant/net/layer-effects/
 
 ## [加入純色描邊圖層](./adding-stroke-layer-solid-color/)
 
-當您學習使用 Aspose.PSD](./aspose-psd/) 新增純色描邊圖層時，請深入了解 .NET 影像處理。透過此逐步指南提升您的設計水平，每一步都豐富您的技能。觸手可及，釋放創意的可能性。
+當您學習使用 Aspose.PSD 新增純色描邊圖層時，請深入了解 .NET 影像處理。透過此逐步指南提升您的設計水平，每一步都豐富您的技能。觸手可及，釋放創意的可能性。
 
 ## [新增帶有漸層的描邊圖層](./adding-stroke-layer-gradient/)
 

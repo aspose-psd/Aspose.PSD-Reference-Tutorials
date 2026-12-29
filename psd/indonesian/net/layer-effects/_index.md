@@ -19,7 +19,7 @@ Berikan sentuhan profesional pada gambar Anda dengan menguasai efek guratan meng
 
 ## [Menambahkan Layer Stroke dengan Warna Solid](./adding-stroke-layer-solid-color/)
 
-Selami lebih dalam manipulasi gambar .NET saat Anda belajar menambahkan lapisan guratan dengan warna solid menggunakan Aspose.PSD](./aspose-psd/). Tingkatkan permainan desain Anda dengan panduan langkah demi langkah ini, perkaya keahlian Anda dengan setiap pukulan. Bebaskan kemungkinan kreatif di ujung jari Anda.
+Selami lebih dalam manipulasi gambar .NET saat Anda belajar menambahkan lapisan guratan dengan warna solid menggunakan Aspose.PSD. Tingkatkan permainan desain Anda dengan panduan langkah demi langkah ini, perkaya keahlian Anda dengan setiap pukulan. Bebaskan kemungkinan kreatif di ujung jari Anda.
 
 ## [Menambahkan Layer Stroke dengan Gradien](./adding-stroke-layer-gradient/)
 

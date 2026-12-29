@@ -19,7 +19,7 @@ Give your images a professional touch by mastering stroke effects with . This st
 
 ## [Adding Stroke Layer with Solid Color](./adding-stroke-layer-solid-color/)
 
-Dive deeper into .NET image manipulation as you learn to add stroke layers with solid colors using Aspose.PSD](./aspose-psd/). Elevate your design game with this step-by-step guide, enriching your skill set with every stroke. Unleash the creative possibilities at your fingertips.
+Dive deeper into .NET image manipulation as you learn to add stroke layers with solid colors using Aspose.PSD. Elevate your design game with this step-by-step guide, enriching your skill set with every stroke. Unleash the creative possibilities at your fingertips.
 
 ## [Adding Stroke Layer with Gradient](./adding-stroke-layer-gradient/)
 

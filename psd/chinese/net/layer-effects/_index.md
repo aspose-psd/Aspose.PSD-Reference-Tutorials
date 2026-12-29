@@ -19,7 +19,7 @@ url: /zh/net/layer-effects/
 
 ## [添加纯色描边层](./adding-stroke-layer-solid-color/)
 
-学习使用 Aspose.PSD](./aspose-psd/) 添加纯色描边图层，深入了解 .NET 图像处理。通过此分步指南提升您的设计水平，通过每一次描边丰富您的技能组合。释放触手可及的创意可能性。
+学习使用 Aspose.PSD 添加纯色描边图层，深入了解 .NET 图像处理。通过此分步指南提升您的设计水平，通过每一次描边丰富您的技能组合。释放触手可及的创意可能性。
 
 ## [添加渐变描边图层](./adding-stroke-layer-gradient/)
 

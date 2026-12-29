@@ -19,7 +19,7 @@ Geef uw afbeeldingen een professioneel tintje door lijneffecten onder de knie te
 
 ## [Lijnlaag met effen kleur toevoegen](./adding-stroke-layer-solid-color/)
 
-Duik dieper in .NET-beeldmanipulatie terwijl u leert lijnlagen met effen kleuren toe te voegen met behulp van Aspose.PSD](./aspose-psd/). Verbeter uw ontwerpspel met deze stapsgewijze handleiding en verrijk uw vaardigheden met elke slag. Ontketen de creatieve mogelijkheden binnen handbereik.
+Duik dieper in .NET-beeldmanipulatie terwijl u leert lijnlagen met effen kleuren toe te voegen met behulp van Aspose.PSD. Verbeter uw ontwerpspel met deze stapsgewijze handleiding en verrijk uw vaardigheden met elke slag. Ontketen de creatieve mogelijkheden binnen handbereik.
 
 ## [Lijnlaag met verloop toevoegen](./adding-stroke-layer-gradient/)
 

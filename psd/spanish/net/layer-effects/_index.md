@@ -19,7 +19,7 @@ Dale a tus imágenes un toque profesional dominando los efectos de trazo con . E
 
 ## [Agregar capa de trazo con color sólido](./adding-stroke-layer-solid-color/)
 
-Profundice en la manipulación de imágenes .NET mientras aprende a agregar capas de trazos con colores sólidos usando Aspose.PSD](./aspose-psd/). Mejora tu juego de diseño con esta guía paso a paso, enriqueciendo tu conjunto de habilidades con cada trazo. Libera las posibilidades creativas a tu alcance.
+Profundice en la manipulación de imágenes .NET mientras aprende a agregar capas de trazos con colores sólidos usando Aspose.PSD. Mejora tu juego de diseño con esta guía paso a paso, enriqueciendo tu conjunto de habilidades con cada trazo. Libera las posibilidades creativas a tu alcance.
 
 ## [Agregar capa de trazo con degradado](./adding-stroke-layer-gradient/)
 

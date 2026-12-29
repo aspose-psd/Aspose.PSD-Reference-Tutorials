@@ -19,7 +19,7 @@ Dodejte svým snímkům profesionální nádech zvládnutím efektů tahu pomoc�
 
 ## [Přidání vrstvy tahu s plnou barvou](./adding-stroke-layer-solid-color/)
 
-Ponořte se hlouběji do manipulace s obrázky .NET, když se naučíte přidávat vrstvy tahů s plnými barvami pomocí Aspose.PSD](./aspose-psd/). Pozvedněte svou designovou hru pomocí tohoto podrobného průvodce, který obohatí vaši sadu dovedností s každým úderem. Uvolněte kreativní možnosti na dosah ruky.
+Ponořte se hlouběji do manipulace s obrázky .NET, když se naučíte přidávat vrstvy tahů s plnými barvami pomocí Aspose.PSD. Pozvedněte svou designovou hru pomocí tohoto podrobného průvodce, který obohatí vaši sadu dovedností s každým úderem. Uvolněte kreativní možnosti na dosah ruky.
 
 ## [Přidání vrstvy tahu s přechodem](./adding-stroke-layer-gradient/)
 

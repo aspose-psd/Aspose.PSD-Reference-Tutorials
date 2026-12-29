@@ -19,7 +19,7 @@ Donnez à vos images une touche professionnelle en maîtrisant les effets de tra
 
 ## [Ajout d'un calque de trait avec une couleur unie](./adding-stroke-layer-solid-color/)
 
-Plongez plus profondément dans la manipulation d’images .NET en apprenant à ajouter des calques de traits avec des couleurs unies à l’aide d’Aspose.PSD](./aspose-psd/). Élevez votre jeu de conception avec ce guide étape par étape, enrichissant vos compétences à chaque coup. Libérez les possibilités créatives à portée de main.
+Plongez plus profondément dans la manipulation d’images .NET en apprenant à ajouter des calques de traits avec des couleurs unies à l’aide d’Aspose.PSD. Élevez votre jeu de conception avec ce guide étape par étape, enrichissant vos compétences à chaque coup. Libérez les possibilités créatives à portée de main.
 
 ## [Ajout d'un calque de trait avec dégradé](./adding-stroke-layer-gradient/)
 

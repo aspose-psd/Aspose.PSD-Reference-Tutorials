@@ -19,7 +19,7 @@ Tạo nét chuyên nghiệp cho hình ảnh của bạn bằng cách làm chủ 
 
 ## [Thêm lớp Stroke với màu đồng nhất](./adding-stroke-layer-solid-color/)
 
-Tìm hiểu sâu hơn về thao tác hình ảnh .NET khi bạn tìm hiểu cách thêm các lớp nét với màu đồng nhất bằng cách sử dụng Aspose.PSD](./aspose-psd/). Nâng cao trò chơi thiết kế của bạn với hướng dẫn từng bước này, làm phong phú thêm kỹ năng của bạn qua từng nét vẽ. Giải phóng khả năng sáng tạo trong tầm tay bạn.
+Tìm hiểu sâu hơn về thao tác hình ảnh .NET khi bạn tìm hiểu cách thêm các lớp nét với màu đồng nhất bằng cách sử dụng Aspose.PSD. Nâng cao trò chơi thiết kế của bạn với hướng dẫn từng bước này, làm phong phú thêm kỹ năng của bạn qua từng nét vẽ. Giải phóng khả năng sáng tạo trong tầm tay bạn.
 
 ## [Thêm lớp nét với gradient](./adding-stroke-layer-gradient/)
 

@@ -19,7 +19,7 @@ ile kontur efektlerinde ustalaşarak resimlerinize profesyonel bir dokunuş kat�
 
 ## [Düz Renkle Kontur Katmanı Ekleme](./adding-stroke-layer-solid-color/)
 
-Aspose.PSD](./aspose-psd/) kullanarak düz renklerle kontur katmanları eklemeyi öğrenirken .NET görüntü işlemenin derinliklerine dalın. Her vuruşla becerilerinizi zenginleştiren bu adım adım kılavuzla tasarım oyununuzu geliştirin. Yaratıcı olasılıkları parmaklarınızın ucuna getirin.
+Aspose.PSD kullanarak düz renklerle kontur katmanları eklemeyi öğrenirken .NET görüntü işlemenin derinliklerine dalın. Her vuruşla becerilerinizi zenginleştiren bu adım adım kılavuzla tasarım oyununuzu geliştirin. Yaratıcı olasılıkları parmaklarınızın ucuna getirin.
 
 ## [Degrade ile Kontur Katmanı Ekleme](./adding-stroke-layer-gradient/)
 

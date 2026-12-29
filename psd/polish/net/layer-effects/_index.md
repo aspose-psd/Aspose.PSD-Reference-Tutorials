@@ -19,7 +19,7 @@ Nadaj swoim obrazom profesjonalny charakter, opanowując efekty obrysów za pomo
 
 ## [Dodawanie warstwy obrysu z jednolitym kolorem](./adding-stroke-layer-solid-color/)
 
-Zanurz się głębiej w manipulację obrazami .NET, ucząc się dodawać warstwy obrysów w jednolitych kolorach za pomocą Aspose.PSD](./aspose-psd/). Podnieś poziom swojej gry w projektowanie dzięki temu przewodnikowi krok po kroku, wzbogacając swój zestaw umiejętności z każdym pociągnięciem. Uwolnij kreatywne możliwości na wyciągnięcie ręki.
+Zanurz się głębiej w manipulację obrazami .NET, ucząc się dodawać warstwy obrysów w jednolitych kolorach za pomocą Aspose.PSD. Podnieś poziom swojej gry w projektowanie dzięki temu przewodnikowi krok po kroku, wzbogacając swój zestaw umiejętności z każdym pociągnięciem. Uwolnij kreatywne możliwości na wyciągnięcie ręki.
 
 ## [Dodawanie warstwy obrysu z gradientem](./adding-stroke-layer-gradient/)
 

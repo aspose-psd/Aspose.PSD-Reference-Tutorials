@@ -19,7 +19,7 @@ Verleihen Sie Ihren Bildern einen professionellen Touch, indem Sie Stricheffekte
 
 ## [Strichebene mit Volltonfarbe hinzufügen](./adding-stroke-layer-solid-color/)
 
-Tauchen Sie tiefer in die .NET-Bildbearbeitung ein, während Sie lernen, Strichebenen mit Volltonfarben mithilfe von Aspose.PSD](./aspose-psd/) hinzuzufügen. Verbessern Sie Ihr Design mit dieser Schritt-für-Schritt-Anleitung und erweitern Sie Ihre Fähigkeiten mit jedem Strich. Entfesseln Sie die kreativen Möglichkeiten, die Ihnen zur Verfügung stehen.
+Tauchen Sie tiefer in die .NET-Bildbearbeitung ein, während Sie lernen, Strichebenen mit Volltonfarben mithilfe von Aspose.PSD hinzuzufügen. Verbessern Sie Ihr Design mit dieser Schritt-für-Schritt-Anleitung und erweitern Sie Ihre Fähigkeiten mit jedem Strich. Entfesseln Sie die kreativen Möglichkeiten, die Ihnen zur Verfügung stehen.
 
 ## [Strichebene mit Farbverlauf hinzufügen](./adding-stroke-layer-gradient/)
 

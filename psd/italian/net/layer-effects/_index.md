@@ -19,7 +19,7 @@ Dai alle tue immagini un tocco professionale padroneggiando gli effetti del trat
 
 ## [Aggiunta di un livello di tratto con colore solido](./adding-stroke-layer-solid-color/)
 
-Immergiti più a fondo nella manipolazione delle immagini .NET mentre impari ad aggiungere livelli di tratto con colori a tinta unita utilizzando Aspose.PSD](./aspose-psd/). Migliora il tuo gioco di progettazione con questa guida passo passo, arricchendo le tue abilità con ogni tratto. Scatena le possibilità creative a portata di mano.
+Immergiti più a fondo nella manipolazione delle immagini .NET mentre impari ad aggiungere livelli di tratto con colori a tinta unita utilizzando Aspose.PSD. Migliora il tuo gioco di progettazione con questa guida passo passo, arricchendo le tue abilità con ogni tratto. Scatena le possibilità creative a portata di mano.
 
 ## [Aggiunta di un livello di tratto con sfumatura](./adding-stroke-layer-gradient/)
 
