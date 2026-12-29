@@ -1,42 +1,46 @@
 ---
-date: 2026-10-24
-description: Aspose.PSD for Java kullanarak PSD dosyalarına pattern overlay efektleri
-  eklemeyi öğrenin. Kod örnekleri, texture overlay ipuçları ve sorun giderme içeren
-  adım adım rehber.
+date: 2026-12-29
+description: Aspose.PSD for Java kullanarak PSD dosyalarında özel desen oluşturmayı
+  öğrenin. Adım adım kılavuz, pattern overlay eklemeyi, overlay rengini değiştirmeyi,
+  texture overlay uygulamayı ve PSD layer effects düzenlemeyi gösterir.
+images:
+- /java/advanced-image-effects/add-pattern-overlay/og-image.png
 keywords:
-- how to add pattern overlay
-- change pattern overlay color
-- psd texture overlay tutorial
+- create custom pattern
+- add pattern overlay
+- change overlay color
+- apply texture overlay
 - edit psd layer effect
-- create custom psd pattern
-lastmod: 2026-10-24
+lastmod: 2026-12-29
 linktitle: Pattern Overlay Ekle
-og_description: Aspose.PSD for Java kullanarak PSD dosyalarına pattern overlay ekleme.
-  Texture overlay'ları uygulamak, renkleri değiştirmek ve özel pattern'ler oluşturmak
-  için bu adım adım öğreticiyi izleyin.
+og_description: Aspose.PSD for Java kullanarak PSD dosyalarında özel desen oluşturmayı
+  öğrenin. Pattern overlay ekleyin, overlay rengini değiştirin ve texture overlay'i
+  dakikalar içinde uygulayın.
 og_image_alt: Developer guide showing pattern overlay effect added to a PSD using
   Aspose.PSD for Java
-og_title: Aspose.PSD for Java ile PSD'ye pattern overlay ekleme
+og_title: Aspose.PSD for Java ile PSD'de özel desen oluşturun
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  headline: How to add pattern overlay in PSD with Aspose.PSD for Java
+  dateModified: '2026-12-29'
+  description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  headline: Create custom pattern in PSD with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  name: How to add pattern overlay in PSD with Aspose.PSD for Java
+- description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  name: Create custom pattern in PSD with Aspose.PSD for Java
   steps:
   - name: Load the PSD image
     text: Load the source PSD file while enabling the loading of effect resources.
-      LoadOptions configures how a PSD file is read, and `setLoadEffectsResource(true)`
+      `LoadOptions` configures how a PSD file is read, and `setLoadEffectsResource(true)`
       ensures effect resources are loaded. > **Pro tip:** Keep `loadOptions.setLoadEffectsResource(true)`;
-      otherwise the pattern overlay effect won’t b
+      otherwise the pattern overlay effect won’t be accessible.
   - name: Extract existing pattern overlay information
     text: '`PatternOverlayEffect` represents the pattern overlay layer effect and
       provides access to its settings. Retrieve the `PatternOverlayEffect` from the
-      target layer (here we assume it’s the second layer, index 1). If your PSD uses
+      target layer (here we assume it’s the second layer, index 1). If your PSD uses
       a different layer order, adjust the index accordingly.'
   - name: Modify pattern overlay settings
     text: Now you can change color, opacity, blend mode, and offsets. These changes
@@ -46,7 +50,7 @@ schemas:
   - name: Edit the underlying pattern data
     text: '`PatternFillSettings` holds the bitmap that is tiled as the pattern. Replace
       the original pattern bitmap with a custom one. The example below builds a tiny
-      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
+      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
       update the `PatternId` will leave the old pattern attached, causing '
   - name: Save the edited image
     text: Persist the changes to a new file. We also update the pattern name and ID
@@ -55,7 +59,7 @@ schemas:
     text: Reload the saved file and confirm that the overlay reflects the new settings.
       You can add unit‑test‑style assertions here (e.g., checking `patternOverlayEffect.getOpacity()`
       equals `193`) to automate verification.
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Aspose.PSD for Java works independently, but you can combine it with libraries
       like ImageIO or TwelveMonkeys for additional format support.
@@ -78,7 +82,7 @@ tags:
 - Aspose.PSD
 - Java image processing
 - PSD effects
-title: Aspose.PSD for Java ile PSD'ye pattern overlay ekleme
+title: Aspose.PSD for Java ile PSD'de özel desen oluşturun
 url: /tr/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
@@ -87,31 +91,36 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# PSD'de Desen Kaplaması Nasıl Eklenir - Aspose.PSD for Java
+# Aspose.PSD for Java ile PSD'de özel desen oluşturma
 
-Java uygulamasından Photoshop (PSD) dosyalarına **desen kaplaması** eklemeniz gerekiyorsa, Aspose.PSD for Java bu görevi basitleştirir. Bu öğreticide bir PSD'yi nasıl yükleyeceğinizi, desen kaplaması ayarlarını nasıl düzenleyeceğinizi ve sonucu nasıl kaydedeceğinizi öğreneceksiniz — tümü net, üretim‑hazır kodla. Sonunda desen kaplamalarının marka oluşturma, doku yaratma ve dinamik görüntü üretimi için neden faydalı olduğunu anlayacaksınız.
+Java uygulamasından Photoshop (PSD) dosyalarına **add pattern overlay** eklemeniz gerekiyorsa, Aspose.PSD for Java bu görevi basitleştirir. Bu öğreticide bir PSD'yi nasıl yükleyeceğinizi, desen kaplama ayarlarını nasıl düzenleyeceğinizi ve sonucu nasıl kaydedeceğinizi öğreneceksiniz — tümü net, üretim‑hazır kodla. Sonunda desen kaplamalarının marka oluşturma, doku yaratma ve dinamik görüntü üretimi için neden faydalı olduğunu anlayacaksınız. Daha fazla bilgi için [Aspose.PSD web sitesi](https://releases.aspose.com/psd/java/) adresini ziyaret edin.
 
-## Hızlı Yanıtlar
-- **Ne başarabilirim?** Herhangi bir PSD katmanında desen kaplaması efektlerini ekleyebilir veya değiştirebilirsiniz.  
+## Hızlı cevaplar
+- **Ne elde edebilirim?** Herhangi bir PSD katmanında desen kaplama efektlerini ekleyebilir veya değiştirebilirsiniz.  
 - **Gerekli kütüphane?** Aspose.PSD for Java (en son sürüm).  
 - **Önkoşullar?** JDK 8+, Aspose.PSD JAR ve bir örnek PSD dosyası.  
 - **Tipik uygulama süresi?** Temel bir kaplama için yaklaşık 10–15 dakika.  
-- **Kodu yeniden kullanabilir miyim?** Evet — aynı yaklaşım desen kaynaklarına sahip herhangi bir PSD'de çalışır.
+- **Kodu yeniden kullanabilir miyim?** Evet – aynı yaklaşım, desen kaynakları olan herhangi bir PSD için çalışır.
 
-## Desen Kaplamalı PSD Nedir?
-Desen kaplamalı PSD, seçilen katman üzerinde küçük bir bitmap'i (deseni) döşeyen bir katman efektidir. Genellikle dokular, marka damgaları veya dekoratif arka planlar için kullanılır. **Desenin renklerini, ofsetlerini, harman modunu değiştirebilir ve hatta alttaki bitmap'i programlı olarak değiştirebilirsiniz.**
+## Pattern overlay PSD nedir?
 
-## Desen Kaplaması Eklemek İçin Aspose.PSD for Java Neden Kullanılmalı?
-Photoshop kurmadan desen kaplaması ekleyebilir, Windows, Linux veya macOS üzerinde çalışırken %100 katman bütünlüğünü koruyabilirsiniz. Aspose.PSD **50+ giriş ve çıkış formatını** destekler ve tüm dosyayı belleğe yüklemeden çok sayfalı belgeleri işleyebilir, bu da sunucu‑tarafı otomasyon için idealdir.
+Pattern overlay PSD, seçilen katman üzerinde küçük bir bitmap'i (deseni) döşeyen bir katman efektidir. Genellikle dokular, marka damgaları veya dekoratif arka planlar için kullanılır. **Desenin renklerini, ofsetlerini, karışım modunu değiştirebilir ve hatta alttaki bitmap'i programlı olarak değiştirebilirsiniz.**
+
+## Pattern overlay eklemek için Aspose.PSD for Java neden kullanılmalı?
+
+Photoshop kurmadan pattern overlay ekleyebilirsiniz, Windows, Linux veya macOS üzerinde çalışırken %100 katman bütünlüğünü korur. Aspose.PSD, **50+ giriş ve çıkış formatını** destekler ve tüm dosyayı belleğe yüklemeden çok sayfalı belgeleri işleyebilir, bu da sunucu‑tarafı otomasyon için idealdir.
 
 ## Önkoşullar
-Başlamadan önce, aşağıdakilere sahip olduğunuzdan emin olun:
-- Java Development Kit (JDK) 8 veya daha yeni bir sürüm yüklü.  
-- Aspose.PSD for Java kütüphanesini projenizin sınıf yoluna ekleyin. Bunu [Aspose.PSD web sitesinden](https://releases.aspose.com/psd/java/) indirebilirsiniz.  
-- Katmanlarından birinde zaten bir desen kaplaması efekti bulunan bir örnek PSD dosyası (ör. `PatternOverlay.psd`).
 
-## Paketleri İçe Aktar
-`com.aspose.psd` ad alanı ihtiyacınız olan tüm sınıfları içerir.
+Başlamadan önce şunların olduğundan emin olun:
+
+- Java Development Kit (JDK) 8 veya daha yeni bir sürüm yüklü.  
+- Aspose.PSD for Java kütüphanesinin projenizin classpath'ine eklenmiş olması. Bunu [Aspose.PSD web sitesi](https://releases.aspose.com/psd/java/) üzerinden indirebilirsiniz.  
+- Pattern overlay etkisi zaten bir katmanında bulunan örnek bir PSD dosyası (ör. `PatternOverlay.psd`).
+
+## Paketleri içe aktar
+
+`com.aspose.psd` ad alanı, ihtiyacınız olan tüm sınıfları içerir.
 
 ```java
 import com.aspose.psd.Color;
@@ -130,10 +139,13 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
 
-## Adım‑adım Kılavuz
+## Özel desen oluşturma adım adım
 
-### Adım 1: PSD Görüntüsünü Yükle
-Etki kaynaklarının yüklenmesini etkinleştirerek kaynak PSD dosyasını yükleyin. LoadOptions, bir PSD dosyasının nasıl okunacağını yapılandırır ve `setLoadEffectsResource(true)` etki kaynaklarının yüklendiğinden emin olur.
+Kaynak PSD dosyasını, efekt kaynaklarının yüklenmesini etkinleştirerek yükleyin. `LoadOptions`, bir PSD dosyasının nasıl okunacağını yapılandırır ve `setLoadEffectsResource(true)` efekt kaynaklarının yüklendiğini garanti eder. Bu doğrudan cevap, kodun içine dalmadan önce net bir başlangıç noktası sağlayarak ilk adımı 55 kelimeyle açıklar.
+
+### Adım 1: PSD görüntüsünü yükle
+
+**Doğrudan cevap:** `LoadOptions loadOptions = new LoadOptions(); loadOptions.setLoadEffectsResource(true);` kullanın, ardından `new PsdImage("PatternOverlay.psd", loadOptions)` ile bir `PsdImage` oluşturun. PsdImage bir Photoshop belgesini temsil eder ve katmanlarına ve kaynaklarına erişim sağlar. Bu, dosyayı yükler ve desen kaplama kaynaklarını düzenleme için kullanılabilir hâle getirir.
 
 ```java
 // Load the PSD image
@@ -146,10 +158,11 @@ loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
 
-> **Pro ipucu:** `loadOptions.setLoadEffectsResource(true)` tutun; aksi takdirde desen kaplaması etkisine erişilemez.
+> **Pro tip:** `loadOptions.setLoadEffectsResource(true)` tutun; aksi takdirde desen kaplama efekti erişilemez olur.
 
-### Adım 2: Mevcut desen kaplaması bilgilerini çıkar
-`PatternOverlayEffect` desen kaplaması katman etkisini temsil eder ve ayarlarına erişim sağlar. Hedef katmandan `PatternOverlayEffect`'i alın (burada ikinci katman, indeks 1 olduğunu varsayıyoruz).
+### Adım 2: Mevcut desen kaplama bilgilerini çıkar
+
+**Doğrudan cevap:** İstenen katmandan `PatternOverlayEffect`'i, katmanın efektler dizisindeki ilk efekti tip dönüşümü yaparak alın. Örneğin, `PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)layer.getEffects()[0];`. `PatternOverlayEffect`, desen kaplama katman efektini temsil eder ve ayarlarına erişim sağlar. Bu, mevcut kaplama ayarları üzerinde tam kontrol verir.
 
 ```java
 // Extract information about the pattern overlay
@@ -158,8 +171,9 @@ PatternOverlayEffect patternOverlay = (PatternOverlayEffect)im.getLayers()[1].ge
 
 PSD'niz farklı bir katman sırası kullanıyorsa, indeksi buna göre ayarlayın.
 
-### Adım 3: Desen kaplaması ayarlarını değiştir
-Şimdi renk, opaklık, harman modu ve ofsetleri değiştirebilirsiniz. Bu değişiklikler, desenin katmanda nasıl işleneceğini doğrudan etkiler.
+### Adım 3: Desen kaplama ayarlarını değiştir
+
+**Doğrudan cevap:** `PatternOverlayEffect` nesnesi üzerinden kaplamanın rengini, opaklığını, karışım modunu ve ofsetlerini değiştirin — örneğin, `patternOverlayEffect.setColor(Color.getGreen()); patternOverlayEffect.setOpacity(150); patternOverlayEffect.setBlendMode(BlendMode.Difference);`. Bu özellikler desenin nasıl render edildiğini anında etkiler.
 
 ```java
 // Modify pattern overlay settings
@@ -171,10 +185,11 @@ settings.setHorizontalOffset(15);
 settings.setVerticalOffset(11);
 ```
 
-> **Neden önemli:** Harman modunu `Difference` olarak değiştirmek çarpıcı bir görsel kontrast yaratır, doku detaylarını vurgulamak için faydalıdır.
+> **Neden önemli:** Karışım modunu `Difference` olarak değiştirmek çarpıcı bir görsel kontrast oluşturur, doku detaylarını vurgulamak için faydalıdır.
 
 ### Adım 4: Alttaki desen verisini düzenle
-`PatternFillSettings`, desen olarak döşenen bitmap'i tutar. Orijinal desen bitmap'ini özel bir bitmap ile değiştirin. Aşağıdaki örnek birkaç temel renk kullanarak küçük bir 4 × 2 desen oluşturur.
+
+**Doğrudan cevap:** Döşeme için kullanılan bitmap'i yeni bir `PatternFillSettings` oluşturarak, piksel dizisinden oluşturulan özel bir `RasterImage` atayarak ve ardından `patternOverlayEffect.setPatternFillSettings(settings);` ile efekti bağlayarak değiştirin. `PatternFillSettings`, deseni döşemek için kullanılan bitmap'i ve ilgili parametreleri saklar. Bu, ihtiyacınız olan herhangi bir tekrarlanabilir tasarımı tanımlamanızı sağlar.
 
 ```java
 // Edit the pattern data
@@ -195,10 +210,11 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++) {
 }
 ```
 
-> **Yaygın tuzak:** `PatternId`'yi güncellemeyi unutmak eski desenin takılı kalmasına neden olur ve görsel değişiklik göz ardı edilir.
+**Yaygın tuzak:** `PatternId`'yi güncellemeyi unutmak, eski deseni bağlı bırakır ve görsel değişikliğin göz ardı edilmesine neden olur.
 
 ### Adım 5: Düzenlenmiş görüntüyü kaydet
-Değişiklikleri yeni bir dosyaya kaydedin. Kaydetmeden önce ayarlarda desen adını ve kimliğini de güncelliyoruz.
+
+**Doğrudan cevap:** Efekti ve desen adı/ID'sini güncelledikten sonra `psdImage.save("PatternOverlayModified.psd", SaveFormat.Psd);` çağırın. Dosya tüm değişiklikler korunarak yazılır, sonraki işleme veya manuel incelemeye hazırdır.
 
 ```java
 // Save the edited image
@@ -208,7 +224,8 @@ im.save(exportPath);
 ```
 
 ### Adım 6: Değişiklikleri doğrula
-Kaydedilen dosyayı yeniden yükleyin ve kaplamanın yeni ayarları yansıttığını doğrulayın.
+
+**Doğrudan cevap:** Kaydedilen PSD'yi aynı `LoadOptions` ile yeniden yükleyin ve `patternOverlayEffect.getOpacity()`'ı inceleyin veya dosyayı Photoshop'ta görsel olarak açarak yeni desenin beklendiği gibi göründüğünü doğrulayın. Basit doğrulamalar eklemek bu doğrulamayı otomatikleştirebilir.
 
 ```java
 // Verify the changes in the edited file
@@ -218,54 +235,57 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 // Add assertions to ensure the changes have been applied successfully
 ```
 
-Burada birim‑test‑stilinde doğrulamalar ekleyebilirsiniz (ör. `patternOverlayEffect.getOpacity()`'in `193` olup olmadığını kontrol etmek) böylece doğrulamayı otomatikleştirebilirsiniz.
+Burada birim‑test‑stilinde doğrulamalar ekleyebilirsiniz (ör. `patternOverlayEffect.getOpacity()`'ın `193` olup olmadığını kontrol etmek) böylece doğrulamayı otomatikleştirebilirsiniz.
 
-## Aspose.PSD Kullanarak Doku Kaplaması Nasıl Uygulanır
-`PatternFillSettings` nesnesine daha büyük bir bitmap yükleyin ve katman üzerinde döşeyin. Tekrar aralığını kontrol etmek için `horizontalOffset` ve `verticalOffset` değerlerini ayarlayın, bu sayede doku yerleştirme üzerinde tam kontrol elde edersiniz. Bu ofsetleri ince ayar yaparak kesintisiz dokular oluşturabilir, görünür dikişlerden kaçınabilir ve deseni diğer tasarım öğeleriyle tam olarak hizalayabilirsiniz.
+## Aspose.PSD kullanarak doku kaplaması uygulama
 
-## Desen Kaplaması Rengini Nasıl Değiştirilir
-Kaplama rengini değiştirmek, `settings.setColor(...)` çağırmak kadar kolaydır. `setColor` yöntemi kaplamaya yeni bir `Color` atar ve desen işlenirken bu renk kullanılır. **Adım 3**'teki örnek rengi yeşile değiştirmeyi gösterir. Herhangi bir `Color` sabiti kullanabilir veya özel bir ARGB değeri oluşturabilirsiniz.
+Büyük bir bitmap'i `PatternFillSettings` nesnesine yükleyin ve katman üzerinde döşeyin. Tekrar aralığını kontrol etmek için `horizontalOffset` ve `verticalOffset` değerlerini ayarlayın, bu da doku yerleşimi üzerinde tam kontrol sağlar. Bu ofsetleri ince ayar yaparak kesintisiz dokular oluşturabilir, görünür dikişlerden kaçınabilir ve deseni diğer tasarım öğeleriyle tam olarak hizalayabilirsiniz.
 
-## Özel Bir PSD Deseni Nasıl Oluşturulur
-**Adım 4**'teki döngü, özel bir deseni programlı olarak nasıl oluşturacağınızı gösterir. `int[]` dizisini kendi ARGB değerlerinizle doldurarak ve dikdörtgen boyutunu tanımlayarak, herhangi bir tekrarlanabilir desen üretebilirsiniz — bu, anında marka‑özel dokular oluşturmak için mükemmeldir.
+## Desen kaplama rengini nasıl değiştirirsiniz
 
-## Yaygın Sorunlar ve Çözümleri
+Kaplama rengini değiştirmek, `settings.setColor(...)` çağırmak kadar kolaydır. `setColor` metodu, kaplamaya yeni bir `Color` atar ve bu renk desen render edildiğinde kullanılır. **Adım 3**'teki örnek, rengi yeşile değiştirmeyi gösterir. Herhangi bir `Color` sabiti kullanabilir veya özel bir ARGB değeri oluşturabilirsiniz.
+
+## Özel bir PSD deseni nasıl oluşturulur
+
+**Adım 4**'teki döngü, özel bir deseni programlı olarak nasıl oluşturacağınızı gösterir. `int[]` dizisini kendi ARGB değerlerinizle doldurarak ve dikdörtgen boyutunu tanımlayarak, istediğiniz herhangi bir tekrarlanabilir deseni üretebilirsiniz — anlık olarak marka‑özel dokular oluşturmak için mükemmeldir.
+
+## Yaygın sorunlar ve çözümler
 
 | Sorun | Sebep | Çözüm |
 |-------|--------|-----|
-| **Desen değişmiyor** | `PatternId` güncellenmedi veya yanlış katman indeksi | Doğru `PattResource`'u değiştirdiğinizden ve `settings.setPatternId(...)` çağırdığınızdan emin olun. |
-| **Renkler ters görünüyor** | Harman modu yanlışlıkla `Difference` olarak ayarlandı | Tasarım amacınıza uygun bir harman modu seçin (ör. `Normal`, `Overlay`). |
-| **Dışa aktarılan PSD katmanları kaybediyor** | Eski bir Aspose.PSD sürümü kullanılıyor | En son Aspose.PSD for Java sürümüne yükseltin. |
-| **`getEffects()[0]` üzerinde `NullPointerException`** | Katmanda hiçbir etki uygulanmamış | Dönüştürmeden önce katmanın gerçekten bir `PatternOverlayEffect` içerdiğini doğrulayın. |
+| **Desen değişmiyor** | `PatternId` güncellenmedi veya yanlış katman indeksi | Doğru `PattResource`'ı değiştirdiğinizden ve `settings.setPatternId(...)` çağırdığınızdan emin olun. |
+| **Renkler ters görünüyor** | Karışım modu istemeden `Difference` olarak ayarlandı | Tasarım amacınıza uygun bir karışım modu seçin (ör. `Normal`, `Overlay`). |
+| **Dışa aktarılan PSD katmanları kaybeder** | Eski bir Aspose.PSD sürümü kullanılıyor | En son Aspose.PSD for Java sürümüne yükseltin. |
+| **`getEffects()[0]` üzerinde `NullPointerException`** | Katmanda hiçbir efekt uygulanmamış | Tip dönüşümü yapmadan önce katmanın gerçekten bir `PatternOverlayEffect` içerdiğini doğrulayın. |
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Aspose.PSD for Java'yi diğer Java görüntü işleme kütüphaneleriyle kullanabilir miyim?**  
-**C:** Aspose.PSD for Java bağımsız çalışır, ancak ek format desteği için ImageIO veya TwelveMonkeys gibi kütüphanelerle birleştirebilirsiniz.
+**S: Aspose.PSD for Java'yı diğer Java görüntü işleme kütüphaneleriyle kullanabilir miyim?**  
+C: Aspose.PSD for Java bağımsız çalışır, ancak ek format desteği için ImageIO veya TwelveMonkeys gibi kütüphanelerle birleştirebilirsiniz.
 
 **S: Aspose.PSD for Java için ayrıntılı belgeleri nerede bulabilirim?**  
-**C:** Tam bir API referansı için [Aspose.PSD for Java dokümantasyonuna](https://reference.aspose.com/psd/java/) bakın.
+C: Tam API referansı için [Aspose.PSD for Java dokümantasyonu](https://reference.aspose.com/psd/java/) adresine bakın.
 
-**S: Aspose.PSD for Java için ücretsiz deneme sürümü mevcut mu?**  
-**C:** Evet, [Aspose.PSD indirme sayfasından](https://releases.aspose.com/) ücretsiz bir deneme sürümü indirebilirsiniz.
+**S: Aspose.PSD for Java için ücretsiz deneme mevcut mu?**  
+C: Evet, [Aspose.PSD indirme sayfasından](https://releases.aspose.com/) ücretsiz bir deneme indirebilirsiniz.
 
 **S: Aspose.PSD for Java için destek nasıl alabilirim?**  
-**C:** Topluluk yardımı için [Aspose.PSD forumunu](https://forum.aspose.com/c/psd/34) ziyaret edin veya doğrudan yardım için bir destek planı satın alın.
+C: Topluluk yardımı için [Aspose.PSD forumunu](https://forum.aspose.com/c/psd/34) ziyaret edin veya doğrudan destek için bir destek planı satın alın.
 
 **S: Aspose.PSD for Java için geçici bir lisans alabilir miyim?**  
-**C:** Evet, geçici lisans [Aspose geçici lisans sayfasından](https://purchase.aspose.com/temporary-license/) temin edilebilir.
+C: Evet, geçici lisans [Aspose geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) üzerinden temin edilebilir.
 
 ---
 
-**Son Güncelleme:** 2026-10-24  
-**Test Edilen Sürüm:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son sürüm)  
+**Son Güncelleme:** 2026-12-29  
+**Test Edilen:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [Desen Kaplamalı PSD: Aspose.PSD for Java ile Efekt Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Java'da Renk Kaplaması Uygula ve Opaklığı Ayarla - Aspose.PSD ile](/psd/java/image-editing/color-overlay-effect/)
-- [Dolgu Nasıl Eklenir: Java Kullanarak PSD Dosyalarına Renk Dolgu Katmanı Ekle](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
+- [Pattern Overlay PSD: Aspose.PSD for Java ile Efekt Ekleme](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [Java'da Renk Kaplaması Uygula ve Opaklığı Ayarla (Aspose.PSD ile)](/psd/java/image-editing/color-overlay-effect/)
+- [Doldurma Ekleme: Java ile PSD Dosyalarına Renk Doldurma Katmanı Ekleme](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

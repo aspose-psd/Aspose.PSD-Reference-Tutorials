@@ -1,38 +1,44 @@
 ---
-date: 2026-10-24
-description: 了解如何使用 Aspose.PSD for Java 為 PSD 檔案添加圖案覆蓋效果。提供逐步指南、程式碼範例、紋理覆蓋技巧及疑難排解。
+date: 2026-12-29
+description: 了解如何使用 Aspose.PSD for Java 在 PSD 檔案中建立 custom pattern。一步一步的指南展示了添加 pattern
+  overlay、變更 overlay color、套用 texture overlay，以及編輯 PSD layer effects。
+images:
+- /java/advanced-image-effects/add-pattern-overlay/og-image.png
 keywords:
-- how to add pattern overlay
-- change pattern overlay color
-- psd texture overlay tutorial
+- create custom pattern
+- add pattern overlay
+- change overlay color
+- apply texture overlay
 - edit psd layer effect
-- create custom psd pattern
-lastmod: 2026-10-24
-linktitle: 添加圖案覆蓋
-og_description: 如何使用 Aspose.PSD for Java 為 PSD 檔案添加圖案覆蓋。請依照此逐步教學套用紋理覆蓋、變更顏色，並建立自訂圖案。
+lastmod: 2026-12-29
+linktitle: 新增 Pattern Overlay
+og_description: 了解如何使用 Aspose.PSD for Java 在 PSD 檔案中建立 custom pattern。只需幾分鐘即可新增 pattern
+  overlay、變更 overlay color，並套用 texture overlay。
 og_image_alt: Developer guide showing pattern overlay effect added to a PSD using
   Aspose.PSD for Java
-og_title: 如何在 PSD 中使用 Aspose.PSD for Java 添加圖案覆蓋
+og_title: 使用 Aspose.PSD for Java 在 PSD 中建立 custom pattern
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  headline: How to add pattern overlay in PSD with Aspose.PSD for Java
+  dateModified: '2026-12-29'
+  description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  headline: Create custom pattern in PSD with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  name: How to add pattern overlay in PSD with Aspose.PSD for Java
+- description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  name: Create custom pattern in PSD with Aspose.PSD for Java
   steps:
   - name: Load the PSD image
     text: Load the source PSD file while enabling the loading of effect resources.
-      LoadOptions configures how a PSD file is read, and `setLoadEffectsResource(true)`
+      `LoadOptions` configures how a PSD file is read, and `setLoadEffectsResource(true)`
       ensures effect resources are loaded. > **Pro tip:** Keep `loadOptions.setLoadEffectsResource(true)`;
-      otherwise the pattern overlay effect won’t b
+      otherwise the pattern overlay effect won’t be accessible.
   - name: Extract existing pattern overlay information
     text: '`PatternOverlayEffect` represents the pattern overlay layer effect and
       provides access to its settings. Retrieve the `PatternOverlayEffect` from the
-      target layer (here we assume it’s the second layer, index 1). If your PSD uses
+      target layer (here we assume it’s the second layer, index 1). If your PSD uses
       a different layer order, adjust the index accordingly.'
   - name: Modify pattern overlay settings
     text: Now you can change color, opacity, blend mode, and offsets. These changes
@@ -42,7 +48,7 @@ schemas:
   - name: Edit the underlying pattern data
     text: '`PatternFillSettings` holds the bitmap that is tiled as the pattern. Replace
       the original pattern bitmap with a custom one. The example below builds a tiny
-      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
+      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
       update the `PatternId` will leave the old pattern attached, causing '
   - name: Save the edited image
     text: Persist the changes to a new file. We also update the pattern name and ID
@@ -51,7 +57,7 @@ schemas:
     text: Reload the saved file and confirm that the overlay reflects the new settings.
       You can add unit‑test‑style assertions here (e.g., checking `patternOverlayEffect.getOpacity()`
       equals `193`) to automate verification.
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Aspose.PSD for Java works independently, but you can combine it with libraries
       like ImageIO or TwelveMonkeys for additional format support.
@@ -74,7 +80,7 @@ tags:
 - Aspose.PSD
 - Java image processing
 - PSD effects
-title: 如何在 PSD 中使用 Aspose.PSD for Java 添加圖案覆蓋
+title: 使用 Aspose.PSD for Java 在 PSD 中建立 custom pattern
 url: /zh-hant/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
@@ -83,32 +89,32 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 如何在 PSD 中使用 Aspose.PSD for Java 添加圖樣覆蓋
+# 使用 Aspose.PSD for Java 在 PSD 中建立自訂圖樣
 
-如果您需要在 Java 應用程式中 **添加圖樣覆蓋** 到 Photoshop (PSD) 檔案，Aspose.PSD for Java 可讓此工作變得簡單。在本教學中，您將學習如何載入 PSD、編輯其圖樣覆蓋設定，並儲存結果——全部使用清晰、可投入生產的程式碼。完成後，您將了解圖樣覆蓋在品牌化、紋理製作及動態影像產生方面的實用性。
+如果您需要在 Java 應用程式中 **為 Photoshop (PSD) 檔案加入圖樣覆蓋**，Aspose.PSD for Java 可讓此工作變得簡單。在本教學中，您將學會如何載入 PSD、編輯其圖樣覆蓋設定，並儲存結果——全部使用清晰、可直接投入生產的程式碼。完成後，您將了解圖樣覆蓋在品牌化、紋理建立與動態影像產生上的實用性。欲取得更多資訊，請造訪 [Aspose.PSD 網站](https://releases.aspose.com/psd/java/)。
 
-## 快速解答
-- **我可以達成什麼？** 在任何 PSD 圖層上添加或修改圖樣覆蓋效果。  
+## 快速回答
+- **我可以達成什麼？** 為任何 PSD 圖層新增或修改圖樣覆蓋效果。  
 - **需要的函式庫？** Aspose.PSD for Java（最新版本）。  
-- **先決條件？** JDK 8 以上、Aspose.PSD JAR，以及範例 PSD 檔案。  
-- **典型實作時間？** 基本覆蓋大約需要 10–15 分鐘。  
-- **程式碼可以重複使用嗎？** 可以——相同方法適用於任何含有圖樣資源的 PSD。  
+- **先決條件？** JDK 8 以上、Aspose.PSD JAR，以及範例 PSD 檔。  
+- **典型實作時間？** 基本覆蓋約需 10–15 分鐘。  
+- **程式碼可以重複使用嗎？** 可以——相同方法適用於任何含有圖樣資源的 PSD。
 
 ## 什麼是圖樣覆蓋 PSD？
 
-圖樣覆蓋 PSD 是一種圖層效果，會將小型點陣圖（圖樣）平鋪於選取的圖層上。它常用於紋理、品牌印章或裝飾背景。**您可以程式化地變更圖樣的顏色、偏移、混合模式，甚至取代底層點陣圖。**  
+圖樣覆蓋 PSD 是一種圖層效果，會將小位圖（圖樣）平鋪於選取的圖層上。它常用於製作紋理、品牌印章或裝飾背景。**您可以程式化變更圖樣的顏色、偏移、混合模式，甚至取代底層位圖**。
 
-## 為何使用 Aspose.PSD for Java 添加圖樣覆蓋？
+## 為何使用 Aspose.PSD for Java 來加入圖樣覆蓋？
 
-您可以在不安裝 Photoshop 的情況下添加圖樣覆蓋，保持 100 % 圖層完整性，且可在 Windows、Linux 或 macOS 上執行。Aspose.PSD 支援 **超過 50 種輸入與輸出格式**，且能在不將整個檔案載入記憶體的情況下處理數百頁文件，十分適合伺服器端自動化。
+您可以在不安裝 Photoshop 的情況下加入圖樣覆蓋，保持 100 % 圖層忠實度，且可在 Windows、Linux 或 macOS 上執行。Aspose.PSD 支援 **50+ 輸入與輸出格式**，且可在不將整個檔案載入記憶體的情況下處理多頁文件，非常適合伺服器端自動化。
 
 ## 先決條件
 
-在開始之前，請確保您已具備以下項目：
+開始之前，請確保您已具備：
 
 - 已安裝 Java Development Kit (JDK) 8 或更新版本。  
-- 已將 Aspose.PSD for Java 函式庫加入專案的 classpath。您可從 [Aspose.PSD 官方網站](https://releases.aspose.com/psd/java/) 下載。  
-- 一個範例 PSD 檔案（例如 `PatternOverlay.psd`），其其中一個圖層已包含圖樣覆蓋效果。
+- 已將 Aspose.PSD for Java 函式庫加入專案的 classpath。您可從 [Aspose.PSD 網站](https://releases.aspose.com/psd/java/) 下載。  
+- 一個範例 PSD 檔（例如 `PatternOverlay.psd`），其中已在某圖層上套用圖樣覆蓋效果。
 
 ## 匯入套件
 
@@ -131,11 +137,13 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
 
-## 步驟說明
+## 建立自訂圖樣的逐步說明
+
+載入來源 PSD 檔時同時啟用效果資源的載入。`LoadOptions` 設定 PSD 檔的讀取方式，`setLoadEffectsResource(true)` 可確保載入效果資源。以下直接答案以 55 個字說明第一步，讓您在進入程式碼前有清晰的起點。
 
 ### 步驟 1：載入 PSD 圖像
 
-載入來源 PSD 檔案，同時啟用效果資源的載入。LoadOptions 可設定 PSD 檔案的讀取方式，`setLoadEffectsResource(true)` 可確保載入效果資源。  
+**直接答案：** 使用 `LoadOptions loadOptions = new LoadOptions(); loadOptions.setLoadEffectsResource(true);`，然後以 `new PsdImage("PatternOverlay.psd", loadOptions)` 建立 `PsdImage`。`PsdImage` 代表 Photoshop 文件，提供對其圖層與資源的存取。此步驟會載入檔案並使圖樣覆蓋資源可供編輯。  
 
 ```java
 // Load the PSD image
@@ -148,11 +156,11 @@ loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
 
-> **專業提示：** 保持 `loadOptions.setLoadEffectsResource(true)`；否則圖樣覆蓋效果將無法存取。
+> **專業提示：** 必須保留 `loadOptions.setLoadEffectsResource(true)`；否則圖樣覆蓋效果將無法取得。
 
-### 步驟 2：擷取現有圖樣覆蓋資訊
+### 步驟 2：擷取現有的圖樣覆蓋資訊
 
-`PatternOverlayEffect` 代表圖樣覆蓋圖層效果，並提供其設定的存取。從目標圖層取得 `PatternOverlayEffect`（此處假設為第二層，索引為 1）。  
+**直接答案：** 透過將圖層的第一個效果轉型為 `PatternOverlayEffect` 來取得圖樣覆蓋。例如 `PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)layer.getEffects()[0];`。`PatternOverlayEffect` 代表圖樣覆蓋圖層效果，提供對其設定的存取。這讓您能完整控制現有的覆蓋設定。  
 
 ```java
 // Extract information about the pattern overlay
@@ -163,7 +171,7 @@ PatternOverlayEffect patternOverlay = (PatternOverlayEffect)im.getLayers()[1].ge
 
 ### 步驟 3：修改圖樣覆蓋設定
 
-現在您可以變更顏色、不透明度、混合模式與偏移。這些變更會直接影響圖樣在圖層上的呈現方式。  
+**直接答案：** 透過 `PatternOverlayEffect` 物件變更顏色、不透明度、混合模式與偏移，例如 `patternOverlayEffect.setColor(Color.getGreen()); patternOverlayEffect.setOpacity(150); patternOverlayEffect.setBlendMode(BlendMode.Difference);`。這些屬性會立即影響圖樣的呈現方式。  
 
 ```java
 // Modify pattern overlay settings
@@ -175,11 +183,11 @@ settings.setHorizontalOffset(15);
 settings.setVerticalOffset(11);
 ```
 
-> **為何重要：** 將混合模式改為 `Difference` 可產生顯著的視覺對比，適合突顯紋理細節。
+> **為何重要：** 將混合模式改為 `Difference` 會產生顯著的視覺對比，適合突顯紋理細節。
 
 ### 步驟 4：編輯底層圖樣資料
 
-`PatternFillSettings` 保存作為圖樣平鋪的點陣圖。將原始圖樣點陣圖替換為自訂圖樣。以下範例使用幾種基本顏色建立一個 4 × 2 的小圖樣。  
+**直接答案：** 透過建立新的 `PatternFillSettings`，指派由像素陣列建構的自訂 `RasterImage`，再以 `patternOverlayEffect.setPatternFillSettings(settings);` 連結至效果。`PatternFillSettings` 儲存用於平鋪圖樣的位圖及相關參數，讓您定義任何可重複使用的設計。  
 
 ```java
 // Edit the pattern data
@@ -200,11 +208,11 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++) {
 }
 ```
 
-> **常見陷阱：** 忘記更新 `PatternId` 會使舊圖樣仍被附加，導致視覺變更被忽略。
+> **常見陷阱：** 若忘記更新 `PatternId`，舊圖樣仍會被套用，導致視覺變更被忽略。
 
-### 步驟 5：儲存編輯後的影像
+### 步驟 5：儲存編輯後的圖像
 
-將變更持久化至新檔案。儲存前，我們亦會在設定中更新圖樣名稱與 ID。  
+**直接答案：** 在更新效果與圖樣名稱/ID 後，呼叫 `psdImage.save("PatternOverlayModified.psd", SaveFormat.Psd);`。檔案會以所有變更寫入，準備好供後續處理或手動檢查。  
 
 ```java
 // Save the edited image
@@ -215,7 +223,7 @@ im.save(exportPath);
 
 ### 步驟 6：驗證變更
 
-重新載入已儲存的檔案，確認覆蓋效果已套用新設定。  
+**直接答案：** 使用相同的 `LoadOptions` 重新載入已儲存的 PSD，檢查 `patternOverlayEffect.getOpacity()` 或在 Photoshop 中目視確認新圖樣是否如預期出現。您也可以加入簡單的斷言以自動化此驗證。  
 
 ```java
 // Verify the changes in the edited file
@@ -229,54 +237,53 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 
 ## 如何使用 Aspose.PSD 套用紋理覆蓋
 
-將較大的點陣圖載入 `PatternFillSettings` 物件，並在圖層上平鋪。調整 `horizontalOffset` 與 `verticalOffset` 以控制重複間距，讓您完整掌握紋理的放置。透過微調這些偏移，可建立無縫紋理，避免可見接縫，並使圖樣與其他設計元素精確對齊。
+將較大的位圖載入 `PatternFillSettings` 物件，並在圖層上平鋪。調整 `horizontalOffset` 與 `verticalOffset` 以控制重複間距，讓您完整掌握紋理的放置位置。透過微調這些偏移量，可建立無縫紋理、避免可見接縫，並使圖樣與其他設計元素精確對齊。
 
 ## 如何變更圖樣覆蓋顏色
 
-變更覆蓋顏色只需呼叫 `settings.setColor(...)`。`setColor` 方法會為覆蓋指定新的 `Color`，在圖樣渲染時使用。**步驟 3** 的範例示範將顏色切換為綠色。您可以使用任何 `Color` 常數或自行建立 ARGB 值。
+變更覆蓋顏色只需呼叫 `settings.setColor(...)`。`setColor` 方法會為覆蓋指定新的 `Color`，在圖樣渲染時使用。**步驟 3** 的範例示範了將顏色切換為綠色。您可以使用任何 `Color` 常數或自行建構 ARGB 值。
 
 ## 如何建立自訂 PSD 圖樣
 
-**步驟 4** 中的迴圈示範如何以程式方式建立自訂圖樣。透過將您的 ARGB 值填入 `int[]` 陣列並定義矩形大小，即可產生任意可重複的圖樣——非常適合即時打造品牌專屬的紋理。
+**步驟 4** 中的迴圈示範了如何以程式方式建立自訂圖樣。只要將 `int[]` 陣列填入您自己的 ARGB 值，並定義矩形大小，即可產生任意可重複的圖樣——非常適合即時建立品牌專屬紋理。
 
 ## 常見問題與解決方案
 
 | 問題 | 原因 | 解決方式 |
-|-------|--------|-----|
-| **圖樣未變更** | `PatternId` 未更新或圖層索引錯誤 | 確保您修改正確的 `PattResource` 並呼叫 `settings.setPatternId(...)`。 |
-| **顏色顛倒** | 混合模式不小心設定為 `Difference` | 選擇符合設計意圖的混合模式（例如 `Normal`、`Overlay`）。 |
-| **匯出的 PSD 失去圖層** | 使用過時的 Aspose.PSD 版本 | 升級至最新的 Aspose.PSD for Java 版本。 |
-| `NullPointerException` 發生於 `getEffects()[0]` | 圖層未套用任何效果 | 在轉型前確認圖層確實包含 `PatternOverlayEffect`。 |
+|------|------|----------|
+| **圖樣未變更** | `PatternId` 未更新或圖層索引錯誤 | 確認已修改正確的 `PattResource`，並呼叫 `settings.setPatternId(...)`。 |
+| **顏色顛倒** | 不小心將混合模式設為 `Difference` | 選擇符合設計意圖的混合模式（例如 `Normal`、`Overlay`）。 |
+| **匯出 PSD 失去圖層** | 使用了過時的 Aspose.PSD 版本 | 升級至最新的 Aspose.PSD for Java 版本。 |
+| **`NullPointerException` 發生於 `getEffects()[0]`** | 圖層未套用任何效果 | 在轉型前先確認圖層確實包含 `PatternOverlayEffect`。 |
 
 ## 常見問答
 
-**Q: 我可以將 Aspose.PSD for Java 與其他 Java 影像處理函式庫一起使用嗎？**  
-A: Aspose.PSD for Java 可獨立運作，但您可以結合 ImageIO 或 TwelveMonkeys 等函式庫以支援額外格式。
+**Q: 可以將 Aspose.PSD for Java 與其他 Java 影像處理函式庫一起使用嗎？**  
+A: Aspose.PSD for Java 可獨立運作，但您亦可結合 ImageIO、TwelveMonkeys 等函式庫以取得額外格式支援。
 
-**Q: 我可以在哪裡找到 Aspose.PSD for Java 的詳細文件？**  
-A: 請參考 [Aspose.PSD for Java 文件](https://reference.aspose.com/psd/java/) 以取得完整的 API 參考。
+**Q: 哪裡可以找到 Aspose.PSD for Java 的詳細文件？**  
+A: 請參考 [Aspose.PSD for Java 文件](https://reference.aspose.com/psd/java/) 取得完整 API 參考。
 
 **Q: 是否提供 Aspose.PSD for Java 的免費試用？**  
-A: 有，您可從 [Aspose.PSD 下載頁面](https://releases.aspose.com/) 下載免費試用版。
+A: 有，您可從 [Aspose.PSD 下載頁面](https://releases.aspose.com/) 取得免費試用版。
 
-**Q: 我該如何取得 Aspose.PSD for Java 的支援？**  
-A: 前往 [Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34) 尋求社群協助，或購買支援方案以獲得直接協助。
+**Q: 如何取得 Aspose.PSD for Java 的支援？**  
+A: 前往 [Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34) 取得社群協助，或購買支援方案以獲得直接協助。
 
-**Q: 我可以取得 Aspose.PSD for Java 的臨時授權嗎？**  
-A: 可以，臨時授權可於 [Aspose 臨時授權頁面](https://purchase.aspose.com/temporary-license/) 取得。
+**Q: 是否可以取得 Aspose.PSD for Java 的臨時授權？**  
+A: 可以，請透過 [Aspose 臨時授權頁面](https://purchase.aspose.com/temporary-license/) 申請臨時授權。
 
 ---
 
-**最後更新：** 2026-10-24  
-**測試環境：** Aspose.PSD for Java 24.12（撰寫時的最新版本）  
+**最後更新：** 2026-12-29  
+**測試環境：** Aspose.PSD for Java 24.12（撰寫時最新）  
 **作者：** Aspose
 
 ## 相關教學
 
-- [圖樣覆蓋 PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [在 Java 中使用 Aspose.PSD 套用顏色覆蓋並設定不透明度](/psd/java/image-editing/color-overlay-effect/)
-- [如何添加填色：使用 Java 為 PSD 檔案新增顏色填充圖層](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
+- [圖樣覆蓋 PSD：使用 Aspose.PSD for Java 新增效果](/psd/java/advanced-image-effects/add-pattern-effects/)
+- [在 Java 中套用顏色覆蓋並設定不透明度](/psd/java/image-editing/color-overlay-effect/)
+- [如何新增填色：使用 Java 為 PSD 檔案加入顏色填充圖層](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
