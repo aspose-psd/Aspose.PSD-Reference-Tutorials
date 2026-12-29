@@ -84,7 +84,6 @@ weight: 15
 ## Εισαγωγή πακέτων
 `Image` είναι η βασική κλάση για τη φόρτωση εικόνων. `PsdImage` αντιπροσωπεύει ένα έγγραφο PSD. `ThumbnailResource` και `Thumbnail4Resource` αντιπροσωπεύουν πόρους μικρογραφίας. `JpegOptions` καθορίζει τις επιλογές αποθήκευσης JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +91,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Βήμα 1: φόρτωση του αρχείου PSD
 Αρχικά, δημιουργήστε μια παρουσία `PsdImage` που δείχνει στο αρχείο PSD σας. Ο κατασκευαστής διαβάζει μόνο την κεφαλίδα και τους απαιτούμενους πόρους, διατηρώντας τη χρήση μνήμης στο ελάχιστο.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Αντικαταστήστε το `"Your_Document_Directory/"` με τη διαδρομή του καταλόγου όπου βρίσκεται το αρχείο PSD σας, και το `"your_file.psd"` με το όνομα του αρχείου PSD.
@@ -109,7 +105,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## Βήμα 2: επανάληψη πάνω στους πόρους εικόνας
 Το Aspose.PSD αποθηκεύει τις μικρογραφίες ως αντικείμενα `ThumbnailResource` μέσα στη συλλογή πόρων της εικόνας. Επανάλαβε τη συλλογή, έλεγξε τον τύπο του πόρου και σύλληψε την πρώτη μικρογραφία που συναντάς.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +126,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Βήμα 3: αποθήκευση της εξαγόμενης μικρογραφίας

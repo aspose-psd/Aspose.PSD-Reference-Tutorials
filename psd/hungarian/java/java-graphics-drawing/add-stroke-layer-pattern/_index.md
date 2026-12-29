@@ -140,15 +140,12 @@ Töltsd be a cél PSD-t, hozz létre egy minta erőforrást, csatold a kívánt 
 A dokumentum betöltése hozzáférést biztosít a réteg‑hierarchiához és a hatás‑gyűjteményhez.  
 A `PsdLoadOptions` beállítja, hogyan olvassuk be a PSD‑t, míg a `PsdImage` a memóriában lévő betöltött fájlt képviseli.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 A PSD fájl betöltésével most már hozzáférhetsz és módosíthatod a rétegeket és hatásokat.
@@ -157,8 +154,6 @@ A PSD fájl betöltésével most már hozzáférhetsz és módosíthatod a réte
 Hozz létre egy `PatternResource`‑t, amely a bitmapet tárolja, amit csempézni szeretnél vonalmintaként.  
 A `PatternResource` egy PSD globális erőforrás, amely ismétlődő bitmap mintát tárol. A `Rectangle` meghatározza a minta határait, az `UUID` pedig egyedi azonosítót biztosít.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +165,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Ez a minta adat lesz felhasználva az új vonalhatás létrehozásához.
 
@@ -178,8 +172,6 @@ Ez a minta adat lesz felhasználva az új vonalhatás létrehozásához.
 Azonosítsd azt az alakzatréteget, amely már rendelkezik vonallal, majd szerezd meg a `StrokeEffect` objektumát.  
 A `StrokeEffect` a vonal‑réteg‑hatást képviseli, amely egy alakzatrétegre van alkalmazva.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +180,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Ez biztosítja, hogy a megfelelő réteggel és hatással dolgozol.
 
@@ -196,19 +187,14 @@ Ez biztosítja, hogy a megfelelő réteggel és hatással dolgozol.
 Most frissítsd a vonal tulajdonságait, hogy az új minta erőforrást használja.
 
 #### Vonalhatás tulajdonságainak frissítése
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### A minta erőforrás frissítése
 A `PattResource` egy PSD globális réteg‑erőforrás, amely minta adatot tárol.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +208,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Ezek a kódrészletek lecserélik a meglévő mintát a megadott útra.
 
 ### 5. lépés: az új minta alkalmazása
 A `PatternFillSettings` tartalmazza a kitöltési beállításokat egy minta‑alapú vonalhatáshoz. Vidd véghez a módosításokat a rétegen, és írd vissza a frissített PSD‑t a lemezre.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Ez biztosítja, hogy az új minta helyesen legyen alkalmazva, és a fájl a változásokkal mentésre kerüljön.
@@ -243,8 +225,6 @@ Ez biztosítja, hogy az új minta helyesen legyen alkalmazva, és a fájl a vál
 ### 6. lépés: a változások ellenőrzése
 Töltsd be újra a fájlt, és ellenőrizd a vonalat, hogy megbizonyosodj róla, a minta a várt módon jelenik‑e meg.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +251,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Ez a lépés ellenőrzi, hogy a minta adat helyesen lett‑e alkalmazva a vonalhatáshoz.

@@ -138,15 +138,12 @@ import java.util.UUID;
 加载文档后，您可以访问其图层层次结构和效果集合。  
 `PsdLoadOptions` 配置 PSD 的读取方式，而 `PsdImage` 表示内存中的已加载文件。
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 通过加载 PSD 文件，您现在可以访问并操作其图层和效果。
@@ -155,8 +152,6 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 `PatternResource` 保存您想要平铺为描边图案的位图。  
 `PatternResource` 是 PSD 的全局资源，用于存储重复的位图图案。`Rectangle` 定义图案的边界，`UUID` 提供唯一标识符。
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -168,15 +163,12 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 此图案数据将用于创建新的描边效果。
 
 ### 步骤 3：访问描边效果
 `StrokeEffect` 表示应用于形状图层的描边图层效果。
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -185,7 +177,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 这确保您正在处理正确的图层和效果。
 
@@ -193,19 +184,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 现在更新描边的属性以引用新的图案资源。
 
 #### 更新描边效果属性
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### 更新图案资源
 `PattResource` 是 PSD 的全局图层资源，用于存储图案数据。
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -219,20 +205,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 这些代码段将现有图案替换为您提供的图案。
 
 ### 步骤 5：应用新图案
 `PatternFillSettings` 保存基于图案的描边效果的填充设置。将更改提交到图层并将更新后的 PSD 写回磁盘。
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 这确保新图案正确应用并保存了更改。
@@ -240,8 +222,6 @@ im.save(exportPath);
 ### 步骤 6：验证更改
 重新加载文件并检查描边，以确认图案如预期出现。
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -268,7 +248,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 此步骤验证图案数据已正确应用到描边效果。

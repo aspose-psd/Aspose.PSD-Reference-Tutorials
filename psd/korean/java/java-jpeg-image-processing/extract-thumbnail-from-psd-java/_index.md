@@ -82,7 +82,6 @@ Aspose.PSD는 **30개 이상의 이미지 포맷**을 지원하고, **500 MB**
 ## 패키지 가져오기
 `Image`는 이미지를 로드하기 위한 기본 클래스입니다. `PsdImage`는 PSD 문서를 나타냅니다. `ThumbnailResource`와 `Thumbnail4Resource`는 썸네일 리소스를 나타냅니다. `JpegOptions`는 JPEG 저장 옵션을 지정합니다.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -90,16 +89,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## 1단계: PSD 파일 로드
 먼저, PSD 파일을 가리키는 `PsdImage` 인스턴스를 생성합니다. 생성자는 헤더와 필요한 리소스만 읽어 메모리 사용량을 최소화합니다.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 `"Your_Document_Directory/"`를 PSD 파일이 위치한 디렉터리 경로로, `"your_file.psd"`를 PSD 파일 이름으로 교체하십시오.
@@ -107,7 +103,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## 2단계: 이미지 리소스 반복
 Aspose.PSD는 썸네일을 이미지 리소스 컬렉션 내부의 `ThumbnailResource` 객체로 저장합니다. 컬렉션을 순회하면서 리소스 유형을 확인하고 처음 발견한 썸네일을 캡처합니다.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -129,7 +124,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## 3단계: 추출된 썸네일 저장

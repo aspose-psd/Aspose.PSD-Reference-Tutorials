@@ -139,15 +139,12 @@ Carica il PSD di destinazione, crea una risorsa di motivo, collegala all'effetto
 Caricare il documento ti dà accesso alla sua gerarchia di livelli e alla collezione di effetti.  
 `PsdLoadOptions` configura come viene letto il PSD, mentre `PsdImage` rappresenta il file caricato in memoria.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Caricando il file PSD, ora puoi accedere e manipolare i suoi livelli e i suoi effetti.
@@ -156,8 +153,6 @@ Caricando il file PSD, ora puoi accedere e manipolare i suoi livelli e i suoi ef
 Crea un `PatternResource` che contiene la bitmap che desideri ripetere come motivo di contorno.  
 `PatternResource` è una risorsa globale PSD che memorizza un motivo bitmap ripetuto. `Rectangle` definisce i confini del motivo, e `UUID` fornisce un identificatore unico.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +164,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Questi dati del motivo saranno usati per creare il nuovo effetto di contorno.
 
@@ -177,8 +171,6 @@ Questi dati del motivo saranno usati per creare il nuovo effetto di contorno.
 Identifica il livello forma che ha già un contorno, quindi recupera il suo oggetto `StrokeEffect`.  
 `StrokeEffect` rappresenta l'effetto di contorno del livello applicato a un livello forma.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +179,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Ciò garantisce che tu stia lavorando con il livello e l'effetto corretti.
 
@@ -195,19 +186,14 @@ Ciò garantisce che tu stia lavorando con il livello e l'effetto corretti.
 Ora aggiorna le proprietà del contorno per fare riferimento alla nuova risorsa di motivo.
 
 #### Aggiorna le proprietà dell'effetto di contorno
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Aggiorna la risorsa del motivo
 `PattResource` è una risorsa di livello globale PSD che memorizza i dati del motivo.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +207,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Questi frammenti sostituiscono il motivo esistente con quello fornito.
 
 ### Passo 5: applicare il nuovo motivo
 `PatternFillSettings` contiene le impostazioni di riempimento per un effetto di contorno basato su motivo. Applica le modifiche al livello e scrivi il PSD aggiornato su disco.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Ciò garantisce che il nuovo motivo sia applicato correttamente e che il file sia salvato con le modifiche.
@@ -242,8 +224,6 @@ Ciò garantisce che il nuovo motivo sia applicato correttamente e che il file si
 ### Passo 6: verificare le modifiche
 Ricarica il file e ispeziona il contorno per confermare che il motivo appare come previsto.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +250,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Questo passaggio verifica che i dati del motivo siano stati applicati correttamente all'effetto di contorno.

@@ -83,7 +83,6 @@ Aspose.PSD 支援 **30+ 影像格式**，且可處理高達 **500 MB** 的 PSD
 ## 匯入套件
 `Image` 為載入影像的基礎類別。`PsdImage` 代表 PSD 文件。`ThumbnailResource` 與 `Thumbnail4Resource` 代表縮圖資源。`JpegOptions` 指定 JPEG 儲存選項。
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -91,16 +90,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## 步驟 1：載入 PSD 檔案
 首先，建立指向 PSD 檔案的 `PsdImage` 實例。建構子僅讀取標頭與必要資源，保持記憶體使用最小化。
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 將 `"Your_Document_Directory/"` 替換為 PSD 檔案所在的目錄路徑，將 `"your_file.psd"` 替換為您的 PSD 檔案名稱。
@@ -108,7 +104,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## 步驟 2：遍歷影像資源
 Aspose.PSD 將縮圖儲存為 `ThumbnailResource` 物件於影像的資源集合中。遍歷集合，檢查資源類型，並擷取第一個遇到的縮圖。
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -130,7 +125,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## 步驟 3：儲存提取的縮圖

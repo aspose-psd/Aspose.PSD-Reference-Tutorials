@@ -83,7 +83,6 @@ weight: 15
 ## استيراد الحزم
 `Image` هي الفئة الأساسية لتحميل الصور. `PsdImage` تمثل مستند PSD. `ThumbnailResource` و `Thumbnail4Resource` تمثل موارد الصور المصغرة. `JpegOptions` تحدد خيارات حفظ JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -91,16 +90,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## الخطوة 1: تحميل ملف PSD
 أولاً، أنشئ كائن `PsdImage` يشير إلى ملف PSD الخاص بك. يقرأ المُنشئ فقط الرأس والموارد المطلوبة، مما يحافظ على استهلاك منخفض للذاكرة.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 استبدل `"Your_Document_Directory/"` بمسار الدليل الذي يقع فيه ملف PSD، و `"your_file.psd"` باسم ملف PSD الخاص بك.
@@ -108,7 +104,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## الخطوة 2: التكرار على موارد الصورة
 تخزن Aspose.PSD الصور المصغرة ككائنات `ThumbnailResource` داخل مجموعة موارد الصورة. قم بالتكرار عبر المجموعة، تحقق من نوع المورد، والتقط أول صورة مصغرة تصادفها.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -130,7 +125,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## الخطوة 3: حفظ الصورة المصغرة المستخرجة

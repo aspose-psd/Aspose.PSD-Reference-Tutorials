@@ -140,15 +140,12 @@ Load the target PSD, create a pattern resource, attach it to the stroke effect o
 Loading the document gives you access to its layer hierarchy and effect collection.  
 `PsdLoadOptions` configures how the PSD is read, while `PsdImage` represents the loaded file in memory.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 By loading the PSD file, you can now access and manipulate its layers and effects.
@@ -157,8 +154,6 @@ By loading the PSD file, you can now access and manipulate its layers and effect
 Create a `PatternResource` that holds the bitmap you want to tile as a stroke pattern.  
 `PatternResource` is a PSD global resource that stores a repeating bitmap pattern. `Rectangle` defines the bounds of the pattern, and `UUID` provides a unique identifier.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +165,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 This pattern data will be used to create the new stroke effect.
 
@@ -178,8 +172,6 @@ This pattern data will be used to create the new stroke effect.
 Identify the shape layer that already has a stroke, then retrieve its `StrokeEffect` object.  
 `StrokeEffect` represents the stroke layer effect applied to a shape layer.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +180,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 This ensures you are working with the correct layer and effect.
 
@@ -196,19 +187,14 @@ This ensures you are working with the correct layer and effect.
 Now update the stroke’s properties to reference the new pattern resource.
 
 #### Update stroke‑effecteigenschappen
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Update de patroonresource
 `PattResource` is a PSD global layer resource that stores pattern data.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +208,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 These snippets replace the existing pattern with the one you supplied.
 
 ### Stap 5: pas het nieuwe patroon toe
 `PatternFillSettings` holds the fill settings for a pattern‑based stroke effect. Commit the changes to the layer and write the updated PSD back to disk.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 This ensures the new pattern is applied correctly and the file is saved with the changes.
@@ -243,8 +225,6 @@ This ensures the new pattern is applied correctly and the file is saved with the
 ### Stap 6: controleer de wijzigingen
 Reload the file and inspect the stroke to confirm the pattern appears as expected.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +251,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 This step verifies that the pattern data has been correctly applied to the stroke effect.

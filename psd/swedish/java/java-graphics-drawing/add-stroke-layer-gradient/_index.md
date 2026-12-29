@@ -98,7 +98,6 @@ Aspose.PSD för Java erbjuder **full PSD‑support** för mer än 100 funktion
 ## Importera paket
 `import`‑satserna importerar de nödvändiga klasserna i scopet.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Låt oss nu dela upp processen i tydliga steg.
 
 ## Steg 1: Ladda PSD‑filen
 Att ladda källfilen är första steget; du måste aktivera effektresurser så att strok‑information är tillgänglig för redigering. **PsdLoadOptions** konfigurerar hur en PSD‑fil laddas, vilket låter dig aktivera eller inaktivera specifika resurser.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Steg 2: Få åtkomst till strok‑effekten
 **StrokeEffect** representerar konturstilen som appliceras på ett lager, inklusive bredd, färg och gradientfyllning.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Steg 3: Verifiera strok‑effektens egenskaper
 Innan du ändrar något är det god praxis att läsa de befintliga egenskaperna. Detta hjälper dig att förstå den aktuella konfigurationen och undvika oavsiktlig överskrivning av viktiga inställningar. **GradientFillSettings** innehåller gradientfyllningskonfigurationen för en strok‑effekt.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Steg 4: Ändra gradientfyllningsinställningarna
 `GradientFill` definierar hur färger övergår över strok‑en. Du kan ändra dess typ (linjär, radiell), vinkel och blandningsläge, och sedan tilldela nya färg‑ och transparenspunkter.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Steg 5: Lägg till och ändra färg‑ och transparenspunkter
 En gradient byggs upp av en serie färgstopp‑ och opacitetsstopp‑punkter. **GradientColorPoint** definierar ett färgstopp i en gradient och specificerar dess färg och position. **GradientTransparencyPoint** definierar ett opacitetsstopp i en gradient och specificerar dess opacitet och position. Att lägga till eller justera dessa punkter låter dig forma den visuella flödet av strok‑en.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Steg 6: Spara den modifierade PSD‑filen
 Efter alla justeringar, skriv det uppdaterade dokumentet tillbaka till disk. Aspose.PSD bevarar automatiskt alla andra lager och resurser.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Steg 7: Verifiera ändringarna
 Läs in den sparade filen igen och påstå att strok‑ens gradientegenskaper matchar de värden du har angett. Detta verifieringssteg är viktigt för automatiserade pipelines. **Assert** tillhandahåller enkla testpåståenden för att verifiera villkor under körning.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Vanliga fallgropar och felsökningstips

@@ -98,7 +98,6 @@ Aspose.PSD for Java biedt **volledige PSD-ondersteuning** voor meer dan 100 fu
 ## Pakketten importeren
 De `import`‑statements brengen de benodigde klassen in scope.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Laten we nu het proces in duidelijke stappen opdelen.
 
 ## Stap 1: Laad het PSD‑bestand
 Het laden van het bronbestand is de eerste stap; je moet effect‑resources inschakelen zodat stroke‑informatie beschikbaar is voor bewerking. **PsdLoadOptions** configureert hoe een PSD‑bestand wordt geladen, waardoor je specifieke resources kunt in- of uitschakelen.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Stap 2: Toegang tot het stroke‑effect
 **StrokeEffect** vertegenwoordigt de contourstijl die op een laag wordt toegepast, inclusief breedte, kleur en gradient‑vulling.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Stap 3: Verifieer stroke‑effecteigenschappen
 Voordat je iets wijzigt, is het goed om de bestaande eigenschappen te lezen. Dit helpt je de huidige configuratie te begrijpen en te voorkomen dat je per ongeluk belangrijke instellingen overschrijft. **GradientFillSettings** bevat de gradient‑vullingsconfiguratie voor een stroke‑effect.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Stap 4: Wijzig de gradient‑vullingsinstellingen
 `GradientFill` definieert hoe kleuren over de stroke verlopen. Je kunt het type (lineair, radiaal), de hoek en de blend‑mode wijzigen, en vervolgens nieuwe kleur‑ en transparantiepunten toewijzen.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Stap 5: Voeg kleur‑ en transparantiepunten toe en wijzig ze
 Een gradient wordt opgebouwd uit een reeks kleur‑stop‑ en opacity‑stop‑punten. **GradientColorPoint** definieert een kleur‑stop in een gradient, met kleur en positie. **GradientTransparencyPoint** definieert een opacity‑stop in een gradient, met opacity en positie. Het toevoegen of aanpassen van deze punten stelt je in staat de visuele stroom van de stroke vorm te geven.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Stap 6: Sla het gewijzigde PSD‑bestand op
 Na alle aanpassingen schrijf je het bijgewerkte document terug naar de schijf. Aspose.PSD behoudt automatisch alle andere lagen en resources.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Stap 7: Verifieer de wijzigingen
 Laad het opgeslagen bestand opnieuw en controleer dat de gradient‑eigenschappen van de stroke overeenkomen met de waarden die je hebt ingesteld. Deze verificatiestap is essentieel voor geautomatiseerde pipelines. **Assert** biedt eenvoudige test‑asserties om voorwaarden tijdens runtime te verifiëren.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Veelvoorkomende valkuilen en tips voor probleemoplossing

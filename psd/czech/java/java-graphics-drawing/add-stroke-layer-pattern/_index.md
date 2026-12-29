@@ -139,15 +139,12 @@ Načtěte cílový PSD, vytvořte zdroj vzoru, připojte jej k efektu tahu poža
 Načtení dokumentu vám poskytne přístup k hierarchii vrstev a kolekci efektů.  
 `PsdLoadOptions` konfiguruje, jak se PSD čte, zatímco `PsdImage` představuje načtený soubor v paměti.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Načtením souboru PSD můžete nyní přistupovat k jeho vrstvám a efektům a manipulovat s nimi.
@@ -156,8 +153,6 @@ Načtením souboru PSD můžete nyní přistupovat k jeho vrstvám a efektům a 
 Vytvořte `PatternResource`, který obsahuje bitmapu, kterou chcete použít jako dlaždicový vzor tahu.  
 `PatternResource` je globální zdroj PSD, který ukládá opakující se bitmapový vzor. `Rectangle` určuje hranice vzoru a `UUID` poskytuje jedinečný identifikátor.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +164,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Tato data vzoru budou použita k vytvoření nového efektu tahu.
 
@@ -177,8 +171,6 @@ Tato data vzoru budou použita k vytvoření nového efektu tahu.
 Identifikujte vrstvu tvaru, která již má tah, a poté načtěte její objekt `StrokeEffect`.  
 `StrokeEffect` představuje efekt tahové vrstvy aplikovaný na vrstvu tvaru.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +179,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Tím se zajistí, že pracujete se správnou vrstvou a efektem.
 
@@ -195,19 +186,14 @@ Tím se zajistí, že pracujete se správnou vrstvou a efektem.
 Nyní aktualizujte vlastnosti tahu tak, aby odkazovaly na nový zdroj vzoru.
 
 #### Aktualizovat vlastnosti efektu tahu
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Aktualizovat zdroj vzoru
 `PattResource` je globální zdroj vrstvy PSD, který ukládá data vzoru.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +207,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Tyto úryvky nahradí existující vzor tím, který jste poskytli.
 
 ### Krok 5: aplikovat nový vzor
 `PatternFillSettings` obsahuje nastavení výplně pro efekt tahu založený na vzoru. Potvrďte změny ve vrstvě a zapište aktualizovaný PSD zpět na disk.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Tím se zajistí, že nový vzor je aplikován správně a soubor je uložen se změnami.
@@ -242,8 +224,6 @@ Tím se zajistí, že nový vzor je aplikován správně a soubor je uložen se 
 ### Krok 6: ověřit změny
 Znovu načtěte soubor a zkontrolujte tah, aby bylo potvrzeno, že se vzor zobrazuje podle očekávání.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +250,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Tento krok ověřuje, že data vzoru byla správně aplikována na efekt tahu.

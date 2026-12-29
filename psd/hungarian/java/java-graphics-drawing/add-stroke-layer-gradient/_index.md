@@ -99,7 +99,6 @@ Az Aspose.PSD for Java **full PSD support**‑t nyújt több mint 100 funkció
 ## Csomagok importálása
 Az `import` utasítások a szükséges osztályokat a láthatóságba hozzák.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -116,14 +115,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Most bontsuk le a folyamatot világos lépésekre.
 
 ## 1. lépés: PSD fájl betöltése
 A forrásfájl betöltése az első lépés; engedélyezned kell a hatás erőforrásokat, hogy a vonal információk szerkeszthetők legyenek. **PsdLoadOptions** konfigurálja, hogyan töltődik be egy PSD fájl, lehetővé téve egyes erőforrások engedélyezését vagy letiltását.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -132,21 +129,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## 2. lépés: A vonalhatás elérése
 **StrokeEffect** a rétegre alkalmazott körvonal stílusát jelenti, beleértve a szélességet, a színt és a gradient kitöltést.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## 3. lépés: A vonalhatás tulajdonságainak ellenőrzése
 Mielőtt bármit módosítanál, jó gyakorlat a meglévő tulajdonságok elolvasása. Ez segít megérteni a jelenlegi beállításokat, és elkerülni a fontos beállítások véletlen felülírását. **GradientFillSettings** tárolja a vonalhatáshoz tartozó gradient kitöltés konfigurációját.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -162,12 +155,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## 4. lépés: A gradient kitöltés beállításainak módosítása
 A `GradientFill` meghatározza, hogyan változnak a színek a vonalon keresztül. Megváltoztathatod a típusát (lineáris, radiális), a szöget és a keverési módot, majd új szín- és átlátszósági pontokat rendelhetsz hozzá.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -180,12 +171,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## 5. lépés: Szín- és átlátszósági pontok hozzáadása és módosítása
 A gradient egy sor szín‑stop és átlátszóság‑stop pontból áll. **GradientColorPoint** egy szín‑stopot definiál a gradientben, megadva annak színét és pozícióját. **GradientTransparencyPoint** egy átlátszóság‑stopot definiál a gradientben, megadva annak átlátszóságát és pozícióját. Ezeknek a pontoknak a hozzáadása vagy módosítása lehetővé teszi a vonal vizuális áramlásának alakítását.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -202,21 +191,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## 6. lépés: A módosított PSD fájl mentése
 Az összes módosítás után írd vissza a frissített dokumentumot a lemezre. Az Aspose.PSD automatikusan megőrzi a többi réteget és erőforrást.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## 7. lépés: A módosítások ellenőrzése
 Töltsd be újra a mentett fájlt, és ellenőrizd, hogy a vonal gradient tulajdonságai megegyeznek a beállított értékekkel. Ez az ellenőrzési lépés elengedhetetlen az automatizált folyamatokhoz. A **Assert** egyszerű tesztállításokat biztosít a futásidőbeni feltételek ellenőrzéséhez.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -254,7 +239,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Gyakori buktatók és hibaelhárítási tippek

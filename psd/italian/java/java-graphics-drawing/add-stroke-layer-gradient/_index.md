@@ -98,7 +98,6 @@ Aspose.PSD per Java fornisce **supporto completo per PSD** per più di 100 fun
 ## Importa i pacchetti
 Le istruzioni `import` portano le classi necessarie nello scope.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Ora suddividiamo il processo in passaggi chiari.
 
 ## Passo 1: Carica il file PSD
 Caricare il file sorgente è il primo passo; è necessario abilitare le risorse degli effetti affinché le informazioni sul contorno siano disponibili per la modifica. **PsdLoadOptions** configura il modo in cui un file PSD viene caricato, consentendo di abilitare o disabilitare risorse specifiche.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Passo 2: Accedi all'effetto di contorno
 **StrokeEffect** rappresenta lo stile del contorno applicato a un livello, includendo larghezza, colore e riempimento gradiente.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Passo 3: Verifica le proprietà dell'effetto di contorno
 Prima di modificare qualsiasi cosa, è buona pratica leggere le proprietà esistenti. Questo ti aiuta a comprendere la configurazione corrente ed evitare di sovrascrivere impostazioni importanti. **GradientFillSettings** contiene la configurazione del riempimento gradiente per un effetto di contorno.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Passo 4: Modifica le impostazioni del riempimento gradiente
 `GradientFill` definisce come i colori passano attraverso il contorno. Puoi cambiarne il tipo (lineare, radiale), l'angolo e il blend mode, quindi assegnare nuovi punti di colore e trasparenza.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Passo 5: Aggiungi e modifica i punti di colore e trasparenza
 Un gradiente è costruito da una serie di punti di arresto di colore e di opacità. **GradientColorPoint** definisce un punto di colore in un gradiente, specificandone il colore e la posizione. **GradientTransparencyPoint** definisce un punto di opacità in un gradiente, specificandone l'opacità e la posizione. Aggiungere o regolare questi punti ti permette di modellare il flusso visivo del contorno.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Passo 6: Salva il file PSD modificato
 Dopo tutte le regolazioni, scrivi il documento aggiornato su disco. Aspose.PSD preserva automaticamente tutti gli altri livelli e risorse.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Passo 7: Verifica le modifiche
 Ricarica il file salvato e verifica che le proprietà del gradiente del contorno corrispondano ai valori impostati. Questo passaggio di verifica è essenziale per pipeline automatizzate. **Assert** fornisce semplici asserzioni di test per verificare le condizioni durante l'esecuzione.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Problemi comuni e suggerimenti per la risoluzione

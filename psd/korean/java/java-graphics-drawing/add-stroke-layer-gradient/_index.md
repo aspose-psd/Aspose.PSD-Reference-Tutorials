@@ -97,7 +97,6 @@ Aspose.PSD for Java는 **전체 PSD 지원**을 제공하며 100 개 이상의
 ## 패키지 가져오기
 `import` 문은 필요한 클래스를 현재 범위로 가져옵니다.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -114,14 +113,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 이제 과정을 명확한 단계로 나누어 보겠습니다.
 
 ## 단계 1: PSD 파일 로드
 소스 파일을 로드하는 것이 첫 번째 단계이며, 스트로크 정보를 편집할 수 있도록 효과 리소스를 활성화해야 합니다. **PsdLoadOptions**는 PSD 파일 로드 방식을 구성하며, 특정 리소스를 켜거나 끌 수 있습니다.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -130,21 +127,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## 단계 2: 스트로크 효과 접근
 **StrokeEffect**는 레이어에 적용된 외곽선 스타일을 나타내며, 너비, 색상 및 그라디언트 채우기 정보를 포함합니다.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## 단계 3: 스트로크 효과 속성 확인
 수정하기 전에 기존 속성을 읽어보는 것이 좋은 습관입니다. 이렇게 하면 현재 설정을 이해하고 중요한 값을 실수로 덮어쓰는 일을 방지할 수 있습니다. **GradientFillSettings**는 스트로크 효과의 그라디언트 채우기 구성을 보관합니다.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -160,12 +153,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## 단계 4: 그라디언트 채우기 설정 수정
 `GradientFill`은 색상이 스트로크를 따라 어떻게 전환되는지를 정의합니다. 유형(선형, 방사형), 각도, 블렌드 모드를 변경하고 새로운 색상 및 투명도 포인트를 지정할 수 있습니다.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -178,12 +169,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## 단계 5: 색상 및 투명도 포인트 추가 및 수정
 그라디언트는 일련의 색상‑스톱과 투명도‑스톱 포인트로 구성됩니다. **GradientColorPoint**는 색상 스톱을 정의하고, **GradientTransparencyPoint**는 투명도 스톱을 정의합니다. 이러한 포인트를 추가하거나 조정하면 스트로크의 시각적 흐름을 원하는 대로 만들 수 있습니다.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -200,21 +189,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## 단계 6: 수정된 PSD 파일 저장
 모든 조정을 마친 뒤, 업데이트된 문서를 디스크에 저장합니다. Aspose.PSD는 다른 레이어와 리소스를 자동으로 보존합니다.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## 단계 7: 수정 사항 확인
 저장된 파일을 다시 로드하고 스트로크의 그라디언트 속성이 설정한 값과 일치하는지 검증합니다. 이 검증 단계는 자동화 파이프라인에서 필수적입니다. **Assert**는 런타임 중 조건을 확인하는 간단한 테스트 어설션을 제공합니다.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -252,7 +237,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## 일반적인 함정 및 문제 해결 팁

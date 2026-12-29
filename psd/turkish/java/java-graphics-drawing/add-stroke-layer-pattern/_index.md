@@ -140,15 +140,12 @@ Hedef PSD'yi yükleyin, bir desen kaynağı oluşturun, istediğiniz katmanın s
 Belgeyi yüklemek, katman hiyerarşisine ve efekt koleksiyonuna erişim sağlar.  
 `PsdLoadOptions` PSD'nin nasıl okunacağını yapılandırırken, `PsdImage` bellekte yüklü dosyayı temsil eder.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 PSD dosyasını yükleyerek katmanlarını ve efektlerini artık erişebilir ve değiştirebilirsiniz.
@@ -157,8 +154,6 @@ PSD dosyasını yükleyerek katmanlarını ve efektlerini artık erişebilir ve 
 Döşeme olarak kullanılacak bitmap'i tutan bir `PatternResource` oluşturun.  
 `PatternResource` tekrarlayan bitmap desenini saklayan bir PSD global kaynağıdır. `Rectangle` desenin sınırlarını tanımlar, `UUID` ise benzersiz bir tanımlayıcı sağlar.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +165,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Bu desen verisi yeni stroke efektini oluşturmak için kullanılacak.
 
@@ -178,8 +172,6 @@ Bu desen verisi yeni stroke efektini oluşturmak için kullanılacak.
 Zaten bir stroke içeren şekil katmanını belirleyin, ardından `StrokeEffect` nesnesini alın.  
 `StrokeEffect` bir şekil katmanına uygulanan stroke katman efektini temsil eder.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +180,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Bu, doğru katman ve efekt üzerinde çalıştığınızı doğrular.
 
@@ -196,19 +187,14 @@ Bu, doğru katman ve efekt üzerinde çalıştığınızı doğrular.
 Artık stroke özelliklerini yeni desen kaynağına referans verecek şekilde güncelleyin.
 
 #### Stroke efekt özelliklerini güncelle
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Desen kaynağını güncelle
 `PattResource` desen verisini saklayan bir PSD global katman kaynağıdır.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +208,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Bu kod parçacıkları mevcut deseni sizin sağladığınız desenle değiştirir.
 
 ### Adım 5: yeni deseni uygula
 `PatternFillSettings` desen tabanlı bir stroke efektinin dolgu ayarlarını tutar. Değişiklikleri katmana işleyin ve güncellenmiş PSD'yi diske kaydedin.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Bu, yeni desenin doğru şekilde uygulanmasını ve dosyanın değişikliklerle kaydedilmesini sağlar.
@@ -243,8 +225,6 @@ Bu, yeni desenin doğru şekilde uygulanmasını ve dosyanın değişikliklerle 
 ### Adım 6: değişiklikleri doğrula
 Dosyayı yeniden yükleyin ve stroke'ı inceleyerek desenin beklendiği gibi göründüğünden emin olun.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +251,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Bu adım, desen verisinin stroke efektine doğru şekilde uygulandığını doğrular.

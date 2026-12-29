@@ -85,7 +85,6 @@ Załaduj plik PSD przy użyciu `PsdImage`, zlokalizuj `ThumbnailResource` i zapi
 ## Importowanie pakietów
 `Image` jest klasą bazową do ładowania obrazów. `PsdImage` reprezentuje dokument PSD. `ThumbnailResource` i `Thumbnail4Resource` reprezentują zasoby miniatur. `JpegOptions` określa opcje zapisu JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +92,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Krok 1: załaduj plik PSD
 Najpierw utwórz instancję `PsdImage`, wskazującą na Twój plik PSD. Konstruktor odczytuje tylko nagłówek i niezbędne zasoby, co minimalizuje zużycie pamięci.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Zastąp `"Your_Document_Directory/"` ścieżką do katalogu, w którym znajduje się Twój plik PSD, oraz `"your_file.psd"` nazwą tego pliku.
@@ -110,7 +106,6 @@ Zastąp `"Your_Document_Directory/"` ścieżką do katalogu, w którym znajduje 
 ## Krok 2: iteruj zasoby obrazu
 Aspose.PSD przechowuje miniatury jako obiekty `ThumbnailResource` w kolekcji zasobów obrazu. Przejdź pętlą po kolekcji, sprawdź typ zasobu i przechwyć pierwszą napotkaną miniaturę.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +127,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Krok 3: zapisz wyodrębnioną miniaturę

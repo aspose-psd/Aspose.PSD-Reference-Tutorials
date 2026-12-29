@@ -97,7 +97,6 @@ Aspose.PSD for Java ให้ **full PSD support** สำหรับคุณ�
 ## นำเข้าแพ็กเกจ
 คำสั่ง `import` จะนำคลาสที่จำเป็นเข้าสู่สโคป.
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -114,14 +113,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 ตอนนี้เราจะแบ่งกระบวนการเป็นขั้นตอนที่ชัดเจน
 
 ## ขั้นตอนที่ 1: โหลดไฟล์ PSD
 การโหลดไฟล์ต้นทางเป็นขั้นตอนแรก; คุณต้องเปิดใช้งานทรัพยากรเอฟเฟกต์เพื่อให้ข้อมูล stroke สามารถแก้ไขได้ **PsdLoadOptions** กำหนดวิธีการโหลดไฟล์ PSD, ให้คุณเปิดหรือปิดทรัพยากรเฉพาะได้
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -130,21 +127,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## ขั้นตอนที่ 2: เข้าถึงเอฟเฟกต์ stroke
 **StrokeEffect** แสดงสไตล์เส้นขอบที่ใช้กับเลเยอร์, รวมถึงความกว้าง, สี, และ gradient fill.
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## ขั้นตอนที่ 3: ตรวจสอบคุณสมบัติของเอฟเฟกต์ stroke
 ก่อนที่คุณจะทำการแก้ไขใด ๆ ควรอ่านคุณสมบัติที่มีอยู่ก่อน นี่ช่วยให้คุณเข้าใจการตั้งค่าปัจจุบันและหลีกเลี่ยงการเขียนทับการตั้งค่าที่สำคัญโดยไม่ได้ตั้งใจ **GradientFillSettings** เก็บการกำหนดค่า gradient fill สำหรับเอฟเฟกต์ stroke.
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -160,12 +153,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## ขั้นตอนที่ 4: แก้ไขการตั้งค่า gradient fill
 `GradientFill` กำหนดวิธีการเปลี่ยนสีผ่าน stroke คุณสามารถเปลี่ยนประเภท (linear, radial), มุม, และ blend mode, จากนั้นกำหนดจุดสีและความโปร่งใสใหม่.
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -178,12 +169,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## ขั้นตอนที่ 5: เพิ่มและแก้ไขจุดสีและความโปร่งใส
 gradient ถูกสร้างจากชุดของจุด color‑stop และ opacity‑stop **GradientColorPoint** กำหนดจุดสีใน gradient, ระบุตำแหน่งและสีของมัน **GradientTransparencyPoint** กำหนดจุดความโปร่งใสใน gradient, ระบุตำแหน่งและความโปร่งใส การเพิ่มหรือปรับจุดเหล่านี้ช่วยให้คุณกำหนดรูปแบบการไหลของสีใน stroke.
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -200,21 +189,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## ขั้นตอนที่ 6: บันทึกไฟล์ PSD ที่แก้ไข
 หลังจากปรับแต่งทั้งหมดแล้ว ให้บันทึกเอกสารที่อัปเดตกลับไปยังดิสก์ Aspose.PSD จะรักษาเลเยอร์และทรัพยากรอื่น ๆ ทั้งหมดโดยอัตโนมัติ.
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## ขั้นตอนที่ 7: ตรวจสอบการแก้ไข
 โหลดไฟล์ที่บันทึกใหม่และตรวจสอบว่า คุณสมบัติ gradient ของ stroke ตรงกับค่าที่คุณตั้งไว้ ขั้นตอนการตรวจสอบนี้สำคัญสำหรับ pipeline อัตโนมัติ **Assert** ให้การตรวจสอบแบบง่ายเพื่อยืนยันเงื่อนไขในระหว่างการทำงาน.
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -252,7 +237,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## ข้อผิดพลาดทั่วไปและเคล็ดลับการแก้ไขปัญหา

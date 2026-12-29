@@ -137,15 +137,12 @@ import java.util.UUID;
 문서를 로드하면 레이어 계층 구조와 효과 컬렉션에 접근할 수 있습니다.  
 `PsdLoadOptions`는 PSD 읽기 방식을 설정하고, `PsdImage`는 메모리 내에 로드된 파일을 나타냅니다.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 PSD 파일을 로드함으로써 이제 레이어와 효과를 접근하고 조작할 수 있습니다.
@@ -154,8 +151,6 @@ PSD 파일을 로드함으로써 이제 레이어와 효과를 접근하고 조�
 `PatternResource`를 생성하여 스트로크 패턴으로 사용할 비트맵을 저장합니다.  
 `PatternResource`는 반복 비트맵 패턴을 저장하는 PSD 전역 리소스이며, `Rectangle`은 패턴의 경계를 정의하고 `UUID`는 고유 식별자를 제공합니다.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -167,7 +162,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 이 패턴 데이터는 새로운 스트로크 효과를 만드는 데 사용됩니다.
 
@@ -175,8 +169,6 @@ UUID guid = UUID.randomUUID();
 이미 스트로크가 적용된 도형 레이어를 식별한 뒤, 해당 레이어의 `StrokeEffect` 객체를 가져옵니다.  
 `StrokeEffect`는 도형 레이어에 적용된 스트로크 레이어 효과를 나타냅니다.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -185,7 +177,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 이를 통해 올바른 레이어와 효과를 작업하고 있음을 확인할 수 있습니다.
 
@@ -193,19 +184,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 이제 스트로크 속성을 업데이트하여 새로운 패턴 리소스를 참조하도록 합니다.
 
 #### 스트로크 효과 속성 업데이트
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### 패턴 리소스 업데이트
 `PattResource`는 패턴 데이터를 저장하는 PSD 전역 레이어 리소스입니다.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -219,20 +205,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 이 코드 조각들은 기존 패턴을 제공한 패턴으로 교체합니다.
 
 ### 단계 5: 새로운 패턴 적용
 `PatternFillSettings`는 패턴 기반 스트로크 효과의 채우기 설정을 보유합니다. 변경 사항을 레이어에 커밋하고 업데이트된 PSD를 디스크에 저장합니다.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 이를 통해 새로운 패턴이 올바르게 적용되고 파일이 변경 사항과 함께 저장됩니다.
@@ -240,8 +222,6 @@ im.save(exportPath);
 ### 단계 6: 변경 사항 확인
 파일을 다시 로드하고 스트로크를 검사하여 패턴이 예상대로 표시되는지 확인합니다.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -268,7 +248,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 이 단계는 패턴 데이터가 스트로크 효과에 올바르게 적용되었는지 확인합니다.

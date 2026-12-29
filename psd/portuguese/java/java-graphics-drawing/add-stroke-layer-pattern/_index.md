@@ -139,15 +139,12 @@ Carregue o PSD de destino, crie um recurso de padrão, anexe‑o ao efeito de tr
 Carregar o documento fornece acesso à sua hierarquia de camadas e à coleção de efeitos.  
 `PsdLoadOptions` configura como o PSD é lido, enquanto `PsdImage` representa o arquivo carregado na memória.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Ao carregar o arquivo PSD, você pode agora acessar e manipular suas camadas e efeitos.
@@ -156,8 +153,6 @@ Ao carregar o arquivo PSD, você pode agora acessar e manipular suas camadas e e
 Crie um `PatternResource` que contém o bitmap que você deseja usar como padrão de traço.  
 `PatternResource` é um recurso global do PSD que armazena um padrão de bitmap repetido. `Rectangle` define os limites do padrão, e `UUID` fornece um identificador único.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +164,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Esses dados de padrão serão usados para criar o novo efeito de traço.
 
@@ -177,8 +171,6 @@ Esses dados de padrão serão usados para criar o novo efeito de traço.
 Identifique a camada de forma que já possui um traço e, em seguida, recupere seu objeto `StrokeEffect`.  
 `StrokeEffect` representa o efeito de camada de traço aplicado a uma camada de forma.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +179,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Isso garante que você está trabalhando com a camada e o efeito corretos.
 
@@ -195,19 +186,14 @@ Isso garante que você está trabalhando com a camada e o efeito corretos.
 Agora atualize as propriedades do traço para referenciar o novo recurso de padrão.
 
 #### Atualizar propriedades do efeito de traço
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Atualizar o recurso de padrão
 `PattResource` é um recurso global de camada do PSD que armazena dados de padrão.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +207,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Esses trechos substituem o padrão existente pelo que você forneceu.
 
 ### Etapa 5: aplicar o novo padrão
 `PatternFillSettings` contém as configurações de preenchimento para um efeito de traço baseado em padrão. Confirme as alterações na camada e grave o PSD atualizado de volta ao disco.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Isso garante que o novo padrão seja aplicado corretamente e que o arquivo seja salvo com as alterações.
@@ -242,8 +224,6 @@ Isso garante que o novo padrão seja aplicado corretamente e que o arquivo seja 
 ### Etapa 6: verificar as alterações
 Recarregue o arquivo e inspecione o traço para confirmar que o padrão aparece como esperado.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +250,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Esta etapa verifica se os dados do padrão foram aplicados corretamente ao efeito de traço.

@@ -84,7 +84,6 @@ Load the PSD file with `PsdImage`, locate the `ThumbnailResource`, and save its 
 ## पैकेज आयात करें
 `Image` is the base class for loading images. `PsdImage` represents a PSD document. `ThumbnailResource` and `Thumbnail4Resource` represent thumbnail resources. `JpegOptions` specifies JPEG save options.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +91,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## चरण 1: PSD फ़ाइल लोड करें
 First, create a `PsdImage` instance pointing to your PSD file. The constructor reads only the header and required resources, keeping memory usage minimal.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 `"Your_Document_Directory/"` को उस डायरेक्टरी पाथ से बदलें जहाँ आपका PSD फ़ाइल स्थित है, और `"your_file.psd"` को अपनी PSD फ़ाइल के नाम से बदलें।
@@ -109,7 +105,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## चरण 2: इमेज रिसोर्सेज़ पर इटररेट करें
 Aspose.PSD stores thumbnails as `ThumbnailResource` objects inside the image’s resource collection. Loop through the collection, check the resource type, and capture the first thumbnail you encounter.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +126,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## चरण 3: निकाले गए थंबनेल को सहेजें

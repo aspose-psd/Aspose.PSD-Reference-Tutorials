@@ -98,7 +98,6 @@ Aspose.PSD for Java cung cấp **full PSD support** cho hơn 100 tính năng�
 ## Nhập các gói
 Các câu lệnh `import` đưa các lớp cần thiết vào phạm vi.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Bây giờ chúng ta sẽ chia quy trình thành các bước rõ ràng.
 
 ## Bước 1: Tải tệp PSD
 Tải tệp nguồn là bước đầu tiên; bạn phải bật tài nguyên hiệu ứng để thông tin stroke có sẵn để chỉnh sửa. **PsdLoadOptions** cấu hình cách tệp PSD được tải, cho phép bạn bật hoặc tắt các tài nguyên cụ thể.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Bước 2: Truy cập hiệu ứng đường viền
 **StrokeEffect** đại diện cho kiểu dáng viền được áp dụng cho một lớp, bao gồm độ rộng, màu và gradient fill.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Bước 3: Xác minh thuộc tính hiệu ứng đường viền
 Trước khi sửa đổi bất kỳ thứ gì, nên đọc các thuộc tính hiện có. Điều này giúp bạn hiểu cấu hình hiện tại và tránh ghi đè nhầm các cài đặt quan trọng. **GradientFillSettings** chứa cấu hình gradient fill cho một hiệu ứng stroke.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Bước 4: Sửa đổi cài đặt tô màu gradient
 `GradientFill` xác định cách màu chuyển đổi qua stroke. Bạn có thể thay đổi loại (linear, radial), góc và blend mode, sau đó gán các điểm màu và độ trong suốt mới.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Bước 5: Thêm và sửa đổi các điểm màu và độ trong suốt
 Gradient được xây dựng từ một loạt các điểm dừng màu và độ trong suốt. **GradientColorPoint** định nghĩa một điểm dừng màu trong gradient, chỉ định màu và vị trí của nó. **GradientTransparencyPoint** định nghĩa một điểm dừng độ trong suốt, chỉ định độ trong suốt và vị trí. Thêm hoặc điều chỉnh các điểm này cho phép bạn định hình luồng hình ảnh của stroke.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Bước 6: Lưu tệp PSD đã chỉnh sửa
 Sau tất cả các điều chỉnh, ghi tài liệu đã cập nhật trở lại đĩa. Aspose.PSD tự động bảo tồn tất cả các lớp và tài nguyên khác.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Bước 7: Xác minh các thay đổi
 Tải lại tệp đã lưu và kiểm tra rằng các thuộc tính gradient của stroke khớp với các giá trị bạn đã đặt. Bước xác minh này rất quan trọng cho các pipeline tự động. **Assert** cung cấp các khẳng định kiểm thử đơn giản để xác thực điều kiện trong thời gian chạy.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Những khó khăn thường gặp và mẹo khắc phục

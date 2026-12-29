@@ -139,15 +139,12 @@ import java.util.UUID;
 Загрузка документа даёт доступ к иерархии слоёв и коллекции эффектов.  
 `PsdLoadOptions` настраивает способ чтения PSD, а `PsdImage` представляет загруженный файл в памяти.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Загрузив PSD‑файл, вы теперь можете получать доступ к его слоям и эффектам и изменять их.
@@ -156,8 +153,6 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 Создайте `PatternResource`, содержащий растровое изображение, которое будет использоваться в качестве повторяющегося узора обводки.  
 `PatternResource` — глобальный ресурс PSD, хранящий повторяющийся растровый узор. `Rectangle` задаёт границы узора, а `UUID` обеспечивает уникальный идентификатор.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +164,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Эти данные узора будут использованы для создания нового эффекта обводки.
 
@@ -177,8 +171,6 @@ UUID guid = UUID.randomUUID();
 Определите слой‑фигуру, у которого уже есть обводка, затем получите его объект `StrokeEffect`.  
 `StrokeEffect` представляет эффект обводки, применённый к слою‑фигуре.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +179,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Это гарантирует, что вы работаете с правильным слоем и эффектом.
 
@@ -195,19 +186,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 Теперь обновите свойства обводки, чтобы они ссылались на новый ресурс узора.
 
 #### Обновить свойства эффекта обводки
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Обновить ресурс узора
 `PattResource` — глобальный ресурс слоя PSD, хранящий данные узора.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +207,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Эти фрагменты заменяют существующий узор на предоставленный вами.
 
 ### Шаг 5: применить новый узор
 `PatternFillSettings` хранит настройки заливки для эффекта обводки на основе узора. Зафиксируйте изменения в слое и запишите обновлённый PSD на диск.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Это гарантирует корректное применение нового узора и сохранение файла с изменениями.
@@ -242,8 +224,6 @@ im.save(exportPath);
 ### Шаг 6: проверить изменения
 Перезагрузите файл и проверьте обводку, чтобы убедиться, что узор отображается как ожидалось.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +250,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Этот шаг проверяет, что данные узора были корректно применены к эффекту обводки.

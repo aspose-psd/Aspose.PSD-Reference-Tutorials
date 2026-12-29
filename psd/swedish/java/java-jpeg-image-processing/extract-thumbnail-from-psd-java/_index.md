@@ -84,7 +84,6 @@ Läs in PSD‑filen med `PsdImage`, lokalisera `ThumbnailResource` och spara des
 ## Importera paket
 `Image` är basklassen för att ladda bilder. `PsdImage` representerar ett PSD‑dokument. `ThumbnailResource` och `Thumbnail4Resource` representerar miniatyrresurser. `JpegOptions` specificerar JPEG‑sparalternativ.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +91,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Steg 1: läs in PSD‑filen
 Först, skapa en `PsdImage`‑instans som pekar på din PSD‑fil. Konstruktorn läser endast rubriken och nödvändiga resurser, vilket håller minnesanvändningen minimal.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Byt ut `"Your_Document_Directory/"` mot sökvägen till den katalog där din PSD‑fil ligger, och `"your_file.psd"` mot namnet på din PSD‑fil.
@@ -109,7 +105,6 @@ Byt ut `"Your_Document_Directory/"` mot sökvägen till den katalog där din PSD
 ## Steg 2: iterera över bildresurser
 Aspose.PSD lagrar miniatyrbilder som `ThumbnailResource`‑objekt i bildens resurskollektion. Loopa igenom kollektionen, kontrollera resurstypen och fånga den första miniatyrbild du stöter på.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +126,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Steg 3: spara den extraherade miniatyrbilden

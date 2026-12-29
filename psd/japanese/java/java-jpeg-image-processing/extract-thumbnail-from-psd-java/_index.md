@@ -82,7 +82,6 @@ Aspose.PSDは**30以上の画像フォーマット**をサポートし、**500�
 ## パッケージのインポート
 `Image`は画像読み込みの基底クラスです。`PsdImage`はPSDドキュメントを表します。`ThumbnailResource`と`Thumbnail4Resource`はサムネイルリソースを表します。`JpegOptions`はJPEG保存オプションを指定します。
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -90,16 +89,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## ステップ1: PSDファイルをロードする
 まず、PSDファイルを指す`PsdImage`インスタンスを作成します。コンストラクタはヘッダーと必要なリソースだけを読み取り、メモリ使用量を最小限に抑えます。
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 `"Your_Document_Directory/"` をPSDファイルがあるディレクトリパスに、`"your_file.psd"` をPSDファイル名に置き換えてください。
@@ -107,7 +103,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## ステップ2: 画像リソースを反復処理する
 Aspose.PSDはサムネイルを画像のリソースコレクション内の`ThumbnailResource`オブジェクトとして保存します。コレクションをループし、リソースタイプを確認して、最初に見つかったサムネイルを取得します。
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -129,7 +124,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## ステップ3: 抽出したサムネイルを保存する

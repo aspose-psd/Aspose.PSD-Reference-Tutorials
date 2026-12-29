@@ -85,7 +85,6 @@ Laad het PSD‑bestand met `PsdImage`, zoek de `ThumbnailResource` en sla de afb
 ## Pakketten importeren
 `Image` is de basisklasse voor het laden van afbeeldingen. `PsdImage` vertegenwoordigt een PSD‑document. `ThumbnailResource` en `Thumbnail4Resource` vertegenwoordigen thumbnail‑resources. `JpegOptions` specificeert JPEG‑opslaanopties.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +92,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Stap 1: laad het PSD‑bestand
 Eerst maak je een `PsdImage`‑instantie die naar je PSD‑bestand wijst. De constructor leest alleen de header en vereiste resources, waardoor het geheugenverbruik minimaal blijft.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Vervang `"Your_Document_Directory/"` door het pad naar de map waar je PSD‑bestand zich bevindt, en `"your_file.psd"` door de naam van je PSD‑bestand.
@@ -110,7 +106,6 @@ Vervang `"Your_Document_Directory/"` door het pad naar de map waar je PSD‑best
 ## Stap 2: doorbeeldresources itereren
 Aspose.PSD slaat thumbnails op als `ThumbnailResource`‑objecten binnen de resource‑collectie van de afbeelding. Loop door de collectie, controleer het resource‑type en vang de eerste thumbnail die je tegenkomt.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +127,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Stap 3: sla de geëxtraheerde thumbnail op

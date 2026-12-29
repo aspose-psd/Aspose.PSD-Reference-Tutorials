@@ -84,7 +84,6 @@ PSD dosyasını `PsdImage` ile yükleyin, `ThumbnailResource` öğesini bulun ve
 ## Paketleri İçe Aktarma
 `Image` görüntüleri yüklemek için temel sınıftır. `PsdImage` bir PSD belgesini temsil eder. `ThumbnailResource` ve `Thumbnail4Resource` küçük resim kaynaklarını temsil eder. `JpegOptions` JPEG kaydetme seçeneklerini belirtir.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +91,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Adım 1: PSD dosyasını yükleyin
 İlk olarak, PSD dosyanıza işaret eden bir `PsdImage` örneği oluşturun. Yapıcı yalnızca başlığı ve gerekli kaynakları okur, böylece bellek kullanımı en düşük seviyede tutulur.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 `"Your_Document_Directory/"` ifadesini PSD dosyanızın bulunduğu klasör yolu ile, `"your_file.psd"` ifadesini ise PSD dosyanızın adıyla değiştirin.
@@ -109,7 +105,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## Adım 2: Görüntü kaynakları üzerinde döngü
 Aspose.PSD, küçük resimleri görüntünün kaynak koleksiyonundaki `ThumbnailResource` nesneleri olarak depolar. Koleksiyon içinde döngü yapın, kaynak tipini kontrol edin ve karşılaştığınız ilk küçük resmi yakalayın.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +126,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Adım 3: Çıkarılan küçük resmi kaydet

@@ -85,7 +85,6 @@ Tải tệp PSD bằng `PsdImage`, xác định `ThumbnailResource`, và lưu d�
 ## Nhập các gói
 `Image` là lớp cơ sở để tải ảnh. `PsdImage` đại diện cho tài liệu PSD. `ThumbnailResource` và `Thumbnail4Resource` đại diện cho các tài nguyên thumbnail. `JpegOptions` chỉ định các tùy chọn lưu JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +92,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Bước 1: tải tệp PSD
 Đầu tiên, tạo một thể hiện `PsdImage` trỏ tới tệp PSD của bạn. Hàm khởi tạo chỉ đọc phần đầu và các tài nguyên cần thiết, giữ mức tiêu thụ bộ nhớ tối thiểu.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Thay thế `"Your_Document_Directory/"` bằng đường dẫn thư mục chứa tệp PSD của bạn, và `"your_file.psd"` bằng tên tệp PSD của bạn.
@@ -110,7 +106,6 @@ Thay thế `"Your_Document_Directory/"` bằng đường dẫn thư mục chứa
 ## Bước 2: lặp qua các tài nguyên ảnh
 Aspose.PSD lưu thumbnail dưới dạng đối tượng `ThumbnailResource` trong bộ sưu tập tài nguyên của ảnh. Duyệt qua bộ sưu tập, kiểm tra kiểu tài nguyên, và lấy thumbnail đầu tiên bạn gặp.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +127,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Thoát vòng lặp sau khi tìm và xử lý thumbnail
     }
 }
-```
 ```
 
 ## Bước 3: lưu thumbnail đã trích xuất

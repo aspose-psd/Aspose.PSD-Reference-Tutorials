@@ -98,7 +98,6 @@ Aspose.PSD for Java يوفر **full PSD support** لأكثر من 100 ميزة
 ## استيراد الحزم
 عبارات `import` تجلب الفئات الضرورية إلى النطاق.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 الآن لنقسم العملية إلى خطوات واضحة.
 
 ## الخطوة 1: تحميل ملف PSD
 تحميل الملف المصدر هو الخطوة الأولى؛ يجب تمكين موارد التأثير حتى تكون معلومات الحد متاحة للتعديل. **PsdLoadOptions** يضبط طريقة تحميل ملف PSD، مما يسمح لك بتمكين أو تعطيل موارد محددة.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## الخطوة 2: الوصول إلى تأثير الحد
 **StrokeEffect** يمثل نمط الحدود المطبق على طبقة، بما في ذلك العرض، اللون، وتعبئة التدرج.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## الخطوة 3: التحقق من خصائص تأثير الحد
 قبل تعديل أي شيء، من الجيد قراءة الخصائص الحالية. يساعدك ذلك على فهم التكوين الحالي وتجنب الكتابة فوق الإعدادات المهمة عن غير قصد. **GradientFillSettings** يحتوي على إعدادات تعبئة التدرج لتأثير الحد.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## الخطوة 4: تعديل إعدادات تعبئة التدرج
 `GradientFill` يحدد كيفية انتقال الألوان عبر الحد. يمكنك تغيير نوعه (خطّي، دائري)، الزاوية، ونمط المزج، ثم تعيين نقاط لون وشفافية جديدة.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## الخطوة 5: إضافة وتعديل نقاط اللون والشفافية
 يُبنى التدرج من سلسلة من نقاط إيقاف اللون وإيقاف الشفافية. **GradientColorPoint** يعرّف نقطة إيقاف اللون في التدرج، محددًا لونه وموقعه. **GradientTransparencyPoint** يعرّف نقطة إيقاف الشفافية في التدرج، محددًا شفافيته وموقعه. إضافة أو تعديل هذه النقاط يتيح لك تشكيل التدفق البصري للحد.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## الخطوة 6: حفظ ملف PSD المعدل
 بعد جميع التعديلات، اكتب المستند المحدث مرة أخرى إلى القرص. Aspose.PSD يحافظ تلقائيًا على جميع الطبقات والموارد الأخرى.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## الخطوة 7: التحقق من التعديلات
 أعد تحميل الملف المحفوظ وتأكد من أن خصائص تدرج الحد تتطابق مع القيم التي ضبطتها. هذه الخطوة ضرورية لسلاسل الأنابيب الآلية. **Assert** يوفر تأكيدات اختبار بسيطة للتحقق من الشروط أثناء وقت التشغيل.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## المشكلات الشائعة ونصائح استكشاف الأخطاء

@@ -97,7 +97,6 @@ Aspose.PSD for Java 提供 **完整的 PSD 支持**，涵盖 100 多项功能—
 ## 导入包
 `import` 语句将必要的类引入作用域。  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -114,14 +113,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 现在让我们把过程拆分为清晰的步骤。
 
 ## 步骤 1：加载 PSD 文件
 加载源文件是第一步；您必须启用效果资源，以便可以编辑描边信息。**PsdLoadOptions** 配置 PSD 文件的加载方式，允许您启用或禁用特定资源。  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -130,21 +127,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## 步骤 2：访问描边效果
 **StrokeEffect** 表示应用于图层的轮廓样式，包括宽度、颜色和渐变填充。  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## 步骤 3：验证描边效果属性
 在修改任何内容之前，最好先读取现有属性。这有助于您了解当前配置，避免意外覆盖重要设置。**GradientFillSettings** 保存描边效果的渐变填充配置。  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -160,12 +153,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## 步骤 4：修改渐变填充设置
 `GradientFill` 定义颜色在描边上的过渡方式。您可以更改其类型（线性、径向）、角度和混合模式，然后分配新的颜色和透明度点。  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -178,12 +169,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## 步骤 5：添加和修改颜色及透明度点
 渐变由一系列颜色点和不透明度点构成。**GradientColorPoint** 定义渐变中的颜色点，指定颜色和位置。**GradientTransparencyPoint** 定义渐变中的透明度点，指定不透明度和位置。添加或调整这些点即可塑造描边的视觉流动。  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -200,21 +189,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## 步骤 6：保存修改后的 PSD 文件
 完成所有调整后，将更新后的文档写回磁盘。Aspose.PSD 会自动保留所有其他图层和资源。  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## 步骤 7：验证修改
 重新加载保存的文件，并断言描边的渐变属性与您设置的值匹配。此验证步骤对自动化流水线至关重要。**Assert** 提供简单的运行时断言以验证条件。  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -252,7 +237,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## 常见问题及排查技巧

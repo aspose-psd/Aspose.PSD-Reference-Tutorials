@@ -99,7 +99,6 @@ weight: 10
 ## Εισαγωγή πακέτων
 Οι δηλώσεις `import` φέρνουν τις απαραίτητες κλάσεις στο πεδίο ορατότητας.
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -116,14 +115,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Τώρα ας χωρίσουμε τη διαδικασία σε σαφή βήματα.
 
 ## Βήμα 1: Φόρτωση του αρχείου PSD
 Η φόρτωση του αρχικού αρχείου είναι το πρώτο βήμα· πρέπει να ενεργοποιήσετε τους πόρους εφέ ώστε οι πληροφορίες του περιγράμματος να είναι διαθέσιμες για επεξεργασία. Το **PsdLoadOptions** διαμορφώνει τον τρόπο φόρτωσης ενός αρχείου PSD, επιτρέποντάς σας να ενεργοποιήσετε ή να απενεργοποιήσετε συγκεκριμένους πόρους.
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -132,21 +129,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Βήμα 2: Πρόσβαση στο εφέ περιγράμματος
 **StrokeEffect** αντιπροσωπεύει το στυλ του περιγράμματος που εφαρμόζεται σε ένα στρώμα, συμπεριλαμβανομένου του πλάτους, του χρώματος και της διαβαθμισμένης γέμισης.
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Βήμα 3: Επαλήθευση ιδιοτήτων του εφέ περιγράμματος
 Πριν τροποποιήσετε οτιδήποτε, είναι καλή πρακτική να διαβάσετε τις υπάρχουσες ιδιότητες. Αυτό σας βοηθά να κατανοήσετε την τρέχουσα διαμόρφωση και να αποφύγετε την ακούσια αντικατάσταση σημαντικών ρυθμίσεων. Το **GradientFillSettings** περιέχει τη διαβαθμισμένη διαμόρφωση γέμισης για ένα εφέ περιγράμματος.
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -162,12 +155,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Βήμα 4: Τροποποίηση των ρυθμίσεων διαβαθμισμένης γέμισης
 `GradientFill` ορίζει πώς οι χρωματικές μεταβάσεις πραγματοποιούνται κατά μήκος του περιγράμματος. Μπορείτε να αλλάξετε τον τύπο του (γραμμικό, κυκλικό), τη γωνία και τη λειτουργία ανάμειξης, και στη συνέχεια να ορίσετε νέες σημεία χρώματος και διαφάνειας.
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -180,12 +171,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Βήμα 5: Προσθήκη και τροποποίηση σημείων χρώματος και διαφάνειας
 Μια διαβάθμιση δημιουργείται από μια σειρά σημείων διακοπής χρώματος και διακοπής διαφάνειας. Το **GradientColorPoint** ορίζει ένα σημείο χρώματος σε μια διαβάθμιση, καθορίζοντας το χρώμα και τη θέση του. Το **GradientTransparencyPoint** ορίζει ένα σημείο διαφάνειας σε μια διαβάθμιση, καθορίζοντας τη διαφάνεια και τη θέση του. Η προσθήκη ή η προσαρμογή αυτών των σημείων σας επιτρέπει να διαμορφώσετε τη ροή του οπτικού εφέ του περιγράμματος.
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -202,21 +191,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Βήμα 6: Αποθήκευση του τροποποιημένου αρχείου PSD
 Μετά από όλες τις προσαρμογές, γράψτε το ενημερωμένο έγγραφο ξανά στο δίσκο. Το Aspose.PSD διατηρεί αυτόματα όλα τα άλλα στρώματα και πόρους.
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Βήμα 7: Επαλήθευση των τροποποιήσεων
 Φορτώστε ξανά το αποθηκευμένο αρχείο και ελέγξτε ότι οι ιδιότητες της διαβάθμισης του περιγράμματος ταιριάζουν με τις τιμές που ορίσατε. Αυτό το βήμα επαλήθευσης είναι ουσιώδες για αυτοματοποιημένες διαδικασίες. Το **Assert** παρέχει απλές δηλώσεις ελέγχου για την επαλήθευση συνθηκών κατά την εκτέλεση.
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -254,7 +239,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Συνηθισμένα προβλήματα και συμβουλές αντιμετώπισης

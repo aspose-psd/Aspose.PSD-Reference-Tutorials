@@ -138,15 +138,12 @@ import java.util.UUID;
 ドキュメントを読み込むことで、レイヤーヒエラルキーとエフェクトコレクションにアクセスできます。  
 `PsdLoadOptions` は PSD の読み取り方法を設定し、`PsdImage` はメモリ上の読み込まれたファイルを表します。
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 PSD ファイルを読み込むことで、レイヤーとエフェクトを操作できるようになります。
@@ -155,8 +152,6 @@ PSD ファイルを読み込むことで、レイヤーとエフェクトを操�
 `PatternResource` を作成し、ストロークパターンとしてタイル状に使用するビットマップを保持します。  
 `PatternResource` は繰り返しビットマップパターンを格納する PSD のグローバルリソースです。`Rectangle` はパターンの境界を定義し、`UUID` は一意の識別子を提供します。
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -168,7 +163,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 このパターンデータは新しいストロークエフェクトの作成に使用されます。
 
@@ -176,8 +170,6 @@ UUID guid = UUID.randomUUID();
 既にストロークが設定されているシェイプレイヤーを特定し、その `StrokeEffect` オブジェクトを取得します。  
 `StrokeEffect` はシェイプレイヤーに適用されたストロークレイヤーエフェクトを表します。
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -186,7 +178,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 これにより、正しいレイヤーとエフェクトを操作していることが確認できます。
 
@@ -194,19 +185,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ここで、ストロークのプロパティを新しいパターンリソースを参照するように更新します。
 
 #### ストロークエフェクトプロパティの更新
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### パターンリソースの更新
 `PattResource` はパターンデータを格納する PSD のグローバルレイヤーリソースです。
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -220,20 +206,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 これらのスニペットは、既存のパターンを提供したパターンに置き換えます。
 
 ### ステップ 5: 新しいパターンの適用
 `PatternFillSettings` はパターンベースのストロークエフェクトの塗り設定を保持します。変更をレイヤーにコミットし、更新された PSD をディスクに保存します。
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 これにより、新しいパターンが正しく適用され、変更が保存されたファイルが生成されます。
@@ -241,8 +223,6 @@ im.save(exportPath);
 ### ステップ 6: 変更の検証
 ファイルを再読み込みし、ストロークを確認してパターンが期待通りに表示されているか検証します。
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -269,7 +249,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 このステップは、パターンデータがストロークエフェクトに正しく適用されたことを確認します。

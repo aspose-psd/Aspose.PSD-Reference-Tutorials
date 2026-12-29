@@ -140,15 +140,12 @@ Muat PSD target, buat sumber pola, lampirkan ke efek garis tepi lapisan yang dii
 Memuat dokumen memberi Anda akses ke hierarki lapisan dan koleksi efeknya.  
 `PsdLoadOptions` mengonfigurasi cara PSD dibaca, sementara `PsdImage` mewakili file yang dimuat di memori.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Dengan memuat file PSD, Anda kini dapat mengakses dan memanipulasi lapisan serta efeknya.
@@ -157,8 +154,6 @@ Dengan memuat file PSD, Anda kini dapat mengakses dan memanipulasi lapisan serta
 Buat `PatternResource` yang menyimpan bitmap yang ingin Anda ubah menjadi pola garis tepi berulang.  
 `PatternResource` adalah sumber daya global PSD yang menyimpan pola bitmap berulang. `Rectangle` menentukan batas pola, dan `UUID` memberikan pengidentifikasi unik.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +165,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Data pola ini akan digunakan untuk membuat efek garis tepi baru.
 
@@ -178,8 +172,6 @@ Data pola ini akan digunakan untuk membuat efek garis tepi baru.
 Identifikasi lapisan bentuk yang sudah memiliki garis tepi, lalu ambil objek `StrokeEffect`‑nya.  
 `StrokeEffect` mewakili efek garis tepi lapisan yang diterapkan pada lapisan bentuk.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +180,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Ini memastikan Anda bekerja dengan lapisan dan efek yang tepat.
 
@@ -196,19 +187,14 @@ Ini memastikan Anda bekerja dengan lapisan dan efek yang tepat.
 Sekarang perbarui properti garis tepi untuk merujuk ke sumber pola baru.
 
 #### Memperbarui properti efek garis tepi
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Memperbarui sumber pola
 `PattResource` adalah sumber daya lapisan global PSD yang menyimpan data pola.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +208,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Potongan kode ini menggantikan pola yang ada dengan pola yang Anda sediakan.
 
 ### Langkah 5: menerapkan pola baru
 `PatternFillSettings` menyimpan pengaturan isi untuk efek garis tepi berbasis pola. Terapkan perubahan ke lapisan dan tulis kembali PSD yang diperbarui ke disk.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Ini memastikan pola baru diterapkan dengan benar dan file disimpan dengan perubahan.
@@ -243,8 +225,6 @@ Ini memastikan pola baru diterapkan dengan benar dan file disimpan dengan peruba
 ### Langkah 6: memverifikasi perubahan
 Muat ulang file dan periksa garis tepi untuk memastikan pola muncul seperti yang diharapkan.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +251,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Langkah ini memverifikasi bahwa data pola telah diterapkan dengan benar pada efek garis tepi.

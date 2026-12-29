@@ -98,7 +98,6 @@ Aspose.PSD for Java **full PSD support** प्रदान करता है,
 ## पैकेज आयात करें
 `import` स्टेटमेंट आवश्यक क्लासेज़ को स्कोप में लाते हैं।
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +114,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 अब चलिए प्रक्रिया को स्पष्ट चरणों में विभाजित करते हैं।
 
 ## चरण 1: PSD फ़ाइल लोड करें
 स्रोत फ़ाइल को लोड करना पहला चरण है; आपको प्रभाव संसाधनों को सक्षम करना होगा ताकि स्ट्रोक जानकारी संपादन के लिए उपलब्ध हो। **PsdLoadOptions** यह निर्धारित करता है कि PSD फ़ाइल कैसे लोड की जाती है, जिससे आप विशिष्ट संसाधनों को सक्षम या अक्षम कर सकते हैं।
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +128,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## चरण 2: स्ट्रोक इफ़ेक्ट तक पहुंचें
 **StrokeEffect** लेयर पर लागू आउटलाइन स्टाइलिंग को दर्शाता है, जिसमें चौड़ाई, रंग, और ग्रेडिएंट फ़िल शामिल हैं।
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## चरण 3: स्ट्रोक इफ़ेक्ट गुणों की पुष्टि करें
 किसी भी परिवर्तन से पहले, मौजूदा गुणों को पढ़ना एक अच्छी प्रथा है। यह आपको वर्तमान कॉन्फ़िगरेशन समझने और अनजाने में महत्वपूर्ण सेटिंग्स को ओवरराइट करने से बचने में मदद करता है। **GradientFillSettings** स्ट्रोक इफ़ेक्ट के लिए ग्रेडिएंट फ़िल कॉन्फ़िगरेशन रखता है।
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +154,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## चरण 4: ग्रेडिएंट फ़िल सेटिंग्स संशोधित करें
 `GradientFill` निर्धारित करता है कि स्ट्रोक के पार रंग कैसे ट्रांज़िशन करते हैं। आप इसका प्रकार (linear, radial), कोण, और ब्लेंड मोड बदल सकते हैं, फिर नए रंग और ट्रांसपेरेंसी पॉइंट असाइन कर सकते हैं।
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +170,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## चरण 5: रंग और ट्रांसपेरेंसी पॉइंट जोड़ें और संशोधित करें
 एक ग्रेडिएंट कई रंग‑स्टॉप और अपारदर्शिता‑स्टॉप पॉइंट्स से बनता है। **GradientColorPoint** ग्रेडिएंट में एक रंग स्टॉप को परिभाषित करता है, जिसमें उसका रंग और स्थिति निर्दिष्ट होती है। **GradientTransparencyPoint** ग्रेडिएंट में एक अपारदर्शिता स्टॉप को परिभाषित करता है, जिसमें उसकी अपारदर्शिता और स्थिति निर्दिष्ट होती है। इन पॉइंट्स को जोड़ने या समायोजित करने से आप स्ट्रोक के दृश्य प्रवाह को आकार दे सकते हैं।
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +190,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## चरण 6: संशोधित PSD फ़ाइल सहेजें
 सभी समायोजन करने के बाद, अपडेटेड दस्तावेज़ को डिस्क पर वापस लिखें। Aspose.PSD स्वचालित रूप से सभी अन्य लेयर्स और संसाधनों को संरक्षित रखता है।
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## चरण 7: संशोधनों की पुष्टि करें
 सहेजी गई फ़ाइल को पुनः लोड करें और यह सुनिश्चित करें कि स्ट्रोक के ग्रेडिएंट गुण आपके द्वारा सेट किए गए मानों से मेल खाते हों। यह सत्यापन चरण स्वचालित पाइपलाइन के लिए आवश्यक है। **Assert** रनटाइम में शर्तों की पुष्टि करने के लिए सरल टेस्ट असर्शन प्रदान करता है।
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -253,7 +238,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## सामान्य समस्याएँ और समस्या निवारण टिप्स

@@ -99,7 +99,6 @@ Aspose.PSD pro Java poskytuje **úplnou podporu PSD** pro více než 100 funkc
 ## Import balíčků
 Importní příkazy načtou potřebné třídy do rozsahu.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -116,14 +115,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Nyní rozdělíme proces do jasných kroků.
 
 ## Krok 1: Načtení souboru PSD
 Načtení zdrojového souboru je první krok; musíte povolit zdroje efektů, aby byly informace o tahu dostupné pro úpravy. **PsdLoadOptions** konfiguruje, jak se PSD soubor načítá, a umožňuje povolit nebo zakázat konkrétní zdroje.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -132,21 +129,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Krok 2: Přístup k efektu tahu
 **StrokeEffect** představuje styl obrysu aplikovaný na vrstvu, včetně šířky, barvy a výplně gradientem.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Krok 3: Ověření vlastností efektu tahu
 Než něco změníte, je dobré si přečíst existující vlastnosti. Pomůže vám to pochopit aktuální konfiguraci a vyhnout se neúmyslnému přepsání důležitých nastavení. **GradientFillSettings** obsahuje konfiguraci výplně gradientu pro efekt tahu.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -162,12 +155,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Krok 4: Úprava nastavení výplně gradientu
 `GradientFill` definuje, jak barvy přecházejí podél tahu. Můžete změnit jeho typ (lineární, radiální), úhel a režim míchání, poté přiřadit nové body barvy a průhlednosti.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -180,12 +171,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Krok 5: Přidání a úprava barevných a průhlednostních bodů
 Gradient se skládá ze série barevných a průhlednostních bodů. **GradientColorPoint** definuje barevný bod v gradientu, určuje jeho barvu a polohu. **GradientTransparencyPoint** definuje průhlednostní bod, určuje jeho průhlednost a polohu. Přidání nebo úprava těchto bodů vám umožní tvarovat vizuální tok tahu.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -202,21 +191,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Krok 6: Uložení upraveného souboru PSD
 Po všech úpravách zapište aktualizovaný dokument zpět na disk. Aspose.PSD automaticky zachová všechny ostatní vrstvy a zdroje.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Krok 7: Ověření úprav
 Znovu načtěte uložený soubor a ověřte, že vlastnosti gradientu tahu odpovídají nastaveným hodnotám. Tento ověřovací krok je nezbytný pro automatizované pipeline. **Assert** poskytuje jednoduché testovací aserce pro ověření podmínek během běhu.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -254,7 +239,6 @@ transparencyPoint1 = fillSettings.getTransparencyPoints()[2];
 Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
-```
 ```
 
 ## Časté problémy a tipy pro řešení

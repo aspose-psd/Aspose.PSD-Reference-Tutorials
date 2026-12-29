@@ -84,7 +84,6 @@ Muat file PSD dengan `PsdImage`, temukan `ThumbnailResource`, dan simpan data ga
 ## Impor paket
 `Image` adalah kelas dasar untuk memuat gambar. `PsdImage` mewakili dokumen PSD. `ThumbnailResource` dan `Thumbnail4Resource` mewakili sumber daya thumbnail. `JpegOptions` menentukan opsi penyimpanan JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +91,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Langkah 1: muat file PSD
 Pertama, buat instance `PsdImage` yang menunjuk ke file PSD Anda. Konstruktor hanya membaca header dan sumber daya yang diperlukan, sehingga penggunaan memori tetap minimal.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Ganti `"Your_Document_Directory/"` dengan path direktori tempat file PSD Anda berada, dan `"your_file.psd"` dengan nama file PSD Anda.
@@ -109,7 +105,6 @@ Ganti `"Your_Document_Directory/"` dengan path direktori tempat file PSD Anda be
 ## Langkah 2: iterasi sumber daya gambar
 Aspose.PSD menyimpan thumbnail sebagai objek `ThumbnailResource` di dalam koleksi sumber daya gambar. Lakukan loop melalui koleksi, periksa tipe sumber daya, dan ambil thumbnail pertama yang Anda temui.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +126,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Langkah 3: simpan thumbnail yang diekstrak
