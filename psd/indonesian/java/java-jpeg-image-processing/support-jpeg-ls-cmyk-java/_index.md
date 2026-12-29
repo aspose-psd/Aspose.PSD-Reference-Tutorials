@@ -124,15 +124,13 @@ Ya, Anda memerlukan lisensi. Anda dapat memperoleh [lisensi sementara](https://p
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PSD?
 Anda dapat menemukan dokumentasi lengkap [di sini](https://reference.aspose.com/psd/java/).
 
-**Pertanyaan Tambahan**
-
-**Q: Apakah JPEG‑LS cocok untuk file fotografi berukuran besar?**  
+### Apakah JPEG‑LS cocok untuk file fotografi berukuran besar?
 **A:** Tentu saja. JPEG‑LS menyediakan kompresi lossless yang efisien, menjadikannya ideal untuk foto resolusi tinggi di mana kualitas tidak boleh dikompromikan.
 
-**Q: Dapatkah saya memproses batch banyak file PSD?**  
+### Dapatkah saya memproses batch banyak file PSD?
 **A:** Ya. Bungkus logika pemuatan dan penyimpanan dalam loop yang mengiterasi direktori berisi file PSD.
 
-**Q: Apakah API mendukung ruang warna lain seperti Lab atau XYZ?**  
+### Apakah API mendukung ruang warna lain seperti Lab atau XYZ?
 **A:** Aspose.PSD terutama bekerja dengan RGB dan CMYK untuk output JPEG. Untuk ruang warna lain, Anda mungkin perlu mengonversi gambar terlebih dahulu sebelum menyimpan.
 
 ## Kesimpulan

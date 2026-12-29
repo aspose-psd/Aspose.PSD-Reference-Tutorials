@@ -115,16 +115,14 @@ Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 ### Bagaimana saya dapat tetap memperbarui dokumentasi Aspose.PSD?
 Lihat dokumentasi [di sini](https://reference.aspose.com/psd/java/) untuk pembaruan dan panduan terbaru.
 
-**Tanya Jawab Tambahan**
+### Apakah metode ini bekerja langsung dengan file GIF animasi?
+Kode ini bekerja pada file PSD yang berisi lapisan GIF. Untuk GIF animasi murni, pertama konversi GIF ke PSD menggunakan Aspose.Image, lalu terapkan logika ekstraksi lapisan yang sama.
 
-**Q: Apakah metode ini bekerja langsung dengan file GIF animasi?**  
-A: Kode ini bekerja pada file PSD yang berisi lapisan GIF. Untuk GIF animasi murni, pertama konversi GIF ke PSD menggunakan Aspose.Image, lalu terapkan logika ekstraksi lapisan yang sama.
+### Bisakah saya mengubah tipe kompresi TIFF?
+Ya, ganti `TiffExpectedFormat.TiffDeflateRgb` dengan nilai enum lain seperti `TiffExpectedFormat.TiffLzw` atau `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Bisakah saya mengubah tipe kompresi TIFF?**  
-A: Ya, ganti `TiffExpectedFormat.TiffDeflateRgb` dengan nilai enum lain seperti `TiffExpectedFormat.TiffLzw` atau `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: Bagaimana cara menangani profil warna selama konversi?**  
-A: Gunakan `TiffOptions.setColorDepth()` dan `TiffOptions.setResolution()` untuk mempertahankan atau memodifikasi informasi warna sesuai kebutuhan.
+### Bagaimana cara menangani profil warna selama konversi?
+Gunakan `TiffOptions.setColorDepth()` dan `TiffOptions.setResolution()` untuk mempertahankan atau memodifikasi informasi warna sesuai kebutuhan.
 
 ---
 

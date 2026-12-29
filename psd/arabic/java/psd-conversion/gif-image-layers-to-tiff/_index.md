@@ -113,16 +113,14 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### كيف يمكنني متابعة تحديثات توثيق Aspose.PSD؟
 راجع التوثيق [هنا](https://reference.aspose.com/psd/java/) للحصول على أحدث التحديثات والأدلة.
 
-**أسئلة وإجابات إضافية**
+### هل تعمل هذه الطريقة مع ملفات GIF المتحركة مباشرةً؟
+الشيفرة تعمل على ملفات PSD التي تحتوي على طبقات GIF. بالنسبة لملفات GIF المتحركة النقية، يجب أولاً تحويل GIF إلى PSD باستخدام Aspose.Image، ثم تطبيق منطق استخراج الطبقات نفسه.
 
-**س: هل تعمل هذه الطريقة مع ملفات GIF المتحركة مباشرةً؟**  
-ج: الشيفرة تعمل على ملفات PSD التي تحتوي على طبقات GIF. بالنسبة لملفات GIF المتحركة النقية، يجب أولاً تحويل GIF إلى PSD باستخدام Aspose.Image، ثم تطبيق منطق استخراج الطبقات نفسه.
+### هل يمكنني تغيير نوع ضغط TIFF؟
+نعم، استبدل `TiffExpectedFormat.TiffDeflateRgb` بأي قيمة أخرى من الـ enum مثل `TiffExpectedFormat.TiffLzw` أو `TiffExpectedFormat.TiffUncompressed`.
 
-**س: هل يمكنني تغيير نوع ضغط TIFF؟**  
-ج: نعم، استبدل `TiffExpectedFormat.TiffDeflateRgb` بأي قيمة أخرى من الـ enum مثل `TiffExpectedFormat.TiffLzw` أو `TiffExpectedFormat.TiffUncompressed`.
-
-**س: كيف أتعامل مع ملفات تعريف الألوان أثناء التحويل؟**  
-ج: استخدم `TiffOptions.setColorDepth()` و `TiffOptions.setResolution()` للحفاظ على معلومات اللون أو تعديلها حسب الحاجة.
+### كيف أتعامل مع ملفات تعريف الألوان أثناء التحويل؟
+استخدم `TiffOptions.setColorDepth()` و `TiffOptions.setResolution()` للحفاظ على معلومات اللون أو تعديلها حسب الحاجة.
 
 ---
 

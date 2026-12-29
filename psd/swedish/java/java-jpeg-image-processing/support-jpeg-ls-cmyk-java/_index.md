@@ -123,13 +123,11 @@ Ja, du behöver en licens. Du kan skaffa en [tillfällig licens](https://purchas
 ### Var kan jag hitta mer dokumentation om Aspose.PSD?
 Du hittar fullständig dokumentation [här](https://reference.aspose.com/psd/java/).
 
-**Ytterligare frågor och svar**
+### Är JPEG-LS lämplig för stora fotografiska filer?
+Absolut. JPEG‑LS erbjuder effektiv förlustfri komprimering, vilket gör den idealisk för högupplösta fotografier där kvaliteten inte får kompromiss.
 
-**F: Är JPEG-LS lämplig för stora fotografiska filer?**
-A: Absolut. JPEG‑LS erbjuder effektiv förlustfri komprimering, vilket gör den idealisk för högupplösta fotografier där kvaliteten inte får kompromiss.
-
-**F: Kan jag batchbehandla flera PSD-filer?**
-A: Ja. Lägg till i laddnings‑ och sparlogiken i en loop som itererar över en katalog med PSD‑filer.
+### Kan jag batchbehandla flera PSD-filer?
+Ja. Lägg till i laddnings‑ och sparlogiken i en loop som itererar över en katalog med PSD‑filer.
 
 **Fråga: Stöder API:et andra färgrymder som Lab eller XYZ?**
 A: Aspose.PSD arbetar främst med RGB och CMYK för JPEG-utmatning. För andra färgrymder kan du behöva konvertera bilden innan du sparar den.

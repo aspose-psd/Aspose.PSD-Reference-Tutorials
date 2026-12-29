@@ -164,15 +164,13 @@ Carica l'immagine di base, crea un'istanza `Graphics` da essa, quindi chiama `gr
 ### Q5: Posso provare Aspose.PSD per Java prima di acquistare?
 **A5:** Sì, puoi ottenere una [prova gratuita](https://releases.aspose.com/) per esplorare le funzionalità prima di effettuare l'acquisto.
 
-**FAQ aggiuntive**
-
-**Q: Come modifico l'opacità della firma?**  
+### Q6: Come modifico l'opacità della firma?
 A: Usa `graphics.setOpacity(float opacity)` prima di chiamare `drawImage`. I valori vanno da 0.0 (trasparente) a 1.0 (opaco).
 
-**Q: È possibile ruotare la firma?**  
+### Q7: È possibile ruotare la firma?
 A: Sì — applica una matrice di trasformazione tramite `graphics.rotateTransform(angle)` prima del disegno.
 
-**Q: Posso disegnare la firma su un JPEG invece che su PNG?**  
+### Q8: Posso disegnare la firma su un JPEG invece che su PNG?
 A: Assolutamente. Sostituisci `PngOptions` con `JpegOptions` e specifica il livello di qualità desiderato.
 
 ## Conclusione

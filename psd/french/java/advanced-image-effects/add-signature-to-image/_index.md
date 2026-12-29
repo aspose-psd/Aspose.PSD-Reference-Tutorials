@@ -164,15 +164,13 @@ A4 : Consultez le [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) pour l
 ### Q5 : Puis‑je essayer Aspose.PSD pour Java avant d'acheter ?
 A5 : Oui, vous pouvez obtenir un [free trial](https://releases.aspose.com/) pour explorer les fonctionnalités avant d'effectuer un achat.
 
-**FAQ supplémentaires**
-
-**Q : Comment changer l'opacité de la signature ?**  
+### Q6: Comment changer l'opacité de la signature ?
 A : Utilisez `graphics.setOpacity(float opacity)` avant d'appeler `drawImage`. Les valeurs vont de 0.0 (transparent) à 1.0 (opaque).
 
-**Q : Est‑il possible de faire pivoter la signature ?**  
+### Q7: Est‑il possible de faire pivoter la signature ?
 A : Oui — appliquez une matrice de transformation via `graphics.rotateTransform(angle)` avant le dessin.
 
-**Q : Puis‑je dessiner la signature sur un JPEG au lieu d'un PNG ?**  
+### Q8: Puis‑je dessiner la signature sur un JPEG au lieu d'un PNG ?
 A : Absolument. Remplacez `PngOptions` par `JpegOptions` et spécifiez le niveau de qualité souhaité.
 
 ## Conclusion

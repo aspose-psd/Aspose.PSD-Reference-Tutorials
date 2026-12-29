@@ -171,16 +171,14 @@ Aspose.PSD kullanarak JPEG, PNG gibi çeşitli raster görüntüleri PSD katmanl
 
 Kapsamlı belgeleri [buradan](https://reference.aspose.com/psd/java/) bulabilirsiniz.
 
-**Additional Q&A**
+### Birden fazla JPEG'i ayrı katmanlar olarak ekleyebilir miyim?
+Kesinlikle. Her görüntü için yükle‑ve‑katman‑ekle adımlarını tekrarlamanız yeterlidir.
 
-**S: Birden fazla JPEG'i ayrı katmanlar olarak ekleyebilir miyim?**  
-C: Kesinlikle. Her görüntü için yükle‑ve‑katman‑ekle adımlarını tekrarlamanız yeterlidir.
+### Kitaplık JPEG meta verilerini dönüştürürken korur mu?
+Temel EXIF verileri korunur, ancak gelişmiş Photoshop‑özel meta verileri manuel olarak ele alınması gerekebilir.
 
-**S: Kitaplık JPEG meta verilerini dönüştürürken korur mu?**  
-C: Temel EXIF verileri korunur, ancak gelişmiş Photoshop‑özel meta verileri manuel olarak ele alınması gerekebilir.
-
-**S: Katman opaklığını programmatically olarak ayarlamanın bir yolu var mı?**  
-C: Evet, `Layer` oluşturduktan sonra `layer.setOpacity(float opacity)` metodunu kullanarak opaklığı 0‑1 arasında ayarlayabilirsiniz.
+### Katman opaklığını programmatically olarak ayarlamanın bir yolu var mı?
+Evet, `Layer` oluşturduktan sonra `layer.setOpacity(float opacity)` metodunu kullanarak opaklığı 0‑1 arasında ayarlayabilirsiniz.
 
 ---
 

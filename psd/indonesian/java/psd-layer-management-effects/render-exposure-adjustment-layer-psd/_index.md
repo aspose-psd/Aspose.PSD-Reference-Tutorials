@@ -160,16 +160,14 @@ Ya, percobaan gratis tersedia. Anda dapat mengunduhnya [di sini](https://release
 
 Untuk dukungan, Anda dapat mengunjungi [forum dukungan Aspose](https://forum.aspose.com/c/psd/34) di mana Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas.
 
-**Pertanyaan Tambahan**
+### Bisakah saya memproses batch banyak file PSD?
+Tentu. Bungkus logika pemuatan, penyuntingan, dan penyimpanan dalam sebuah loop yang mengiterasi daftar jalur file.
 
-**Q: Bisakah saya memproses batch banyak file PSD?**  
-A: Tentu. Bungkus logika pemuatan, penyuntingan, dan penyimpanan dalam sebuah loop yang mengiterasi daftar jalur file.
+### Apakah pustaka mempertahankan hierarki lapisan ketika saya menambahkan lapisan eksposur baru?
+Ya. Lapisan baru ditambahkan di atas lapisan yang ada, mempertahankan hierarki asli.
 
-**Q: Apakah pustaka mempertahankan hierarki lapisan ketika saya menambahkan lapisan eksposur baru?**  
-A: Ya. Lapisan baru ditambahkan di atas lapisan yang ada, mempertahankan hierarki asli.
-
-**Q: Format gambar apa yang dapat saya ekspor selain PNG?**  
-A: Aspose.PSD mendukung JPEG, BMP, TIFF, dan beberapa format lain melalui kelas `*Options` yang bersangkutan.
+### Format gambar apa yang dapat saya ekspor selain PNG?
+Aspose.PSD mendukung JPEG, BMP, TIFF, dan beberapa format lain melalui kelas `*Options` yang bersangkutan.
 
 ---
 

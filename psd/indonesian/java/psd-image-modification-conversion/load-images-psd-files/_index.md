@@ -171,16 +171,14 @@ Anda dapat memuat berbagai gambar raster (seperti JPEG, PNG) ke dalam lapisan PS
 
 Anda dapat menemukan dokumentasi lengkap [di sini](https://reference.aspose.com/psd/java/).
 
-**Pertanyaan Tambahan**
+### Bisakah saya menambahkan lebih dari satu JPEG sebagai lapisan terpisah?
+Tentu. Cukup ulangi langkah muat‑dan‑tambahkan‑lapisan untuk setiap gambar.
 
-**Q: Bisakah saya menambahkan lebih dari satu JPEG sebagai lapisan terpisah?**  
-A: Tentu. Cukup ulangi langkah muat‑dan‑tambahkan‑lapisan untuk setiap gambar.
+### Apakah pustaka ini mempertahankan metadata JPEG saat mengonversi?
+Data EXIF dasar dipertahankan, namun metadata khusus Photoshop yang lebih maju mungkin memerlukan penanganan manual.
 
-**Q: Apakah pustaka ini mempertahankan metadata JPEG saat mengonversi?**  
-A: Data EXIF dasar dipertahankan, namun metadata khusus Photoshop yang lebih maju mungkin memerlukan penanganan manual.
-
-**Q: Apakah ada cara untuk mengatur opasitas lapisan secara programatik?**  
-A: Ya, setelah membuat `Layer` Anda dapat menyesuaikan `layer.setOpacity(float opacity)` dimana `opacity` berada di antara 0‑1.
+### Apakah ada cara untuk mengatur opasitas lapisan secara programatik?
+Ya, setelah membuat `Layer` Anda dapat menyesuaikan `layer.setOpacity(float opacity)` dimana `opacity` berada di antara 0‑1.
 
 **Terakhir Diperbarui:** 2026-03-26  
 **Diuji Dengan:** Aspose.PSD 24.11 untuk Java  

@@ -158,16 +158,14 @@ Sí, hay una versión de prueba gratuita. Puedes descargarla [aquí](https://rel
 
 Para soporte, puedes visitar el [foro de soporte de Aspose](https://forum.aspose.com/c/psd/34) donde puedes hacer preguntas y obtener ayuda de la comunidad.
 
-**Preguntas adicionales**
+### ¿Puedo procesar por lotes varios archivos PSD?
+Absolutamente. Envuelve la lógica de carga, edición y guardado dentro de un bucle que itere sobre una lista de rutas de archivo.
 
-**P: ¿Puedo procesar por lotes varios archivos PSD?**  
-R: Absolutamente. Envuelve la lógica de carga, edición y guardado dentro de un bucle que itere sobre una lista de rutas de archivo.
+### ¿La biblioteca preserva la jerarquía de capas cuando añado una nueva capa de exposición?
+Sí. La nueva capa se añade encima de las capas existentes, manteniendo la jerarquía original.
 
-**P: ¿La biblioteca preserva la jerarquía de capas cuando añado una nueva capa de exposición?**  
-R: Sí. La nueva capa se añade encima de las capas existentes, manteniendo la jerarquía original.
-
-**P: ¿A qué formatos de imagen puedo exportar además de PNG?**  
-R: Aspose.PSD soporta JPEG, BMP, TIFF y varios otros formatos mediante las clases `*Options` correspondientes.
+### ¿A qué formatos de imagen puedo exportar además de PNG?
+Aspose.PSD soporta JPEG, BMP, TIFF y varios otros formatos mediante las clases `*Options` correspondientes.
 
 ---
 

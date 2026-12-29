@@ -113,16 +113,14 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### ฉันจะอัปเดตข้อมูลจากเอกสาร Aspose.PSD อย่างไร?
 ดูเอกสารได้ที่ [here](https://reference.aspose.com/psd/java/) เพื่อรับข้อมูลอัปเดตและคู่มือล่าสุด
 
-**คำถามเพิ่มเติม**
+### วิธีนี้ทำงานกับไฟล์ GIF แบบเคลื่อนไหวโดยตรงหรือไม่?
+โค้ดทำงานกับไฟล์ PSD ที่มีชั้น GIF สำหรับ GIF แบบเคลื่อนไหวที่เป็นไฟล์เดียว ให้แปลง GIF เป็น PSD ก่อนโดยใช้ Aspose.Image จากนั้นใช้ตรรกะการดึงชั้นเดียวกัน
 
-**ถาม: วิธีนี้ทำงานกับไฟล์ GIF แบบเคลื่อนไหวโดยตรงหรือไม่?**  
-ตอบ: โค้ดทำงานกับไฟล์ PSD ที่มีชั้น GIF สำหรับ GIF แบบเคลื่อนไหวที่เป็นไฟล์เดียว ให้แปลง GIF เป็น PSD ก่อนโดยใช้ Aspose.Image จากนั้นใช้ตรรกะการดึงชั้นเดียวกัน
+### ฉันสามารถเปลี่ยนประเภทการบีบอัดของ TIFF ได้หรือไม่?
+ได้, แทนที่ `TiffExpectedFormat.TiffDeflateRgb` ด้วยค่า enum อื่นเช่น `TiffExpectedFormat.TiffLzw` หรือ `TiffExpectedFormat.TiffUncompressed`.
 
-**ถาม: ฉันสามารถเปลี่ยนประเภทการบีบอัดของ TIFF ได้หรือไม่?**  
-ตอบ: ได้, แทนที่ `TiffExpectedFormat.TiffDeflateRgb` ด้วยค่า enum อื่นเช่น `TiffExpectedFormat.TiffLzw` หรือ `TiffExpectedFormat.TiffUncompressed`.
-
-**ถาม: ฉันจะจัดการโปรไฟล์สีระหว่างการแปลงอย่างไร?**  
-ตอบ: ใช้ `TiffOptions.setColorDepth()` และ `TiffOptions.setResolution()` เพื่อรักษาหรือปรับเปลี่ยนข้อมูลสีตามต้องการ.
+### ฉันจะจัดการโปรไฟล์สีระหว่างการแปลงอย่างไร?
+ใช้ `TiffOptions.setColorDepth()` และ `TiffOptions.setResolution()` เพื่อรักษาหรือปรับเปลี่ยนข้อมูลสีตามต้องการ.
 
 ---
 

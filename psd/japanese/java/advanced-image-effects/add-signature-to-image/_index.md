@@ -165,15 +165,13 @@ A4: コミュニティサポートやディスカッションは [Aspose.PSD For
 
 A5: はい、購入前に機能を確認できる [free trial](https://releases.aspose.com/) を取得できます。
 
-**追加のFAQ**
-
-**Q: 署名の不透明度を変更するには？**  
+### Q6: 署名の不透明度を変更するには？
 A: `drawImage` を呼び出す前に `graphics.setOpacity(float opacity)` を使用します。値は 0.0（透明）から 1.0（不透明）までです。
 
-**Q: 署名を回転させることは可能ですか？**  
+### Q7: 署名を回転させることは可能ですか？
 A: はい、描画前に `graphics.rotateTransform(angle)` で変換行列を適用します。
 
-**Q: PNG ではなく JPEG に署名を描画できますか？**  
+### Q8: PNG ではなく JPEG に署名を描画できますか？
 A: もちろんです。`PngOptions` を `JpegOptions` に置き換え、希望の品質レベルを指定してください。
 
 ## 結論

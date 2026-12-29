@@ -160,16 +160,14 @@ Aspose.PSD for Java — это библиотека, позволяющая пр
 
 Для получения поддержки вы можете посетить [Aspose support forum](https://forum.aspose.com/c/psd/34), где можно задавать вопросы и получать помощь от сообщества.
 
-**Дополнительные вопросы**
+### Могу ли я пакетно обрабатывать несколько PSD‑файлов?
+Absolutely. Wrap the loading, editing, and saving logic inside a loop that iterates over a list of file paths.
 
-**В: Могу ли я пакетно обрабатывать несколько PSD‑файлов?**  
-A: Absolutely. Wrap the loading, editing, and saving logic inside a loop that iterates over a list of file paths.
+### Сохраняет ли библиотека иерархию слоёв при добавлении нового слоя корректировки экспозиции?
+Yes. The new layer is added on top of existing layers, maintaining the original hierarchy.
 
-**В: Сохраняет ли библиотека иерархию слоёв при добавлении нового слоя корректировки экспозиции?**  
-A: Yes. The new layer is added on top of existing layers, maintaining the original hierarchy.
-
-**В: В какие форматы изображений можно экспортировать помимо PNG?**  
-A: Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corresponding `*Options` classes.
+### В какие форматы изображений можно экспортировать помимо PNG?
+Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corresponding `*Options` classes.
 
 ---
 

@@ -165,15 +165,13 @@ A4: Bezoek het [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) voor commun
 ### V5: Kan ik Aspose.PSD for Java uitproberen voordat ik koop?
 A5: Ja, je kunt een [free trial](https://releases.aspose.com/) krijgen om de functies te verkennen voordat je een aankoop doet.
 
-**Aanvullende FAQ’s**
-
-**V: Hoe wijzig ik de doorzichtigheid van de handtekening?**  
+### Q6: Hoe wijzig ik de doorzichtigheid van de handtekening?
 A: Gebruik `graphics.setOpacity(float opacity)` vóór het aanroepen van `drawImage`. Waarden variëren van 0.0 (transparant) tot 1.0 (ondoorzichtig).
 
-**V: Is het mogelijk de handtekening te roteren?**  
+### Q7: Is het mogelijk de handtekening te roteren?
 A: Ja — pas een transformatiesmatrix toe via `graphics.rotateTransform(angle)` vóór het tekenen.
 
-**V: Kan ik de handtekening op een JPEG tekenen in plaats van PNG?**  
+### Q8: Kan ik de handtekening op een JPEG tekenen in plaats van PNG?
 A: Absoluut. Vervang `PngOptions` door `JpegOptions` en specificeer het gewenste kwaliteitsniveau.
 
 ## Conclusie

@@ -161,15 +161,13 @@ A4: 커뮤니티 지원 및 토론은 [Aspose.PSD Forum](https://forum.aspose.co
 ### Q5: 구매 전에 Java용 Aspose.PSD를 체험해볼 수 있나요?
 A5: 예, [free trial](https://releases.aspose.com/)을 통해 기능을 살펴볼 수 있습니다.
 
-**추가 FAQ**
-
-**Q: 서명의 불투명도를 어떻게 변경합니까?**  
+### Q6: 서명의 불투명도를 어떻게 변경합니까?
 A: 그리기 전에 `graphics.setOpacity(float opacity)`를 사용합니다. 값은 0.0(투명)부터 1.0(불투명)까지 가능합니다.
 
-**Q: 서명을 회전시킬 수 있나요?**  
+### Q7: 서명을 회전시킬 수 있나요?
 A: 예—그리기 전에 `graphics.rotateTransform(angle)`를 사용하여 변환 행렬을 적용합니다.
 
-**Q: PNG 대신 JPEG에 서명을 그릴 수 있나요?**  
+### Q8: PNG 대신 JPEG에 서명을 그릴 수 있나요?
 A: 물론입니다. `PngOptions`를 `JpegOptions`로 교체하고 원하는 품질 수준을 지정하면 됩니다.
 
 ## 결론

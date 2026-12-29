@@ -162,15 +162,13 @@ A4: Topluluk desteği ve tartışmalar için [Aspose.PSD Forum](https://forum.as
 ### Q5: Aspose.PSD for Java'ı satın almadan önce deneyebilir miyim?
 A5: Evet, satın almadan önce özellikleri keşfetmek için bir [free trial](https://releases.aspose.com/) alabilirsiniz.
 
-**Ek SSS**
-
-**S: İmzanın şeffaflığını nasıl değiştiririm?**  
+### Q6: İmzanın şeffaflığını nasıl değiştiririm?
 A: `drawImage` çağırmadan önce `graphics.setOpacity(float opacity)` kullanın. Değerler 0.0 (şeffaf) ile 1.0 (opak) arasında değişir.
 
-**S: İmzayı döndürmek mümkün mü?**  
+### Q7: İmzayı döndürmek mümkün mü?
 A: Evet—çizmeden önce `graphics.rotateTransform(angle)` ile bir dönüşüm matrisi uygulayın.
 
-**S: İmzayı PNG yerine JPEG üzerine çizebilir miyim?**  
+### Q8: İmzayı PNG yerine JPEG üzerine çizebilir miyim?
 A: Kesinlikle. `PngOptions` yerine `JpegOptions` kullanın ve istediğiniz kalite seviyesini belirtin.
 
 ## Sonuç

@@ -171,16 +171,14 @@ Vous pouvez charger diverses images raster (comme JPEG, PNG) dans des couches PS
 
 Vous pouvez trouver une documentation complète [ici](https://reference.aspose.com/psd/java/).
 
-**Questions supplémentaires**
+### Puis‑je ajouter plus d’un JPEG comme couches séparées ?
+Absolument. Répétez simplement les étapes de chargement et d’ajout de couche pour chaque image.
 
-**Q : Puis‑je ajouter plus d’un JPEG comme couches séparées ?**  
-R : Absolument. Répétez simplement les étapes de chargement et d’ajout de couche pour chaque image.
+### La bibliothèque préserve‑t‑elle les métadonnées JPEG lors de la conversion ?
+Les données EXIF de base sont conservées, mais les métadonnées spécifiques à Photoshop peuvent nécessiter une gestion manuelle.
 
-**Q : La bibliothèque préserve‑t‑elle les métadonnées JPEG lors de la conversion ?**  
-R : Les données EXIF de base sont conservées, mais les métadonnées spécifiques à Photoshop peuvent nécessiter une gestion manuelle.
-
-**Q : Existe‑t‑il un moyen de définir l’opacité de la couche par programme ?**  
-R : Oui, après avoir créé le `Layer` vous pouvez ajuster `layer.setOpacity(float opacity)` où `opacity` est compris entre 0‑1.
+### Existe‑t‑il un moyen de définir l’opacité de la couche par programme ?
+Oui, après avoir créé le `Layer` vous pouvez ajuster `layer.setOpacity(float opacity)` où `opacity` est compris entre 0‑1.
 
 ---
 

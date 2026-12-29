@@ -170,16 +170,14 @@ Aspose.PSD for Java 是一套功能強大的函式庫，可在 Java 應用程式
 
 完整文件可在[此處](https://reference.aspose.com/psd/java/)取得。
 
-**其他問答**
+### 可以將多張 JPEG 作為不同圖層加入嗎？
+當然可以。只要對每張影像重複「載入‑並‑加入圖層」的步驟即可。
 
-**Q: 可以將多張 JPEG 作為不同圖層加入嗎？**  
-A: 當然可以。只要對每張影像重複「載入‑並‑加入圖層」的步驟即可。
+### 轉換時會保留 JPEG 的中繼資料嗎？
+基本的 EXIF 資料會被保留，但 Photoshop 專屬的進階中繼資料可能需要自行處理。
 
-**Q: 轉換時會保留 JPEG 的中繼資料嗎？**  
-A: 基本的 EXIF 資料會被保留，但 Photoshop 專屬的進階中繼資料可能需要自行處理。
-
-**Q: 能否以程式方式設定圖層的不透明度？**  
-A: 可以，建立 `Layer` 後可呼叫 `layer.setOpacity(float opacity)`，其中 `opacity` 介於 0‑1 之間。
+### 能否以程式方式設定圖層的不透明度？
+可以，建立 `Layer` 後可呼叫 `layer.setOpacity(float opacity)`，其中 `opacity` 介於 0‑1 之間。
 
 ---
 

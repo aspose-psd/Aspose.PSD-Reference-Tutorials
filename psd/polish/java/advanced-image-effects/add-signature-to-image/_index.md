@@ -169,15 +169,13 @@ A4: Odwiedź [Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) dla wsparcia 
 
 A5: Tak, możesz uzyskać [bezpłatną wersję próbną](https://releases.aspose.com/), aby zapoznać się z funkcjami przed zakupem.
 
-**Dodatkowe FAQ**
-
-**P: Jak zmienić krycie podpisu?**  
+### Q6: Jak zmienić krycie podpisu?
 A: Użyj `graphics.setOpacity(float opacity)` przed wywołaniem `drawImage`. Wartości mieszczą się w przedziale od 0.0 (przezroczyste) do 1.0 (pełne krycie).
 
-**P: Czy można obrócić podpis?**  
+### Q7: Czy można obrócić podpis?
 A: Tak — zastosuj macierz transformacji za pomocą `graphics.rotateTransform(angle)` przed rysowaniem.
 
-**P: Czy mogę narysować podpis na JPEG zamiast PNG?**  
+### Q8: Czy mogę narysować podpis na JPEG zamiast PNG?
 A: Oczywiście. Zastąp `PngOptions` przez `JpegOptions` i określ pożądany poziom jakości.
 
 ## Zakończenie

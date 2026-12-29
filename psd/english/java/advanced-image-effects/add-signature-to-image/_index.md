@@ -171,15 +171,13 @@ A4: Visit the [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) for communit
 
 A5: Yes, you can get a [free trial](https://releases.aspose.com/) to explore the features before making a purchase.
 
-**Additional FAQs**
-
-**Q: How do I change the opacity of the signature?**  
+### Q6: How do I change the opacity of the signature?
 A: Use `graphics.setOpacity(float opacity)` before calling `drawImage`. Values range from 0.0 (transparent) to 1.0 (opaque).
 
-**Q: Is it possible to rotate the signature?**  
+### Q7: Is it possible to rotate the signature?
 A: Yes—apply a transformation matrix via `graphics.rotateTransform(angle)` before drawing.
 
-**Q: Can I draw the signature onto a JPEG instead of PNG?**  
+### Q8: Can I draw the signature onto a JPEG instead of PNG?
 A: Absolutely. Replace `PngOptions` with `JpegOptions` and specify the desired quality level.
 
 ## Conclusion

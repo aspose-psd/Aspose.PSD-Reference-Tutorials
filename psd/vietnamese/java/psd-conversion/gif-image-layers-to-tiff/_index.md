@@ -114,16 +114,14 @@ Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purc
 ### How can I stay updated with the Aspose.PSD documentation?
 Tham khảo tài liệu [tại đây](https://reference.aspose.com/psd/java/) để biết các cập nhật và hướng dẫn mới nhất.
 
-**Additional Q&A**
+### Does this method work with animated GIF files directly?
+Đoạn mã hoạt động trên các tệp PSD chứa các lớp GIF. Đối với GIF hoạt hình thuần, trước tiên hãy chuyển GIF sang PSD bằng Aspose.Image, sau đó áp dụng cùng logic trích xuất lớp.
 
-**Q: Does this method work with animated GIF files directly?**  
-A: Đoạn mã hoạt động trên các tệp PSD chứa các lớp GIF. Đối với GIF hoạt hình thuần, trước tiên hãy chuyển GIF sang PSD bằng Aspose.Image, sau đó áp dụng cùng logic trích xuất lớp.
+### Can I change the TIFF compression type?
+Có, thay thế `TiffExpectedFormat.TiffDeflateRgb` bằng bất kỳ giá trị enum nào khác như `TiffExpectedFormat.TiffLzw` hoặc `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Can I change the TIFF compression type?**  
-A: Có, thay thế `TiffExpectedFormat.TiffDeflateRgb` bằng bất kỳ giá trị enum nào khác như `TiffExpectedFormat.TiffLzw` hoặc `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: How do I handle color profiles during conversion?**  
-A: Sử dụng `TiffOptions.setColorDepth()` và `TiffOptions.setResolution()` để bảo tồn hoặc chỉnh sửa thông tin màu sắc theo nhu cầu.
+### How do I handle color profiles during conversion?
+Sử dụng `TiffOptions.setColorDepth()` và `TiffOptions.setResolution()` để bảo tồn hoặc chỉnh sửa thông tin màu sắc theo nhu cầu.
 
 ---
 

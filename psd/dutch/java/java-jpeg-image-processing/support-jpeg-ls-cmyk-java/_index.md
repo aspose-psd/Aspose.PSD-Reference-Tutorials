@@ -124,16 +124,14 @@ Ja, je hebt een licentie nodig. Je kunt een [temporary license](https://purchase
 ### Waar vind ik meer documentatie over Aspose.PSD?
 Je kunt de volledige documentatie vinden [here](https://reference.aspose.com/psd/java/).
 
-**Aanvullende Q&A**
+### Is JPEG‑LS geschikt voor grote fotografische bestanden?
+Absoluut. JPEG‑LS biedt efficiënte verliesloze compressie, waardoor het ideaal is voor hoge‑resolutiefoto's waarbij kwaliteit niet mag worden gecompromitteerd.
 
-**Q: Is JPEG‑LS geschikt voor grote fotografische bestanden?**  
-A: Absoluut. JPEG‑LS biedt efficiënte verliesloze compressie, waardoor het ideaal is voor hoge‑resolutiefoto's waarbij kwaliteit niet mag worden gecompromitteerd.
+### Kan ik meerdere PSD‑bestanden batch‑verwerken?
+Ja. Plaats de laad‑ en opslaglogica in een lus die over een map met PSD‑bestanden itereren.
 
-**Q: Kan ik meerdere PSD‑bestanden batch‑verwerken?**  
-A: Ja. Plaats de laad‑ en opslaglogica in een lus die over een map met PSD‑bestanden itereren.
-
-**Q: Ondersteunt de API andere kleurruimtes zoals Lab of XYZ?**  
-A: Aspose.PSD werkt voornamelijk met RGB en CMYK voor JPEG‑output. Voor andere kleurruimtes moet je de afbeelding mogelijk eerst converteren voordat je opslaat.
+### Ondersteunt de API andere kleurruimtes zoals Lab of XYZ?
+Aspose.PSD werkt voornamelijk met RGB en CMYK voor JPEG‑output. Voor andere kleurruimtes moet je de afbeelding mogelijk eerst converteren voordat je opslaat.
 
 ## Conclusie
 Gefeliciteerd! Je hebt met succes geleerd hoe je JPEG‑LS met CMYK‑kleermodus kunt ondersteunen met Aspose.PSD for Java. Door deze **image processing java** tutorial te volgen, kun je nu PSD‑bestanden verwerken en omzetten naar JPEG’s met verschillende compressie‑instellingen, waarbij je de kleurgetrouwheid voor print‑klare output behoudt. Deze krachtige bibliotheek maakt beeldmanipulatie eenvoudig, en met deze stappen ben je goed op weg om Java‑gebaseerde workflows voor afbeeldingsverwerking onder de knie te krijgen.

@@ -160,16 +160,14 @@ Ja, en gratis provversion finns tillgänglig. Du kan ladda ner den [here](https:
 
 För support kan du besöka [Aspose support forum](https://forum.aspose.com/c/psd/34) där du kan ställa frågor och få hjälp från communityn.
 
-**Ytterligare frågor**
+### Kan jag batch‑processa flera PSD‑filer?
+Absolut. Lägg in laddnings‑, redigerings‑ och sparlogiken i en loop som itererar över en lista med filsökvägar.
 
-**Q: Kan jag batch‑processa flera PSD‑filer?**  
-A: Absolut. Lägg in laddnings‑, redigerings‑ och sparlogiken i en loop som itererar över en lista med filsökvägar.
+### Behåller biblioteket lagerhierarkin när jag lägger till ett nytt exposure‑lager?
+Ja. Det nya lagret läggs ovanpå befintliga lager och behåller den ursprungliga hierarkin.
 
-**Q: Behåller biblioteket lagerhierarkin när jag lägger till ett nytt exposure‑lager?**  
-A: Ja. Det nya lagret läggs ovanpå befintliga lager och behåller den ursprungliga hierarkin.
-
-**Q: Vilka bildformat kan jag exportera till förutom PNG?**  
-A: Aspose.PSD stöder JPEG, BMP, TIFF och flera andra format via motsvarande `*Options`‑klasser.
+### Vilka bildformat kan jag exportera till förutom PNG?
+Aspose.PSD stöder JPEG, BMP, TIFF och flera andra format via motsvarande `*Options`‑klasser.
 
 ---
 

@@ -113,14 +113,12 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### How can I stay updated with the Aspose.PSD documentation?
 最新の情報やガイドは[こちらのドキュメント](https://reference.aspose.com/psd/java/)をご参照ください。
 
-**Additional Q&A**
-
-**Q: Does this method work with animated GIF files directly?**  
-A: The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.  
-**Q: Can I change the TIFF compression type?**  
-A: Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.  
-**Q: How do I handle color profiles during conversion?**  
-A: Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.  
+### Does this method work with animated GIF files directly?
+The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.  
+### Can I change the TIFF compression type?
+Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.  
+### How do I handle color profiles during conversion?
+Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.  
 
 ---
 

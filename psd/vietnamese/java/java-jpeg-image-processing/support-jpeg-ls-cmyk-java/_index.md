@@ -123,16 +123,14 @@ Có, bạn cần một giấy phép. Bạn có thể lấy [giấy phép tạm t
 ### Tôi có thể tìm tài liệu chi tiết hơn về Aspose.PSD ở đâu?
 Bạn có thể xem toàn bộ tài liệu tại [đây](https://reference.aspose.com/psd/java/).
 
-**Câu hỏi & Trả lời bổ sung**
+### JPEG‑LS có phù hợp với các tệp ảnh chụp lớn không?
+Hoàn toàn phù hợp. JPEG‑LS cung cấp nén không mất dữ liệu hiệu quả, rất lý tưởng cho ảnh có độ phân giải cao mà không thể hy sinh chất lượng.
 
-**H: JPEG‑LS có phù hợp với các tệp ảnh chụp lớn không?**  
-Đ: Hoàn toàn phù hợp. JPEG‑LS cung cấp nén không mất dữ liệu hiệu quả, rất lý tưởng cho ảnh có độ phân giải cao mà không thể hy sinh chất lượng.
+### Tôi có thể xử lý hàng loạt nhiều tệp PSD không?
+Có. Bạn có thể bao bọc logic tải và lưu trong một vòng lặp để duyệt qua thư mục chứa các tệp PSD.
 
-**H: Tôi có thể xử lý hàng loạt nhiều tệp PSD không?**  
-Đ: Có. Bạn có thể bao bọc logic tải và lưu trong một vòng lặp để duyệt qua thư mục chứa các tệp PSD.
-
-**H: API có hỗ trợ các không gian màu khác như Lab hoặc XYZ không?**  
-Đ: Aspose.PSD chủ yếu làm việc với RGB và CMYK cho đầu ra JPEG. Đối với các không gian màu khác, bạn có thể cần chuyển đổi ảnh trước khi lưu.
+### API có hỗ trợ các không gian màu khác như Lab hoặc XYZ không?
+Aspose.PSD chủ yếu làm việc với RGB và CMYK cho đầu ra JPEG. Đối với các không gian màu khác, bạn có thể cần chuyển đổi ảnh trước khi lưu.
 
 ## Kết luận
 Chúc mừng! Bạn đã học cách hỗ trợ JPEG‑LS với chế độ màu CMYK bằng Aspose.PSD for Java. Thông qua hướng dẫn **image processing java** này, bạn có thể xử lý các tệp PSD và chuyển chúng sang JPEG với các cài đặt nén khác nhau, đồng thời bảo tồn độ trung thực màu cho in ấn. Thư viện mạnh mẽ này giúp việc thao tác ảnh trở nên đơn giản, và với các bước trên, bạn đã sẵn sàng nắm vững quy trình xử lý ảnh dựa trên Java.

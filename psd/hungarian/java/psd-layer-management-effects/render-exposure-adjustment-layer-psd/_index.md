@@ -158,16 +158,14 @@ Igen, ingyenes próbaverzió elérhető. Letöltheti [itt](https://releases.aspo
 
 Támogatásért látogasson el az [Aspose támogatási fórumra](https://forum.aspose.com/c/psd/34), ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
 
-**További kérdések**
+### Több PSD fájlt tudok kötegelt feldolgozni?
+Teljesen. Csomagolja a betöltési, szerkesztési és mentési logikát egy ciklusba, amely a fájlútvonalak listáján iterál.
 
-**Q: Több PSD fájlt tudok kötegelt feldolgozni?**  
-A: Teljesen. Csomagolja a betöltési, szerkesztési és mentési logikát egy ciklusba, amely a fájlútvonalak listáján iterál.
+### A könyvtár megőrzi a réteg hierarchiát, amikor új expozíció réteget adok hozzá?
+Igen. Az új réteg a meglévő rétegek tetejére kerül, megőrizve az eredeti hierarchiát.
 
-**Q: A könyvtár megőrzi a réteg hierarchiát, amikor új expozíció réteget adok hozzá?**  
-A: Igen. Az új réteg a meglévő rétegek tetejére kerül, megőrizve az eredeti hierarchiát.
-
-**Q: Milyen képformátumokba exportálhatok a PNG-en kívül?**  
-A: Az Aspose.PSD támogatja a JPEG, BMP, TIFF és több más formátumot a megfelelő `*Options` osztályok segítségével.
+### Milyen képformátumokba exportálhatok a PNG-en kívül?
+Az Aspose.PSD támogatja a JPEG, BMP, TIFF és több más formátumot a megfelelő `*Options` osztályok segítségével.
 
 ---
 

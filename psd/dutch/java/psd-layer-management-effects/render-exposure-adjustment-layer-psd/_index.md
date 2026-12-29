@@ -160,16 +160,14 @@ Ja, er is een gratis proefversie beschikbaar. Je kunt deze downloaden [hier](htt
 
 Voor ondersteuning kun je het [Aspose supportforum](https://forum.aspose.com/c/psd/34) bezoeken waar je vragen kunt stellen en hulp van de community kunt krijgen.
 
-**Aanvullende vragen**
+### Kan ik meerdere PSD‑bestanden batchgewijs verwerken?
+Absoluut. Plaats de laad‑, bewerkings‑ en opslaalglogica in een lus die over een lijst met bestands‑paden itereren.
 
-**Q: Kan ik meerdere PSD‑bestanden batchgewijs verwerken?**  
-A: Absoluut. Plaats de laad‑, bewerkings‑ en opslaalglogica in een lus die over een lijst met bestands‑paden itereren.
+### Behoudt de bibliotheek de laag‑hiërarchie wanneer ik een nieuwe exposure‑laag toevoeg?
+Ja. De nieuwe laag wordt bovenop de bestaande lagen geplaatst, waardoor de oorspronkelijke hiërarchie behouden blijft.
 
-**Q: Behoudt de bibliotheek de laag‑hiërarchie wanneer ik een nieuwe exposure‑laag toevoeg?**  
-A: Ja. De nieuwe laag wordt bovenop de bestaande lagen geplaatst, waardoor de oorspronkelijke hiërarchie behouden blijft.
-
-**Q: Naar welke afbeeldingsformaten kan ik exporteren naast PNG?**  
-A: Aspose.PSD ondersteunt JPEG, BMP, TIFF en verschillende andere formaten via de overeenkomstige `*Options`‑klassen.
+### Naar welke afbeeldingsformaten kan ik exporteren naast PNG?
+Aspose.PSD ondersteunt JPEG, BMP, TIFF en verschillende andere formaten via de overeenkomstige `*Options`‑klassen.
 
 ---
 

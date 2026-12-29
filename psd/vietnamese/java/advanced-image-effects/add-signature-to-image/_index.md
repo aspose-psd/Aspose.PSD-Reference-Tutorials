@@ -167,16 +167,14 @@ A4: Truy cập [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) để nhậ
 
 A5: Có, bạn có thể nhận [free trial](https://releases.aspose.com/) để khám phá các tính năng trước khi mua.
 
-**Câu hỏi thường gặp bổ sung**
+### Làm sao thay đổi độ trong suốt của chữ ký?
+Sử dụng `graphics.setOpacity(float opacity)` trước khi gọi `drawImage`. Giá trị từ 0.0 (trong suốt) đến 1.0 (độ mờ).
 
-**Hỏi: Làm sao thay đổi độ trong suốt của chữ ký?**  
-A: Sử dụng `graphics.setOpacity(float opacity)` trước khi gọi `drawImage`. Giá trị từ 0.0 (trong suốt) đến 1.0 (độ mờ).
+### Có thể xoay chữ ký không?
+Có—áp dụng ma trận biến đổi qua `graphics.rotateTransform(angle)` trước khi vẽ.
 
-**Hỏi: Có thể xoay chữ ký không?**  
-A: Có—áp dụng ma trận biến đổi qua `graphics.rotateTransform(angle)` trước khi vẽ.
-
-**Hỏi: Tôi có thể vẽ chữ ký lên JPEG thay vì PNG không?**  
-A: Chắc chắn. Thay `PngOptions` bằng `JpegOptions` và chỉ định mức chất lượng mong muốn.
+### Tôi có thể vẽ chữ ký lên JPEG thay vì PNG không?
+Chắc chắn. Thay `PngOptions` bằng `JpegOptions` và chỉ định mức chất lượng mong muốn.
 
 ## Kết luận
 

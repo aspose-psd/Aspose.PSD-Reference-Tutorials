@@ -124,16 +124,14 @@ Sì, è necessaria una licenza. Puoi ottenere una [licenza temporanea](https://p
 ### Dove posso trovare ulteriore documentazione su Aspose.PSD?
 Puoi trovare la documentazione completa [qui](https://reference.aspose.com/psd/java/).
 
-**Domande e Risposte Aggiuntive**
+### JPEG‑LS è adatto per file fotografici di grandi dimensioni?
+Assolutamente. JPEG‑LS offre una compressione lossless efficiente, rendendolo ideale per fotografie ad alta risoluzione dove la qualità non può essere compromessa.
 
-**D: JPEG‑LS è adatto per file fotografici di grandi dimensioni?**  
-R: Assolutamente. JPEG‑LS offre una compressione lossless efficiente, rendendolo ideale per fotografie ad alta risoluzione dove la qualità non può essere compromessa.
+### Posso elaborare in batch più file PSD?
+Sì. Avvolgi la logica di caricamento e salvataggio all'interno di un ciclo che itera su una directory di file PSD.
 
-**D: Posso elaborare in batch più file PSD?**  
-R: Sì. Avvolgi la logica di caricamento e salvataggio all'interno di un ciclo che itera su una directory di file PSD.
-
-**D: L'API supporta altri spazi colore come Lab o XYZ?**  
-R: Aspose.PSD lavora principalmente con RGB e CMYK per l'output JPEG. Per altri spazi colore, potrebbe essere necessario convertire l'immagine prima del salvataggio.
+### L'API supporta altri spazi colore come Lab o XYZ?
+Aspose.PSD lavora principalmente con RGB e CMYK per l'output JPEG. Per altri spazi colore, potrebbe essere necessario convertire l'immagine prima del salvataggio.
 
 ## Conclusione
 Congratulazioni! Hai appreso con successo come supportare JPEG‑LS con modalità colore CMYK usando Aspose.PSD per Java. Seguendo questo tutorial **image processing java**, ora puoi gestire file PSD e convertirli in JPEG con diverse impostazioni di compressione, preservando la fedeltà cromatica pronta per la stampa. Questa potente libreria rende l'elaborazione delle immagini semplice, e con questi passaggi sei sulla buona strada per padroneggiare i flussi di lavoro di elaborazione immagini basati su Java.

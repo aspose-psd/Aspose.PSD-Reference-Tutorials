@@ -171,16 +171,14 @@ Você pode carregar várias imagens raster (como JPEG, PNG) em camadas PSD usand
 
 A documentação completa está disponível [aqui](https://reference.aspose.com/psd/java/).
 
-**Perguntas e Respostas adicionais**
+### Posso adicionar mais de um JPEG como camadas separadas?
+Absolutamente. Basta repetir as etapas de carregar‑e‑adicionar‑camada para cada imagem.
 
-**P: Posso adicionar mais de um JPEG como camadas separadas?**  
-R: Absolutamente. Basta repetir as etapas de carregar‑e‑adicionar‑camada para cada imagem.
+### A biblioteca preserva os metadados JPEG ao converter?
+Dados EXIF básicos são mantidos, mas metadados avançados específicos do Photoshop podem precisar de tratamento manual.
 
-**P: A biblioteca preserva os metadados JPEG ao converter?**  
-R: Dados EXIF básicos são mantidos, mas metadados avançados específicos do Photoshop podem precisar de tratamento manual.
-
-**P: Existe uma forma de definir a opacidade da camada programaticamente?**  
-R: Sim, após criar o `Layer` você pode ajustar `layer.setOpacity(float opacity)`, onde `opacity` varia de 0‑1.
+### Existe uma forma de definir a opacidade da camada programaticamente?
+Sim, após criar o `Layer` você pode ajustar `layer.setOpacity(float opacity)`, onde `opacity` varia de 0‑1.
 
 ---
 

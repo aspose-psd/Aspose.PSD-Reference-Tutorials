@@ -165,15 +165,13 @@ A4: Látogasd meg az [Aspose.PSD Fórumot](https://forum.aspose.com/c/psd/34) a 
 ### Q5: Kipróbálhatom az Aspose.PSD for Java‑t vásárlás előtt?
 A5: Igen, a [free trial](https://releases.aspose.com/) segítségével kipróbálhatod a funkciókat vásárlás előtt.
 
-**Additional FAQs**
-
-**Q: Hogyan változtathatom meg az aláírás átlátszóságát?**  
+### Q6: Hogyan változtathatom meg az aláírás átlátszóságát?
 A: Használd a `graphics.setOpacity(float opacity)`‑t a `drawImage` hívása előtt. Az értékek 0.0 (átlátszó) és 1.0 (átlátszatlan) között mozognak.
 
-**Q: Lehet‑e elforgatni az aláírást?**  
+### Q7: Lehet‑e elforgatni az aláírást?
 A: Igen—alkalmazz egy transzformációs mátrixot a `graphics.rotateTransform(angle)` segítségével a rajzolás előtt.
 
-**Q: Rajzolhatom az aláírást JPEG‑re a PNG helyett?**  
+### Q8: Rajzolhatom az aláírást JPEG‑re a PNG helyett?
 A: Természetesen. Cseréld le a `PngOptions`‑t `JpegOptions`‑ra, és add meg a kívánt minőségi szintet.
 
 ## Következtetés

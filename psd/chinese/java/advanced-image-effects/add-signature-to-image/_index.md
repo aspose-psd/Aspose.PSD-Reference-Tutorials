@@ -170,15 +170,13 @@ A4：请访问 [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) 获取社�
 
 A5：是的，您可以获取 [free trial](https://releases.aspose.com/) 在购买前试用功能。
 
-**附加常见问题**
-
-**Q: 如何更改签名的透明度？**  
+### Q6: 如何更改签名的透明度？
 A: 在调用 `drawImage` 之前使用 `graphics.setOpacity(float opacity)`。取值范围为 0.0（透明）到 1.0（不透明）。
 
-**Q: 可以旋转签名吗？**  
+### Q7: 可以旋转签名吗？
 A: 可以——在绘制前通过 `graphics.rotateTransform(angle)` 应用变换矩阵。
 
-**Q: 我可以将签名绘制到 JPEG 而不是 PNG 吗？**  
+### Q8: 我可以将签名绘制到 JPEG 而不是 PNG 吗？
 A: 完全可以。将 `PngOptions` 替换为 `JpegOptions` 并指定所需的质量等级。
 
 ## 结论

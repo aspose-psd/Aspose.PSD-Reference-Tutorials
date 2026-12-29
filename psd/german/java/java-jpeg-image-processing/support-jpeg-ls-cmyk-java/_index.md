@@ -123,16 +123,14 @@ Ja, Sie benötigen eine Lizenz. Sie können eine [temporäre Lizenz](https://pur
 ### Wo finde ich weitere Dokumentation zu Aspose.PSD?
 Die vollständige Dokumentation finden Sie [hier](https://reference.aspose.com/psd/java/).
 
-**Zusätzliche Fragen und Antworten**
+### Ist JPEG-LS für große Fotodateien geeignet?
+Absolut. JPEG-LS bietet eine effiziente verlustfreie Komprimierung und ist somit ideal für hochauflösende Fotos, bei denen keine Kompromisse bei der Qualität eingehen dürfen.
 
-**F: Ist JPEG-LS für große Fotodateien geeignet?**
-A: Absolut. JPEG-LS bietet eine effiziente verlustfreie Komprimierung und ist somit ideal für hochauflösende Fotos, bei denen keine Kompromisse bei der Qualität eingehen dürfen.
+### Kann ich mehrere PSD-Dateien stapelweise verarbeiten?
+Ja. Binden Sie die Lade- und Speicherlogik in eine Schleife ein, die ein Verzeichnis mit PSD-Dateien durchläuft.
 
-**F: Kann ich mehrere PSD-Dateien stapelweise verarbeiten?**
-A: Ja. Binden Sie die Lade- und Speicherlogik in eine Schleife ein, die ein Verzeichnis mit PSD-Dateien durchläuft.
-
-**F: Unterstützt die API andere Farbräume wie Lab oder XYZ?**
-A: Aspose.PSD funktioniert hauptsächlich mit RGB und CMYK für die JPEG-Ausgabe. Bei anderen Farbräumen müssen Sie das Bild möglicherweise vor dem Speichern konvertieren.
+### Unterstützt die API andere Farbräume wie Lab oder XYZ?
+Aspose.PSD funktioniert hauptsächlich mit RGB und CMYK für die JPEG-Ausgabe. Bei anderen Farbräumen müssen Sie das Bild möglicherweise vor dem Speichern konvertieren.
 
 ## Abschluss
 Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie JPEG-LS mit CMYK-Farbmodus mithilfe von Aspose.PSD für Java unterstützen. Durch das Befolgen dieses **image processing java**-Tutorials können Sie nun PSD-Dateien verarbeiten und in JPEGs mit unterschiedlichen Kompressionseinstellungen konvertieren, wobei die druckfertige Farbtreue erhalten bleibt. Diese leistungsstarke Bibliothek macht Bildmanipulation unkompliziert, und mit diesen Schritten sind Sie gut ausgerüstet, um Java-basierte Bildverarbeitungs-Workflows zu meistern.

@@ -171,16 +171,14 @@ Bạn có thể tải các hình ảnh raster khác nhau (như JPEG, PNG) vào c
 
 Bạn có thể tìm tài liệu đầy đủ [tại đây](https://reference.aspose.com/psd/java/).
 
-**Câu hỏi bổ sung**
+### Tôi có thể thêm hơn một JPEG dưới dạng các lớp riêng biệt không?
+### Chắc chắn. Chỉ cần lặp lại các bước tải‑và‑thêm‑lớp cho mỗi hình ảnh.
 
-**H: Tôi có thể thêm hơn một JPEG dưới dạng các lớp riêng biệt không?**  
-**Đ: Chắc chắn. Chỉ cần lặp lại các bước tải‑và‑thêm‑lớp cho mỗi hình ảnh.**
+### Thư viện có giữ nguyên siêu dữ liệu JPEG khi chuyển đổi không?
+### Dữ liệu EXIF cơ bản được giữ lại, nhưng siêu dữ liệu đặc thù của Photoshop có thể cần xử lý thủ công.
 
-**H: Thư viện có giữ nguyên siêu dữ liệu JPEG khi chuyển đổi không?**  
-**Đ: Dữ liệu EXIF cơ bản được giữ lại, nhưng siêu dữ liệu đặc thù của Photoshop có thể cần xử lý thủ công.**
-
-**H: Có cách nào để đặt độ mờ của lớp bằng chương trình không?**  
-**Đ: Có, sau khi tạo `Layer` bạn có thể điều chỉnh `layer.setOpacity(float opacity)` trong đó `opacity` nằm trong khoảng 0‑1.**
+### Có cách nào để đặt độ mờ của lớp bằng chương trình không?
+### Có, sau khi tạo `Layer` bạn có thể điều chỉnh `layer.setOpacity(float opacity)` trong đó `opacity` nằm trong khoảng 0‑1.
 
 ---
 

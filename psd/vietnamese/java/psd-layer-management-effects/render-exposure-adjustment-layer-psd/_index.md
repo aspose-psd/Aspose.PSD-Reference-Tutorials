@@ -160,16 +160,14 @@ Có, bản dùng thử miễn phí có sẵn. Bạn có thể tải xuống [her
 
 Để được hỗ trợ, bạn có thể truy cập [Aspose support forum](https://forum.aspose.com/c/psd/34) nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng.
 
-**Câu hỏi bổ sung**
+### Tôi có thể batch‑process nhiều tệp PSD không?
+Chắc chắn. Đặt logic tải, chỉnh sửa và lưu trong một vòng lặp lặp qua danh sách các đường dẫn tệp.
 
-**Q: Tôi có thể batch‑process nhiều tệp PSD không?**  
-A: Chắc chắn. Đặt logic tải, chỉnh sửa và lưu trong một vòng lặp lặp qua danh sách các đường dẫn tệp.
+### Thư viện có giữ nguyên cấu trúc lớp khi tôi thêm lớp exposure mới không?
+Có. Lớp mới được thêm lên trên các lớp hiện có, duy trì cấu trúc gốc.
 
-**Q: Thư viện có giữ nguyên cấu trúc lớp khi tôi thêm lớp exposure mới không?**  
-A: Có. Lớp mới được thêm lên trên các lớp hiện có, duy trì cấu trúc gốc.
-
-**Q: Tôi có thể xuất sang những định dạng ảnh nào ngoài PNG?**  
-A: Aspose.PSD hỗ trợ JPEG, BMP, TIFF và một số định dạng khác thông qua các lớp `*Options` tương ứng.
+### Tôi có thể xuất sang những định dạng ảnh nào ngoài PNG?
+Aspose.PSD hỗ trợ JPEG, BMP, TIFF và một số định dạng khác thông qua các lớp `*Options` tương ứng.
 
 ---
 

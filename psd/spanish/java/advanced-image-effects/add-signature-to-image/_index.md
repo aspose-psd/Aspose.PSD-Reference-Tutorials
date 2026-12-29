@@ -169,15 +169,13 @@ A4: Visita el [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) para soporte
 
 A5: Sí, puedes obtener una [free trial](https://releases.aspose.com/) para explorar las funciones antes de realizar la compra.
 
-**Preguntas adicionales**
-
-**Q: ¿Cómo cambio la opacidad de la firma?**  
+### Q6: ¿Cómo cambio la opacidad de la firma?
 A: Usa `graphics.setOpacity(float opacity)` antes de llamar a `drawImage`. Los valores van de 0.0 (transparente) a 1.0 (opaco).
 
-**Q: ¿Es posible rotar la firma?**  
+### Q7: ¿Es posible rotar la firma?
 A: Sí—aplica una matriz de transformación mediante `graphics.rotateTransform(angle)` antes de dibujar.
 
-**Q: ¿Puedo dibujar la firma sobre un JPEG en lugar de PNG?**  
+### Q8: ¿Puedo dibujar la firma sobre un JPEG en lugar de PNG?
 A: Por supuesto. Reemplaza `PngOptions` con `JpegOptions` y especifica el nivel de calidad deseado.
 
 ## Conclusión

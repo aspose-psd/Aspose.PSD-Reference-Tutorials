@@ -123,15 +123,13 @@ Sí, Aspose.PSD admite varios modos de compresión, incluidos Lossless y JPEG.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PSD?
 Puedes encontrar la documentación completa [aquí](https://reference.aspose.com/psd/java/).
 
-**Preguntas y respuestas adicionales**
-
-**Q: ¿Es JPEG‑LS adecuado para archivos fotográficos grandes?**  
+### ¿Es JPEG‑LS adecuado para archivos fotográficos grandes?
 **A:** Absolutamente. JPEG‑LS ofrece una compresión sin pérdida eficiente, lo que lo hace ideal para fotografías de alta resolución donde la calidad no puede comprometerse.
 
-**Q: ¿Puedo procesar por lotes varios archivos PSD?**  
+### ¿Puedo procesar por lotes varios archivos PSD?
 **A:** Sí. Envuelve la lógica de carga y guardado dentro de un bucle que recorra un directorio de archivos PSD.
 
-**Q: ¿La API admite otros espacios de color como Lab o XYZ?**  
+### ¿La API admite otros espacios de color como Lab o XYZ?
 **A:** Aspose.PSD trabaja principalmente con RGB y CMYK para la salida JPEG. Para otros espacios de color, es posible que necesites convertir la imagen antes de guardarla.
 
 ## Conclusión

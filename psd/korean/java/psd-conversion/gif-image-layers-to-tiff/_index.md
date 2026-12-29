@@ -113,16 +113,14 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### Aspose.PSD 문서를 최신 상태로 유지하려면 어떻게 해야 하나요?
 최신 업데이트와 가이드는 [here](https://reference.aspose.com/psd/java/)의 문서를 참고하십시오.
 
-**Additional Q&A**
+### Does this method work with animated GIF files directly?
+코드는 GIF 레이어를 포함한 PSD 파일에서 작동합니다. 순수 애니메이션 GIF의 경우 먼저 Aspose.Image를 사용해 GIF를 PSD로 변환한 뒤 동일한 레이어 추출 로직을 적용하십시오.
 
-**Q: Does this method work with animated GIF files directly?**  
-A: 코드는 GIF 레이어를 포함한 PSD 파일에서 작동합니다. 순수 애니메이션 GIF의 경우 먼저 Aspose.Image를 사용해 GIF를 PSD로 변환한 뒤 동일한 레이어 추출 로직을 적용하십시오.
+### Can I change the TIFF compression type?
+예, `TiffExpectedFormat.TiffDeflateRgb`를 `TiffExpectedFormat.TiffLzw` 또는 `TiffExpectedFormat.TiffUncompressed`와 같은 다른 열거값으로 교체하면 됩니다.
 
-**Q: Can I change the TIFF compression type?**  
-A: 예, `TiffExpectedFormat.TiffDeflateRgb`를 `TiffExpectedFormat.TiffLzw` 또는 `TiffExpectedFormat.TiffUncompressed`와 같은 다른 열거값으로 교체하면 됩니다.
-
-**Q: How do I handle color profiles during conversion?**  
-A: 필요에 따라 색상 정보를 보존하거나 수정하려면 `TiffOptions.setColorDepth()`와 `TiffOptions.setResolution()`을 사용하십시오.
+### How do I handle color profiles during conversion?
+필요에 따라 색상 정보를 보존하거나 수정하려면 `TiffOptions.setColorDepth()`와 `TiffOptions.setResolution()`을 사용하십시오.
 
 ---
 

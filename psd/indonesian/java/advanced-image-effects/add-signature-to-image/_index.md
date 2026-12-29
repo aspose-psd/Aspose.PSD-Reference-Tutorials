@@ -165,15 +165,13 @@ A4: Kunjungi [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) untuk dukunga
 ### Q5: Bisakah saya mencoba Aspose.PSD untuk Java sebelum membeli?
 A5: Ya, Anda dapat mendapatkan [free trial](https://releases.aspose.com/) untuk menjelajahi fitur sebelum melakukan pembelian.
 
-**FAQ tambahan**
-
-**Q: Bagaimana cara mengubah opacity tanda tangan?**  
+### Q6: Bagaimana cara mengubah opacity tanda tangan?
 A: Gunakan `graphics.setOpacity(float opacity)` sebelum memanggil `drawImage`. Nilai berkisar dari 0.0 (transparan) hingga 1.0 (tidak transparan).
 
-**Q: Apakah memungkinkan memutar tanda tangan?**  
+### Q7: Apakah memungkinkan memutar tanda tangan?
 A: Ya—terapkan matriks transformasi melalui `graphics.rotateTransform(angle)` sebelum menggambar.
 
-**Q: Bisakah saya menggambar tanda tangan ke JPEG alih-alih PNG?**  
+### Q8: Bisakah saya menggambar tanda tangan ke JPEG alih-alih PNG?
 A: Tentu saja. Ganti `PngOptions` dengan `JpegOptions` dan tentukan tingkat kualitas yang diinginkan.
 
 ## Kesimpulan

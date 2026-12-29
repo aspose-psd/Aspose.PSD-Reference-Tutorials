@@ -114,16 +114,14 @@ Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.co
 ### Como posso me manter atualizado com a documentação do Aspose.PSD?
 Consulte a documentação [aqui](https://reference.aspose.com/psd/java/) para as últimas atualizações e guias.
 
-**Perguntas e Respostas Adicionais**
+### Este método funciona diretamente com arquivos GIF animados?
+O código funciona em arquivos PSD que contêm camadas GIF. Para GIFs animados puros, primeiro converta o GIF para PSD usando o Aspose.Image, então aplique a mesma lógica de extração de camadas.
 
-**P: Este método funciona diretamente com arquivos GIF animados?**  
-R: O código funciona em arquivos PSD que contêm camadas GIF. Para GIFs animados puros, primeiro converta o GIF para PSD usando o Aspose.Image, então aplique a mesma lógica de extração de camadas.
+### Posso alterar o tipo de compressão do TIFF?
+Sim, substitua `TiffExpectedFormat.TiffDeflateRgb` por qualquer outro valor de enumeração, como `TiffExpectedFormat.TiffLzw` ou `TiffExpectedFormat.TiffUncompressed`.
 
-**P: Posso alterar o tipo de compressão do TIFF?**  
-R: Sim, substitua `TiffExpectedFormat.TiffDeflateRgb` por qualquer outro valor de enumeração, como `TiffExpectedFormat.TiffLzw` ou `TiffExpectedFormat.TiffUncompressed`.
-
-**P: Como lidar com perfis de cor durante a conversão?**  
-R: Use `TiffOptions.setColorDepth()` e `TiffOptions.setResolution()` para preservar ou modificar as informações de cor conforme necessário.
+### Como lidar com perfis de cor durante a conversão?
+Use `TiffOptions.setColorDepth()` e `TiffOptions.setResolution()` para preservar ou modificar as informações de cor conforme necessário.
 
 ---
 

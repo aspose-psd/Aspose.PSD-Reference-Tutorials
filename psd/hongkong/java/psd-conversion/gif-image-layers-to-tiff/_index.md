@@ -113,16 +113,14 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### 如何保持 Aspose.PSD 文件的最新資訊？
 請參考[此處](https://reference.aspose.com/psd/java/)的文件，以獲得最新的更新與指南。
 
-**Additional Q&A**
+### 此方法能直接處理動畫 GIF 檔案嗎？
+程式碼適用於包含 GIF 圖層的 PSD 檔案。若是純動畫 GIF，需先使用 Aspose.Image 將 GIF 轉為 PSD，然後再套用相同的圖層提取邏輯。
 
-**Q: 此方法能直接處理動畫 GIF 檔案嗎？**  
-A: 程式碼適用於包含 GIF 圖層的 PSD 檔案。若是純動畫 GIF，需先使用 Aspose.Image 將 GIF 轉為 PSD，然後再套用相同的圖層提取邏輯。
+### 我可以更改 TIFF 壓縮類型嗎？
+可以，將 `TiffExpectedFormat.TiffDeflateRgb` 替換為其他列舉值，例如 `TiffExpectedFormat.TiffLzw` 或 `TiffExpectedFormat.TiffUncompressed`。
 
-**Q: 我可以更改 TIFF 壓縮類型嗎？**  
-A: 可以，將 `TiffExpectedFormat.TiffDeflateRgb` 替換為其他列舉值，例如 `TiffExpectedFormat.TiffLzw` 或 `TiffExpectedFormat.TiffUncompressed`。
-
-**Q: 在轉換過程中如何處理色彩配置檔？**  
-A: 使用 `TiffOptions.setColorDepth()` 與 `TiffOptions.setResolution()` 以根據需求保留或修改色彩資訊。
+### 在轉換過程中如何處理色彩配置檔？
+使用 `TiffOptions.setColorDepth()` 與 `TiffOptions.setResolution()` 以根據需求保留或修改色彩資訊。
 
 ---
 

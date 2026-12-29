@@ -115,16 +115,14 @@ Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempor
 ### Wie kann ich mich über die Aspose.PSD‑Dokumentation auf dem Laufenden halten?
 Siehe die Dokumentation [hier](https://reference.aspose.com/psd/java/) für die neuesten Updates und Anleitungen.
 
-**Zusätzliche Q&A**
+### Funktioniert diese Methode direkt mit animierten GIF‑Dateien?
+Der Code funktioniert mit PSD‑Dateien, die GIF‑Ebenen enthalten. Für reine animierte GIFs konvertieren Sie zuerst das GIF mit Aspose.Image in ein PSD und wenden dann dieselbe Ebenen‑Extraktionslogik an.
 
-**Q: Funktioniert diese Methode direkt mit animierten GIF‑Dateien?**  
-A: Der Code funktioniert mit PSD‑Dateien, die GIF‑Ebenen enthalten. Für reine animierte GIFs konvertieren Sie zuerst das GIF mit Aspose.Image in ein PSD und wenden dann dieselbe Ebenen‑Extraktionslogik an.
+### Kann ich den TIFF‑Kompressionstyp ändern?
+Ja, ersetzen Sie `TiffExpectedFormat.TiffDeflateRgb` durch einen anderen Enum‑Wert wie `TiffExpectedFormat.TiffLzw` oder `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Kann ich den TIFF‑Kompressionstyp ändern?**  
-A: Ja, ersetzen Sie `TiffExpectedFormat.TiffDeflateRgb` durch einen anderen Enum‑Wert wie `TiffExpectedFormat.TiffLzw` oder `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: Wie gehe ich bei der Konvertierung mit Farbprofilen um?**  
-A: Verwenden Sie `TiffOptions.setColorDepth()` und `TiffOptions.setResolution()`, um Farbinformationen nach Bedarf zu erhalten oder zu ändern.
+### Wie gehe ich bei der Konvertierung mit Farbprofilen um?
+Verwenden Sie `TiffOptions.setColorDepth()` und `TiffOptions.setResolution()`, um Farbinformationen nach Bedarf zu erhalten oder zu ändern.
 
 ---
 

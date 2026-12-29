@@ -169,15 +169,13 @@ A4: Visite o [Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) para suporte
 
 A5: Sim, você pode obter um [teste gratuito](https://releases.aspose.com/) para explorar os recursos antes de fazer a compra.
 
-**Perguntas adicionais**
-
-**Q: Como altero a opacidade da assinatura?**  
+### Q6: Como altero a opacidade da assinatura?
 A: Use `graphics.setOpacity(float opacity)` antes de chamar `drawImage`. Os valores variam de 0.0 (transparente) a 1.0 (opaco).
 
-**Q: É possível rotacionar a assinatura?**  
+### Q7: É possível rotacionar a assinatura?
 A: Sim—aplique uma matriz de transformação via `graphics.rotateTransform(angle)` antes de desenhar.
 
-**Q: Posso desenhar a assinatura em um JPEG em vez de PNG?**  
+### Q8: Posso desenhar a assinatura em um JPEG em vez de PNG?
 A: Absolutamente. Substitua `PngOptions` por `JpegOptions` e especifique o nível de qualidade desejado.
 
 ## Conclusão

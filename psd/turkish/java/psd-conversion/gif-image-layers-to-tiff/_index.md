@@ -117,16 +117,14 @@ Evet, geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-licen
 ### Aspose.PSD belgeleriyle nasıl güncel kalabilirim?
 En son güncellemeler ve kılavuzlar için belgelere [buradan](https://reference.aspose.com/psd/java/) bakın.
 
-**Ek Soru&Cevap**
+### Bu yöntem doğrudan hareketli GIF dosyalarıyla çalışır mı?
+Kod, GIF katmanları içeren PSD dosyalarında çalışır. Saf hareketli GIF'ler için önce GIF'i Aspose.Image kullanarak bir PSD'ye dönüştürün, ardından aynı katman‑çıkarma mantığını uygulayın.
 
-**S: Bu yöntem doğrudan hareketli GIF dosyalarıyla çalışır mı?**  
-C: Kod, GIF katmanları içeren PSD dosyalarında çalışır. Saf hareketli GIF'ler için önce GIF'i Aspose.Image kullanarak bir PSD'ye dönüştürün, ardından aynı katman‑çıkarma mantığını uygulayın.
+### TIFF sıkıştırma türünü değiştirebilir miyim?
+Evet, `TiffExpectedFormat.TiffDeflateRgb` ifadesini `TiffExpectedFormat.TiffLzw` veya `TiffExpectedFormat.TiffUncompressed` gibi başka bir enum değeriyle değiştirin.
 
-**S: TIFF sıkıştırma türünü değiştirebilir miyim?**  
-C: Evet, `TiffExpectedFormat.TiffDeflateRgb` ifadesini `TiffExpectedFormat.TiffLzw` veya `TiffExpectedFormat.TiffUncompressed` gibi başka bir enum değeriyle değiştirin.
-
-**S: Dönüşüm sırasında renk profillerini nasıl yönetirim?**  
-C: Gerekli olduğunda renk bilgisini korumak veya değiştirmek için `TiffOptions.setColorDepth()` ve `TiffOptions.setResolution()` kullanın.
+### Dönüşüm sırasında renk profillerini nasıl yönetirim?
+Gerekli olduğunda renk bilgisini korumak veya değiştirmek için `TiffOptions.setColorDepth()` ve `TiffOptions.setResolution()` kullanın.
 
 ---
 

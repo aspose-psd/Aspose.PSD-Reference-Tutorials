@@ -158,16 +158,14 @@ Yes, a free trial is available. You can download it [here](https://releases.aspo
 
 For support, you can visit the [Aspose support forum](https://forum.aspose.com/c/psd/34) where you can ask questions and get help from the community.
 
-**Additional Questions**
+### Can I batch‑process multiple PSD files?
+Absolutely. Wrap the loading, editing, and saving logic inside a loop that iterates over a list of file paths.
 
-**Q: Can I batch‑process multiple PSD files?**  
-A: Absolutely. Wrap the loading, editing, and saving logic inside a loop that iterates over a list of file paths.
+### Does the library preserve layer hierarchy when I add a new exposure layer?
+Yes. The new layer is added on top of existing layers, maintaining the original hierarchy.
 
-**Q: Does the library preserve layer hierarchy when I add a new exposure layer?**  
-A: Yes. The new layer is added on top of existing layers, maintaining the original hierarchy.
-
-**Q: What image formats can I export to besides PNG?**  
-A: Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corresponding `*Options` classes.
+### What image formats can I export to besides PNG?
+Aspose.PSD supports JPEG, BMP, TIFF, and several other formats via the corresponding `*Options` classes.
 
 ---
 

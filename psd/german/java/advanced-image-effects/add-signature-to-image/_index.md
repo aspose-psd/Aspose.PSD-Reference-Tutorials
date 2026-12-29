@@ -158,15 +158,13 @@ A4: Besuchen Sie das [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) für 
 ### Q5: Kann ich Aspose.PSD für Java vor dem Kauf testen?
 A5: Ja, Sie können eine [kostenlose Testversion](https://releases.aspose.com/) erhalten, um die Funktionen vor dem Kauf zu testen.
 
-**Zusätzliche FAQs**
-
-**Q: Wie ändere ich die Opazität der Signatur?**  
+### Q6: Wie ändere ich die Opazität der Signatur?
 A: Verwenden Sie `graphics.setOpacity(float opacity)` vor dem Aufruf von `drawImage`. Werte reichen von 0.0 (transparent) bis 1.0 (undurchsichtig).
 
-**Q: Ist es möglich, die Signatur zu rotieren?**  
+### Q7: Ist es möglich, die Signatur zu rotieren?
 A: Ja – wenden Sie vor dem Zeichnen eine Transformationsmatrix mit `graphics.rotateTransform(angle)` an.
 
-**Q: Kann ich die Signatur auf ein JPEG statt auf ein PNG zeichnen?**  
+### Q8: Kann ich die Signatur auf ein JPEG statt auf ein PNG zeichnen?
 A: Natürlich. Ersetzen Sie `PngOptions` durch `JpegOptions` und geben Sie das gewünschte Qualitätsniveau an.
 
 ## Fazit

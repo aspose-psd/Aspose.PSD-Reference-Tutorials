@@ -171,16 +171,14 @@ Je kunt verschillende rasterafbeeldingen (zoals JPEG, PNG) in PSD‑lagen laden 
 
 Je kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/psd/java/).
 
-**Additional Q&A**
+### Kan ik meer dan één JPEG als aparte lagen toevoegen?
+Absoluut. Herhaal eenvoudig de stappen load‑and‑add‑layer voor elke afbeelding.
 
-**Q: Kan ik meer dan één JPEG als aparte lagen toevoegen?**  
-A: Absoluut. Herhaal eenvoudig de stappen load‑and‑add‑layer voor elke afbeelding.
+### Behoudt de bibliotheek JPEG‑metadata bij het converteren?
+Basis‑EXIF‑gegevens worden behouden, maar geavanceerde Photoshop‑specifieke metadata moeten mogelijk handmatig worden verwerkt.
 
-**Q: Behoudt de bibliotheek JPEG‑metadata bij het converteren?**  
-A: Basis‑EXIF‑gegevens worden behouden, maar geavanceerde Photoshop‑specifieke metadata moeten mogelijk handmatig worden verwerkt.
-
-**Q: Is er een manier om de laag‑opaciteit programmatisch in te stellen?**  
-A: Ja, na het creëren van de `Layer` kun je `layer.setOpacity(float opacity)` aanpassen, waarbij `opacity` tussen 0‑1 ligt.
+### Is er een manier om de laag‑opaciteit programmatisch in te stellen?
+Ja, na het creëren van de `Layer` kun je `layer.setOpacity(float opacity)` aanpassen, waarbij `opacity` tussen 0‑1 ligt.
 
 ---
 

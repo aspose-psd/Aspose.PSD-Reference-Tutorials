@@ -124,16 +124,14 @@ Sim, você precisa de uma licença. Você pode obter uma [temporary license](htt
 ### Onde posso encontrar mais documentação sobre Aspose.PSD?
 Você pode encontrar a documentação completa [aqui](https://reference.aspose.com/psd/java/).
 
-**Perguntas e Respostas Adicionais**
+### O JPEG‑LS é adequado para arquivos fotográficos grandes?
+Absolutamente. JPEG‑LS fornece compressão sem perdas eficiente, tornando‑o ideal para fotografias de alta resolução onde a qualidade não pode ser comprometida.
 
-**Q: O JPEG‑LS é adequado para arquivos fotográficos grandes?**  
-A: Absolutamente. JPEG‑LS fornece compressão sem perdas eficiente, tornando‑o ideal para fotografias de alta resolução onde a qualidade não pode ser comprometida.
+### Posso processar em lote vários arquivos PSD?
+Sim. Envolva a lógica de carregamento e salvamento dentro de um loop que itere sobre um diretório de arquivos PSD.
 
-**Q: Posso processar em lote vários arquivos PSD?**  
-A: Sim. Envolva a lógica de carregamento e salvamento dentro de um loop que itere sobre um diretório de arquivos PSD.
-
-**Q: A API suporta outros espaços de cor como Lab ou XYZ?**  
-A: Aspose.PSD trabalha principalmente com RGB e CMYK para saída JPEG. Para outros espaços de cor, pode ser necessário converter a imagem antes de salvar.
+### A API suporta outros espaços de cor como Lab ou XYZ?
+Aspose.PSD trabalha principalmente com RGB e CMYK para saída JPEG. Para outros espaços de cor, pode ser necessário converter a imagem antes de salvar.
 
 ## Conclusão
 Parabéns! Você aprendeu com sucesso como suportar JPEG‑LS com modo de cor CMYK usando Aspose.PSD for Java. Seguindo este tutorial de **image processing java**, agora você pode manipular arquivos PSD e convertê‑los em JPEGs com diferentes configurações de compressão, preservando a fidelidade de cor pronta para impressão. Esta biblioteca poderosa torna a manipulação de imagens simples, e com esses passos, você está bem encaminhado para dominar fluxos de trabalho de processamento de imagens baseados em Java.
