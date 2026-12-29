@@ -125,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Cách thêm mẫu vào lớp trong Java?
 

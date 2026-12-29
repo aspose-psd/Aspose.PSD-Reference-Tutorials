@@ -125,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## ¿Cómo agregar un patrón a una capa en Java?
 Carga el PSD objetivo, crea un recurso de patrón, adjúntalo al efecto de trazo de la capa deseada y, finalmente, guarda el archivo. Este flujo de extremo a extremo requiere solo unas pocas líneas de código y funciona con cualquier PSD estándar que contenga una capa de forma vectorial.
