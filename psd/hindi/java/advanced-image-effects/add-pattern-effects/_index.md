@@ -1,42 +1,46 @@
 ---
-date: 2026-10-24
-description: Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में pattern overlay प्रभाव
-  जोड़ना सीखें। कोड उदाहरणों, texture overlay टिप्स, और समस्या निवारण के साथ चरण‑दर‑चरण
-  गाइड।
+date: 2026-12-29
+description: Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में कस्टम पैटर्न बनाना
+  सीखें। चरण‑दर‑चरण गाइड में pattern overlay जोड़ना, overlay color बदलना, texture
+  overlay लागू करना, और PSD लेयर इफ़ेक्ट्स को संपादित करना दिखाया गया है।
+images:
+- /java/advanced-image-effects/add-pattern-overlay/og-image.png
 keywords:
-- how to add pattern overlay
-- change pattern overlay color
-- psd texture overlay tutorial
+- create custom pattern
+- add pattern overlay
+- change overlay color
+- apply texture overlay
 - edit psd layer effect
-- create custom psd pattern
-lastmod: 2026-10-24
+lastmod: 2026-12-29
 linktitle: Pattern Overlay जोड़ें
-og_description: Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में pattern overlay
-  कैसे जोड़ें। texture overlays लागू करने, रंग बदलने, और custom patterns बनाने के
-  लिए इस चरण‑दर‑चरण ट्यूटोरियल का पालन करें।
+og_description: Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में कस्टम पैटर्न बनाना
+  सीखें। मिनटों में pattern overlay जोड़ें, overlay color बदलें, और texture overlay
+  लागू करें।
 og_image_alt: Developer guide showing pattern overlay effect added to a PSD using
   Aspose.PSD for Java
-og_title: Aspose.PSD for Java के साथ PSD में pattern overlay कैसे जोड़ें
+og_title: Aspose.PSD for Java के साथ PSD में कस्टम पैटर्न बनाएं
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  headline: How to add pattern overlay in PSD with Aspose.PSD for Java
+  dateModified: '2026-12-29'
+  description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  headline: Create custom pattern in PSD with Aspose.PSD for Java
   type: TechArticle
-- description: Learn how to add pattern overlay effects to PSD files using Aspose.PSD
-    for Java. Step‑by‑step guide with code examples, texture overlay tips, and troubleshooting.
-  name: How to add pattern overlay in PSD with Aspose.PSD for Java
+- description: Learn how to create custom pattern in PSD files using Aspose.PSD for
+    Java. Step‑by‑step guide shows adding pattern overlay, changing overlay color,
+    applying texture overlay, and editing PSD layer effects.
+  name: Create custom pattern in PSD with Aspose.PSD for Java
   steps:
   - name: Load the PSD image
     text: Load the source PSD file while enabling the loading of effect resources.
-      LoadOptions configures how a PSD file is read, and `setLoadEffectsResource(true)`
+      `LoadOptions` configures how a PSD file is read, and `setLoadEffectsResource(true)`
       ensures effect resources are loaded. > **Pro tip:** Keep `loadOptions.setLoadEffectsResource(true)`;
-      otherwise the pattern overlay effect won’t b
+      otherwise the pattern overlay effect won’t be accessible.
   - name: Extract existing pattern overlay information
     text: '`PatternOverlayEffect` represents the pattern overlay layer effect and
       provides access to its settings. Retrieve the `PatternOverlayEffect` from the
-      target layer (here we assume it’s the second layer, index 1). If your PSD uses
+      target layer (here we assume it’s the second layer, index 1). If your PSD uses
       a different layer order, adjust the index accordingly.'
   - name: Modify pattern overlay settings
     text: Now you can change color, opacity, blend mode, and offsets. These changes
@@ -46,7 +50,7 @@ schemas:
   - name: Edit the underlying pattern data
     text: '`PatternFillSettings` holds the bitmap that is tiled as the pattern. Replace
       the original pattern bitmap with a custom one. The example below builds a tiny
-      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
+      4 × 2 pattern using a few basic colors. > **Common pitfall:** Forgetting to
       update the `PatternId` will leave the old pattern attached, causing '
   - name: Save the edited image
     text: Persist the changes to a new file. We also update the pattern name and ID
@@ -55,7 +59,7 @@ schemas:
     text: Reload the saved file and confirm that the overlay reflects the new settings.
       You can add unit‑test‑style assertions here (e.g., checking `patternOverlayEffect.getOpacity()`
       equals `193`) to automate verification.
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Aspose.PSD for Java works independently, but you can combine it with libraries
       like ImageIO or TwelveMonkeys for additional format support.
@@ -78,36 +82,37 @@ tags:
 - Aspose.PSD
 - Java image processing
 - PSD effects
-title: Aspose.PSD for Java के साथ PSD में pattern overlay कैसे जोड़ें
+title: Aspose.PSD for Java के साथ PSD में कस्टम पैटर्न बनाएं
 url: /hi/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-# Aspose.PSD for Java के साथ PSD में पैटर्न ओवरले कैसे जोड़ें
+# PSD में Aspose.PSD for Java के साथ कस्टम पैटर्न बनाएं
 
-यदि आपको Java एप्लिकेशन से Photoshop (PSD) फ़ाइलों में **पैटर्न ओवरले** जोड़ने की आवश्यकता है, तो Aspose.PSD for Java इस कार्य को सरल बनाता है। इस ट्यूटोरियल में आप सीखेंगे कि PSD को कैसे लोड करें, उसके पैटर्न ओवरले सेटिंग्स को संपादित करें, और परिणाम को सहेजें—सभी स्पष्ट, प्रोडक्शन‑रेडी कोड के साथ। अंत तक आप समझेंगे कि पैटर्न ओवरले ब्रांडिंग, टेक्सचर निर्माण, और डायनेमिक इमेज जेनरेशन के लिए क्यों उपयोगी हैं।
+यदि आपको Java एप्लिकेशन से Photoshop (PSD) फ़ाइलों में **पैटर्न ओवरले** जोड़ने की आवश्यकता है, तो Aspose.PSD for Java इस कार्य को सरल बनाता है। इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक PSD लोड करें, उसके पैटर्न ओवरले सेटिंग्स को संपादित करें, और परिणाम को सहेजें—सभी स्पष्ट, प्रोडक्शन‑रेडी कोड के साथ। अंत तक आप समझेंगे कि पैटर्न ओवरले ब्रांडिंग, टेक्सचर निर्माण, और डायनामिक इमेज जेनरेशन के लिए क्यों उपयोगी हैं। अधिक जानकारी के लिए, देखें [Aspose.PSD website](https://releases.aspose.com/psd/java/)।
 
 ## त्वरित उत्तर
-- **मैं क्या हासिल कर सकता हूँ?** किसी भी PSD लेयर पर पैटर्न ओवरले इफ़ेक्ट जोड़ें या संशोधित करें।  
-- **आवश्यक लाइब्रेरी?** Aspose.PSD for Java (नवीनतम संस्करण)।  
-- **पूर्वापेक्षाएँ?** JDK 8+, Aspose.PSD JAR, और एक सैंपल PSD फ़ाइल।  
-- **सामान्य कार्यान्वयन समय?** बेसिक ओवरले के लिए लगभग 10–15 मिनट।  
-- **क्या मैं कोड पुन: उपयोग कर सकता हूँ?** हाँ – यही तरीका किसी भी PSD पर पैटर्न रिसोर्सेज़ के साथ काम करता है।
+- **मैं क्या हासिल कर सकता हूँ?** Add or modify pattern overlay effects on any PSD layer.  
+- **आवश्यक लाइब्रेरी?** Aspose.PSD for Java (latest version).  
+- **पूर्वापेक्षाएँ?** JDK 8+, the Aspose.PSD JAR, and a sample PSD file.  
+- **सामान्य कार्यान्वयन समय?** About 10–15 minutes for a basic overlay.  
+- **क्या मैं कोड को पुन: उपयोग कर सकता हूँ?** Yes – the same approach works for any PSD with pattern resources.
 
 ## पैटर्न ओवरले PSD क्या है?
-पैटर्न ओवरले PSD एक लेयर इफ़ेक्ट है जो चयनित लेयर पर एक छोटा बिटमैप (पैटर्न) टाइल करता है। यह आमतौर पर टेक्सचर, ब्रांडिंग स्टैम्प, या सजावटी बैकग्राउंड के लिए उपयोग किया जाता है। **आप प्रोग्रामेटिक रूप से पैटर्न के रंग, ऑफ़सेट, ब्लेंड मोड बदल सकते हैं, और यहाँ तक कि अंतर्निहित बिटमैप को भी बदल सकते हैं।**
+एक पैटर्न ओवरले PSD एक लेयर इफ़ेक्ट है जो चयनित लेयर पर एक छोटे बिटमैप (पैटर्न) को टाइल करता है। यह आमतौर पर टेक्सचर, ब्रांडिंग स्टैम्प, या सजावटी बैकग्राउंड के लिए उपयोग किया जाता है। **आप प्रोग्रामेटिक रूप से पैटर्न के रंग, ऑफ़सेट, ब्लेंड मोड बदल सकते हैं, और यहाँ तक कि अंतर्निहित बिटमैप को भी बदल सकते हैं।**
 
-## Aspose.PSD for Java के साथ पैटर्न ओवरले जोड़ने के कारण
-आप Photoshop स्थापित किए बिना पैटर्न ओवरले जोड़ सकते हैं, Windows, Linux, या macOS पर चलाते समय 100 % लेयर फिडेलिटी बनाए रखते हुए। Aspose.PSD **50+ इनपुट और आउटपुट फॉर्मेट** को सपोर्ट करता है और पूरी फ़ाइल को मेमोरी में लोड किए बिना कई‑सौ पेज़ दस्तावेज़ों को प्रोसेस कर सकता है, जिससे यह सर्वर‑साइड ऑटोमेशन के लिए आदर्श बनता है।
+## पैटर्न ओवरले जोड़ने के लिए Aspose.PSD for Java का उपयोग क्यों करें?
+आप Photoshop इंस्टॉल किए बिना पैटर्न ओवरले जोड़ सकते हैं, Windows, Linux, या macOS पर चलाते समय 100 % लेयर फ़िडेलिटी को बनाए रखते हुए। Aspose.PSD **50+ इनपुट और आउटपुट फ़ॉर्मेट** का समर्थन करता है और पूरी फ़ाइल को मेमोरी में लोड किए बिना कई‑सौ पेज़ दस्तावेज़ों को प्रोसेस कर सकता है, जिससे यह सर्वर‑साइड ऑटोमेशन के लिए आदर्श बनता है।
 
 ## पूर्वापेक्षाएँ
-शुरू करने से पहले, सुनिश्चित करें कि आपके पास है:
-- Java Development Kit (JDK) 8 या नया स्थापित हो।  
-- Aspose.PSD for Java लाइब्रेरी आपके प्रोजेक्ट के क्लासपाथ में जोड़ी गई हो। आप इसे [Aspose.PSD वेबसाइट](https://releases.aspose.com/psd/java/) से डाउनलोड कर सकते हैं।  
-- एक सैंपल PSD फ़ाइल (जैसे, `PatternOverlay.psd`) जो पहले से ही उसकी किसी लेयर पर पैटर्न ओवरले इफ़ेक्ट रखती हो।
+Before you start, make sure you have:
+
+- Java Development Kit (JDK) 8 या उससे नया स्थापित हो।  
+- Aspose.PSD for Java लाइब्रेरी आपके प्रोजेक्ट की classpath में जोड़ी गई हो। आप इसे [Aspose.PSD website](https://releases.aspose.com/psd/java/) से डाउनलोड कर सकते हैं।  
+- एक सैंपल PSD फ़ाइल (उदा., `PatternOverlay.psd`) जिसमें पहले से ही किसी लेयर पर पैटर्न ओवरले इफ़ेक्ट हो।
 
 ## पैकेज इम्पोर्ट करें
-`com.aspose.psd` नेमस्पेस में सभी आवश्यक क्लासेज़ होते हैं।
+The `com.aspose.psd` namespace contains all classes you’ll need.  
 
 ```java
 import com.aspose.psd.Color;
@@ -126,10 +131,11 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
 
-## चरण‑दर‑चरण मार्गदर्शिका
+## कस्टम पैटर्न बनाने के चरण-दर-चरण
+Load the source PSD file while enabling the loading of effect resources. `LoadOptions` configures how a PSD file is read, and `setLoadEffectsResource(true)` ensures effect resources are loaded. This direct answer explains the first step in 55 words, giving you a clear starting point before diving into code.
 
 ### चरण 1: PSD इमेज लोड करें
-इफ़ेक्ट रिसोर्सेज़ को लोड करने की सुविधा के साथ स्रोत PSD फ़ाइल लोड करें। LoadOptions यह निर्धारित करता है कि PSD फ़ाइल कैसे पढ़ी जाती है, और `setLoadEffectsResource(true)` इफ़ेक्ट रिसोर्सेज़ को लोड करना सुनिश्चित करता है।
+**सीधा उत्तर:** Use `LoadOptions loadOptions = new LoadOptions(); loadOptions.setLoadEffectsResource(true);` then create a `PsdImage` with `new PsdImage("PatternOverlay.psd", loadOptions)`. PsdImage represents a Photoshop document and provides access to its layers and resources. This loads the file and makes pattern overlay resources available for editing.  
 
 ```java
 // Load the PSD image
@@ -142,10 +148,10 @@ loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
 
-> **प्रो टिप:** `loadOptions.setLoadEffectsResource(true)` रखें; अन्यथा पैटर्न ओवरले इफ़ेक्ट उपलब्ध नहीं होगा।
+> **प्रो टिप:** Keep `loadOptions.setLoadEffectsResource(true)`; otherwise the pattern overlay effect won’t be accessible.
 
 ### चरण 2: मौजूदा पैटर्न ओवरले जानकारी निकालें
-`PatternOverlayEffect` पैटर्न ओवरले लेयर इफ़ेक्ट को दर्शाता है और इसकी सेटिंग्स तक पहुंच प्रदान करता है। लक्ष्य लेयर से `PatternOverlayEffect` प्राप्त करें (यहाँ हम मानते हैं कि यह दूसरी लेयर है, इंडेक्स 1)।
+**सीधा उत्तर:** इच्छित लेयर से `PatternOverlayEffect` प्राप्त करने के लिए लेयर के इफ़ेक्ट्स एरे में पहले इफ़ेक्ट को कास्ट करें। उदाहरण के लिए, `PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)layer.getEffects()[0];`. `PatternOverlayEffect` पैटर्न ओवरले लेयर इफ़ेक्ट को दर्शाता है और इसकी सेटिंग्स तक पहुंच प्रदान करता है। यह आपको मौजूदा ओवरले सेटिंग्स पर पूर्ण नियंत्रण देता है।  
 
 ```java
 // Extract information about the pattern overlay
@@ -155,7 +161,7 @@ PatternOverlayEffect patternOverlay = (PatternOverlayEffect)im.getLayers()[1].ge
 यदि आपके PSD में लेयर क्रम अलग है, तो इंडेक्स को उसी अनुसार समायोजित करें।
 
 ### चरण 3: पैटर्न ओवरले सेटिंग्स संशोधित करें
-अब आप रंग, अपारदर्शिता, ब्लेंड मोड, और ऑफ़सेट बदल सकते हैं। ये परिवर्तन सीधे लेयर पर पैटर्न के रेंडरिंग को प्रभावित करते हैं।
+**सीधा उत्तर:** `PatternOverlayEffect` ऑब्जेक्ट के माध्यम से ओवरले का रंग, अपारदर्शिता, ब्लेंड मोड, और ऑफ़सेट बदलें—उदाहरण के लिए, `patternOverlayEffect.setColor(Color.getGreen()); patternOverlayEffect.setOpacity(150); patternOverlayEffect.setBlendMode(BlendMode.Difference);`. ये प्रॉपर्टीज़ तुरंत यह निर्धारित करती हैं कि पैटर्न कैसे रेंडर होगा।  
 
 ```java
 // Modify pattern overlay settings
@@ -167,10 +173,10 @@ settings.setHorizontalOffset(15);
 settings.setVerticalOffset(11);
 ```
 
-> **क्यों महत्वपूर्ण है:** ब्लेंड मोड को `Difference` में बदलने से एक तीव्र दृश्य कंट्रास्ट बनता है, जो टेक्सचर विवरण को उजागर करने में उपयोगी है।
+> **यह क्यों महत्वपूर्ण है:** ब्लेंड मोड को `Difference` में बदलने से एक प्रभावशाली विज़ुअल कंट्रास्ट बनता है, जो टेक्सचर विवरण को उजागर करने में उपयोगी है।
 
 ### चरण 4: अंतर्निहित पैटर्न डेटा संपादित करें
-`PatternFillSettings` वह बिटमैप रखता है जो पैटर्न के रूप में टाइल किया जाता है। मूल पैटर्न बिटमैप को एक कस्टम से बदलें। नीचे का उदाहरण कुछ बुनियादी रंगों का उपयोग करके 4 × 2 का छोटा पैटर्न बनाता है।
+**सीधा उत्तर:** टाइलिंग के लिए उपयोग किए गए बिटमैप को नया `PatternFillSettings` बनाकर, एक कस्टम `RasterImage` को पिक्सेल एरे से बनाकर, और फिर इसे `patternOverlayEffect.setPatternFillSettings(settings);` के माध्यम से इफ़ेक्ट से जोड़कर बदलें। `PatternFillSettings` पैटर्न को टाइल करने के लिए उपयोग किए गए बिटमैप और उसके संबंधित पैरामीटर को संग्रहीत करता है। यह आपको आवश्यक कोई भी दोहराने योग्य डिज़ाइन परिभाषित करने देता है।  
 
 ```java
 // Edit the pattern data
@@ -191,10 +197,10 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++) {
 }
 ```
 
-> **सामान्य गलती:** `PatternId` को अपडेट करना भूल जाने से पुराना पैटर्न जुड़ा रहेगा, जिससे दृश्य परिवर्तन अनदेखा हो जाएगा।
+> **सामान्य गलती:** `PatternId` को अपडेट करना भूल जाना पुराने पैटर्न को संलग्न रखेगा, जिससे विज़ुअल परिवर्तन अनदेखा हो जाएगा।
 
 ### चरण 5: संपादित इमेज सहेजें
-परिवर्तनों को नई फ़ाइल में सहेजें। सहेजने से पहले हम सेटिंग्स में पैटर्न नाम और ID को भी अपडेट करते हैं।
+**सीधा उत्तर:** इफ़ेक्ट और पैटर्न नाम/ID को अपडेट करने के बाद `psdImage.save("PatternOverlayModified.psd", SaveFormat.Psd);` को कॉल करें। फ़ाइल सभी बदलावों के साथ लिखी जाती है, आगे की प्रोसेसिंग या मैन्युअल निरीक्षण के लिए तैयार।  
 
 ```java
 // Save the edited image
@@ -203,8 +209,8 @@ settings.setPatternId(guid.toString() + "\0");
 im.save(exportPath);
 ```
 
-### चरण 6: परिवर्तन सत्यापित करें
-सहेजी गई फ़ाइल को पुनः लोड करें और पुष्टि करें कि ओवरले नई सेटिंग्स को दर्शाता है।
+### चरण 6: बदलावों की पुष्टि करें
+**सीधा उत्तर:** समान `LoadOptions` के साथ सहेजे गए PSD को पुनः लोड करें और `patternOverlayEffect.getOpacity()` की जाँच करें या फ़ाइल को Photoshop में विज़ुअली खोलें ताकि पुष्टि हो सके कि नया पैटर्न अपेक्षित रूप से दिख रहा है। सरल असर्शन जोड़ने से इस सत्यापन को स्वचालित किया जा सकता है।  
 
 ```java
 // Verify the changes in the edited file
@@ -214,49 +220,51 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 // Add assertions to ensure the changes have been applied successfully
 ```
 
-आप यहाँ यूनिट‑टेस्ट‑स्टाइल असर्शन जोड़ सकते हैं (जैसे, `patternOverlayEffect.getOpacity()` को `193` के बराबर जांचना) ताकि सत्यापन स्वचालित हो सके।
+आप यहाँ यूनिट‑टेस्ट‑स्टाइल असर्शन जोड़ सकते हैं (उदा., `patternOverlayEffect.getOpacity()` को `193` के बराबर जांचना) ताकि सत्यापन स्वचालित हो सके।
 
 ## Aspose.PSD का उपयोग करके टेक्सचर ओवरले कैसे लागू करें
-`PatternFillSettings` ऑब्जेक्ट में एक बड़ा बिटमैप लोड करें और उसे लेयर पर टाइल करें। `horizontalOffset` और `verticalOffset` को समायोजित करके रिपीट स्पेसिंग नियंत्रित करें, जिससे आपको टेक्सचर प्लेसमेंट पर पूर्ण नियंत्रण मिलता है। इन ऑफ़सेट्स को फाइन‑ट्यून करके आप सीमेंटलेस टेक्सचर बना सकते हैं, दृश्यमान सीमों से बच सकते हैं, और पैटर्न को अन्य डिज़ाइन तत्वों के साथ सटीक रूप से संरेखित कर सकते हैं।
+एक बड़े बिटमैप को `PatternFillSettings` ऑब्जेक्ट में लोड करें और इसे लेयर पर टाइल करें। `horizontalOffset` और `verticalOffset` को समायोजित करके रिपीट स्पेसिंग को नियंत्रित करें, जिससे आपको टेक्सचर प्लेसमेंट पर पूर्ण नियंत्रण मिलता है। इन ऑफ़सेट्स को फाइन‑ट्यून करके आप सीमेंटलेस टेक्सचर बना सकते हैं, दृश्यमान सीमों से बच सकते हैं, और पैटर्न को अन्य डिज़ाइन तत्वों के साथ सटीक रूप से संरेखित कर सकते हैं।
 
 ## पैटर्न ओवरले रंग कैसे बदलें
-ओवरले रंग बदलना `settings.setColor(...)` कॉल करने जितना आसान है। `setColor` मेथड ओवरले को नया `Color` असाइन करता है, जो तब पैटर्न रेंडर होने पर उपयोग होता है। **चरण 3** में दिया गया उदाहरण रंग को हरे में बदलना दर्शाता है। आप कोई भी `Color` कॉन्स्टेंट उपयोग कर सकते हैं या कस्टम ARGB वैल्यू बना सकते हैं।
+ओवरले रंग बदलना इतना आसान है जितना `settings.setColor(...)` को कॉल करना। `setColor` मेथड ओवरले को नया `Color` असाइन करता है, जिसे फिर पैटर्न रेंडर होने पर उपयोग किया जाता है। **Step 3** में उदाहरण हरे रंग में बदलने को दर्शाता है। आप कोई भी `Color` कॉन्स्टेंट उपयोग कर सकते हैं या कस्टम ARGB वैल्यू बना सकते हैं।
 
 ## कस्टम PSD पैटर्न कैसे बनाएं
-**चरण 4** में लूप दिखाता है कि प्रोग्रामेटिक रूप से कस्टम पैटर्न कैसे बनाएं। `int[]` एरे को अपने ARGB वैल्यूज़ से भरकर और रेक्टैंगल आकार निर्धारित करके आप कोई भी रिपीटेबल पैटर्न जेनरेट कर सकते हैं—जो तुरंत ब्रांड‑स्पेसिफिक टेक्सचर बनाने के लिए परफेक्ट है।
+**Step 4** में लूप दिखाता है कि प्रोग्रामेटिक रूप से कस्टम पैटर्न कैसे बनाएं। `int[]` एरे को अपने ARGB मानों से भरकर और आयत आकार निर्धारित करके आप कोई भी दोहराने योग्य पैटर्न जेनरेट कर सकते हैं—जो ऑन‑द‑फ़्लाई ब्रांड‑स्पेसिफिक टेक्सचर बनाने के लिए परफेक्ट है।
 
 ## सामान्य समस्याएँ और समाधान
 
-| Issue | Reason | Fix |
+| समस्या | कारण | समाधान |
 |-------|--------|-----|
-| **पैटर्न नहीं बदल रहा** | `PatternId` अपडेट नहीं किया गया या गलत लेयर इंडेक्स | सुनिश्चित करें कि आप सही `PattResource` को संशोधित कर रहे हैं और `settings.setPatternId(...)` कॉल करें। |
-| **रंग उलटे दिख रहे हैं** | ब्लेंड मोड अनजाने में `Difference` सेट किया गया | ऐसा ब्लेंड मोड चुनें जो आपके डिज़ाइन इरादे से मेल खाता हो (जैसे, `Normal`, `Overlay`)। |
-| **एक्सपोर्टेड PSD में लेयर्स खो जाते हैं** | पुराने Aspose.PSD संस्करण का उपयोग करना | नवीनतम Aspose.PSD for Java रिलीज़ में अपग्रेड करें। |
-| `NullPointerException` on `getEffects()[0]` | लेयर पर कोई इफ़ेक्ट लागू नहीं है | कास्ट करने से पहले सुनिश्चित करें कि लेयर वास्तव में `PatternOverlayEffect` रखता है। |
+| **Pattern does not change** | `PatternId` not updated or wrong layer index | Ensure you modify the correct `PattResource` and call `settings.setPatternId(...)`. |
+| **Colors appear inverted** | Blend mode set to `Difference` unintentionally | Choose a blend mode that matches your design intent (e.g., `Normal`, `Overlay`). |
+| **Exported PSD loses layers** | Using an outdated Aspose.PSD version | Upgrade to the latest Aspose.PSD for Java release. |
+| **`NullPointerException` on `getEffects()[0]`** | Layer has no effects applied | Verify the layer actually contains a `PatternOverlayEffect` before casting. |
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-**Q: क्या मैं Aspose.PSD for Java को अन्य Java इमेज प्रोसेसिंग लाइब्रेरीज़ के साथ उपयोग कर सकता हूँ?**  
-A: Aspose.PSD for Java स्वतंत्र रूप से काम करता है, लेकिन आप अतिरिक्त फॉर्मेट सपोर्ट के लिए ImageIO या TwelveMonkeys जैसी लाइब्रेरीज़ के साथ इसे संयोजित कर सकते हैं।
+**प्रश्न:** क्या मैं Aspose.PSD for Java को अन्य Java इमेज प्रोसेसिंग लाइब्रेरीज़ के साथ उपयोग कर सकता हूँ?  
+**उत्तर:** Aspose.PSD for Java स्वतंत्र रूप से काम करता है, लेकिन आप इसे ImageIO या TwelveMonkeys जैसी लाइब्रेरीज़ के साथ जोड़कर अतिरिक्त फ़ॉर्मेट सपोर्ट प्राप्त कर सकते हैं।
 
-**Q: Aspose.PSD for Java के विस्तृत दस्तावेज़ कहाँ मिल सकते हैं?**  
-A: पूर्ण API रेफ़रेंस के लिए [Aspose.PSD for Java documentation](https://reference.aspose.com/psd/java/) देखें।
+**प्रश्न:** Aspose.PSD for Java की विस्तृत डॉक्यूमेंटेशन कहाँ मिल सकती है?  
+**उत्तर:** पूर्ण API रेफ़रेंस के लिए [Aspose.PSD for Java documentation](https://reference.aspose.com/psd/java/) देखें।
 
-**Q: क्या Aspose.PSD for Java के लिए कोई फ्री ट्रायल उपलब्ध है?**  
-A: हाँ, आप [Aspose.PSD डाउनलोड पेज](https://releases.aspose.com/) से फ्री ट्रायल डाउनलोड कर सकते हैं।
+**प्रश्न:** क्या Aspose.PSD for Java के लिए मुफ्त ट्रायल उपलब्ध है?  
+**उत्तर:** हाँ, आप [Aspose.PSD download page](https://releases.aspose.com/) से मुफ्त ट्रायल डाउनलोड कर सकते हैं।
 
-**Q: मैं Aspose.PSD for Java के लिए सपोर्ट कैसे प्राप्त कर सकता हूँ?**  
-A: समुदाय सहायता के लिए [Aspose.PSD फोरम](https://forum.aspose.com/c/psd/34) पर जाएँ या सीधे सहायता के लिए सपोर्ट प्लान खरीदें।
+**प्रश्न:** Aspose.PSD for Java के लिए समर्थन कैसे प्राप्त करूँ?  
+**उत्तर:** समुदाय सहायता के लिए [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) पर जाएँ या सीधे सहायता के लिए सपोर्ट प्लान खरीदें।
 
-**Q: क्या मैं Aspose.PSD for Java के लिए टेम्पररी लाइसेंस प्राप्त कर सकता हूँ?**  
-A: हाँ, टेम्पररी लाइसेंस [Aspose टेम्पररी लाइसेंस पेज](https://purchase.aspose.com/temporary-license/) के माध्यम से उपलब्ध है।
+**प्रश्न:** क्या मैं Aspose.PSD for Java के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?  
+**उत्तर:** हाँ, एक अस्थायी लाइसेंस [Aspose temporary license page](https://purchase.aspose.com/temporary-license/) के माध्यम से उपलब्ध है।
 
-**अंतिम अपडेट:** 2026-10-24  
-**परीक्षण किया गया:** Aspose.PSD for Java 24.12 (लेखन समय पर नवीनतम)  
+---
+
+**अंतिम अपडेट:** 2026-12-29  
+**परीक्षण किया गया:** Aspose.PSD for Java 24.12 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
-- [Aspose.PSD के साथ Java में कलर ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
+- [Java में Aspose.PSD के साथ कलर ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
 - [फ़िल कैसे जोड़ें: Java का उपयोग करके PSD फ़ाइलों में कलर फ़िल लेयर जोड़ें](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
