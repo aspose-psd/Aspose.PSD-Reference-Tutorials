@@ -129,8 +129,9 @@ Absolut. JPEG‑LS erbjuder effektiv förlustfri komprimering, vilket gör den i
 ### Kan jag batchbehandla flera PSD-filer?
 Ja. Lägg till i laddnings‑ och sparlogiken i en loop som itererar över en katalog med PSD‑filer.
 
-**Fråga: Stöder API:et andra färgrymder som Lab eller XYZ?**
-A: Aspose.PSD arbetar främst med RGB och CMYK för JPEG-utmatning. För andra färgrymder kan du behöva konvertera bilden innan du sparar den.
+### Stöder API:et andra färgrymder som Lab eller XYZ?
+
+Aspose.PSD arbetar främst med RGB och CMYK för JPEG-utmatning. För andra färgrymder kan du behöva konvertera bilden innan du sparar den.
 
 ## Slutsats
 Grattis! Du har nu lärt dig hur du stödjer JPEG‑LS med CMYK‑färgläge med hjälp av Aspose.PSD för Java. Genom att följa denna **image processing java**‑handledning kan du hantera PSD-filer och konvertera dem till JPEG‑bilder med olika komprimeringsinställningar, samtidigt som du bevarar färgprecision för utskriftsklara resultat. Detta kraftfulla bibliotek gör bildmanipulation enkel, och med dessa steg är du väl på väg att bemästra Java‑baserade bildbehandlingsarbetsflöden.

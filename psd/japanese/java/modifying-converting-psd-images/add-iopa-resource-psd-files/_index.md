@@ -139,7 +139,10 @@ im.save(exportPath);
 A: Aspose.PSD for Javaは、JavaアプリケーションでPSDファイルをプログラム的に読み込み、操作し、保存できる強力なライブラリです。
 
 **Q: Aspose.PSD for Javaはどのようにダウンロードできますか？** 
-A: ライブラリは[こちら](https://releases.aspose.com/psd/java/)からダウンロードできます。 **Q: IOPAリソースとは何ですか？** A: IOPAは「Image-Opacity」リソースの略です。PSDファイル内のレイヤーの透明度を変更します。
+A: ライブラリは[こちら](https://releases.aspose.com/psd/java/)からダウンロードできます。
+
+**Q: IOPAリソースとは何ですか？** 
+A: IOPAは「Image-Opacity」リソースの略です。PSDファイル内のレイヤーの透明度を変更します。
 
 **Q: このチュートリアルではどのPSDファイルでも使用できますか？** 
 A: はい、有効なPSDファイルであれば、どのPSDファイルでもこれらの操作を実行できます。
