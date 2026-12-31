@@ -222,6 +222,6 @@ Gratulálunk! Most már tudod, hogyan **convert PSD to image** és **apply adjus
 
 ## Kapcsolódó útmutatók
 
-- [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Expozíció módosító réteg renderelése PSD fájlokban – Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Réteghatások alkalmazása PSD fájlokban Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

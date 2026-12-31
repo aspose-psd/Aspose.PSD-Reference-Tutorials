@@ -233,4 +233,4 @@ im.save(pngExportPath, saveOptions);
 
 - [تحويل PSD إلى PNG مع تراكب اللون – Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [كيفية إضافة ظل في PSD باستخدام Java – تأثيرات الطبقة المتقدمة](/psd/java/advanced-psd-layer-features-effects/)
-- [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

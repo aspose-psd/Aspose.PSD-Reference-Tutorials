@@ -243,5 +243,5 @@ C: Bit derinliğini azaltın, uygun sıkıştırma filtrelerini uygulayın ve me
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java kullanarak Görüntüyü Gri Tonluya Dönüştürme](/psd/java/advanced-techniques/grayscale-image/)
-- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java kullanarak PSD Katmanlarını PNG'ye Dönüştürme – Görüntü Değiştirme ve Dönüşüm](/psd/java/psd-image-modification-conversion/)

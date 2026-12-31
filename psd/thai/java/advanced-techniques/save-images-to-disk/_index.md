@@ -176,6 +176,6 @@ A: ได้, ตั้งค่า `PngOptions.setCompressionLevel(int level)` 
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [บันทึกภาพเป็นสตรีมด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [บันทึก PSD เป็น PNG และใช้ Rendering Drop Shadow ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)

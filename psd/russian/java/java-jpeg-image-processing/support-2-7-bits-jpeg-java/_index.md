@@ -178,4 +178,4 @@ A: Да, вы можете скачать [бесплатную пробную �
 
 - [Обработка изображений на Java — поддержка JPEG-LS с CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [Сохранить PSD как JPEG и поддержка RGB‑цвета с Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-- [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

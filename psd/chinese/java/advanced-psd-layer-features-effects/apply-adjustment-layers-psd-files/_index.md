@@ -224,6 +224,6 @@ A: 完全可以——将加载、合并和保存逻辑包装在遍历文件路�
 
 ## 相关教程
 
-- [使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [在 PSD 文件中渲染曝光调整图层 - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [使用 Java 在 PSD 文件中应用图层效果](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

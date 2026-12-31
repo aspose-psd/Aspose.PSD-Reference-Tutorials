@@ -181,4 +181,4 @@ A5: हाँ, आप Aspose.PSD [here](https://purchase.aspose.com/buy) से 
 
 - [Java इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.PSD for Java के साथ छवि की चमक समायोजित करना](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD के साथ Java इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
-- [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मैट्स में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मैट्स में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

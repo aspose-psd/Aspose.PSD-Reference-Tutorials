@@ -176,6 +176,6 @@ A: 可以，使用 `PngOptions.setCompressionLevel(int level)` 設定，其中 `
 
 ## 相關教學
 
-- [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 將影像儲存至串流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Aspose.PSD for Java 將 PSD 另存為 PNG 並套用渲染陰影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)

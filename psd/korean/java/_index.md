@@ -239,5 +239,5 @@ A: 비트 깊이 감소, 적절한 압축 필터 적용, 메타데이터 제거 
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용한 이미지 그레이스케일 변환](/psd/java/advanced-techniques/grayscale-image/)
-- [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환하는 방법](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환하는 방법](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java를 사용한 PSD 레이어를 PNG로 변환 – 이미지 수정 및 변환](/psd/java/psd-image-modification-conversion/)

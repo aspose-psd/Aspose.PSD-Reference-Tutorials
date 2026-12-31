@@ -238,4 +238,4 @@ Most már tudod, hogyan **mentheted a psd‑t png‑ként**, **exportálhatod a 
 
 - [PSD konvertálása PNG-re színátfedéssel – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Hogyan adjunk hozzá árnyékot PSD-ben Java-val – Haladó réteghatások](/psd/java/advanced-psd-layer-features-effects/)
-- [Hogyan konvertáljunk PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Hogyan konvertáljunk PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

@@ -193,6 +193,6 @@ By following this step‑by‑step guide you can **reduce GIF file size** dramat
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแปลง PSD เป็นรูปแบบภาพ Raster ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพ Raster ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [วิธีทำการปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [วิธีหมุนภาพตามมุมที่กำหนดด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)

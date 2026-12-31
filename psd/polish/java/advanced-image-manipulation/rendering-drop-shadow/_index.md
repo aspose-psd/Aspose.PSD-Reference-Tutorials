@@ -234,4 +234,4 @@ Teraz wiesz, jak **zapiszyć PSD jako PNG**, **wyeksportować PNG z alfą**, **k
 
 - [Konwertuj PSD na PNG z nakładką koloru – Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Jak dodać cień w PSD przy użyciu Javy – Zaawansowane efekty warstw](/psd/java/advanced-psd-layer-features-effects/)
-- [Jak konwertować PSD na formaty obrazów rastrowych z Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Jak konwertować PSD na formaty obrazów rastrowych z Aspose.PSD dla Javy](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

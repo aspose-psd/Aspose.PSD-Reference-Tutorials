@@ -208,4 +208,4 @@ Ezekkel a lépésekkel megbízható **aspose psd java conversion** végezhetsz A
 
 - [Illustrator konvertálása PNG-re Java‑ban – Aspose.PSD útmutató](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Hogyan konvertáljunk PSD‑t GIF‑re Aspose.PSD for Java‑val – Lossy Compressor](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-- [PSD konvertálása raszteres képformátumokra Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [PSD konvertálása raszteres képformátumokra Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

@@ -17,7 +17,7 @@ Aspose.PSD pour .NET est une bibliothèque puissante qui permet aux développeur
 Avant de plonger dans le didacticiel, assurez-vous d'avoir les éléments suivants :
 1.  Aspose.PSD pour la bibliothèque .NET : téléchargez et installez la bibliothèque à partir du[Site Web Aspose.PSD](https://releases.aspose.com/psd/net/).
 2. Environnement de développement : assurez-vous de disposer d'un environnement de développement .NET fonctionnel, y compris Visual Studio.
-3. Exemple de fichier AI : téléchargez l'exemple de fichier AI, "form_8_2l3_7.ai", à partir de[ce lien](Your-Download-Link).
+3. Exemple de fichier AI : téléchargez l'exemple de fichier AI, "form_8_2l3_7.ai", à partir dece lien.
 ## Importer des espaces de noms
 Pour commencer, importez les espaces de noms nécessaires dans votre projet .NET :
 ```csharp

@@ -206,5 +206,5 @@ A: 完全可以——将转换逻辑放入循环中，遍历包含 AI 文件的�
 ## 相关教程
 
 - [Java Image Conversion – Convert AI Files to Multiple Formats](/psd/java/java-ai-to-image-format-conversion/)
-- [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Convert PSB to JPG Using Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

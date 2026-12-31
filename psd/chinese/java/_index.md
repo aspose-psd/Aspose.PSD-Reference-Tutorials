@@ -239,5 +239,5 @@ Aspose.PSD for Java 是一个纯 Java 库，可让您 **将 PSD 转换为 TIFF**
 ## 相关教程
 
 - [使用 Aspose.PSD for Java 将图像转换为灰度](/psd/java/advanced-techniques/grayscale-image/)
-- [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 将 PSD 图层转换为 PNG – 图像修改与转换](/psd/java/psd-image-modification-conversion/)

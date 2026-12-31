@@ -226,6 +226,6 @@ Félicitations ! Vous savez maintenant comment **convert PSD to image** et **a
 
 ## Tutoriels associés
 
-- [Convertir PSD en formats d'image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Convertir PSD en formats d'image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Rendu du calque d'ajustement d'exposition dans les fichiers PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Appliquer des effets de calque dans les fichiers PSD avec Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

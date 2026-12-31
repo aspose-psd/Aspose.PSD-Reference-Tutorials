@@ -17,7 +17,7 @@ Aspose.PSD for .NET は、開発者が AI (Adobe Illustrator) 形式を含む Ad
 チュートリアルに進む前に、次のものを用意してください。
 1.  Aspose.PSD for .NETライブラリ: ライブラリを以下のサイトからダウンロードしてインストールします。[Aspose.PSD ウェブサイト](https://releases.aspose.com/psd/net/).
 2. 開発環境: Visual Studio を含む、動作する .NET 開発環境があることを確認します。
-3. サンプルAIファイル: サンプルAIファイル「form_8_2l3_7.ai」を以下からダウンロードしてください。[このリンク](Your-Download-Link).
+3. サンプルAIファイル: サンプルAIファイル「form_8_2l3_7.ai」を以下からダウンロードしてください。このリンク.
 ## 名前空間のインポート
 まず、.NET プロジェクトに必要な名前空間をインポートします。
 ```csharp

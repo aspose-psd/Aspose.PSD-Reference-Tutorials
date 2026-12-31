@@ -207,5 +207,5 @@ A: Absolut—omslut konverteringslogiken i en loop som itererar över en katalog
 ## Relaterade handledningar
 
 - [Java Bildkonvertering – Konvertera AI‑filer till flera format](/psd/java/java-ai-to-image-format-conversion/)
-- [Konvertera PSD till rasterbildformat med Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Konvertera PSD till rasterbildformat med Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Konvertera PSB till JPG med Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

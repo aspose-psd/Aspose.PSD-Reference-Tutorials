@@ -243,5 +243,5 @@ A: Verlaag de bit‑diepte, pas geschikte compressiefilters toe, en verwijder me
 ## Gerelateerde handleidingen
 
 - [Afbeelding naar grijswaarden converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/grayscale-image/)
-- [Hoe PSD naar rasterafbeeldingsformaten converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Hoe PSD naar rasterafbeeldingsformaten converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD‑lagen naar PNG converteren met Aspose.PSD voor Java – Beeldmodificatie & conversie](/psd/java/psd-image-modification-conversion/)

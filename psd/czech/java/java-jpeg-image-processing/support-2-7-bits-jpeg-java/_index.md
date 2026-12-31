@@ -178,4 +178,4 @@ A: Ano, můžete si stáhnout [bezplatnou zkušební verzi](https://releases.asp
 
 - [Zpracování obrazu Java – Podpora JPEG-LS s CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [Uložit PSD jako JPEG a podpora RGB barvy s Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-- [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

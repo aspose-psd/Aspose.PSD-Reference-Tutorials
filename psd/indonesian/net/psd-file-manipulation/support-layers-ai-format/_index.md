@@ -17,7 +17,7 @@ Aspose.PSD untuk .NET adalah perpustakaan canggih yang memungkinkan pengembang m
 Sebelum kita mendalami tutorialnya, pastikan Anda memiliki hal berikut:
 1.  Aspose.PSD untuk .NET Library: Unduh dan instal perpustakaan dari[Situs web Aspose.PSD](https://releases.aspose.com/psd/net/).
 2. Lingkungan Pengembangan: Pastikan Anda memiliki lingkungan pengembangan .NET yang berfungsi, termasuk Visual Studio.
-3. Contoh File AI: Unduh contoh file AI, "form_8_2l3_7.ai," dari[tautan ini](Your-Download-Link).
+3. Contoh File AI: Unduh contoh file AI, "form_8_2l3_7.ai," daritautan ini.
 ## Impor Namespace
 Untuk memulai, impor namespace yang diperlukan dalam proyek .NET Anda:
 ```csharp

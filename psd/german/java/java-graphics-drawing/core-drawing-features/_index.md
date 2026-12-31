@@ -150,4 +150,4 @@ A: Durchsuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34) f
 
 - [Wie man radiale Verlaufeffekte in Aspose.PSD für Java erstellt](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Rechteck in einem PSD mit Aspose.PSD für Java zeichnen und speichern](/psd/java/basic-image-operations/simple-drawing/)
-- [Wie man PSD in Rasterbildformate mit Aspose.PSD für Java konvertiert](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Wie man PSD in Rasterbildformate mit Aspose.PSD für Java konvertiert](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

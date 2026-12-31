@@ -232,4 +232,4 @@ Du vet nu hur du **save psd as png**, **export png with alpha**, **convert psd t
 
 - [Konvertera PSD till PNG med färgöverlagring – Aspose.PSD för Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Hur man lägger till skugga i PSD med Java – Avancerade lagereffekter](/psd/java/advanced-psd-layer-features-effects/)
-- [Hur man konverterar PSD till rasterbildformat med Aspose.PSD för Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Hur man konverterar PSD till rasterbildformat med Aspose.PSD för Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

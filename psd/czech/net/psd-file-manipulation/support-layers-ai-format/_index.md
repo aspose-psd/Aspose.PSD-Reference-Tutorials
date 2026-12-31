@@ -17,7 +17,7 @@ Aspose.PSD for .NET je výkonná knihovna, která umožňuje vývojářům manip
 Než se pustíme do výukového programu, ujistěte se, že máte následující:
 1.  Aspose.PSD for .NET Library: Stáhněte a nainstalujte knihovnu z[Web Aspose.PSD](https://releases.aspose.com/psd/net/).
 2. Vývojové prostředí: Ujistěte se, že máte funkční vývojové prostředí .NET, včetně sady Visual Studio.
-3. Ukázkový soubor AI: Stáhněte si ukázkový soubor AI „form_8_2l3_7.ai“ z[tento odkaz](Your-Download-Link).
+3. Ukázkový soubor AI: Stáhněte si ukázkový soubor AI „form_8_2l3_7.ai“ ztento odkaz.
 ## Importovat jmenné prostory
 Chcete-li začít, importujte potřebné jmenné prostory do svého projektu .NET:
 ```csharp

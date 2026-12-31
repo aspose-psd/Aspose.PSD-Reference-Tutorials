@@ -17,7 +17,7 @@ Aspose.PSD for .NET is a powerful library that enables developers to manipulate 
 Before we dive into the tutorial, make sure you have the following:
 1. Aspose.PSD for .NET Library: Download and install the library from the [Aspose.PSD website](https://releases.aspose.com/psd/net/).
 2. Development Environment: Ensure you have a working .NET development environment, including Visual Studio.
-3. Sample AI File: Download the sample AI file, "form_8_2l3_7.ai," from [this link](Your-Download-Link).
+3. Sample AI File: Download the sample AI file, "form_8_2l3_7.ai," from this link.
 ## Import Namespaces
 To get started, import the necessary namespaces in your .NET project:
 ```csharp

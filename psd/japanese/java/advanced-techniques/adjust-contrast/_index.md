@@ -175,4 +175,4 @@ A5: はい、[here](https://purchase.aspose.com/buy) から購入できます。
 
 - [Java 画像処理チュートリアル - Aspose.PSD for Java で画像の明るさを調整](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD を使用した Java 画像処理でガンマを調整する方法](/psd/java/advanced-techniques/adjust-gamma/)
-- [Aspose.PSD for Java で PSD をラスタ画像形式に変換](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java で PSD をラスタ画像形式に変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

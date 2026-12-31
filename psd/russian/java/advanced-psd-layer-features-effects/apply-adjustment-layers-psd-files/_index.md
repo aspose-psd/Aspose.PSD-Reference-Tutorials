@@ -228,6 +228,6 @@ A: Конечно — оберните логику загрузки, объед
 
 ## Связанные руководства
 
-- [Конвертация PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Конвертация PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Отображение слоя экспозиции в PSD‑файлах — Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Применение эффектов слоёв в PSD‑файлах с использованием Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

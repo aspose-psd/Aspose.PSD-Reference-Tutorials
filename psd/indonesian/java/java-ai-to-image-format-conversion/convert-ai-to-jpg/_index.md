@@ -206,5 +206,5 @@ A: Tentu—bungkus logika konversi dalam loop yang mengiterasi direktori berisi 
 ## Tutorial Terkait
 
 - [Konversi Gambar Java – Mengonversi File AI ke Berbagai Format](/psd/java/java-ai-to-image-format-conversion/)
-- [Konversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Konversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Mengonversi PSB ke JPG Menggunakan Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

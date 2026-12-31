@@ -237,4 +237,4 @@ Je weet nu hoe je **psd opslaat als png**, **png met alpha exporteert**, **psd n
 
 - [PSD naar PNG converteren met kleuroverlay – Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Hoe schaduw toe te voegen in PSD met Java – Geavanceerde laageffecten](/psd/java/advanced-psd-layer-features-effects/)
-- [Hoe PSD te converteren naar rasterafbeeldingsformaten met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Hoe PSD te converteren naar rasterafbeeldingsformaten met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

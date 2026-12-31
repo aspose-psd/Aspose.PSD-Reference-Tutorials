@@ -236,4 +236,4 @@ Agora você sabe como **salvar psd como png**, **exportar png com alfa**, **conv
 
 - [Converter PSD para PNG com Sobreposição de Cor – Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Como Adicionar Sombra em PSD Usando Java – Efeitos Avançados de Camada](/psd/java/advanced-psd-layer-features-effects/)
-- [Como Converter PSD para Formatos de Imagem Raster com Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Como Converter PSD para Formatos de Imagem Raster com Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

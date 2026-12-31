@@ -17,7 +17,7 @@ url: /ko/net/psd-file-manipulation/support-layers-ai-format/
 튜토리얼을 시작하기 전에 다음 사항이 있는지 확인하세요.
 1.  .NET 라이브러리용 Aspose.PSD: 다음에서 라이브러리를 다운로드하고 설치합니다.[Aspose.PSD 웹사이트](https://releases.aspose.com/psd/net/).
 2. 개발 환경: Visual Studio를 포함하여 작동하는 .NET 개발 환경이 있는지 확인하세요.
-3. 샘플 AI 파일: 샘플 AI 파일 "form_8_2l3_7.ai"를 다음에서 다운로드하세요.[이 링크](Your-Download-Link).
+3. 샘플 AI 파일: 샘플 AI 파일 "form_8_2l3_7.ai"를 다음에서 다운로드하세요.이 링크.
 ## 네임스페이스 가져오기
 시작하려면 .NET 프로젝트에서 필요한 네임스페이스를 가져옵니다.
 ```csharp

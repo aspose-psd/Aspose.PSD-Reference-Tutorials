@@ -176,6 +176,6 @@ psdImage.save(destName, new PngOptions());
 
 ## Σχετικά Μαθήματα
 
-- [Μετατροπή PSD σε Μορφές Raster Image με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Μετατροπή PSD σε Μορφές Raster Image με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Αποθήκευση Εικόνων σε Ροή με Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Rendering Drop Shadow στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
