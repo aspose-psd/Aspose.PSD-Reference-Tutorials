@@ -17,7 +17,7 @@ Aspose.PSD for .NET là một thư viện mạnh mẽ cho phép các nhà phát 
 Trước khi chúng ta đi sâu vào hướng dẫn, hãy đảm bảo bạn có những điều sau:
 1.  Aspose.PSD for .NET Library: Tải xuống và cài đặt thư viện từ[Trang web Aspose.PSD](https://releases.aspose.com/psd/net/).
 2. Môi trường phát triển: Đảm bảo bạn có môi trường phát triển .NET hoạt động, bao gồm Visual Studio.
-3. Tệp AI mẫu: Tải xuống tệp AI mẫu, "form_8_2l3_7.ai," từ[liên kết này](Your-Download-Link).
+3. Tệp AI mẫu: Tải xuống tệp AI mẫu, "form_8_2l3_7.ai," từliên kết này.
 ## Nhập không gian tên
 Để bắt đầu, hãy nhập các vùng tên cần thiết trong dự án .NET của bạn:
 ```csharp

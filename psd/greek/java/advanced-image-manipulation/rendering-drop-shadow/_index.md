@@ -237,4 +237,4 @@ A: Δημοσιεύστε την ερώτησή σας στο [Aspose.PSD forum]
 
 - [Μετατροπή PSD σε PNG με Επικάλυψη Χρώματος – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Πώς να Προσθέσετε Σκιά σε PSD Χρησιμοποιώντας Java – Προηγμένα Εφέ Επιπέδων](/psd/java/advanced-psd-layer-features-effects/)
-- [Πώς να Μετατρέψετε PSD σε Μορφές Raster Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Πώς να Μετατρέψετε PSD σε Μορφές Raster Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

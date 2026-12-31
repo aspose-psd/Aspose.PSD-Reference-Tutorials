@@ -17,7 +17,7 @@ Aspose.PSD for .NET 是一个功能强大的库，使开发人员能够操作和
 在深入学习本教程之前，请确保您已准备好以下内容：
 1.  Aspose.PSD for .NET Library：从以下网站下载并安装该库[Aspose.PSD 网站](https://releases.aspose.com/psd/net/).
 2. 开发环境：确保您有一个可运行的 .NET 开发环境，包括 Visual Studio。
-3. 示例 AI 文件：从以下位置下载示例 AI 文件“form_8_2l3_7.ai”[此链接](Your-Download-Link).
+3. 示例 AI 文件：从以下位置下载示例 AI 文件“form_8_2l3_7.ai”此链接.
 ## 导入命名空间
 首先，在您的 .NET 项目中导入必要的命名空间：
 ```csharp

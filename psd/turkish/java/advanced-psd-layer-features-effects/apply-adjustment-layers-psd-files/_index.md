@@ -226,6 +226,6 @@ Tebrikler! Artık Aspose.PSD kütüphanesini kullanarak **convert PSD to image**
 
 ## İlgili Eğitimler
 
-- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştür](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştür](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD Dosyalarında Exposure Adjustment Layer'ı Render Et - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Java Kullanarak PSD Dosyalarında Katman Efektleri Uygula](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

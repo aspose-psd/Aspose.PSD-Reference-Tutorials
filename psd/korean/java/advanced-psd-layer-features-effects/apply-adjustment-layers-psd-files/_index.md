@@ -220,6 +220,6 @@ A: 물론입니다—로드, 병합 및 저장 로직을 파일 경로 목록을
 
 ## 관련 튜토리얼
 
-- [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD 파일에서 노출 조정 레이어 렌더링 - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Java를 사용하여 PSD 파일에 레이어 효과 적용](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

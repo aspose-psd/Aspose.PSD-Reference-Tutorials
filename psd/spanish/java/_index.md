@@ -243,5 +243,5 @@ A: Reducir la profundidad de bits, aplicar filtros de compresión adecuados y el
 ## Tutoriales relacionados
 
 - [Convertir imagen a escala de grises usando Aspose.PSD para Java](/psd/java/advanced-techniques/grayscale-image/)
-- [Cómo convertir PSD a formatos de imagen raster con Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Cómo convertir PSD a formatos de imagen raster con Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Convertir capas PSD a PNG usando Aspose.PSD para Java – Modificación y conversión de imágenes](/psd/java/psd-image-modification-conversion/)

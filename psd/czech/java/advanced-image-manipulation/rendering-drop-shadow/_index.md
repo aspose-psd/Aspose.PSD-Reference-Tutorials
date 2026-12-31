@@ -233,4 +233,4 @@ Nyní víte, jak **save psd as png**, **export png with alpha**, **convert psd t
 
 - [Převod PSD na PNG s barevným překrytím – Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Jak přidat stín v PSD pomocí Java – Pokročilé efekty vrstev](/psd/java/advanced-psd-layer-features-effects/)
-- [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

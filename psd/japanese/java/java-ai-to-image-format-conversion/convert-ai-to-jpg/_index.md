@@ -204,5 +204,5 @@ A: もちろんです。変換ロジックをループで囲み、AI ファイ�
 ## 関連チュートリアル
 
 - [Java 画像変換 – AI ファイルを複数フォーマットに変換](/psd/java/java-ai-to-image-format-conversion/)
-- [Aspose.PSD for Java を使用して PSD をラスタ画像フォーマットに変換](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java を使用して PSD をラスタ画像フォーマットに変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Aspose.PSD を使用して PSB を JPG に変換](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

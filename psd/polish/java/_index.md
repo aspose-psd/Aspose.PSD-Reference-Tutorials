@@ -240,5 +240,5 @@ A: Redukuj głębię bitową, stosuj odpowiednie filtry kompresji i usuwaj metad
 ## Powiązane samouczki
 
 - [Konwertuj obraz do odcieni szarości przy użyciu Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
-- [Jak konwertować PSD do formatów obrazu rastrowego z Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Jak konwertować PSD do formatów obrazu rastrowego z Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Konwertuj warstwy PSD do PNG przy użyciu Aspose.PSD for Java – Modyfikacja i konwersja obrazu](/psd/java/psd-image-modification-conversion/)

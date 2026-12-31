@@ -185,4 +185,4 @@ Most már tudod, **hogyan konvertálj PSD‑t TIFF‑re**, és hogyan végezz **
 
 - [Java képfeldolgozási oktatóanyag – Kép fényerősségének beállítása Aspose.PSD for Java-val](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hogyan állítsuk be a Gamma értéket Java képfeldolgozásban az Aspose.PSD-vel](/psd/java/advanced-techniques/adjust-gamma/)
-- [PSD konvertálása raszter képformátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [PSD konvertálása raszter képformátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

@@ -226,6 +226,6 @@ Chúc mừng! Bạn đã biết cách **convert PSD to image** và **apply adjus
 
 ## Các hướng dẫn liên quan
 
-- [Chuyển đổi PSD sang Định dạng Hình ảnh Raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Chuyển đổi PSD sang Định dạng Hình ảnh Raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Kết xuất Lớp Điều chỉnh Phơi sáng trong Tệp PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Áp dụng Hiệu ứng Lớp trong Tệp PSD bằng Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

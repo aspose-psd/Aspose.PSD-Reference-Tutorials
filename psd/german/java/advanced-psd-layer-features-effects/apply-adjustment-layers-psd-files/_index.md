@@ -217,6 +217,6 @@ Herzlichen Glückwunsch! Sie wissen jetzt, wie man **convert PSD to image** und 
 
 ## Verwandte Tutorials
 
-- [PSD in Raster‑Bildformate konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [PSD in Raster‑Bildformate konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Exposure‑Anpassungsebene in PSD‑Dateien rendern – Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Ebeneneffekte in PSD‑Dateien mit Java anwenden](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

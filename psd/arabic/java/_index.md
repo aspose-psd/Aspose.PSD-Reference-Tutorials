@@ -241,5 +241,5 @@ Aspose.PSD for Java هي مكتبة Java صافية تتيح لك **convert PSD 
 ## دروس ذات صلة
 
 - [تحويل الصورة إلى رمادي باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
-- [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [تحويل طبقات PSD إلى PNG باستخدام Aspose.PSD for Java – تعديل الصورة والتحويل](/psd/java/psd-image-modification-conversion/)

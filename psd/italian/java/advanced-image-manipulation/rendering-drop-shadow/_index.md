@@ -233,4 +233,4 @@ Ora sai come **save psd as png**, **export png with alpha**, **convert psd to pn
 
 - [Converti PSD in PNG con Color Overlay – Aspose.PSD per Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Come aggiungere ombra in PSD usando Java – Effetti di livello avanzati](/psd/java/advanced-psd-layer-features-effects/)
-- [Come convertire PSD in formati immagine raster con Aspose.PSD per Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Come convertire PSD in formati immagine raster con Aspose.PSD per Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

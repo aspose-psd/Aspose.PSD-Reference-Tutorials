@@ -236,4 +236,4 @@ A: Опубликуйте вопрос на [форуме Aspose.PSD](https://fo
 
 - [Конвертировать PSD в PNG с наложением цвета – Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Как добавить тень в PSD с помощью Java – Расширенные эффекты слоёв](/psd/java/advanced-psd-layer-features-effects/)
-- [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

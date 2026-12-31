@@ -235,4 +235,4 @@ Bây giờ bạn đã biết cách **save psd as png**, **export png with alpha*
 
 - [Chuyển đổi PSD sang PNG với lớp phủ màu – Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Cách thêm Shadow trong PSD bằng Java – Hiệu ứng lớp nâng cao](/psd/java/advanced-psd-layer-features-effects/)
-- [Cách chuyển đổi PSD sang định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Cách chuyển đổi PSD sang định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

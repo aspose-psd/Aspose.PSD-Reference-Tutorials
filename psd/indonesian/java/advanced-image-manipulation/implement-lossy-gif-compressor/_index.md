@@ -195,6 +195,6 @@ Dengan mengikuti panduan langkah demi langkah ini Anda dapat **mengurangi ukuran
 
 ## Tutorial Terkait
 
-- [Cara Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Cara Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Cara Melakukan Pengubahan Ukuran Sederhana dengan Aspose.PSD – Perpustakaan Manipulasi Gambar Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Cara Memutar Gambar pada Sudut Tertentu dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)

@@ -204,4 +204,4 @@ Aspose.PSD for Java एक **java image conversion library** है जो ड�
 
 - [Java में Illustrator को PNG में बदलें – Aspose.PSD गाइड](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Aspose.PSD for Java का उपयोग करके PSD को GIF में कैसे बदलें – लॉसी कॉम्प्रेसर](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-- [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

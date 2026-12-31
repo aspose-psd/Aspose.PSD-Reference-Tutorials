@@ -226,6 +226,6 @@ Parabéns! Agora você sabe como **convert PSD to image** e **apply adjustment l
 
 ## Tutoriais Relacionados
 
-- [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Render Exposure Adjustment Layer in PSD Files - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

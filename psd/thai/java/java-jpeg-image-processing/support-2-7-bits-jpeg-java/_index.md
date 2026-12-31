@@ -169,4 +169,4 @@ A: มี, คุณสามารถดาวน์โหลด [การท�
 
 - [การประมวลผลภาพ Java – รองรับ JPEG-LS กับ CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [บันทึก PSD เป็น JPEG และรองรับสี RGB ด้วย Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-- [วิธีแปลง PSD เป็นรูปแบบภาพ Raster ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพ Raster ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

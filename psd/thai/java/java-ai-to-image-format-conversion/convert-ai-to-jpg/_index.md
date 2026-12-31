@@ -206,5 +206,5 @@ A: แน่นอน — ห่อโลจิกการแปลงในล
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การแปลงภาพ Java – แปลงไฟล์ AI เป็นหลายรูปแบบ](/psd/java/java-ai-to-image-format-conversion/)
-- [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – แปลง PSB เป็น JPG ด้วย Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

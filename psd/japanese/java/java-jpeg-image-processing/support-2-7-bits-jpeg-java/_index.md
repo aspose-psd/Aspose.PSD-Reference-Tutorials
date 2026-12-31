@@ -174,4 +174,4 @@ A: はい、ライセンス購入前にライブラリを評価できる [無料
 
 - [Java 画像処理 – CMYK 対応 JPEG-LS のサポート](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [PSD を JPEG として保存し、RGB カラーをサポートする Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-- [Aspose.PSD for Java で PSD をラスタ画像フォーマットに変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java で PSD をラスタ画像フォーマットに変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

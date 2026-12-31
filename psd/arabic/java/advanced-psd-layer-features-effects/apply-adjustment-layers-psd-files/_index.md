@@ -224,6 +224,6 @@ img.save(exportPath2);
 
 ## دروس ذات صلة
 
-- [تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [عرض طبقة ضبط التعرض في ملفات PSD - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [تطبيق تأثيرات الطبقة في ملفات PSD باستخدام Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)

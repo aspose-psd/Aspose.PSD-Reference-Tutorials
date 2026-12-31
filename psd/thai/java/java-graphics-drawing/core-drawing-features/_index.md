@@ -148,4 +148,4 @@ A: สำรวจ [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) เพ�
 
 - [วิธีสร้างเอฟเฟกต์ไล่สีรัศมีใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [วาดและบันทึกสี่เหลี่ยมใน PSD ด้วย Aspose.PSD สำหรับ Java](/psd/java/basic-image-operations/simple-drawing/)
-- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

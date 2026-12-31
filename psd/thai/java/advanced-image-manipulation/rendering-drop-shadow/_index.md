@@ -236,4 +236,4 @@ A: โพสต์คำถามของคุณบน [ฟอรั่ม As
 
 - [แปลง PSD เป็น PNG พร้อมการทับสี – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [วิธีเพิ่มเงาใน PSD ด้วย Java – เอฟเฟกต์เลเยอร์ขั้นสูง](/psd/java/advanced-psd-layer-features-effects/)
-- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

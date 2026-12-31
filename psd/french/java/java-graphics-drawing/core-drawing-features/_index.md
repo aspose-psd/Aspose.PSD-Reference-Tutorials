@@ -150,4 +150,4 @@ R : Explorez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour le 
 
 - [Comment créer des effets de dégradé radial dans Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Dessiner et enregistrer un rectangle dans un PSD avec Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
-- [Comment convertir un PSD en formats d’image raster avec Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Comment convertir un PSD en formats d’image raster avec Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

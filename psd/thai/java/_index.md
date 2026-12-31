@@ -239,5 +239,5 @@ A: ลดบิต‑เดพธ์, ใช้ฟิลเตอร์การ
 ## บทเรียนที่เกี่ยวข้อง
 
 - [แปลงภาพเป็นระดับสีเทาโดยใช้ Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/grayscale-image/)
-- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [แปลงเลเยอร์ PSD เป็น PNG ด้วย Aspose.PSD สำหรับ Java – การแก้ไขและแปลงภาพ](/psd/java/psd-image-modification-conversion/)

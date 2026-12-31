@@ -208,4 +208,4 @@ Postępując zgodnie z tymi krokami, możesz wykonać niezawodną **aspose psd j
 
 - [Konwertuj Illustrator na PNG w Javie – przewodnik Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Jak przekonwertować PSD na GIF przy użyciu Aspose.PSD for Java – kompresor stratny](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-- [Konwertuj PSD na formaty rastrowe przy użyciu Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Konwertuj PSD na formaty rastrowe przy użyciu Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)

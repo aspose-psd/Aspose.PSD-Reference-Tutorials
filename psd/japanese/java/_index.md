@@ -239,5 +239,5 @@ A: ビット深度を削減し、適切な圧縮フィルタを適用し、メ�
 ## 関連チュートリアル  
 
 - [Aspose.PSD for Java を使用した画像のグレースケール変換](/psd/java/advanced-techniques/grayscale-image/)  
-- [Aspose.PSD for Java を使用した PSD のラスタ画像形式への変換方法](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)  
+- [Aspose.PSD for Java を使用した PSD のラスタ画像形式への変換方法](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)  
 - [Aspose.PSD for Java を使用した PSD レイヤーを PNG に変換 – 画像の修正と変換](/psd/java/psd-image-modification-conversion/)

@@ -208,5 +208,5 @@ C: Kesinlikle—dönüştürme mantığını bir klasördeki AI dosyaları üzer
 ## İlgili Öğreticiler
 
 - [Java Görüntü Dönüştürme – AI Dosyalarını Çoklu Formata Dönüştürme](/psd/java/java-ai-to-image-format-conversion/)
-- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Aspose.PSD Kullanarak PSB'yi JPG'ye Dönüştürme](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

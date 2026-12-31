@@ -158,6 +158,6 @@ A: ใช่, Aspose.PSD สามารถใช้ได้ทั้งใน�
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแปลง PSD เป็นรูปแบบภาพราสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [วิธีแปลง PSD เป็นรูปแบบภาพราสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [บันทึก PSD เป็น JPEG และรองรับสี RGB ด้วย Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปและการดำเนินการพื้นฐานของภาพ](/psd/java/basic-image-operations/)

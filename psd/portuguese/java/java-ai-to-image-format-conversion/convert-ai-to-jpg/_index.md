@@ -208,5 +208,5 @@ A: Com certeza — envolva a lógica de conversão em um loop que itere sobre um
 ## Tutoriais relacionados
 
 - [Conversão de Imagens Java – Converter Arquivos AI para Múltiplos Formatos](/psd/java/java-ai-to-image-format-conversion/)
-- [Converter PSD para Formatos de Imagem Raster com Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Converter PSD para Formatos de Imagem Raster com Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – Converter PSB para JPG usando Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)

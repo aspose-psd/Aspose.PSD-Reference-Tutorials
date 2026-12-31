@@ -243,5 +243,5 @@ A: Μειώστε το βάθος bit, εφαρμόστε κατάλληλα φ�
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή εικόνας σε γκρι κλίμακα χρησιμοποιώντας Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
-- [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
+- [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Μετατροπή στρωμάτων PSD σε PNG χρησιμοποιώντας Aspose.PSD for Java – Τροποποίηση & Μετατροπή εικόνας](/psd/java/psd-image-modification-conversion/)
