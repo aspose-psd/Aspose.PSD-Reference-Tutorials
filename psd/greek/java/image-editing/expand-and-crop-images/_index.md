@@ -44,10 +44,6 @@ url: /el/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βιβλιοθήκη Επεξεργασίας Εικόνας Java: Κοπή Εικόνας Java με Aspose.PSD
 
 ## Εισαγωγή
@@ -175,8 +171,6 @@ A5: Ναι, μπορείτε να εξερευνήσετε το Aspose.PSD με 
 **Δοκιμή Με:** Aspose.PSD for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -186,8 +180,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Απλή Αλλαγή Μεγέθους με Aspose.PSD – Βιβλιοθήκη Επεξεργασίας Εικόνας Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Πώς να Περιστρέψετε την Εικόνα 270 Μοίρες με Aspose.PSD για Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Πώς να Ρυθμίσετε το Gamma στην Επεξεργασία Εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /tr/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü İşleme
 
 ## giriiş
@@ -120,9 +116,3 @@ Aspose.PSD for .NET'te Outer Glow Effect'in gücünü keşfedin. Bu adım adım 
 Aspose.PSD for .NET'te Degrade Kaplama Efekti oluşturma sanatında ustalaşın. Bu adım adım eğitimle grafik tasarım becerilerinizi geliştirin.
 ### [Aspose.PSD for .NET'te Degrade Kaplama Efektini Destekleme](./supporting-gradient-overlay-effect/)
 Aspose.PSD ile .NET'teki grafikleri geliştirin. Bu eğitim, Degrade Kaplama Efektlerini destekleme konusunda size yol gösterir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

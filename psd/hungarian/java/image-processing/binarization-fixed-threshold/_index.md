@@ -72,10 +72,6 @@ url: /hu/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD átalakítása JPEG-re fix küszöbös binarizációval Java-ban
 
 ## Bevezetés
@@ -179,8 +175,6 @@ A: Megvásárolhatod az Aspose.PSD könyvtárat a **[Aspose.PSD vásárlási old
 **Q: Elérhető ingyenes próbaverzió?**  
 A: Igen, felfedezheted az Aspose.PSD képességeit egy ingyenes próbaverzióval a **[Aspose.PSD kiadási oldalon](https://releases.aspose.com/)**.
 
-## További GYIK (új)
-
 **Q: Befolyásolja a binarizációs folyamat a kép metaadatait?**  
 A: Nem. Az Aspose.PSD megőrzi az EXIF és XMP metaadatokat, amikor a kimeneti JPEG-et mented, hacsak nem módosítod őket kifejezetten.
 
@@ -210,9 +204,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarizáció Otsu küszöbbel az Aspose.PSD for Java-ban](/psd/java/image-processing/binarization-otsu-threshold/)
 - [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD konvertálása JPEG-re és RGB szín támogatása az Aspose.PSD Java-val](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

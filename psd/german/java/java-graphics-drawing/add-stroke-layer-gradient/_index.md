@@ -68,10 +68,6 @@ url: /de/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Farbverlauf‑Strich in Java mit Aspose.PSD erstellt
 
 ## Einleitung
@@ -99,7 +95,6 @@ Aspose.PSD für Java bietet **vollständige PSD‑Unterstützung** für mehr als
 ## Pakete importieren
 Die `import`‑Anweisungen bringen die notwendigen Klassen in den Gültigkeitsbereich.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -116,14 +111,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Nun teilen wir den Prozess in klare Schritte auf.
 
 ## Schritt 1: PSD‑Datei laden
 Das Laden der Quelldatei ist der erste Schritt; Sie müssen Effekt‑Ressourcen aktivieren, damit Strich‑Informationen zum Bearbeiten verfügbar sind. **PsdLoadOptions** konfiguriert, wie eine PSD‑Datei geladen wird, und ermöglicht das Ein‑ oder Ausschalten bestimmter Ressourcen.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -132,21 +125,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Schritt 2: Auf den Strich‑Effekt zugreifen
 **StrokeEffect** repräsentiert die Umrandungs‑Gestaltung, die auf eine Ebene angewendet wird, einschließlich Breite, Farbe und Farbverlauf‑Füllung.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Schritt 3: Strich‑Effekteigenschaften prüfen
 Bevor Sie etwas ändern, sollten Sie die bestehenden Eigenschaften auslesen. Das hilft, die aktuelle Konfiguration zu verstehen und ein unbeabsichtigtes Überschreiben wichtiger Einstellungen zu vermeiden. **GradientFillSettings** enthält die Konfiguration der Farbverlauf‑Füllung für einen Strich‑Effekt.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -162,12 +151,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Schritt 4: Farbverlauf‑Füllungseinstellungen ändern
 `GradientFill` definiert, wie Farben über den Strich hinweg übergehen. Sie können den Typ (linear, radial), den Winkel und den Mischmodus ändern und anschließend neue Farb‑ und Transparenz‑Punkte zuweisen.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -180,12 +167,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Schritt 5: Farb‑ und Transparenz‑Punkte hinzufügen und ändern
 Ein Farbverlauf besteht aus einer Reihe von Farb‑Stop‑ und Opazitäts‑Stop‑Punkten. **GradientColorPoint** definiert einen Farb‑Stop im Verlauf, indem er Farbe und Position festlegt. **GradientTransparencyPoint** definiert einen Opazitäts‑Stop, ebenfalls mit Opazität und Position. Das Hinzufügen oder Anpassen dieser Punkte ermöglicht es, den visuellen Fluss des Strichs zu gestalten.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -202,21 +187,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Schritt 6: Modifizierte PSD‑Datei speichern
 Nach allen Anpassungen schreiben Sie das aktualisierte Dokument zurück auf die Festplatte. Aspose.PSD bewahrt automatisch alle anderen Ebenen und Ressourcen.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Schritt 7: Änderungen überprüfen
 Laden Sie die gespeicherte Datei erneut und prüfen Sie, ob die Farbverlauf‑Eigenschaften des Strichs den gesetzten Werten entsprechen. Dieser Verifizierungsschritt ist für automatisierte Pipelines essenziell. **Assert** liefert einfache Test‑Assertions, um Bedingungen zur Laufzeit zu prüfen.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -255,7 +236,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## Häufige Stolperfallen und Tipps zur Fehlersuche
 - **Lizenz‑Fehler** – Wenn Sie eine Lizenz‑Ausnahme sehen, prüfen Sie, ob die temporäre Lizenzdatei vor irgendeinem API‑Aufruf korrekt geladen wurde.  
@@ -293,11 +273,3 @@ Sie haben nun eine vollständige End‑zu‑End‑Lösung, wie Sie **Farbverlauf
 - [Gradient‑Füllung‑PSD mit Java und Aspose.PSD erstellen – Gradient‑Füllungs‑Layer hinzufügen](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Wie man radiale Farbverlauf‑Effekte in Aspose.PSD für Java erstellt](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Wie man die Strichfarbe in Java mit Aspose.PSD ändert](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

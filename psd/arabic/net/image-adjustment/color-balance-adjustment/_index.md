@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق ضبط توازن اللون في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -103,10 +99,3 @@ im.Save(outputPath);
 ### س5: ما هي خيارات الدعم المتوفرة لـ Aspose.PSD لـ .NET؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) لدعم المجتمع والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

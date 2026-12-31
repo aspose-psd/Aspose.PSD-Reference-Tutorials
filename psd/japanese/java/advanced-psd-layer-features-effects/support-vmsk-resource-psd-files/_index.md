@@ -39,10 +39,6 @@ url: /ja/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD を PNG に変換し、ベクターマスク Java を作成 – PSD ファイル内の Vmsk リソース
 
 ## はじめに
@@ -205,8 +201,6 @@ im.dispose();
 ## リソースのクリーンアップ
 最後に、画像オブジェクトを適切に破棄してリソースを解放する必要があります。
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - 長時間実行するプロセスでは、使用後に必ずリソースを破棄することがベストプラクティスです。メモリリーク防止につながります。
 
 ## よくある問題と解決策
@@ -245,11 +239,3 @@ A: 開発・テスト用には無料評価ライセンスで動作します。�
 - [Export PSD to PNG with Layer Mask Support in Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Convert PSD to PNG with Color Overlay – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

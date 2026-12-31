@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntüleri Dikdörtgenle Kırpma
 
 ## giriiş
@@ -116,9 +112,3 @@ Cevap3: Aspose.PSD for .NET, çeşitli boyutlardaki görüntüleri işlemek içi
 ### S5: Nerede ek destek veya yardım bulabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34)toplulukla bağlantı kurmak ve destek aramak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

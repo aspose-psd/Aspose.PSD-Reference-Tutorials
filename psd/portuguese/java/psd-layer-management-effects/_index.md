@@ -10,10 +10,6 @@ url: /pt/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de Camadas PSD e Efeitos
 
 ## Introdução
@@ -118,10 +114,3 @@ A: Uma licença de avaliação funciona para testes, mas uma licença comercial 
 **Última atualização:** 2026-03-31  
 **Testado com:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

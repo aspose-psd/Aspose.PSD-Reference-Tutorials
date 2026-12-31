@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Kontrast Ayarlamasının Uygulanması
 
 ## giriiş
@@ -107,9 +103,3 @@ Cevap1: Aspose.PSD for .NET, geliştirici dostu olacak şekilde tasarlanmıştı
 ### S5: Geçici lisansı nasıl alabilirim?
 
  Cevap 5: Gerekirse geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ru/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по обработке изображений на Java: поддержка 2‑ и 7‑битных JPEG
 
 ## Введение
@@ -183,11 +179,3 @@ A: Да, вы можете скачать [бесплатную пробную �
 - [Обработка изображений на Java — поддержка JPEG-LS с CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [Сохранить PSD как JPEG и поддержка RGB‑цвета с Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pl/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykrywanie spłaszczonych plików PSD przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -114,13 +110,6 @@ Teraz wiesz, jak **wykrywać spłaszczone pliki PSD** przy użyciu Aspose.PSD dl
 
 ---
 
-**Last Updated:** 2026-03-23  
+**Ostatnia aktualizacja:** 2026-03-23  
 **Testowane z:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

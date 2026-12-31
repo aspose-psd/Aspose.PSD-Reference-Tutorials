@@ -12,10 +12,6 @@ url: /zh/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 文件中渲染曝光调整图层 - Java
 
 ## 介绍
@@ -162,26 +158,17 @@ Aspose.PSD for Java 是一个库，允许您使用 Java 以编程方式创建、
 
 如需支持，您可以访问 [Aspose support forum](https://forum.aspose.com/c/psd/34)，在此提问并获得社区帮助。
 
-**Additional Questions**
+### 我可以批量处理多个 PSD 文件吗？
+当然可以。将加载、编辑和保存逻辑放入遍历文件路径列表的循环中。
 
-**Q: 我可以批量处理多个 PSD 文件吗？**  
-A: 当然可以。将加载、编辑和保存逻辑放入遍历文件路径列表的循环中。
+### 当我添加新的曝光图层时，库是否保留图层层次结构？
+是的。新图层会添加在现有图层之上，保持原有层次结构。
 
-**Q: 当我添加新的曝光图层时，库是否保留图层层次结构？**  
-A: 是的。新图层会添加在现有图层之上，保持原有层次结构。
-
-**Q: 除了 PNG，我还能导出哪些图像格式？**  
-A: Aspose.PSD 通过相应的 `*Options` 类支持 JPEG、BMP、TIFF 以及其他多种格式。
+### 除了 PNG，我还能导出哪些图像格式？
+Aspose.PSD 通过相应的 `*Options` 类支持 JPEG、BMP、TIFF 以及其他多种格式。
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-04-05  
+**测试环境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose  

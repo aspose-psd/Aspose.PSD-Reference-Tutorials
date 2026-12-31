@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 支援 PSD 檔案中的 Infx 資源
 
 ## 介紹
@@ -161,9 +157,3 @@ try {
 ### 我可以使用 Aspose.PSD for Java 自動修改多個 PSD 檔案嗎？
 
 是的，您可以建立腳本來批次處理多個 PSD 文件，並對每個文件套用相同的修改。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

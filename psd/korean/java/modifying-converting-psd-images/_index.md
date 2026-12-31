@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대각선 워터마크 추가 – PSD 이미지 수정 및 변환
 
 ## 소개
@@ -148,10 +144,3 @@ A: 최신 릴리스(2023‑2025) 모두 Java 8+를 지원하며, Java 11, 17
 **마지막 업데이트:** 2026-03-02  
 **테스트 환경:** Aspose.PSD 24.11 for Java  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /cs/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export skupiny vrstev PSD do obrázku pomocí Javy
 
 ## Zavedení
@@ -125,9 +121,3 @@ Ano, před uložením jako obrázky můžete vrstvy upravit, například použí
 
 ### Jak mohu získat dočasnou licenci pro Aspose.PSD pro Javu?
  Dočasnou licenci můžete získat od[Aspose nákupní stránku](https://purchase.aspose.com/temporary-license/). To vám umožní otestovat plnou funkčnost knihovny.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

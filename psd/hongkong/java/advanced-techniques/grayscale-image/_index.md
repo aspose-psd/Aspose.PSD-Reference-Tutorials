@@ -56,10 +56,6 @@ url: /zh-hant/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 將圖像轉為灰階
 
 ## 介紹
@@ -184,13 +180,6 @@ A: 請前往 Aspose.PSD 論壇 [here](https://forum.aspose.com/c/psd/34)。
 - [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [如何在 Java 影像處理中使用 Aspose.PSD 調整 Gamma](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java 影像處理函式庫：使用 Aspose.PSD 反轉圖層](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

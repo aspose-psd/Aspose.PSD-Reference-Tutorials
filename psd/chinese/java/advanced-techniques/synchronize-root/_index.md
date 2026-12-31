@@ -34,10 +34,6 @@ url: /zh/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 线程安全流 Java – 使用 Aspose.PSD 同步根对象
 
 ## 介绍
@@ -166,15 +162,8 @@ A5: 请前往 [here](https://purchase.aspose.com/temporary-license/) 获取临�
 **测试环境：** Aspose.PSD for Java（最新发布）  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Loading Images from Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

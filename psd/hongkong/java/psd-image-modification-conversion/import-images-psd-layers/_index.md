@@ -9,10 +9,6 @@ url: /zh-hant/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD Java 將 PSD 圖像匯入圖層
 
 ## 介紹
@@ -150,10 +146,3 @@ A: 請造訪 [Aspose 購買頁面](https://purchase.aspose.com/buy) 進行授權
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.PSD for Java（最新發行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

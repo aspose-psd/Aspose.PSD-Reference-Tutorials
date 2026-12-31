@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-fájlok körbevágása az Aspose.PSD-vel .NET-hez
 
 ## Bevezetés
@@ -78,9 +74,3 @@ Gratulálok! Sikeresen megtanulta, hogyan vághat le PSD-fájlokat az Aspose.PSD
 ### 5. kérdés: Szükségem van ideiglenes licencre tesztelés céljából?
 
  V5: Igen, ha ideiglenes engedélyre van szüksége, beszerezhet egyet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

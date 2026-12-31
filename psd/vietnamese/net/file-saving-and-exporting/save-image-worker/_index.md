@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/file-saving-and-exporting/save-image-worker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Save Image Worker trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -111,9 +107,3 @@ A2: Tài liệu có sẵn[đây](https://reference.aspose.com/psd/net/).
 ### Câu hỏi 5: Tôi có thể mua giấy phép tạm thời cho Aspose.PSD cho .NET không?
 
  Câu trả lời 5: Có, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

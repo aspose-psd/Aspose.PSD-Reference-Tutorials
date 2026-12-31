@@ -70,10 +70,6 @@ url: /tr/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Görüntü İşleme – Aspose.PSD ile Çalışma Zamanında Efekt Ekleme
 
 ## Giriş
@@ -198,9 +194,3 @@ A: Ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) keşfed
 - [Aspose.PSD for Java'da Degrade Efektleri Nasıl Uygulanır](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java'da Desen Bindirme Efektleri Ekle](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD for Java'da İç Gölge Ekleme – Gelişmiş Katman Efektleri](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

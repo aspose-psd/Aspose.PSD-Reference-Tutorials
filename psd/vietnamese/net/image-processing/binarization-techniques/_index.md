@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật nhị phân hóa trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -110,9 +106,3 @@ Câu trả lời 3: Bộ nhớ đệm cải thiện hiệu suất bằng cách l
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.PSD không?
 
  A5: Có, bạn có thể truy cập[dùng thử miễn phí](https://releases.aspose.com/)để khám phá các tính năng của Aspose.PSD trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

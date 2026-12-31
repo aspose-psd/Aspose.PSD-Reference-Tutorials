@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagini in scala di grigi con Aspose.PSD per .NET
 
 ## Introduzione
@@ -114,9 +110,3 @@ R1: Sì, Aspose.PSD supporta vari formati di immagine, inclusi PSD, BMP, PNG e J
 ### Q5: Come posso acquistare una licenza per Aspose.PSD per .NET?
 
  A5: È possibile acquistare una licenza da[pagina di acquisto](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

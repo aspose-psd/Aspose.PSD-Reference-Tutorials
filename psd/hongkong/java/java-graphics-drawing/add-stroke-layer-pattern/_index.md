@@ -79,10 +79,6 @@ url: /zh-hant/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中為圖層添加圖案
 
 ## 介紹
@@ -127,7 +123,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## 如何在 Java 中為圖層添加圖案？
 
@@ -137,8 +132,6 @@ import java.util.UUID;
 載入文件後，您即可存取其圖層層級結構與效果集合。  
 `PsdLoadOptions` 用於設定 PSD 的讀取方式，而 `PsdImage` 代表記憶體中的已載入檔案。
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -146,15 +139,12 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
-```
 
 透過載入 PSD 檔案，您現在可以存取並操作其圖層與效果。
 
 ### 步驟 2：準備新圖案資料
 建立一個 `PatternResource`，用於保存您想要作為描邊圖案平鋪的點陣圖。`PatternResource` 為 PSD 的全域資源，儲存可重複的點陣圖圖案。`Rectangle` 定義圖案的邊界，`UUID` 提供唯一識別碼。
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -166,15 +156,12 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 此圖案資料將用於建立新的描邊效果。
 
 ### 步驟 3：存取描邊效果
 找出已具備描邊的形狀圖層，然後取得其 `StrokeEffect` 物件。`StrokeEffect` 代表套用於形狀圖層的描邊圖層效果。
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -183,7 +170,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 此步驟確保您正操作正確的圖層與效果。
 
@@ -191,19 +177,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 現在更新描邊的屬性，以參照新的圖案資源。
 
 #### 更新描邊效果屬性
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### 更新圖案資源
 `PattResource` 為 PSD 的全域圖層資源，儲存圖案資料。
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -217,20 +198,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 這些程式碼片段會將現有圖案替換為您提供的圖案。
 
 ### 步驟 5：套用新圖案
 `PatternFillSettings` 保存基於圖案的描邊效果的填充設定。將變更提交至圖層，並將更新後的 PSD 寫回磁碟。
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 此步驟確保新圖案正確套用，且檔案已儲存變更。
@@ -238,8 +215,6 @@ im.save(exportPath);
 ### 步驟 6：驗證變更
 重新載入檔案，檢查描邊以確認圖案如預期顯示。
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -266,7 +241,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 此步驟驗證圖案資料已正確套用至描邊效果。
@@ -307,10 +281,3 @@ A: 您需要安裝 JDK 以及開發用的 IDE。此函式庫支援 Windows、Lin
 - [渲染圖案填充圖層 PSD 檔案](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [圖案覆蓋 PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [如何在 Java 中使用 Aspose.PSD 更改描邊顏色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

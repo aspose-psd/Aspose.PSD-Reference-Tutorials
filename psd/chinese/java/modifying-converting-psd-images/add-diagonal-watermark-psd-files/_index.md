@@ -8,10 +8,6 @@ url: /zh/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 为 PSD 文件添加对角水印
 
 ## 介绍
@@ -153,10 +149,3 @@ Aspose.PSD 是一个 Java 库，用于在不依赖 Adobe Photoshop 的情况下�
 **最后更新：** 2026-03-04  
 **测试环境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

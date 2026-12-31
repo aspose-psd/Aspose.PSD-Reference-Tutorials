@@ -67,10 +67,6 @@ schemas:
     answer: You can ask questions and seek support in the **[Aspose forum](https://forum.aspose.com/c/psd/34)**.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Edit PSD Text Layers Without Photoshop Using Aspose.PSD for Java
 
 ## Introduction
@@ -215,11 +211,3 @@ A: You can ask questions and seek support in the **[Aspose forum](https://forum.
 - [aspose psd java: Adjust Text Layer Bound Box in PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Render Text with Different Colors in Text Layer using Aspose.PSD for Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Add Text Layer on Runtime in PSD Files using Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /vi/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất PSD sang PNG & Hợp Nhất Lớp bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -130,10 +126,3 @@ A: Có – khởi tạo `TiffOptions` và gọi `psdImage.save("output.tiff", ti
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

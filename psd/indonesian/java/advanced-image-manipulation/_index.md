@@ -72,10 +72,6 @@ url: /id/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Putar gambar pada sudut berapa pun di Java – manipulasi gambar lanjutan
 
 ## Pendahuluan
@@ -271,7 +267,7 @@ A: Tidak. Aspose.PSD menyertakan API bawaan untuk mengganti font, memudahkan imp
 **Q: Versi Java mana yang secara resmi didukung?**  
 A: Aspose.PSD untuk Java mendukung Java 8, 11, 17, dan rilis LTS yang lebih baru.
 
-**Last Updated:** 2026-11-17  
+**Terakhir Diperbarui:** 2026-11-17  
 **Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose
 
@@ -280,10 +276,3 @@ A: Aspose.PSD untuk Java mendukung Java 8, 11, 17, dan rilis LTS yang lebih ba
 - [Cara Memutar Gambar pada Sudut Spesifik dengan Aspose.PSD untuk Java](./rotate-image-specific-angle/)
 - [Skala Gambar Berkualitas Tinggi dengan Bicubic Resampler di Aspose.PSD untuk Java](./implement-bicubic-resampler/)
 - [Penggantian Font Aspose PSD di Java – Ganti Font yang Hilang](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

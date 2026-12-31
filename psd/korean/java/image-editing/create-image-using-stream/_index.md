@@ -43,10 +43,6 @@ url: /ko/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림을 사용하여 Aspose.PSD for Java에서 BMP 생성 방법
 
 ## 소개
@@ -200,11 +196,3 @@ A5: 지원되는 운영 체제, Java 버전 및 메모리 가이드라인은 [do
 - [Aspose.PSD for Java를 사용한 스트림에서 이미지 로드](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Aspose.PSD for Java를 사용한 스트림에 이미지 저장](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java에서 경로 지정으로 이미지 생성](/psd/java/image-editing/create-image-by-setting-path/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

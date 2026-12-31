@@ -61,10 +61,6 @@ url: /cs/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinace obrázků Java – Vytvoření souboru PSD sloučením obrázků pomocí Aspose.PSD
 
 ## Úvod
@@ -194,18 +190,11 @@ A: Navštivte [Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) pro podporu
 **Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit obrázek nastavením cesty v Aspose.PSD pro Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [Vytvořit obrázek pomocí streamu v Aspose.PSD pro Java](/psd/java/image-editing/create-image-using-stream/)
 - [Změna velikosti obrázku Java – Použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

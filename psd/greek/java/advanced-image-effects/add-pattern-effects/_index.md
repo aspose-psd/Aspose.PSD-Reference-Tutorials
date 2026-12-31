@@ -88,10 +88,6 @@ url: /el/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένου μοτίβου σε PSD με Aspose.PSD για Java
 
 Αν χρειάζεστε **προσθήκη επικάλυψης μοτίβου** σε αρχεία Photoshop (PSD) από μια εφαρμογή Java, το Aspose.PSD for Java καθιστά την εργασία απλή. Σε αυτό το tutorial θα μάθετε πώς να φορτώσετε ένα PSD, να επεξεργαστείτε τις ρυθμίσεις της επικάλυψης μοτίβου και να αποθηκεύσετε το αποτέλεσμα — όλα με σαφή, έτοιμο για παραγωγή κώδικα. Στο τέλος θα καταλάβετε γιατί οι επικάλυψεις μοτίβου είναι χρήσιμες για branding, δημιουργία υφής και δυναμική δημιουργία εικόνων. Για περισσότερες πληροφορίες, επισκεφθείτε το [Aspose.PSD website](https://releases.aspose.com/psd/java/).
@@ -287,10 +283,3 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 - [Pattern Overlay PSD: Προσθήκη εφέ με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Εφαρμογή χρωματικής επικάλυψης και ορισμός διαφάνειας σε Java με Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Πώς να προσθέσετε γέμισμα: Προσθήκη στρώματος χρωματικού γεμίσματος σε αρχεία PSD χρησιμοποιώντας Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

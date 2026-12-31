@@ -7,10 +7,6 @@ weight: 27
 url: /zh/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件和字体处理
 
 ## 介绍
@@ -48,9 +44,3 @@ url: /zh/net/file-and-font-handling/
 探索 Aspose.PSD for .NET 中的分步字体缓存管理。使用此强大的 .NET 库确保精确渲染。 
 ### [删除 Aspose.PSD for .NET 中的字体缓存文件](./remove-font-cache-files/)
 通过删除字体缓存文件来优化 Aspose.PSD for .NET 的性能。按照我们的分步指南进行无缝执行。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

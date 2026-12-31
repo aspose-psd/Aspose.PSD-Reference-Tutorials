@@ -16,10 +16,6 @@ url: /el/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μείωση μεγέθους αρχείου PSD με εξομάλυνση των στρωμάτων – Aspose.PSD Java
 
 ## Εισαγωγή
@@ -162,9 +158,3 @@ img.save(exportPath);
 **Τελευταία ενημέρωση:** 2026-04-03  
 **Δοκιμή με:** Aspose.PSD 24.11 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

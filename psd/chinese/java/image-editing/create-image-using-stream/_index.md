@@ -41,10 +41,6 @@ url: /zh/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用流在 Aspose.PSD for Java 中创建 BMP
 
 ## 介绍
@@ -203,11 +199,3 @@ A5: 请参阅[文档](https://reference.aspose.com/psd/java/)了解支持的操�
 - [使用 Aspose.PSD for Java 从流加载图像](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [使用 Aspose.PSD for Java 将图像保存到流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [在 Aspose.PSD for Java 中通过设置路径创建图像](/psd/java/image-editing/create-image-by-setting-path/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/image-manipulation/rendering-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ग्रेडिएंट ओवरले प्रभाव का प्रतिपादन
 
 .NET के साथ ग्राफिक डिज़ाइन और इमेज प्रोसेसिंग के क्षेत्र में, Aspose.PSD एक शक्तिशाली लाइब्रेरी के रूप में सामने आता है, जो आपकी रचनात्मकता को बढ़ाने के लिए असंख्य सुविधाएँ प्रदान करता है। ऐसी ही एक उल्लेखनीय क्षमता ग्रेडिएंट ओवरले इफ़ेक्ट का रेंडरिंग है, जो आपकी छवियों में गहराई और जीवंतता जोड़ता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको .NET के लिए Aspose.PSD का उपयोग करने की प्रक्रिया के बारे में बताएँगे।
@@ -96,9 +92,3 @@ A3: बिल्कुल! Aspose.PSD आपको जटिल और अद्
 ### प्रश्न 5: मैं Aspose.PSD के लिए समर्थन कहां पा सकता हूं?
 
  A5: किसी भी प्रश्न या सहायता के लिए, पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /es/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un patrón a una capa en Java
 
 ## Introducción
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## ¿Cómo agregar un patrón a una capa en Java?
 Carga el PSD objetivo, crea un recurso de patrón, adjúntalo al efecto de trazo de la capa deseada y, finalmente, guarda el archivo. Este flujo de extremo a extremo requiere solo unas pocas líneas de código y funciona con cualquier PSD estándar que contenga una capa de forma vectorial.
@@ -138,15 +133,12 @@ Carga el PSD objetivo, crea un recurso de patrón, adjúntalo al efecto de trazo
 Cargar el documento te da acceso a su jerarquía de capas y colección de efectos.  
 `PsdLoadOptions` configura cómo se lee el PSD, mientras que `PsdImage` representa el archivo cargado en memoria.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Al cargar el archivo PSD, ahora puedes acceder y manipular sus capas y efectos.
@@ -155,8 +147,6 @@ Al cargar el archivo PSD, ahora puedes acceder y manipular sus capas y efectos.
 Crea un `PatternResource` que contenga el mapa de bits que deseas mosaicar como patrón de trazo.  
 `PatternResource` es un recurso global de PSD que almacena un patrón de mapa de bits repetido. `Rectangle` define los límites del patrón, y `UUID` proporciona un identificador único.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -168,7 +158,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Estos datos del patrón se usarán para crear el nuevo efecto de trazo.
 
@@ -176,8 +165,6 @@ Estos datos del patrón se usarán para crear el nuevo efecto de trazo.
 Identifica la capa de forma que ya tiene un trazo, luego recupera su objeto `StrokeEffect`.  
 `StrokeEffect` representa el efecto de capa de trazo aplicado a una capa de forma.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -186,7 +173,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Esto asegura que estés trabajando con la capa y el efecto correctos.
 
@@ -194,19 +180,14 @@ Esto asegura que estés trabajando con la capa y el efecto correctos.
 Ahora actualiza las propiedades del trazo para que referencien el nuevo recurso de patrón.
 
 #### Actualizar propiedades del efecto de trazo
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Actualizar el recurso de patrón
 `PattResource` es un recurso global de capa PSD que almacena datos de patrón.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -220,20 +201,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Estos fragmentos reemplazan el patrón existente con el que proporcionaste.
 
 ### Paso 5: aplicar el nuevo patrón
 `PatternFillSettings` contiene la configuración de relleno para un efecto de trazo basado en patrón. Confirma los cambios en la capa y escribe el PSD actualizado de nuevo en el disco.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Esto asegura que el nuevo patrón se aplique correctamente y que el archivo se guarde con los cambios.
@@ -241,8 +218,6 @@ Esto asegura que el nuevo patrón se aplique correctamente y que el archivo se g
 ### Paso 6: verificar los cambios
 Recarga el archivo e inspecciona el trazo para confirmar que el patrón aparece como se espera.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -269,7 +244,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Este paso verifica que los datos del patrón se hayan aplicado correctamente al efecto de trazo.
@@ -310,10 +284,3 @@ Ahora has aprendido cómo agregar un patrón a una capa en Java usando Aspose.PS
 - [Renderizar capa de relleno de patrón PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Superposición de patrón PSD: agregar efectos con Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cómo cambiar el color del trazo en Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/psd-file-manipulation/support-layers-ai-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ AI प्रारूप में परतों का समर्थन करना
 
 AI प्रारूप फ़ाइलों में सहायक परतों को संभालने के लिए .NET के लिए Aspose.PSD का लाभ उठाने पर हमारे चरण-दर-चरण मार्गदर्शिका में आपका स्वागत है। Aspose.PSD जटिल कार्यों को सरल बनाता है, जिससे डेवलपर्स के लिए अपने .NET अनुप्रयोगों में AI फ़ाइलों के साथ काम करना आसान हो जाता है। इस ट्यूटोरियल में, हम पूर्वापेक्षाएँ, नामस्थान आयात करना, और एक सहज सीखने के अनुभव को सुनिश्चित करने के लिए प्रत्येक उदाहरण को कई चरणों में विभाजित करेंगे।
@@ -91,9 +87,3 @@ A2: हां, Aspose.PSD AI फ़ाइलों में पाठ परत
 ### प्रश्न 5: Aspose.PSD द्वारा सहेजने के लिए कौन से छवि प्रारूप समर्थित हैं?
 
 A5: Aspose.PSD विभिन्न प्रारूपों का समर्थन करता है, जिसमें PSD, PNG, JPEG, और बहुत कुछ शामिल है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

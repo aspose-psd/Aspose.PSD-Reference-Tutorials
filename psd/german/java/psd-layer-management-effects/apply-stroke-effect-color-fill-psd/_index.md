@@ -16,10 +16,6 @@ url: /de/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD als PNG mit Strich‑Effekt und Farbfüllung speichern – Java
 
 ## Einführung
@@ -156,10 +152,3 @@ A: Eine kostenlose Testversion ist für die Evaluierung verfügbar. Der volle Fu
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.PSD 24.12 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

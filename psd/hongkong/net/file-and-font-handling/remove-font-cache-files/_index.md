@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 Aspose.PSD for .NET 中的字體快取文件
 
 ## 介紹
@@ -99,9 +95,3 @@ A2：雖然可能，但建議刪除字體快取文件，以防止應用程式中
 ### Q5：我可以購買 Aspose.PSD for .NET 嗎？
 
  A5：當然！訪問[這裡](https://purchase.aspose.com/buy)探索 Aspose.PSD for .NET 的購買選項。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

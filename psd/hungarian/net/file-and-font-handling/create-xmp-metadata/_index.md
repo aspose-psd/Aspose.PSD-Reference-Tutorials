@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP-metaadatok létrehozása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -176,9 +172,3 @@ Gratulálok! Sikeresen létrehozta az XMP metaadatokat az Aspose.PSD for .NET f�
 ### 5. kérdés: Létezik közösségi fórum az Aspose.PSD támogatására?
 
  V: Igen, támogatást és vitákat találhat a webhelyen[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

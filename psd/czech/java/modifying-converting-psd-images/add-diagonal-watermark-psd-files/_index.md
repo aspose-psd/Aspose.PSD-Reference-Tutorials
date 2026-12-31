@@ -10,10 +10,6 @@ url: /cs/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání šikmého vodoznaku do souborů PSD pomocí Javy
 
 ## Introduction
@@ -154,10 +150,3 @@ Vous recevrez également des informations sur les documents [zde](https://refere
 **Dernière mise à jour :** 2026-03-04
 **Testé avec :** Aspose.PSD 24.12 pour Java
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

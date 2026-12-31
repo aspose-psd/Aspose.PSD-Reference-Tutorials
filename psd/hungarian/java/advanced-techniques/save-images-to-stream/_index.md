@@ -7,10 +7,6 @@ weight: 16
 url: /hu/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mentése streamelésre az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -103,9 +99,3 @@ V1: Igen, az Aspose.PSD-t széles körben használják professzionális Java-pro
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD for Java teljes verzióját?
 
  V5: Vásárolja meg a teljes verziót[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

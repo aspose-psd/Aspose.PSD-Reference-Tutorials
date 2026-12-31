@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/add-hue-saturation-adjustment
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 中加入色相飽和度圖層
 
 ## 介紹
@@ -163,17 +159,10 @@ A: Aspose.PSD 提供免費試用，但長期使用需購買授權。您可在此
 
 歡迎深入探索 Aspose.PSD 的更多功能，參考 [documentation](https://reference.aspose.com/psd/java/) 或考慮取得 [temporary license](https://purchase.aspose.com/temporary-license/) 以測試函式庫的完整威力。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-13  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ---

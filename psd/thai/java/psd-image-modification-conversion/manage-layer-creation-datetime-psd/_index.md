@@ -10,10 +10,6 @@ url: /th/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเลเยอร์ PSD ใหม่และจัดการวันที่และเวลาการสร้างใน Java
 
 ## บทนำ
@@ -136,10 +132,3 @@ Aspose.PSD เป็นไลบรารีที่มีประสิทธ
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.10  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

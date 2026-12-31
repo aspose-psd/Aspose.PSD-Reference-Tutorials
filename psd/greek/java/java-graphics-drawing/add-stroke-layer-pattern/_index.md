@@ -82,10 +82,6 @@ url: /el/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μοτίβο σε στρώση στη Java
 
 ## Εισαγωγή
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Πώς να προσθέσετε μοτίβο σε στρώση στη Java;
 
@@ -139,15 +134,12 @@ import java.util.UUID;
 Η φόρτωση του εγγράφου σας δίνει πρόσβαση στην ιεραρχία των στρώσεων και στη συλλογή εφέ.  
 `PsdLoadOptions` ρυθμίζει πώς διαβάζεται το PSD, ενώ `PsdImage` αντιπροσωπεύει το φορτωμένο αρχείο στη μνήμη.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Φορτώνοντας το αρχείο PSD, μπορείτε τώρα να έχετε πρόσβαση και να χειριστείτε τις στρώσεις και τα εφέ του.
@@ -156,8 +148,6 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 Δημιουργήστε ένα `PatternResource` που περιέχει το bitmap που θέλετε να επαναλάβετε ως μοτίβο γραμμής.  
 `PatternResource` είναι ένας παγκόσμιος πόρος PSD που αποθηκεύει ένα επαναλαμβανόμενο bitmap μοτίβο. Το `Rectangle` ορίζει τα όρια του μοτίβου, και το `UUID` παρέχει ένα μοναδικό αναγνωριστικό.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +159,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Αυτά τα δεδομένα μοτίβου θα χρησιμοποιηθούν για τη δημιουργία του νέου εφέ γραμμής.
 
@@ -177,8 +166,6 @@ UUID guid = UUID.randomUUID();
 Εντοπίστε τη στρώση σχήματος που ήδη έχει γραμμή, στη συνέχεια ανακτήστε το αντικείμενο `StrokeEffect`.  
 `StrokeEffect` αντιπροσωπεύει το εφέ γραμμής που εφαρμόζεται σε μια στρώση σχήματος.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +174,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Αυτό εξασφαλίζει ότι εργάζεστε με τη σωστή στρώση και το σωστό εφέ.
 
@@ -195,19 +181,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 Τώρα ενημερώστε τις ιδιότητες της γραμμής ώστε να αναφέρονται στον νέο πόρο μοτίβου.
 
 #### Ενημέρωση ιδιοτήτων εφέ γραμμής
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Ενημέρωση του πόρου μοτίβου
 `PattResource` είναι ένας παγκόσμιος πόρος στρώσης PSD που αποθηκεύει δεδομένα μοτίβου.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +202,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Αυτά τα αποσπάσματα αντικαθιστούν το υπάρχον μοτίβο με αυτό που παρείχατε.
 
 ### Βήμα 5: εφαρμογή του νέου μοτίβου
 `PatternFillSettings` περιέχει τις ρυθμίσεις γεμίσματος για ένα εφέ γραμμής βασισμένο σε μοτίβο. Καταχωρήστε τις αλλαγές στη στρώση και γράψτε το ενημερωμένο PSD πίσω στο δίσκο.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Αυτό εξασφαλίζει ότι το νέο μοτίβο εφαρμόζεται σωστά και το αρχείο αποθηκεύεται με τις αλλαγές.
@@ -242,8 +219,6 @@ im.save(exportPath);
 ### Βήμα 6: επαλήθευση των αλλαγών
 Φορτώστε ξανά το αρχείο και ελέγξτε τη γραμμή για να επιβεβαιώσετε ότι το μοτίβο εμφανίζεται όπως αναμένεται.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +245,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Αυτό το βήμα επαληθεύει ότι τα δεδομένα μοτίβου έχουν εφαρμοστεί σωστά στο εφέ γραμμής.
@@ -302,19 +276,12 @@ A: Χρειάζεστε εγκατεστημένο JDK και IDE για ανά�
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-28  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 
 - [Απόδοση στρώσης γεμίσματος μοτίβου αρχείων Psd](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Επικάλυψη μοτίβου PSD: Προσθήκη εφέ με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Πώς να αλλάξετε το χρώμα γραμμής Java χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

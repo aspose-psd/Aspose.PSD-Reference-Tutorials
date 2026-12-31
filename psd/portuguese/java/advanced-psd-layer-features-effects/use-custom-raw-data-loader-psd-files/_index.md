@@ -62,10 +62,6 @@ url: /pt/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler Camadas PSD Java – Usar Carregador de Dados Brutos Personalizado
 
 Trabalhar com arquivos Photoshop (PSD) em Java pode parecer intimidante, especialmente quando você precisa de controle granular sobre os dados de pixels. **Read PSD layers Java** se torna simples assim que você utiliza os pontos de extensibilidade do Aspose.PSD. Este tutorial mostra como **implementar a interface `IPartialRawDataLoader`**, dando a você o poder de interceptar fluxos de pixels brutos, processar apenas as regiões de interesse e manter o uso de memória baixo ao lidar com arquivos PSD grandes. Ao final deste guia, você terá um carregador reutilizável, uma configuração de projeto clara e etapas de limpeza de boas práticas — tudo explicado de forma conversacional, passo a passo.
@@ -197,15 +193,8 @@ A: Você pode adquirir uma licença temporária para avaliar todos os recursos v
 **Testado com:** Aspose.PSD for Java (latest version at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Extrair Camadas PSD e Adicionar Suporte a Camadas para Arquivos PSD usando Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Aplicar Camadas de Ajuste Java - Manipulando Arquivos PSD com Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Achatar Camadas em Arquivos PSD usando Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

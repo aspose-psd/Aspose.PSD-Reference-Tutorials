@@ -88,10 +88,6 @@ url: /ar/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم صورة Java باستخدام Resize Type Enumeration
 
 ## مقدمة
@@ -199,32 +195,26 @@ image.save(destName, new JpegOptions());
 
 أ5: للحصول على ترخيص مؤقت، زر **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## أسئلة شائعة
+### س6: كيف يمكنني برمجيًا تحويل ملف PSD إلى JPEG دون تغيير الحجم؟
 
-**س: كيف يمكنني برمجيًا تحويل ملف PSD إلى JPEG دون تغيير الحجم؟**  
-ج: حمّل ملف PSD باستخدام `Image.load`، ثم استدعِ `image.save("output.jpg", new JpegOptions());`.
+أ6: حمّل ملف PSD باستخدام `Image.load`، ثم استدعِ `image.save("output.jpg", new JpegOptions());`.
 
-**س: هل من الممكن الحفاظ على DPI الأصلي عند التحجيم؟**  
-ج: نعم، يمكنك ضبط خاصية `Resolution` على كائن `Image` قبل الحفظ.
+### س7: هل من الممكن الحفاظ على DPI الأصلي عند التحجيم؟
 
-**س: هل يمكنني ربط عمليات تحجيم متعددة؟**  
-ج: بالرغم من إمكانية استدعاء `resize` عدة مرات، من الأكثر كفاءة حساب الأبعاد النهائية وإجراء التحجيم مرة واحدة.
+أ7: نعم، يمكنك ضبط خاصية `Resolution` على كائن `Image` قبل الحفظ.
+
+### س8: هل يمكنني ربط عمليات تحجيم متعددة؟
+
+أ8: بالرغم من إمكانية استدعاء `resize` عدة مرات، من الأكثر كفاءة حساب الأبعاد النهائية وإجراء التحجيم مرة واحدة.
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-12-18  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 
 - [تغيير حجم بسيط باستخدام Aspose.PSD – مكتبة معالجة الصور Java](/psd/java/basic-image-operations/simple-resizing/)
 - [تحجيم صور عالي الجودة باستخدام Bicubic Resampler في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [كيفية تحويل PSD إلى PNG وتغيير الحجم بشكل متناسب باستخدام Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

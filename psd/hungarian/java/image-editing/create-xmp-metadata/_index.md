@@ -7,10 +7,6 @@ weight: 12
 url: /hu/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre XMP metaadatokat az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -161,9 +157,3 @@ Gratulálok! Sikeresen létrehozta az XMP metaadatokat egy képhez az Aspose.PSD
 ### 5. kérdés: Hol kérhetek támogatást az Aspose.PSD-vel kapcsolatos lekérdezésekhez?
 
  5. válasz: Bármilyen segítségért vagy kérdésért keresse fel a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

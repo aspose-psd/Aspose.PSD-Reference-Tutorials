@@ -51,10 +51,6 @@ url: /tr/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da PSD'den Küçük Resim Çıkarma
 
 ## Giriş
@@ -84,7 +80,6 @@ PSD dosyasını `PsdImage` ile yükleyin, `ThumbnailResource` öğesini bulun ve
 ## Paketleri İçe Aktarma
 `Image` görüntüleri yüklemek için temel sınıftır. `PsdImage` bir PSD belgesini temsil eder. `ThumbnailResource` ve `Thumbnail4Resource` küçük resim kaynaklarını temsil eder. `JpegOptions` JPEG kaydetme seçeneklerini belirtir.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Adım 1: PSD dosyasını yükleyin
 İlk olarak, PSD dosyanıza işaret eden bir `PsdImage` örneği oluşturun. Yapıcı yalnızca başlığı ve gerekli kaynakları okur, böylece bellek kullanımı en düşük seviyede tutulur.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 `"Your_Document_Directory/"` ifadesini PSD dosyanızın bulunduğu klasör yolu ile, `"your_file.psd"` ifadesini ise PSD dosyanızın adıyla değiştirin.
@@ -109,7 +101,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## Adım 2: Görüntü kaynakları üzerinde döngü
 Aspose.PSD, küçük resimleri görüntünün kaynak koleksiyonundaki `ThumbnailResource` nesneleri olarak depolar. Koleksiyon içinde döngü yapın, kaynak tipini kontrol edin ve karşılaştığınız ilk küçük resmi yakalayın.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Adım 3: Çıkarılan küçük resmi kaydet
@@ -173,10 +163,3 @@ C: Evet, Aspose.PSD lisans koşulları kapsamında hem kişisel hem de ticari pr
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD Java ile PSD'yi JPEG Olarak Kaydet ve RGB Renk Desteği](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çizme ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

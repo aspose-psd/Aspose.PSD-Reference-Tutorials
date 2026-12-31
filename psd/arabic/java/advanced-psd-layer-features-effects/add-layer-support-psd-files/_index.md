@@ -68,10 +68,6 @@ url: /ar/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج طبقات PSD وإضافة دعم الطبقات لملفات PSD باستخدام Aspose.PSD Java
 
 ## مقدمة
@@ -203,18 +199,12 @@ System.out.println("PSD Layers have been successfully converted to PNG!");
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-22  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [تصدير PSD إلى PNG وإضافة طبقة عادية جديدة باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [تصدير PSD إلى PNG مع دعم قناع الطبقة في Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [تحويل PSD إلى صورة في Java – تطبيق طبقات الضبط باستخدام Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

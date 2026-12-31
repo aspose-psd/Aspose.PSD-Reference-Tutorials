@@ -73,10 +73,6 @@ url: /ar/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط سطوع صورة باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -222,10 +218,3 @@ rasterImage.save(destName, tiffOptions);
 - [مكتبة معالجة الصور Java: عكس الطبقة باستخدام Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [تحويل الصورة إلى تدرج الرمادي باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/grayscale-image/)
 - [كيفية تدوير الصورة بزاوية محددة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

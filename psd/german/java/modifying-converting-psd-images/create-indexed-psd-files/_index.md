@@ -10,10 +10,6 @@ url: /de/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PSD-Dateien mit Aspose.PSD für Java erstellt
 
 ## Einleitung
@@ -165,10 +161,3 @@ Sie haben gerade **wie man PSD**‑Dateien mit einem indizierten Farbmodus erste
 **Zuletzt aktualisiert:** 2026-03-15  
 **Getestet mit:** Aspose.PSD für Java 24.12 (neueste)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

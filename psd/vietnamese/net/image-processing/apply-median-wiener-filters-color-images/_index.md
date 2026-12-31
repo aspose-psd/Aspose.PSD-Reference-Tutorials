@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Bộ lọc trung vị và Wiener trong ảnh màu với Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 2: Bạn có thể triển khai các khối thử bắt để x
 ### Câu hỏi 5: Làm cách nào để có được giấy phép tạm thời cho Aspose.PSD?
 
  Câu trả lời 5: Bạn có thể nhận được giấy phép tạm thời từ[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 이미지에 그라데이션 효과 추가
 
 ## 소개
@@ -154,9 +150,3 @@ A3: 예, 다음에서 무료 평가판을 다운로드하여 .NET용 Aspose.PSD�
 ### Q5: .NET용 Aspose.PSD를 어디서 구입할 수 있나요?
 
  A5: 다음에서 라이브러리를 구입할 수 있습니다.[.NET 구매 페이지용 Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

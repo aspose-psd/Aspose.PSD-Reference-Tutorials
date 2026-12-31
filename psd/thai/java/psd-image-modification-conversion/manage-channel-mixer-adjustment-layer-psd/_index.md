@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเลเยอร์การปรับ Channel Mixer CMYK ใน PSD – Java
 
 ## คำตอบอย่างรวดเร็ว
@@ -162,10 +158,3 @@ Aspose.PSD for Java เป็นไลบรารีที่ช่วยให
 **อัปเดตล่าสุด:** 2026-03-31  
 **ทดสอบด้วย:** Aspose.PSD for Java เวอร์ชันล่าสุด  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

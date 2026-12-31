@@ -77,10 +77,6 @@ url: /java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjust brightness of an image with Aspose.PSD for Java
 
 ## Introduction
@@ -232,11 +228,3 @@ A: Absolutely. After adjusting brightness, you can call `adjustContrast`, `adjus
 - [Image Processing Java Library: Invert Layer using Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Convert Image to Grayscale Using Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [How to Rotate Image on a Specific Angle with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

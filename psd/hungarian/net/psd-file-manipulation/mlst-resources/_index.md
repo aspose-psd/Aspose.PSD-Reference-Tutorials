@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MLST erőforráskezelés elsajátítása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -92,9 +88,3 @@ A3: A dokumentáció elérhető[itt](https://reference.aspose.com/psd/net/).
 ### 5. kérdés: Hogyan vásárolhatok licencet az Aspose.PSD for .NET számára?
 
  V5: Vásárolhat licencet[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

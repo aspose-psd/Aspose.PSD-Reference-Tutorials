@@ -7,10 +7,6 @@ weight: 10
 url: /tr/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java kullanarak TIFF Dosyalarını Sıkıştırın
 
 ## giriiş
@@ -148,9 +144,3 @@ Aspose.PSD for Java öncelikle PSD dosyalarını yönetir, ancak bu dosyaların 
 ### Gri tonlamalı sıkıştırma görüntü kalitesini nasıl etkiler?
 
 Gri tonlamalı sıkıştırma, görüntüdeki renk sayısını azaltır ve bu da görsel ayrıntıların azalmasına neden olabilir. Ancak belirli görüntü türleri için bu ödünleşim minimum düzeydedir ve dosya boyutunun önemli ölçüde azalmasına neden olabilir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

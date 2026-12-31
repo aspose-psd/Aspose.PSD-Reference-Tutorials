@@ -47,10 +47,6 @@ url: /zh-hant/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 EXIF 區段中加入 Java 圖像中繼資料縮圖
 
 ## 介紹
@@ -150,11 +146,3 @@ A: 如需支援，請前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34
 - [使用 Aspose.PSD for Java 在 PSD 檔案中建立 XMP 中繼資料](/psd/java/image-editing/create-xmp-metadata/)
 - [使用 Aspose.PSD for Java 調整圖像大小 – 繪製形狀與基本圖像操作](/psd/java/basic-image-operations/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

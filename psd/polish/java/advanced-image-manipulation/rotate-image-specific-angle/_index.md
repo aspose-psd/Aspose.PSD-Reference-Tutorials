@@ -75,10 +75,6 @@ url: /pl/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obrócić obraz o określony kąt przy użyciu Aspose.PSD dla Javy
 
 Jeśli potrzebujesz **jak obrócić obraz** programowo w aplikacji Java, Aspose.PSD for Java oferuje czyste, wysokowydajne API, które zajmuje się ciężką pracą. Niezależnie od tego, czy tworzysz edytor zdjęć, generujesz miniatury, czy przygotowujesz zasoby dla usługi internetowej, obracanie obrazu o dokładny stopień jest powszechnym wymaganiem. W tym samouczku przeprowadzimy Cię przez cały proces — od wczytania pliku PSD po zapisanie obróconego wyniku — podkreślając najlepsze praktyki, takie jak buforowanie i obsługa tła.
@@ -216,8 +212,6 @@ A: Tak, odwiedź [forum Aspose.PSD](https://forum.aspose.com/c/psd/34), aby zada
 **Testowano z:** Aspose.PSD for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -227,8 +221,3 @@ image.save(destName, new JpegOptions());
 - [Skalowanie obrazu wysokiej jakości przy użyciu interpolatora bikubicznego w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Zmiana rozmiaru obrazu w Javie — użycie wyliczenia Resize Type w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Rozmycie obrazu w Javie przy użyciu Aspose.PSD – dodaj efekt rozmycia](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

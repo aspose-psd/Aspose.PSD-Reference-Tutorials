@@ -7,10 +7,6 @@ weight: 14
 url: /el/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη πόρων Lspf σε αρχεία PSD χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -188,9 +184,3 @@ try {
 
 ### Μπορώ να αναιρέσω τις αλλαγές που έγιναν στο LspfResource μετά την αποθήκευση του αρχείου;  
 Μόλις αποθηκευτεί το αρχείο, δεν είναι δυνατή η απευθείας αναίρεση των αλλαγών. Ωστόσο, μπορείτε να φορτώσετε ξανά το αρχικό αρχείο και να εφαρμόσετε ξανά τις αλλαγές όπως απαιτείται.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

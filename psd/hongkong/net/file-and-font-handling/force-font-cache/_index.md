@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中強製字體緩存
 
 ## 介紹
@@ -101,9 +97,3 @@ A1：是的，Aspose.PSD for .NET支援各種PSD檔案版本，提供全面的�
 ### Q5：我可以直接購買Aspose.PSD for .NET嗎？
 
  A5：是的，您可以透過以下方式購買 Aspose.PSD for .NET[購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

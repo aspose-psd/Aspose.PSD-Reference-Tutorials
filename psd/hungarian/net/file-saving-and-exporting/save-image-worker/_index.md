@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/file-saving-and-exporting/save-image-worker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Save Image Worker használata az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -111,9 +107,3 @@ V2: A dokumentáció elérhető[itt](https://reference.aspose.com/psd/net/).
 ### 5. kérdés: Vásárolhatok ideiglenes licencet az Aspose.PSD for .NET számára?
 
  V5: Igen, beszerezhet ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

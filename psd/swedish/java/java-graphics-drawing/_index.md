@@ -49,10 +49,6 @@ url: /sv/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar bågar
 
 ## Introduktion
@@ -183,11 +179,3 @@ A: Aktivera bibliotekets loggningsfunktion (`Logger.setLevel(Level.DEBUG)`) för
 - [Rita och spara en rektangel i en PSD med Aspose.PSD för Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Hur man ändrar stroke‑färg i Java med Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Hur man skapar radialgradient‑effekter i Aspose.PSD för Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /th/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก PNG พร้อมแอลฟาและโอเวอร์เลย์จาก PSD ใน Java
 
 หากคุณต้องการ **export PNG with alpha** พร้อมเพิ่มโอเวอร์เลย์สีแบบไดนามิก คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—ตั้งแต่การโหลดไฟล์ PSD, การจัดการเลเยอร์, จนถึงการส่งออก PNG พร้อมความโปร่งใสแบบแอลฟา—โดยใช้ Aspose.PSD for Java. เมื่อเสร็จคุณจะได้รูปแบบที่มั่นคงและนำกลับมาใช้ใหม่สำหรับ **Java image manipulation** ที่สามารถนำไปใส่ในโปรเจกต์ใดก็ได้.
@@ -237,10 +233,3 @@ A: มาสก์จะถูกคงไว้ตราบใดที่เ�
 - [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [ใช้สีโอเวอร์เลย์และตั้งค่าความทึบใน Java ด้วย Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [บันทึก PSD เป็น PNG และใช้ Rendering Drop Shadow ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

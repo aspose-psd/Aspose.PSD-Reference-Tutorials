@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 그림자 효과 렌더링
 
 ## 소개
@@ -118,9 +114,3 @@ A2: 물론이죠! 특정 요구 사항을 충족하고 원하는 시각적 효�
 ### Q5: .NET용 Aspose.PSD에 대한 지원을 받거나 도움을 받으려면 어떻게 해야 합니까?
 
  A5: Aspose.PSD 포럼을 방문하세요.[여기](https://forum.aspose.com/c/psd/34) 지역사회에 참여하고 전문가의 조언을 구합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

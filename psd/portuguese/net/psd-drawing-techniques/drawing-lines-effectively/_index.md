@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desenhando linhas efetivamente em Aspose.PSD para .NET
 
 ## Introdução
@@ -121,9 +117,3 @@ Parabéns! Você aprendeu com sucesso como desenhar linhas de maneira eficaz usa
 ### Q5: Preciso de uma licença temporária para Aspose.PSD para .NET?
 
  A5: Se necessário, você pode obter uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

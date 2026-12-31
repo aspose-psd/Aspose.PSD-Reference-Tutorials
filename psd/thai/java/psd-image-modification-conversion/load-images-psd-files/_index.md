@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง JPEG เป็น PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -174,26 +170,17 @@ Aspose.PSD สำหรับ Java เป็นไลบรารีที่ท
 
 คุณสามารถค้นหาเอกสารที่ครอบคลุมได้จาก [ที่นี่](https://reference.aspose.com/psd/java/).
 
-**คำถามเพิ่มเติม**
+### ฉันสามารถเพิ่ม JPEG มากกว่าหนึ่งไฟล์เป็นเลเยอร์แยกได้หรือไม่?
+แน่นอน. เพียงทำซ้ำขั้นตอนการโหลดและเพิ่มเลเยอร์สำหรับแต่ละภาพ.
 
-**Q: ฉันสามารถเพิ่ม JPEG มากกว่าหนึ่งไฟล์เป็นเลเยอร์แยกได้หรือไม่?**  
-A: แน่นอน. เพียงทำซ้ำขั้นตอนการโหลดและเพิ่มเลเยอร์สำหรับแต่ละภาพ.
+### ไลบรารีจะรักษา metadata ของ JPEG ไว้เมื่อแปลงหรือไม่?
+ข้อมูล EXIF พื้นฐานจะถูกเก็บไว้, แต่ metadata เฉพาะของ Photoshop ขั้นสูงอาจต้องจัดการด้วยตนเอง.
 
-**Q: ไลบรารีจะรักษา metadata ของ JPEG ไว้เมื่อแปลงหรือไม่?**  
-A: ข้อมูล EXIF พื้นฐานจะถูกเก็บไว้, แต่ metadata เฉพาะของ Photoshop ขั้นสูงอาจต้องจัดการด้วยตนเอง.
-
-**Q: มีวิธีตั้งค่าความทึบของเลเยอร์โดยโปรแกรมได้หรือไม่?**  
-A: มี, หลังจากสร้าง `Layer` คุณสามารถปรับ `layer.setOpacity(float opacity)` โดยที่ `opacity` อยู่ระหว่าง 0‑1.
+### มีวิธีตั้งค่าความทึบของเลเยอร์โดยโปรแกรมได้หรือไม่?
+มี, หลังจากสร้าง `Layer` คุณสามารถปรับ `layer.setOpacity(float opacity)` โดยที่ `opacity` อยู่ระหว่าง 0‑1.
 
 ---
 
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบกับ:** Aspose.PSD 24.11 สำหรับ Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

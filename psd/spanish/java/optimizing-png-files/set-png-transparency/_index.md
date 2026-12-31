@@ -9,10 +9,6 @@ url: /es/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD a PNG y establecer transparencia en Aspose.PSD para Java
 
 ## Introducción
@@ -116,29 +112,21 @@ Puedes visitar el [Foro de Soporte de Aspose](https://forum.aspose.com/c/psd/34)
 ### ¿Puedo establecer varios colores transparentes?
 Actualmente, la biblioteca permite establecer un color transparente por imagen PNG. Sin embargo, puedes manipular varias capas en el archivo PSD antes de exportar si es necesario.
 
-## Preguntas frecuentes
-**P: ¿Aspose.PSD soporta Java 17?**  
-R: Sí, la biblioteca es compatible con Java 8 y versiones posteriores, incluido Java 17.
+### ¿Aspose.PSD soporta Java 17?
+Sí, la biblioteca es compatible con Java 8 y versiones posteriores, incluido Java 17.
 
-**P: ¿Puedo procesar por lotes varios archivos PSD a PNG?**  
-R: Absolutamente. Envuelve el código en un bucle y cambia el nombre del archivo en cada iteración.
+### ¿Puedo procesar por lotes varios archivos PSD a PNG?
+Absolutamente. Envuelve el código en un bucle y cambia el nombre del archivo en cada iteración.
 
-**P: ¿Se mantiene la configuración del color transparente cuando edito posteriormente el PNG?**  
-R: La transparencia se convierte en parte de los datos de píxeles del PNG, por lo que cualquier editor de imágenes estándar la preservará.
+### ¿Se mantiene la configuración del color transparente cuando edito posteriormente el PNG?
+La transparencia se convierte en parte de los datos de píxeles del PNG, por lo que cualquier editor de imágenes estándar la preservará.
 
-**P: ¿Qué pasa si mi PSD contiene capas con diferentes opacidades?**  
-R: La biblioteca aplana las capas durante la conversión; puedes ajustar la opacidad de las capas antes de guardar si es necesario.
+### ¿Qué pasa si mi PSD contiene capas con diferentes opacidades?
+La biblioteca aplana las capas durante la conversión; puedes ajustar la opacidad de las capas antes de guardar si es necesario.
 
-**P: ¿Necesito llamar a `dispose()` en los objetos de imagen?**  
-R: Sí, llamar a `psdImage.dispose()` y `pngImage.dispose()` libera recursos nativos, lo cual es especialmente importante en aplicaciones de larga duración.
+### ¿Necesito llamar a `dispose()` en los objetos de imagen?
+Sí, llamar a `psdImage.dispose()` y `pngImage.dispose()` libera recursos nativos, lo cual es especialmente importante en aplicaciones de larga duración.
 
 **Última actualización:** 2026-03-18  
 **Probado con:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

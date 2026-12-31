@@ -48,10 +48,6 @@ url: /cs/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java tutoriál zpracování obrazu: kreslení plátna a přidání podpisu v Javě
 
 ## Úvod
@@ -157,9 +153,9 @@ Postupným sledováním těchto kroků jste se naučili, **jak kreslit plátno o
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-29  
+**Testováno s:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
@@ -206,10 +202,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

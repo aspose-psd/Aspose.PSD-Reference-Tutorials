@@ -49,10 +49,6 @@ url: /pt/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar miniatura EXIF em Java com Aspose.PSD
 
 ## Introdução
@@ -167,19 +163,12 @@ A: Sim, você pode percorrer arquivos em um diretório, aplicando a mesma lógic
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-09-28  
+**Testado com:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 
 - [Auto Correção da Orientação da Imagem JPEG em Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Criar metadados XMP em arquivos PSD usando Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Redimensionar imagem com Aspose.PSD for Java – Desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

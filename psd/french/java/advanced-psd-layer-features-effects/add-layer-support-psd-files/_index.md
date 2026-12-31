@@ -73,10 +73,6 @@ url: /fr/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire les calques PSD et ajouter la prise en charge des calques pour les fichiers PSD avec Aspose.PSD Java
 
 ## Introduction
@@ -218,9 +214,3 @@ Vous avez maintenant appris comment **extraire les calques PSD**, activer la pri
 - [Exporter le PSD en PNG et ajouter un nouveau calque régulier avec Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Exporter le PSD en PNG avec prise en charge du masque de calque en Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Convertir le PSD en image en Java – appliquer des calques d'ajustement avec Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

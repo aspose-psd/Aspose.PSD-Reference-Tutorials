@@ -69,10 +69,6 @@ schemas:
     answer: You can find comprehensive documentation for Aspose.PSD [here](https://reference.aspose.com/psd/java/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Inner Shadow PSD Layer Effect in Java
 
 ## Introduction
@@ -213,15 +209,8 @@ You’ve now seen how to **add inner shadow PSD** and **apply PSD layer effect**
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Save PSD as PNG and Apply Rendering Drop Shadow in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Add Pattern Overlay Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [How to Apply Gradient Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

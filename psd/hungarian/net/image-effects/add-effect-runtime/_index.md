@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatások hozzáadása futás közben az Aspose.PSD for .NET-hez
 
 ## Bevezetés
@@ -102,9 +98,3 @@ A2: Abszolút! Több effektust is láncolhat egy rétegen, így összetett vizu�
 ### 5. kérdés: Hol találhatok további támogatást és közösségi megbeszéléseket?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) támogatásért és megbeszélésekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

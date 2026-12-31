@@ -74,10 +74,6 @@ url: /ko/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 특정 각도에서 이미지 회전하는 방법
 
 Java 애플리케이션에서 프로그래밍 방식으로 **이미지 회전 방법**이 필요하다면, Aspose.PSD for Java는 무거운 작업을 처리해 주는 깔끔하고 고성능 API를 제공합니다. 사진 편집기 구축, 썸네일 생성, 웹 서비스용 자산 준비 등 정확한 각도로 이미지를 회전하는 것은 흔한 요구 사항입니다. 이 튜토리얼에서는 PSD 파일을 로드하고 회전된 결과를 저장하는 전체 과정을 단계별로 살펴보면서 캐싱 및 배경 처리와 같은 모범 사례도 강조합니다.
@@ -217,8 +213,6 @@ A: 예, 질문을 하고 경험을 공유하려면 [Aspose.PSD 포럼](https://f
 **테스트 환경:** Aspose.PSD for Java 24.11 (작성 시 최신)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -228,8 +222,3 @@ image.save(destName, new JpegOptions());
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java에서 Resize Type 열거형을 사용한 이미지 크기 조정 Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD로 Java 이미지 흐리게 하기 – 블러 효과 추가](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

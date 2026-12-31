@@ -10,14 +10,6 @@ url: /id/java/optimizing-png-files/
 weight: 20
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres File PNG dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -119,10 +111,3 @@ J: Ya, lisensi Aspose.PSD yang valid diperlukan untuk penyebaran komersial. Vers
 **Terakhir Diperbarui:** 2026-03-15  
 **Diuji Dengan:** Aspose.PSD 2026.1 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

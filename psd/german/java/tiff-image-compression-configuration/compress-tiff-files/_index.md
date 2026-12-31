@@ -7,10 +7,6 @@ weight: 10
 url: /de/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimieren Sie TIFF-Dateien mit Aspose.PSD für Java
 
 ## Einführung
@@ -148,9 +144,3 @@ Aspose.PSD für Java verarbeitet hauptsächlich PSD-Dateien, bietet aber umfasse
 ### Wie wirkt sich die Graustufenkomprimierung auf die Bildqualität aus?
 
 Bei der Graustufenkomprimierung wird die Anzahl der Farben im Bild reduziert, was zu einer Verringerung der visuellen Details führen kann. Bei bestimmten Bildtypen ist dieser Kompromiss jedoch minimal und kann zu einer erheblichen Reduzierung der Dateigröße führen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD Dosyalarında Pozlama Ayar Katmanını Oluşturma - Java
 
 ## Giriş
@@ -164,26 +160,17 @@ Evet, ücretsiz bir deneme mevcuttur. Bunu [buradan](https://releases.aspose.com
 
 Destek için [Aspose destek forumunu](https://forum.aspose.com/c/psd/34) ziyaret edebilir, sorular sorabilir ve topluluktan yardım alabilirsiniz.
 
-**Ek Sorular**
+### Birden fazla PSD dosyasını toplu‑işlem yapabilir miyim?
+Kesinlikle. Yükleme, düzenleme ve kaydetme mantığını, dosya yolu listesi üzerinde dönen bir döngüye sarın.
 
-**S: Birden fazla PSD dosyasını toplu‑işlem yapabilir miyim?**  
-C: Kesinlikle. Yükleme, düzenleme ve kaydetme mantığını, dosya yolu listesi üzerinde dönen bir döngüye sarın.
+### Yeni bir pozlama katmanı eklediğimde kütüphane katman hiyerarşisini korur mu?
+Evet. Yeni katman mevcut katmanların üzerine eklenir ve orijinal hiyerarşi korunur.
 
-**S: Yeni bir pozlama katmanı eklediğimde kütüphane katman hiyerarşisini korur mu?**  
-C: Evet. Yeni katman mevcut katmanların üzerine eklenir ve orijinal hiyerarşi korunur.
-
-**S: PNG dışında hangi görüntü formatlarına dışa aktarabilirim?**  
-C: Aspose.PSD, ilgili `*Options` sınıfları aracılığıyla JPEG, BMP, TIFF ve birkaç başka formatı destekler.
+### PNG dışında hangi görüntü formatlarına dışa aktarabilirim?
+Aspose.PSD, ilgili `*Options` sınıfları aracılığıyla JPEG, BMP, TIFF ve birkaç başka formatı destekler.
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-04-05  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.10  
+**Yazar:** Aspose  

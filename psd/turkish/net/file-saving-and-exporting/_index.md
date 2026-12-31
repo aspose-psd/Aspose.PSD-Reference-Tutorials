@@ -7,10 +7,6 @@ weight: 23
 url: /tr/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya Kaydetme ve Dışa Aktarma
 
 ## giriiş
@@ -38,9 +34,3 @@ Aspose.PSD for .NET kullanarak görüntüleri diske nasıl kaydedeceğinizi öğ
 Aspose.PSD for .NET'in gücünü keşfedin ve görüntüleri bir akışa zahmetsizce nasıl kaydedeceğinizi öğrenin. Sorunsuz entegrasyon için adım adım kılavuzumuzu izleyin.
 ### [Aspose.PSD for .NET'te Save Image Worker ile çalışma](./save-image-worker/)
 Kesinti yönetimiyle kusursuz görüntü formatı dönüşümü için Aspose.PSD for .NET'in Save Image Worker'ını kullanmayı öğrenin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

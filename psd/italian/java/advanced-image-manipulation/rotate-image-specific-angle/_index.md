@@ -75,10 +75,6 @@ url: /it/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ruotare un'immagine di un angolo specifico con Aspose.PSD per Java
 
 Se hai bisogno di **come ruotare l'immagine** programmaticamente in un'applicazione Java, Aspose.PSD per Java offre un'API pulita e ad alte prestazioni che si occupa del lavoro pesante. Che tu stia creando un editor fotografico, generando miniature o preparando risorse per un servizio web, ruotare un'immagine di un angolo preciso è una necessità comune. In questo tutorial percorreremo l'intero processo—from loading a PSD file to saving the rotated result—while highlighting best practices such as caching and background handling.
@@ -214,11 +210,9 @@ A: Sì, visita il [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) per fare
 
 ---
 
-**Last Updated:** 2026-05-19  
+**Ultimo aggiornamento:** 2026-05-19  
 **Testato con:** Aspose.PSD per Java 24.11 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ```java
 image.save(destName, new JpegOptions());
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Ridimensionamento di immagini ad alta qualità con Bicubic Resampler in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Ridimensiona immagine Java - Utilizzando l'enumerazione Resize Type in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Sfoca immagine Java con Aspose.PSD – Aggiungi effetto blur](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

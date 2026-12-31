@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízjel hozzáadása PSD fájlokhoz az Aspose.PSD for Java-val
 
 ## Bevezetés
@@ -154,13 +150,6 @@ Most már megtanulta, hogyan **hozzon létre képi vízjelet** egy PSD fájlban 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose  

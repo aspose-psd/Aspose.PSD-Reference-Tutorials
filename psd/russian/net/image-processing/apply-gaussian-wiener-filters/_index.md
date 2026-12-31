@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение фильтров Гаусса и Винера в Aspose.PSD для .NET
 
 ## Введение
@@ -116,10 +112,3 @@ A2: Размер радиуса определяет область, над ко
 ### Вопрос 5: Доступна ли бесплатная пробная версия Aspose.PSD?
 
  О5: Да, вы можете изучить возможности Aspose.PSD, загрузив[бесплатная пробная версия](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

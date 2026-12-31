@@ -12,10 +12,6 @@ keywords:
 - Aspose.PSD Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Highlight Sheet Color in PSD Files using Aspose.PSD Java
 
 ## Introduction
@@ -148,10 +144,3 @@ A: Absolutely. Loop through `im.getLayers()` and call `setSheetColorHighlight()`
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

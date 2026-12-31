@@ -7,12 +7,7 @@ weight: 25
 url: /ja/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像効果
-
 
 ## 導入
 
@@ -32,7 +27,6 @@ Aspose.PSD for .NETを使用して魅力的なドロップシャドウ効果を�
 
 スキルの向上を目指す開発者でも、ビジュアルにさらなる魅力を加えたいデザイナーでも、Aspose.PSD for .NET チュートリアルは、画像効果を習得するための入門編です。ダイナミック画像処理の力を活用して、プロジェクトに飛び込み、探求し、変革しましょう。
 
-
 ## 画像効果のチュートリアル
 ### [Aspose.PSD for .NET で実行時に効果を追加する](./add-effect-runtime/)
 Aspose.PSD for .NET を使用して動的な画像強化を試してみましょう。実行時に簡単に効果を追加できます。
@@ -40,9 +34,3 @@ Aspose.PSD for .NET を使用して動的な画像強化を試してみましょ
 オーバーレイ カラー効果に関するチュートリアルで、Aspose.PSD for .NET の魔法を体験してください。画像処理スキルを簡単に向上できます。
 ### [Aspose.PSD for .NET でドロップ シャドウ効果をレンダリングする](./render-drop-shadow/)
 このチュートリアルでは、Aspose.PSD for .NET のパワーを探求し、魅力的なドロップ シャドウ効果をレンダリングする技術を習得します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

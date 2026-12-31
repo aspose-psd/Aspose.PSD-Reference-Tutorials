@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till strokeeffekter till lager i Aspose.PSD för .NET
 
 ## Introduktion
@@ -115,9 +111,3 @@ S4: Ja, du kan loopa igenom flera PSD-filer och tillämpa streckeffekten med ett
 ### F5: Kan jag använda testversionen innan jag köper Aspose.PSD?
 
  A5: Visst! Ta tag i[gratis provperiod](https://releases.aspose.com/) för att utforska Aspose.PSD:s möjligheter innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

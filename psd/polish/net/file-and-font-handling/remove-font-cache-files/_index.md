@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie plików pamięci podręcznej czcionek w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -99,9 +95,3 @@ O2: O ile to możliwe, zaleca się usunięcie plików pamięci podręcznej czcio
 ### P5: Czy mogę kupić Aspose.PSD dla .NET?
 
  A5: Oczywiście! Odwiedzać[Tutaj](https://purchase.aspose.com/buy) aby poznać opcje zakupu Aspose.PSD dla .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไทม์ไลน์รูปภาพ PSD ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -86,9 +82,3 @@ Console.WriteLine("SupportOfPsdImageTimelineProperty executed successfully");
 ### Q5: ต้องการความช่วยเหลือหรือมีคำถาม?
 
  A5: เยี่ยมชมฟอรัมชุมชน Aspose.PSD[ที่นี่](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

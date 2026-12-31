@@ -68,10 +68,6 @@ url: /pl/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wypełnienie gradientem w Java przy użyciu Aspose.PSD dla Java
 
 ## Wprowadzenie
@@ -195,7 +191,7 @@ Szczegółowe instrukcje znajdziesz w [Add Stroke Layer Color in Aspose.PSD for 
 **P:** Czy można przekonwertować końcowy PSD na inne formaty?  
 **O:** Aspose.PSD obsługuje eksport do PNG, JPEG, BMP, GIF i TIFF, umożliwiając generowanie gotowych do sieci zasobów bezpośrednio z edytowanego PSD.
 
-**Last Updated:** 2026-11-04  
+**Ostatnia aktualizacja:** 2026-11-04  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose
 
@@ -204,11 +200,3 @@ Szczegółowe instrukcje znajdziesz w [Add Stroke Layer Color in Aspose.PSD for 
 - [Utwórz wypełnienie gradientem PSD w Java przy użyciu Aspose.PSD – Dodaj warstwę wypełnienia gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Jak dodać wypełnienie: Dodaj warstwę wypełnienia kolorem do plików PSD przy użyciu Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Jak dodać cień w PSD przy użyciu Java – Zaawansowane efekty warstw](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /hi/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD से PNG को अल्फा और ओवरले के साथ निर्यात कैसे करें Java में
 
 यदि आपको **export PNG with alpha** करने की आवश्यकता है जबकि एक डायनेमिक रंग ओवरले जोड़ रहे हैं, तो आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम पूरी प्रक्रिया को चरणबद्ध रूप से देखेंगे—PSD फ़ाइल को लोड करने से, उसकी लेयर्स को संशोधित करने से, और अल्फा ट्रांसपेरेंसी के साथ PNG निर्यात करने तक—Aspose.PSD for Java का उपयोग करके। अंत तक आपके पास **Java image manipulation** के लिए एक ठोस, पुन: उपयोग योग्य पैटर्न होगा जिसे आप किसी भी प्रोजेक्ट में डाल सकते हैं।
@@ -225,19 +221,12 @@ A: मास्क को संरक्षित किया जाता ह
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-11-04  
+**परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java का उपयोग करके लेयर इफ़ेक्ट्स के साथ PSD को PNG में निर्यात करें](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD के साथ Java में रंग ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java में PSD को PNG के रूप में सहेजें और रेंडरिंग ड्रॉप शैडो लागू करें](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /el/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση psd ως png και εφαρμογή σκιάς απόδοσης σε Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -242,10 +238,3 @@ A: Δημοσιεύστε την ερώτησή σας στο [Aspose.PSD forum]
 - [Μετατροπή PSD σε PNG με Επικάλυψη Χρώματος – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Πώς να Προσθέσετε Σκιά σε PSD Χρησιμοποιώντας Java – Προηγμένα Εφέ Επιπέδων](/psd/java/advanced-psd-layer-features-effects/)
 - [Πώς να Μετατρέψετε PSD σε Μορφές Raster Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

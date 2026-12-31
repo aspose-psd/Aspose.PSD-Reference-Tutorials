@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατασκευάζοντας ορθογώνια στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -100,9 +96,3 @@ A4: Η χρήση 32 Bpp επιτρέπει πιο πλούσια χρωματι
 ### Ε5: Υπάρχει διαθέσιμη δωρεάν δοκιμή για το Aspose.PSD;
 
  A5: Ναι, μπορείτε να εξερευνήσετε το Aspose.PSD με μια δωρεάν δοκιμή. Κατεβάστε το[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

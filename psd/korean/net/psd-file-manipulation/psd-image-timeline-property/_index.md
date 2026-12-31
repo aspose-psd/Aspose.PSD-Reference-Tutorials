@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 PSD 이미지 타임라인 속성
 
 ## 소개
@@ -91,9 +87,3 @@ A1: 예, .NET용 Aspose.PSD는 다양한 .NET 프레임워크와 호환되므로
 ### Q5: .NET용 Aspose.PSD에 대한 자세한 설명서는 어디에서 찾을 수 있습니까?
 
  A5: 포괄적인 문서 살펴보기[여기](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

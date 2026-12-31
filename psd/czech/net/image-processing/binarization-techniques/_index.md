@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizační techniky v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -110,9 +106,3 @@ Odpověď 3: Ukládání do mezipaměti zlepšuje výkon ukládáním obrazovýc
 ### Q5: Je k dispozici zkušební verze pro Aspose.PSD?
 
  A5: Ano, máte přístup k[zkušební verze zdarma](https://releases.aspose.com/) prozkoumání funkcí Aspose.PSD před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

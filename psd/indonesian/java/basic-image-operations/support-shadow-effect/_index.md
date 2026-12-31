@@ -56,10 +56,6 @@ url: /id/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Warna Bayangan Java dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -202,15 +198,8 @@ A: Bergabunglah dengan forum komunitas [di sini](https://forum.aspose.com/c/psd/
 **Diuji Dengan:** Aspose.PSD for Java 24.10  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Manipulasi Gambar Java - Tambahkan Efek pada Runtime dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Simpan PSD sebagai PNG dan Terapkan Rendering Drop Shadow di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Blur Gambar Java dengan Aspose.PSD – Tambahkan Efek Blur](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

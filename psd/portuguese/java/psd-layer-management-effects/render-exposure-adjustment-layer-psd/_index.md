@@ -14,10 +14,6 @@ url: /pt/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar Camada de Ajuste de Exposição em Arquivos PSD - Java
 
 ## Introdução
@@ -162,26 +158,17 @@ Sim, há uma avaliação gratuita disponível. Você pode baixá‑la [aqui](htt
 
 Para suporte, você pode visitar o [fórum de suporte da Aspose](https://forum.aspose.com/c/psd/34) onde pode fazer perguntas e obter ajuda da comunidade.
 
-**Perguntas Adicionais**
+### Posso processar em lote vários arquivos PSD?
+Absolutamente. Envolva a lógica de carregamento, edição e salvamento dentro de um loop que itere sobre uma lista de caminhos de arquivos.
 
-**Q: Posso processar em lote vários arquivos PSD?**  
-A: Absolutamente. Envolva a lógica de carregamento, edição e salvamento dentro de um loop que itere sobre uma lista de caminhos de arquivos.
+### A biblioteca preserva a hierarquia de camadas ao adicionar uma nova camada de exposição?
+Sim. A nova camada é adicionada acima das camadas existentes, mantendo a hierarquia original.
 
-**Q: A biblioteca preserva a hierarquia de camadas ao adicionar uma nova camada de exposição?**  
-A: Sim. A nova camada é adicionada acima das camadas existentes, mantendo a hierarquia original.
-
-**Q: Em quais formatos de imagem posso exportar além de PNG?**  
-A: Aspose.PSD suporta JPEG, BMP, TIFF e vários outros formatos através das classes correspondentes `*Options` classes.
+### Em quais formatos de imagem posso exportar além de PNG?
+Aspose.PSD suporta JPEG, BMP, TIFF e vários outros formatos através das classes correspondentes `*Options` classes.
 
 ---
 
 **Última atualização:** 2026-04-05  
 **Testado com:** Aspose.PSD for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

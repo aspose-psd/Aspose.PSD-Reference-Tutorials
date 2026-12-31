@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 이진화 기술
 
 ## 소개
@@ -110,9 +106,3 @@ A3: 캐싱은 이미지 데이터를 메모리에 저장하여 반복적인 로�
 ### Q5: Aspose.PSD에 사용할 수 있는 평가판이 있습니까?
 
  A5: 예, 액세스할 수 있습니다.[무료 평가판](https://releases.aspose.com/)구매하기 전에 Aspose.PSD의 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

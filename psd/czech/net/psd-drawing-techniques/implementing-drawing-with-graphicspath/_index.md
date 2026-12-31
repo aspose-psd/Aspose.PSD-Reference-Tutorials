@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace kreslení pomocí GraphicsPath v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -108,9 +104,3 @@ Odpověď 4: Ano, Aspose.PSD for .NET poskytuje funkce pro práci s vrstvami v s
 ### Q5: Kde najdu dokumentaci k Aspose.PSD pro .NET?
 
  A5: Dokumentace je k dispozici[zde](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

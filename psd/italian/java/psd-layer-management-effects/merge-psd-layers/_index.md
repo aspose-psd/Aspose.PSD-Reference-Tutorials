@@ -16,10 +16,6 @@ url: /it/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta PSD in PNG e Unisci i Livelli usando Aspose.PSD per Java
 
 ## Introduzione
@@ -130,10 +126,3 @@ A: Sì – istanzia `TiffOptions` e chiama `psdImage.save("output.tiff", tiffOpt
 **Ultimo Aggiornamento:** 2026-04-05  
 **Testato Con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

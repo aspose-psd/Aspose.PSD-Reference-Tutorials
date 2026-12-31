@@ -55,10 +55,6 @@ url: /th/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข PSD: ปรับขอบเขตของเลเยอร์ข้อความใน Java
 
 ## บทนำ
@@ -211,10 +207,3 @@ A: มี! ดาวน์โหลดเวอร์ชันทดลองฟ
 - [วิธีแก้ไขเลเยอร์ข้อความ PSD ด้วย Aspose.PSD for Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [เพิ่มเลเยอร์ข้อความใน Runtime ในไฟล์ PSD ด้วย Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [เรนเดอร์เลเยอร์ข้อความที่หมุนในไฟล์ PSD ด้วย Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

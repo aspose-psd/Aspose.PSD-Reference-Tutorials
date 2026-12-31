@@ -72,10 +72,6 @@ url: /th/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก psd เป็น png – แทนที่ฟอนต์ที่หายไปใน Java
 
 ## บทนำ
@@ -213,10 +209,3 @@ A: The community forum is a great place to ask questions: [Aspose.PSD forum](htt
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

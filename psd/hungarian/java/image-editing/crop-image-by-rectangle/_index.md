@@ -7,10 +7,6 @@ weight: 15
 url: /hu/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép levágása téglalappal az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -111,9 +107,3 @@ Ebben az oktatóanyagban végigvezettük a kép téglalap alakú kivágásának 
 ### 5. kérdés: Melyek a támogatott képformátumok a kivágáshoz az Aspose.PSD for Java programban?
 
 5. válasz: Az Aspose.PSD for Java különféle képformátumokat támogat, beleértve a PSD-t, PNG-t, JPEG-et stb.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

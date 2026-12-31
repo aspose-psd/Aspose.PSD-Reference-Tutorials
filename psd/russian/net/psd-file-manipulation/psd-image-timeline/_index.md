@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка временной шкалы PSD-изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -86,9 +82,3 @@ Console.WriteLine("SupportOfPsdImageTimelineProperty executed successfully");
 ### В5: Нужна помощь или есть вопросы?
 
  A5: Посетите форум сообщества Aspose.PSD.[здесь](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

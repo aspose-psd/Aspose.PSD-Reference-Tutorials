@@ -7,12 +7,7 @@ weight: 25
 url: /cs/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrazové efekty
-
 
 ## Zavedení
 
@@ -32,7 +27,6 @@ Vydejte se na kouzelnou cestu s Aspose.PSD pro .NET, kterou vás provedeme[přek
 
 Ať už jste vývojář, který se snaží vylepšit své dovednosti, nebo návrhář, který chce dodat svým vizuálům extra šmrnc, naše výukové programy Aspose.PSD pro .NET] jsou vaší bránou k zvládnutí obrazových efektů. Ponořte se, prozkoumejte a transformujte své projekty pomocí síly dynamického zpracování obrazu.
 
-
 ## Výukové programy obrazových efektů
 ### [Přidávání efektů za běhu v Aspose.PSD pro .NET](./add-effect-runtime/)
 Prozkoumejte vylepšení dynamického obrazu pomocí Aspose.PSD pro .NET. Snadno přidávejte efekty za běhu.
@@ -40,9 +34,3 @@ Prozkoumejte vylepšení dynamického obrazu pomocí Aspose.PSD pro .NET. Snadno
 Prozkoumejte kouzlo Aspose.PSD pro .NET s naším výukovým programem o překrývání barevných efektů. Zvyšte svou hru zpracování obrazu bez námahy.
 ### [Vykreslování efektu vrženého stínu v Aspose.PSD pro .NET](./render-drop-shadow/)
 Prozkoumejte sílu Aspose.PSD pro .NET v tomto tutoriálu a ovládněte umění vykreslování úchvatných efektů vrženého stínu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

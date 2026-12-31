@@ -10,10 +10,6 @@ url: /it/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica la Modalità di Fusione del Livello nell'Effetto Sovrapposizione Gradiente
 
 ## Introduzione
@@ -132,13 +128,6 @@ Ora hai imparato come **change layer blend mode** e **add gradient overlay effec
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-03-07  
+**Testato con:** Aspose.PSD for Java 24.12  
+**Autore:** Aspose  

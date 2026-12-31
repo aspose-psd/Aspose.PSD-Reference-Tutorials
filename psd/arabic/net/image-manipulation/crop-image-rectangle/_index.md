@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصور حسب المستطيل في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -116,9 +112,3 @@ A3: تم تصميم Aspose.PSD لـ .NET للتعامل مع الصور ذات �
 ### س5: أين يمكنني العثور على دعم أو مساعدة إضافية؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34)للتواصل مع المجتمع وطلب الدعم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

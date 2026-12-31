@@ -49,10 +49,6 @@ url: /hi/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को BMP में कैसे बदलें और Java के साथ ड्रॉ करें
 
 ## परिचय
@@ -152,9 +148,3 @@ A: समुदाय समर्थन, टिप्स, और अतिर�
 - [Aspose.PSD for Java में रेडियल ग्रेडिएंट इफ़ेक्ट्स कैसे बनाएं](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java का उपयोग करके PSD में रेक्टैंगल ड्रॉ और सेव करें](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मैट्स में कैसे बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

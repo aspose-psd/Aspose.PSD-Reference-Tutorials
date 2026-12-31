@@ -7,10 +7,6 @@ weight: 10
 url: /ko/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.PSD를 사용하여 TIFF 파일 압축
 
 ## 소개
@@ -148,9 +144,3 @@ Java용 Aspose.PSD는 주로 PSD 파일을 처리하지만 이러한 파일을 T
 ### 그레이스케일 압축은 이미지 품질에 어떤 영향을 줍니까?
 
 회색조 압축은 이미지의 색상 수를 줄여 시각적 세부 묘사를 감소시킬 수 있습니다. 그러나 특정 유형의 이미지에서는 이러한 절충이 최소화되어 파일 크기가 크게 줄어들 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

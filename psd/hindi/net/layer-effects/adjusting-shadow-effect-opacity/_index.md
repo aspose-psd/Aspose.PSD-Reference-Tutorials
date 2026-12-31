@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में छाया प्रभाव अपारदर्शिता समायोजित करना
 
 ## परिचय
@@ -111,9 +107,3 @@ A4: हां, .NET के लिए Aspose.PSD .NET फ्रेमवर्क
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD हेतु सामुदायिक समर्थन कहां पा सकता हूं?
 
  A5: पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34) सामुदायिक समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

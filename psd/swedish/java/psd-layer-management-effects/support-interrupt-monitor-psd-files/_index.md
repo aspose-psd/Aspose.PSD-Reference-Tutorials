@@ -7,10 +7,6 @@ weight: 24
 url: /sv/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för Interrupt Monitor i PSD-filer - Java
 
 ## Introduktion
@@ -133,9 +129,3 @@ Medan exemplet fokuserar på konvertering av PSD till PNG, kan Interrupt Monitor
 ### Finns det några prestandakonsekvenser av att använda Interrupt Monitor?
 
  Prestandan för att använda avbrottsmonitorn är i allmänhet minimal. Men frekvensen av avbrottskontroller inom`SaveImageWorker` kan påverka prestandan. Det är viktigt att hitta en balans mellan lyhördhet och effektivitet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

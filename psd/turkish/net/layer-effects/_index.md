@@ -7,10 +7,6 @@ weight: 29
 url: /tr/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katman Efektleri
 
 ## giriiş
@@ -23,7 +19,7 @@ ile kontur efektlerinde ustalaşarak resimlerinize profesyonel bir dokunuş kat�
 
 ## [Düz Renkle Kontur Katmanı Ekleme](./adding-stroke-layer-solid-color/)
 
-Aspose.PSD](./aspose-psd/) kullanarak düz renklerle kontur katmanları eklemeyi öğrenirken .NET görüntü işlemenin derinliklerine dalın. Her vuruşla becerilerinizi zenginleştiren bu adım adım kılavuzla tasarım oyununuzu geliştirin. Yaratıcı olasılıkları parmaklarınızın ucuna getirin.
+Aspose.PSD kullanarak düz renklerle kontur katmanları eklemeyi öğrenirken .NET görüntü işlemenin derinliklerine dalın. Her vuruşla becerilerinizi zenginleştiren bu adım adım kılavuzla tasarım oyununuzu geliştirin. Yaratıcı olasılıkları parmaklarınızın ucuna getirin.
 
 ## [Degrade ile Kontur Katmanı Ekleme](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Aspose.PSD for .NET ile görsellerinizi geliştirin! Gölge efektlerini adım ad
 Bu kapsamlı eğitimle Aspose.PSD for .NET'te gölge efekti opaklığını nasıl ayarlayacağınızı öğrenin.
 ### [Aspose.PSD for .NET'te Karışım Modlarıyla Çalışmak](./working-with-blend-modes/)
 Aspose.PSD for .NET'te karışım modlarının gücünü keşfedin. Bu eğitim, adım adım örneklerle çeşitli karışım modlarının uygulanmasında size yol gösterir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

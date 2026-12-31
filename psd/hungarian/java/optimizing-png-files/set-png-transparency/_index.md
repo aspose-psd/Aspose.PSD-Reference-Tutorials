@@ -9,10 +9,6 @@ url: /hu/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása PNG-re és átlátszóság beállítása az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -116,31 +112,23 @@ Látogass el az [Aspose Support Forum](https://forum.aspose.com/c/psd/34) oldalr
 ### Beállíthatok több átlátszó színt?
 Jelenleg a könyvtár egyetlen átlátszó színt enged beállítani PNG képenként. Azonban a PSD fájlban különböző rétegeket manipulálhatsz exportálás előtt, ha szükséges.
 
-## Gyakran Ismételt Kérdések
-**Q: Támogatja az Aspose.PSD a Java 17-et?**  
-A: Igen, a könyvtár kompatibilis a Java 8 és újabb verziókkal, beleértve a Java 17-et.
+### Támogatja az Aspose.PSD a Java 17-et?
+Igen, a könyvtár kompatibilis a Java 8 és újabb verziókkal, beleértve a Java 17-et.
 
-**Q: Kötegelt feldolgozással több PSD fájlt konvertálhatok PNG-re?**  
-A: Természetesen. A kódot egy ciklusba helyezve, minden iterációban megváltoztatva a fájlnevet.
+### Kötegelt feldolgozással több PSD fájlt konvertálhatok PNG-re?
+Természetesen. A kódot egy ciklusba helyezve, minden iterációban megváltoztatva a fájlnevet.
 
-**Q: Megmarad a beállított átlátszó szín, ha később szerkesztem a PNG-t?**  
-A: Az átlátszóság a PNG pixeladatai részévé válik, így bármely szabványos képszerkesztő megőrzi azt.
+### Megmarad a beállított átlátszó szín, ha később szerkesztem a PNG-t?
+Az átlátszóság a PNG pixeladatai részévé válik, így bármely szabványos képszerkesztő megőrzi azt.
 
-**Q: Mi van, ha a PSD-m különböző átlátszóságú rétegeket tartalmaz?**  
-A: A könyvtár a konvertálás során laposítja a rétegeket; szükség esetén a mentés előtt módosíthatod a rétegek átlátszóságát.
+### Mi van, ha a PSD-m különböző átlátszóságú rétegeket tartalmaz?
+A könyvtár a konvertálás során laposítja a rétegeket; szükség esetén a mentés előtt módosíthatod a rétegek átlátszóságát.
 
-**Q: Hívnom kell a `dispose()`-t a képobjektumokon?**  
-A: Igen, a `psdImage.dispose()` és a `pngImage.dispose()` hívása felszabadítja a natív erőforrásokat, ami különösen fontos hosszú ideig futó alkalmazásoknál.
+### Hívnom kell a `dispose()`-t a képobjektumokon?
+Igen, a `psdImage.dispose()` és a `pngImage.dispose()` hívása felszabadítja a natív erőforrásokat, ami különösen fontos hosszú ideig futó alkalmazásoknál.
 
 ---
 
 **Utoljára frissítve:** 2026-03-18  
 **Tesztelve:** Aspose.PSD for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

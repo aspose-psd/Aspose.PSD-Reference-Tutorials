@@ -56,10 +56,6 @@ url: /ja/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像リサイズ Java – シェイプ描画と基本画像操作
 
 ## はじめに
@@ -135,17 +131,8 @@ A: 公式の Aspose.PSD ドキュメントと API リファレンスに高度な
 **テスト環境:** Aspose.PSD for Java 24.11  
 **作者:** Aspose
 
-
-
 ## 関連チュートリアル
 
 - [Java でシェイプを描く方法 – 基本画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java でレイヤーの不透明度設定とブレンドモードのサポート](/psd/java/basic-image-operations/support-blend-modes/)
 - [Aspose.PSD を使用した Java の画像透明性の検証](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

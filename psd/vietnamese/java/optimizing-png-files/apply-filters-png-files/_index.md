@@ -10,17 +10,6 @@ url: /vi/java/optimizing-png-files/apply-filters-png-files/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lọc Tệp PNG trong Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -129,10 +118,3 @@ Bây giờ bạn đã biết **cách lọc PNG** bằng Aspose.PSD cho Java, cá
 **Cập nhật lần cuối:** 2026-03-15  
 **Đã kiểm tra với:** Aspose.PSD cho Java 24.10  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /el/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή PSD σε PNG με υποστήριξη μάσκας στρώματος σε Java
 
 ## Εισαγωγή
@@ -214,11 +210,3 @@ A: Επισκεφθείτε το [support forum](https://forum.aspose.com/c/psd/
 - [Export PSD to PNG with Layer Effects using Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Convert PSD to PNG and Create Vector Mask Java – Vmsk Resource in PSD Files](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [How to compress PNG files using Aspose.PSD for Java](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

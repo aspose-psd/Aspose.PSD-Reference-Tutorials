@@ -10,10 +10,6 @@ url: /ru/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление текста в PSD‑файлы во время выполнения с помощью Java
 
 ## Введение
@@ -145,15 +141,8 @@ im.save(psdPath);
 ## Заключение
 Теперь вы видели, как просто **добавлять текст в PSD**‑файлы во время выполнения с помощью Java и Aspose.PSD. Эта техника позволяет автоматизировать создание графики, персонализировать ресурсы и интегрировать редактирование уровня Photoshop в любое Java‑решение. Изучайте остальные возможности Aspose.PSD API: добавление фигур, растровых слоёв или применение фильтров для ещё более богатой автоматизации.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose

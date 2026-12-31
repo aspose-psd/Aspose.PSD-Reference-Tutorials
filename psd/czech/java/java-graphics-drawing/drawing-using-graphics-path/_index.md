@@ -62,10 +62,6 @@ url: /cs/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek pomocí Graphics Path v Javě
 
 ## Úvod
@@ -193,20 +189,12 @@ Po přečtení tohoto průvodce nyní víte **jak vytvořit obrázek** s komplex
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-08  
+**Testováno s:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Generovat PSD obrázek v Javě nastavením cesty s Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Změna velikosti obrázku s Aspose.PSD pro Java – kreslení tvarů a základní operace s obrázkem](/psd/java/basic-image-operations/)
 - [Přidání podpisu do obrázku – kreslení obrázku na plátno s Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

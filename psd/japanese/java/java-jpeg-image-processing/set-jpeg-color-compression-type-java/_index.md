@@ -8,16 +8,12 @@ url: /ja/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでJPEG圧縮モードとカラ―タイプを設定する
 
 ## はじめに
 デジタル時代の今日、画像の管理や操作は、Web開発、グラフィックデザイン、ソフトウェアエンジニアリングなど、さまざまな分野で共通の必要性です。**jpeg compression mode** とカラー設定を指定して PSD ファイルを JPEG に変換できる強力なツールをお探しなら、Aspose.PSD for Java が最適です。このチュートリアルでは、PSD ファイルの読み込みから、目的の JPEG 圧縮モードとカラ―タイプで保存するまでの手順をすべて解説します。
 
-## よくある質問
+## クイック回答
 - **JavaでJPEG圧縮モードを扱うライブラリはどれですか？** Aspose.PSD for Javaです。
 - **圧縮タイプを設定する列挙型はどれですか？** `JpegCompressionMode`です。
 - **設定を適用するには何行のコードが必要ですか？** わずか4つの簡潔なコードブロックです。
@@ -103,13 +99,6 @@ A: はい、Aspose.PSD for Java はサーバーサイドで画像処理タスク
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-01-27  
+**テスト環境:** Aspose.PSD for Java 24.11  
+**作者:** Aspose

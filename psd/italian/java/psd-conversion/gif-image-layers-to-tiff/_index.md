@@ -11,10 +11,6 @@ url: /it/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti i livelli GIF in TIFF - Tutorial - Aspose.PSD per Java
 
 ## Introduzione
@@ -119,26 +115,17 @@ Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temp
 ### Come posso rimanere aggiornato sulla documentazione di Aspose.PSD?
 Consulta la documentazione [qui](https://reference.aspose.com/psd/java/) per gli ultimi aggiornamenti e guide.
 
-**Domande aggiuntive**
+### Questo metodo funziona direttamente con file GIF animati?
+Il codice funziona su file PSD che contengono livelli GIF. Per GIF animati puri, converti prima la GIF in un PSD usando Aspose.Image, quindi applica la stessa logica di estrazione dei livelli.
 
-**Q: Questo metodo funziona direttamente con file GIF animati?**  
-A: Il codice funziona su file PSD che contengono livelli GIF. Per GIF animati puri, converti prima la GIF in un PSD usando Aspose.Image, quindi applica la stessa logica di estrazione dei livelli.
+### Posso cambiare il tipo di compressione TIFF?
+Sì, sostituisci `TiffExpectedFormat.TiffDeflateRgb` con qualsiasi altro valore enum come `TiffExpectedFormat.TiffLzw` o `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Posso cambiare il tipo di compressione TIFF?**  
-A: Sì, sostituisci `TiffExpectedFormat.TiffDeflateRgb` con qualsiasi altro valore enum come `TiffExpectedFormat.TiffLzw` o `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: Come gestisco i profili colore durante la conversione?**  
-A: Usa `TiffOptions.setColorDepth()` e `TiffOptions.setResolution()` per preservare o modificare le informazioni colore secondo necessità.
+### Come gestisco i profili colore durante la conversione?
+Usa `TiffOptions.setColorDepth()` e `TiffOptions.setResolution()` per preservare o modificare le informazioni colore secondo necessità.
 
 ---
 
 **Ultimo aggiornamento:** 2026-03-21  
 **Testato con:** Aspose.PSD per Java 23.12 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

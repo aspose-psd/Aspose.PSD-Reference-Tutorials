@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中在图像上叠加颜色效果
 
 ## 介绍
@@ -104,9 +100,3 @@ A4：如有任何与支持相关的疑问，请访问[Aspose.PSD 论坛](https:/
 ### Q5: 我可以获得 Aspose.PSD for .NET 的临时许可证吗？
 
  A5：是的，您可以获得临时驾照[这里](https://purchase.aspose.com/temporary-license/)用于评估目的。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

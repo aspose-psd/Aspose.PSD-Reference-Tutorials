@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypecachebestanden verwijderen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -99,9 +95,3 @@ A2: Hoewel dit mogelijk is, wordt het aanbevolen om lettertypecachebestanden te 
 ### V5: Kan ik Aspose.PSD voor .NET kopen?
 
  A5: Zeker! Bezoek[hier](https://purchase.aspose.com/buy) om aankoopopties voor Aspose.PSD voor .NET te verkennen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

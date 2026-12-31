@@ -8,10 +8,6 @@ url: /zh-hant/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 轉換為 PNG 並在 Aspose.PSD for Java 中設定透明度
 
 ## 介紹
@@ -115,31 +111,23 @@ Aspose.PSD for Java 是一套讓開發者在 Java 應用程式中處理 Photosho
 ### 我可以設定多個透明顏色嗎？
 目前此函式庫每個 PNG 圖像只能設定一種透明顏色。但您可在匯出前於 PSD 檔案中操作多個圖層，以達成需求。
 
-## 常見問題
-**Q: Aspose.PSD 支援 Java 17 嗎？**  
-A: 支援，函式庫相容於 Java 8 以及更新版本，包含 Java 17。
+### Aspose.PSD 支援 Java 17 嗎？
+支援，函式庫相容於 Java 8 以及更新版本，包含 Java 17。
 
-**Q: 我可以批次將多個 PSD 檔案轉換為 PNG 嗎？**  
-A: 當然可以。只要將程式碼包在迴圈中，並在每次迭代時更改檔名即可。
+### 我可以批次將多個 PSD 檔案轉換為 PNG 嗎？
+當然可以。只要將程式碼包在迴圈中，並在每次迭代時更改檔名即可。
 
-**Q: 後續編輯 PNG 時，透明色設定會被保留嗎？**  
-A: 透明度已寫入 PNG 像素資料，任何標準影像編輯器都會保留此設定。
+### 後續編輯 PNG 時，透明色設定會被保留嗎？
+透明度已寫入 PNG 像素資料，任何標準影像編輯器都會保留此設定。
 
-**Q: 若我的 PSD 包含不同不透明度的圖層，該怎麼辦？**  
-A: 函式庫在轉換時會將圖層合併；如有需要，可在儲存前調整圖層的不透明度。
+### 若我的 PSD 包含不同不透明度的圖層，該怎麼辦？
+函式庫在轉換時會將圖層合併；如有需要，可在儲存前調整圖層的不透明度。
 
-**Q: 是否需要對圖像物件呼叫 `dispose()`？**  
-A: 需要，呼叫 `psdImage.dispose()` 與 `pngImage.dispose()` 會釋放原生資源，對長時間執行的應用程式尤為重要。
+### 是否需要對圖像物件呼叫 `dispose()`？
+需要，呼叫 `psdImage.dispose()` 與 `pngImage.dispose()` 會釋放原生資源，對長時間執行的應用程式尤為重要。
 
 ---
 
 **最後更新：** 2026-03-18  
 **測試環境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

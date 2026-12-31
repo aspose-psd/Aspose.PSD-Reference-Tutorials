@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te GraphicsPath ile Çizim Uygulamak
 
 ## giriiş
@@ -108,9 +104,3 @@ Cevap4: Evet, Aspose.PSD for .NET, Photoshop dosyalarındaki katmanlarla çalı�
 ### S5: Aspose.PSD for .NET belgelerini nerede bulabilirim?
 
  A5: Belgeler mevcut[Burada](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

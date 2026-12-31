@@ -7,10 +7,6 @@ weight: 14
 url: /de/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützt Lspf-Ressourcen in PSD-Dateien mit Java
 
 ## Einführung
@@ -188,9 +184,3 @@ Wenn Sie die Änderungen nicht überprüfen, besteht das Risiko, dass die Einste
 
 ### Kann ich nach dem Speichern der Datei an LspfResource vorgenommene Änderungen rückgängig machen?  
 Sobald die Datei gespeichert ist, ist es nicht mehr möglich, Änderungen direkt rückgängig zu machen. Sie können jedoch die Originaldatei neu laden und die Änderungen bei Bedarf erneut anwenden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /hi/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMYK चैनल मिक्सर एडजस्टमेंट लेयर को PSD में बनाएं – जावा
 
 Photoshop का Channel Mixer रंग संतुलन को सूक्ष्म‑तरीके से समायोजित करने के लिए एक शक्तिशाली उपकरण है, लेकिन इसे प्रोग्रामेटिक रूप से उपयोग करना चुनौतीपूर्ण लग सकता है। **Aspose.PSD for Java** के साथ आप सीधे PSD फ़ाइलों में **create cmyk channel mixer** एडजस्टमेंट लेयर बना सकते हैं—Photoshop लाइसेंस की आवश्यकता नहीं। इस ट्यूटोरियल में हम आपको वह सब बताएँगे जो आपको जानना आवश्यक है, पर्यावरण सेटअप से लेकर संशोधित फ़ाइल को सहेजने तक, ताकि आप अपने Java एप्लिकेशन्स में रंग‑मिक्सिंग कार्यों को स्वचालित कर सकें।
@@ -164,10 +160,3 @@ Aspose.PSD for Java एक लाइब्रेरी है जो डेव�
 **अंतिम अपडेट:** 2026-03-31  
 **परीक्षित संस्करण:** Aspose.PSD for Java latest version  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

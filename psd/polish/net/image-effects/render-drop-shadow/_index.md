@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie efektu cienia w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -118,9 +114,3 @@ A2: Absolutnie! Zachęcamy do dostosowania kodu pod swoje specyficzne wymagania 
 ### P5: Jak mogę uzyskać pomoc lub poprosić o pomoc dotyczącą Aspose.PSD dla .NET?
 
  A5: Odwiedź forum Aspose.PSD[Tutaj](https://forum.aspose.com/c/psd/34) nawiązać kontakt ze społecznością i zasięgnąć porady ekspertów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /vi/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm mẫu vào lớp trong Java
 
 ## Giới thiệu
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Cách thêm mẫu vào lớp trong Java?
 
@@ -139,15 +134,12 @@ Tải tệp PSD mục tiêu, tạo một tài nguyên mẫu, gắn nó vào hi�
 Việc tải tài liệu cho phép bạn truy cập vào cấu trúc lớp và bộ sưu tập hiệu ứng.  
 `PsdLoadOptions` cấu hình cách PSD được đọc, trong khi `PsdImage` đại diện cho tệp đã tải trong bộ nhớ.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Bằng cách tải tệp PSD, bạn hiện có thể truy cập và thao tác các lớp và hiệu ứng của nó.
@@ -156,8 +148,6 @@ Bằng cách tải tệp PSD, bạn hiện có thể truy cập và thao tác c�
 Tạo một `PatternResource` chứa bitmap bạn muốn lặp lại làm mẫu nét viền.  
 `PatternResource` là tài nguyên toàn cục PSD lưu trữ một mẫu bitmap lặp lại. `Rectangle` xác định giới hạn của mẫu, và `UUID` cung cấp một định danh duy nhất.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +159,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Dữ liệu mẫu này sẽ được dùng để tạo hiệu ứng nét viền mới.
 
@@ -177,8 +166,6 @@ Dữ liệu mẫu này sẽ được dùng để tạo hiệu ứng nét viền 
 Xác định lớp hình dạng đã có nét viền, sau đó lấy đối tượng `StrokeEffect` của nó.  
 `StrokeEffect` đại diện cho hiệu ứng nét viền được áp dụng cho lớp hình dạng.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +174,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Điều này đảm bảo bạn đang làm việc với lớp và hiệu ứng đúng.
 
@@ -195,19 +181,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 Bây giờ cập nhật các thuộc tính của nét viền để tham chiếu tới tài nguyên mẫu mới.
 
 #### Cập nhật thuộc tính hiệu ứng nét viền
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Cập nhật tài nguyên mẫu
 `PattResource` là tài nguyên lớp toàn cục PSD lưu trữ dữ liệu mẫu.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +202,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Các đoạn mã này thay thế mẫu hiện có bằng mẫu bạn đã cung cấp.
 
 ### Bước 5: áp dụng mẫu mới
 `PatternFillSettings` chứa các cài đặt tô cho hiệu ứng nét viền dựa trên mẫu. Cam kết các thay đổi vào lớp và ghi lại PSD đã cập nhật lên đĩa.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Điều này đảm bảo mẫu mới được áp dụng đúng và tệp được lưu lại với các thay đổi.
@@ -242,8 +219,6 @@ im.save(exportPath);
 ### Bước 6: xác minh các thay đổi
 Tải lại tệp và kiểm tra nét viền để xác nhận mẫu hiển thị như mong đợi.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +245,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Bước này xác minh rằng dữ liệu mẫu đã được áp dụng chính xác cho hiệu ứng nét viền.
@@ -302,19 +276,12 @@ Bạn đã học cách thêm mẫu vào lớp trong Java bằng Aspose.PSD. Bằ
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-28  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Kết xuất lớp Đổ mẫu PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Ghi đè mẫu PSD: Thêm hiệu ứng với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cách thay đổi màu nét viền Java bằng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /zh-hant/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 PSD 為 PNG – 從串流載入圖像 (Java)
 
 ## 介紹
@@ -156,18 +152,12 @@ A: 前往 [購買頁面](https://purchase.aspose.com/buy) 取得 Aspose.PSD for 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-05-29  
+**測試環境：** Aspose.PSD for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.PSD for Java 將圖像儲存至串流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Aspose.PSD for Java 將圖像儲存至磁碟](/psd/java/advanced-techniques/save-images-to-disk/)
 - [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

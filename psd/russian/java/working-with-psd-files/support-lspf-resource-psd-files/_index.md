@@ -7,10 +7,6 @@ weight: 14
 url: /ru/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка ресурса Lspf в PSD-файлах с использованием Java
 
 ## Введение
@@ -188,9 +184,3 @@ LspfResource в PSD-файле обрабатывает настройки за�
 
 ### Могу ли я отменить изменения, внесенные в LspfResource после сохранения файла?  
 После сохранения файла отменить изменения напрямую невозможно. Однако вы можете перезагрузить исходный файл и при необходимости повторно применить изменения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

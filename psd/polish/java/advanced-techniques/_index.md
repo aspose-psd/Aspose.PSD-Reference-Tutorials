@@ -50,10 +50,6 @@ url: /pl/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz w odcieniach szarości Java – Zaawansowane techniki
 
 ## Wprowadzenie
@@ -179,8 +175,3 @@ A: Odwiedź oficjalną stronę pobierania Aspose lub użyj Maven Central, aby po
 - [Samouczek przetwarzania obrazów w Java – Dostosowanie jasności obrazu z Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak konwertować PSD do TIFF i dostosować kontrast z Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Jak dostosować gamę w przetwarzaniu obrazów w Java z Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

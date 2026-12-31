@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a képet PSD formátumban Java-val az Aspose.PSD segítségével
 
 ## Hogyan mentse el a képet PSD formátumban Java-val
@@ -165,10 +161,3 @@ Most már tudja, hogyan **mentse el a képet PSD‑ként** Java‑val, hogyan **
 **Utoljára frissítve:** 2026-03-23  
 **Tesztelve:** Aspose.PSD for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

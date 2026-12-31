@@ -64,10 +64,6 @@ url: /hi/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ Java में Overlay Opacity सेट करना
 
 ## परिचय
@@ -199,20 +195,12 @@ A: हाँ, निर्णय लेने से पहले [free trial](h
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-28  
+**परीक्षित संस्करण:** Aspose.PSD 24.11 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Set Layer Opacity and Support Blend Modes in Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Add Pattern Overlay Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

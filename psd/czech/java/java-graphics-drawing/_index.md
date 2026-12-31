@@ -49,10 +49,6 @@ url: /cs/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kreslit oblouky
 
 ## Úvod
@@ -181,11 +177,3 @@ A: Aktivujte funkci logování knihovny (`Logger.setLevel(Level.DEBUG)`) pro zob
 - [Nakreslit a uložit obdélník v PSD pomocí Aspose.PSD pro Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Jak změnit barvu tahu v Javě pomocí Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Jak vytvořit radiální gradientové efekty v Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

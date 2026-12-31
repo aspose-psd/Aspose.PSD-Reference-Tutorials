@@ -7,12 +7,7 @@ weight: 25
 url: /id/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Gambar
-
 
 ## Perkenalan
 
@@ -32,7 +27,6 @@ Mulailah perjalanan ajaib dengan Aspose.PSD untuk .NET selagi kami memandu Anda[
 
 Baik Anda seorang pengembang yang ingin meningkatkan keterampilan Anda atau seorang desainer yang ingin menambahkan bakat ekstra pada visual Anda, tutorial Aspose.PSD untuk .NET kami] adalah pintu gerbang Anda untuk menguasai efek gambar. Selami, jelajahi, dan ubah proyek Anda dengan kekuatan pemrosesan gambar dinamis.
 
-
 ## Tutorial Efek Gambar
 ### [Menambahkan Efek saat Runtime di Aspose.PSD untuk .NET](./add-effect-runtime/)
 Jelajahi penyempurnaan gambar dinamis menggunakan Aspose.PSD untuk .NET. Tambahkan efek saat runtime dengan mudah.
@@ -40,9 +34,3 @@ Jelajahi penyempurnaan gambar dinamis menggunakan Aspose.PSD untuk .NET. Tambahk
 Jelajahi keajaiban Aspose.PSD untuk .NET dengan tutorial kami tentang overlay efek warna. Tingkatkan permainan pemrosesan gambar Anda dengan mudah.
 ### [Merender Efek Drop Shadow di Aspose.PSD untuk .NET](./render-drop-shadow/)
 Jelajahi kekuatan Aspose.PSD untuk .NET dalam tutorial ini, kuasai seni rendering efek drop shadow yang menawan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

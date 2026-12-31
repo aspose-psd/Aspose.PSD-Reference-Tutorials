@@ -10,10 +10,6 @@ url: /hi/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विकर्ण वॉटरमार्क जोड़ें – PSD छवियों को संशोधित और परिवर्तित करना
 
 ## परिचय
@@ -147,10 +143,3 @@ A: सभी हालिया रिलीज़ (2023‑2025) Java 8+ क�
 **अंतिम अपडेट:** 2026-03-02  
 **परीक्षण किया गया:** Aspose.PSD 24.11 for Java  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

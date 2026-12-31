@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/psd-drawing-techniques/implementing-drawing-with-graphicspath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rajz megvalósítása a GraphicsPath segítségével az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -108,9 +104,3 @@ Gratulálok! Sikeresen implementálta a rajzot a GraphicsPath segítségével az
 ### 5. kérdés: Hol találom az Aspose.PSD for .NET dokumentációját?
 
  V5: A dokumentáció elérhető[itt](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

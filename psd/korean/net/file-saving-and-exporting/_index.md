@@ -7,10 +7,6 @@ weight: 23
 url: /ko/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 저장 및 내보내기
 
 ## 소개
@@ -38,9 +34,3 @@ url: /ko/net/file-saving-and-exporting/
 .NET용 Aspose.PSD의 강력한 기능을 살펴보고 이미지를 스트림에 쉽게 저장하는 방법을 알아보세요. 원활한 통합을 위한 단계별 가이드를 따르세요.
 ### [.NET용 Aspose.PSD에서 이미지 저장 작업자 작업](./save-image-worker/)
 중단 처리를 통해 원활한 이미지 형식 변환을 위해 .NET의 Save Image Worker용 Aspose.PSD를 사용하는 방법을 알아보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ schemas:
       manipulating layers. The loaded image retains all original layers and masks.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Draw Rectangle in PSD with Aspose.PSD for Java
 
 ## Introduction
@@ -189,19 +185,17 @@ A4: You can buy a license from the [Aspose.PSD Purchase Page](https://purchase.a
 **Q5: Are temporary licenses available for Aspose.PSD for Java?**  
 A5: Yes, you can obtain a temporary license from the Aspose.PSD temporary license page.
 
-## Additional frequently asked questions
+**Q6: Can I draw other shapes besides rectangles?**  
+A6: Yes, the `Graphics` class also supports drawing ellipses, lines, and custom paths via the `drawPath` method.
 
-**Q: Can I draw other shapes besides rectangles?**  
-A: Yes, the `Graphics` class also supports drawing ellipses, lines, and custom paths via the `drawPath` method.
+**Q7: Does Aspose.PSD support transparency in drawn shapes?**  
+A7: Absolutely; you can use `SolidBrush` with an ARGB color to include alpha transparency, enabling semi‑transparent overlays.
 
-**Q: Does Aspose.PSD support transparency in drawn shapes?**  
-A: Absolutely; you can use `SolidBrush` with an ARGB color to include alpha transparency, enabling semi‑transparent overlays.
+**Q8: Is it possible to edit the opacity of a layer?**  
+A8: Yes, each `Layer` object has a `setOpacity` method that accepts a value from 0 to 255, allowing fine‑grained control over layer transparency.
 
-**Q: Is it possible to edit the opacity of a layer?**  
-A: Yes, each `Layer` object has a `setOpacity` method that accepts a value from 0 to 255, allowing fine‑grained control over layer transparency.
-
-**Q: How do I load an existing PSD file instead of creating a new one?**  
-A: Use `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` before manipulating layers. The loaded image retains all original layers and masks.
+**Q9: How do I load an existing PSD file instead of creating a new one?**  
+A9: Use `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` before manipulating layers. The loaded image retains all original layers and masks.
 
 ## Conclusion
 
@@ -213,28 +207,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-
-
 ## Related Tutorials
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-06-13  
 **Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

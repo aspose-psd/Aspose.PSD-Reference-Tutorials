@@ -86,10 +86,6 @@ url: /pt/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar curvas Bézier em Java com a biblioteca Aspose.PSD
 
 ## Introdução
@@ -224,11 +220,3 @@ A: Visite a [documentação do Aspose.PSD for Java](https://reference.aspose.com
 - [Redimensionar imagem com Aspose.PSD for Java – Desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
 - [Desenhar e salvar um retângulo em um PSD usando Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Como mudar a cor do traço em Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

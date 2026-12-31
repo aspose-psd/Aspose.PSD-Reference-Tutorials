@@ -73,10 +73,6 @@ url: /vi/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Tệp PSD Với Các Lớp Liên Kết Sử Dụng Java  
 
 ## Giới thiệu  
@@ -235,19 +231,12 @@ Bây giờ bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản 
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.PSD 24.12 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Trích xuất các lớp PSD và Thêm hỗ trợ lớp cho tệp PSD bằng Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Thêm lớp Đổ màu vào tệp PSD trong Aspose.PSD cho Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Áp dụng các lớp Điều chỉnh Java - Thao tác tệp PSD với Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

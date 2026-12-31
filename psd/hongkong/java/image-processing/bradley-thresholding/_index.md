@@ -67,10 +67,6 @@ url: /zh-hant/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Bradley 閾值法將圖像二值化
 
 ## 簡介
@@ -194,15 +190,8 @@ A: 前往 [Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34) 取得社群協
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Java 圖像處理教學 - 使用 Aspose.PSD for Java 調整圖像亮度](/psd/java/advanced-techniques/adjust-brightness/)
 - [如何在 Java 圖像處理中使用 Aspose.PSD 調整 Gamma](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java 圖像處理函式庫：使用 Aspose.PSD 反轉圖層](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -31,10 +31,6 @@ url: /fr/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifier la transparence d'image Java avec Aspose.PSD
 
 ## Introduction
@@ -125,52 +121,46 @@ Vérifier la transparence d'image Java est simple avec Aspose.PSD. En lisant la 
 
 ## FAQ
 
-### Q1 : Puis‑je utiliser Aspose.PSD pour Java avec d'autres bibliothèques Java ?
+### Q1: Puis‑je utiliser Aspose.PSD pour Java avec d'autres bibliothèques Java ?
 
-R1 : Oui, Aspose.PSD for Java est conçu pour fonctionner de manière transparente avec d’autres bibliothèques Java, offrant ainsi une flexibilité dans vos projets.
+R1: Oui, Aspose.PSD for Java est conçu pour fonctionner de manière transparente avec d’autres bibliothèques Java, offrant ainsi une flexibilité dans vos projets.
 
-### Q2 : Existe‑t‑il un essai gratuit ?
+### Q2: Existe‑t‑il un essai gratuit ?
 
-R2 : Oui, vous pouvez explorer Aspose.PSD for Java avec un essai gratuit. Visitez [ce lien](https://releases.aspose.com/) pour commencer.
+R2: Oui, vous pouvez explorer Aspose.PSD for Java avec un essai gratuit. Visitez [ce lien](https://releases.aspose.com/) pour commencer.
 
-### Q3 : Où puis‑je trouver une documentation détaillée ?
+### Q3: Où puis‑je trouver une documentation détaillée ?
 
-R3 : Consultez la [documentation](https://reference.aspose.com/psd/java/) pour obtenir des informations complètes sur l’utilisation d’Aspose.PSD for Java.
+R3: Consultez la [documentation](https://reference.aspose.com/psd/java/) pour obtenir des informations complètes sur l’utilisation d’Aspose.PSD for Java.
 
-### Q4 : Comment obtenir du support ?
+### Q4: Comment obtenir du support ?
 
-R4 : Rejoignez la communauté Aspose.PSD sur le [forum de support](https://forum.aspose.com/c/psd/34) pour demander de l’aide et échanger avec d’autres développeurs.
+R4: Rejoignez la communauté Aspose.PSD sur le [forum de support](https://forum.aspose.com/c/psd/34) pour demander de l’aide et échanger avec d’autres développeurs.
 
-### Q5 : Ai‑je besoin d’une licence temporaire pour les tests ?
+### Q5: Ai‑je besoin d’une licence temporaire pour les tests ?
 
-R5 : Si vous testez la bibliothèque, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+R5: Si vous testez la bibliothèque, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées
+### Q6: Puis‑je vérifier la transparence d’un calque spécifique au lieu de l’image entière ?
 
-**Q : Puis‑je vérifier la transparence d’un calque spécifique au lieu de l’image entière ?**  
-R : Oui. Utilisez `PsdImage.getLayers()` pour parcourir les calques et appelez `layer.getOpacity()` sur chaque objet `Layer`.
+R6: Oui. Utilisez `PsdImage.getLayers()` pour parcourir les calques et appelez `layer.getOpacity()` sur chaque objet `Layer`.
 
-**Q : La valeur d’opacité prend‑elle en compte les masques de calque ?**  
-R : La méthode `getImageOpacity()` renvoie l’opacité globale de l’image, incluant l’effet des masques appliqués à l’image composite.
+### Q7: La valeur d’opacité prend‑elle en compte les masques de calque ?
 
-**Q : Existe‑t‑il un moyen de modifier l’opacité après l’avoir vérifiée ?**  
-R : Absolument. Vous pouvez définir une nouvelle opacité avec `image.setImageOpacity(newOpacity)` puis enregistrer le fichier.
+R7: La méthode `getImageOpacity()` renvoie l’opacité globale de l’image, incluant l’effet des masques appliqués à l’image composite.
+
+### Q8: Existe‑t‑il un moyen de modifier l’opacité après l’avoir vérifiée ?
+
+R8: Absolument. Vous pouvez définir une nouvelle opacité avec `image.setImageOpacity(newOpacity)` puis enregistrer le fichier.
 
 ---
 
-**Last Updated:** 2026-06-18  
+**Dernière mise à jour :** 2026-06-18  
 **Testé avec:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 
 - [Comment dessiner des formes Java – Opérations d'image de base](/psd/java/basic-image-operations/)
 - [Redimensionnement simple avec Aspose.PSD – Bibliothèque de manipulation d'image Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Redimensionner une image Java - Utilisation de l'énumération Resize Type dans Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

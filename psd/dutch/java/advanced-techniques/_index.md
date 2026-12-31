@@ -50,10 +50,6 @@ url: /nl/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grayscale Image Java – Geavanceerde Technieken
 
 ## Inleiding
@@ -168,8 +164,8 @@ A: De bibliotheek kan grote PSD‑bestanden aan, maar je moet zorgen voor voldoe
 **Q: Waar kan ik de nieuwste versie van Aspose.PSD voor Java vinden?**  
 A: Bezoek de officiële downloadpagina van de Aspose‑website of gebruik Maven Central om het nieuwste artefact te halen.
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Laatst bijgewerkt:** 2026-08-01  
+**Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose
 
 ## Gerelateerde Tutorials
@@ -177,8 +173,3 @@ A: Bezoek de officiële downloadpagina van de Aspose‑website of gebruik Maven 
 - [Java Image Processing Tutorial - Helderheid van een Afbeelding Aanpassen met Aspose.PSD voor Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hoe PSD naar TIFF Converteren en Contrast Aanpassen met Aspose.PSD voor Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Hoe Gamma Aanpassen in Java Image Processing met Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

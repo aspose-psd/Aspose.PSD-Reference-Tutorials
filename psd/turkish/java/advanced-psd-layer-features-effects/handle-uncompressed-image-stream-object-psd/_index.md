@@ -52,10 +52,6 @@ url: /tr/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dışa Aktar – PSD Grafik Nesnesi Oluştur – Java'da Sıkıştırılmamış Akış
 
 ## Giriş
@@ -201,22 +197,20 @@ Kesinlikle! Aspose destek forumu, ürün ekibi ve topluluktan yanıtlar sağlar:
 ### Aspose.PSD için geçici bir lisans nasıl alabilirim?
 Aspose'un lisans portalından doğrudan geçici bir lisans talep edebilirsiniz; bu portal 30 gün geçerli bir zaman‑sınırlı anahtar sunar. Bu, ticari bir lisans satın almadan Aspose.PSD'nin tam işlevselliğini değerlendirmenizi sağlar. Deneme süresi sonunda, kütüphaneyi üretimde kullanmaya devam etmek için geçici anahtarı kalıcı bir lisansla değiştirmeniz gerekir. Zaman‑sınırlı bir anahtar oluşturmak için geçici lisans portalını ziyaret edin: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Sıkça Sorulan Sorular
+### Graphics nesnesini yalnızca belirli bir katmanı düzenlemek için kullanabilir miyim?
+Evet. PSD'yi yükledikten sonra istenen katmanı `psdImage.getLayers().get_Item(index)` ile alıp bu katmanı `Graphics` yapıcısına geçirebilirsiniz.
 
-**Q: Graphics nesnesini yalnızca belirli bir katmanı düzenlemek için kullanabilir miyim?**  
-A: Evet. PSD'yi yükledikten sonra istenen katmanı `psdImage.getLayers().get_Item(index)` ile alıp bu katmanı `Graphics` yapıcısına geçirebilirsiniz.
+### Raw sıkıştırma yöntemi dosya boyutunu etkiler mi?
+Raw, piksel verilerini hiçbir sıkıştırma olmadan saklar; bu nedenle ortaya çıkan dosya sıkıştırılmış bir PSD'den daha büyük olur, ancak %100 piksel doğruluğu garantiler.
 
-**Q: Raw sıkıştırma yöntemi dosya boyutunu etkiler mi?**  
-A: Raw, piksel verilerini hiçbir sıkıştırma olmadan saklar; bu nedenle ortaya çıkan dosya sıkıştırılmış bir PSD'den daha büyük olur, ancak %100 piksel doğruluğu garantiler.
+### Düzenlenmiş PSD'yi başka bir formata (ör. PNG) dışa aktarmak mümkün mü?
+Kesinlikle. Düzenlemeden sonra `psdImage.save("output.png", new PngOptions())` çağrısını yapın—bu, **PSD'yi PNG'ye dışa aktarmanın** kayıpsız kaliteyle standart yoludur.
 
-**Q: Düzenlenmiş PSD'yi başka bir formata (ör. PNG) dışa aktarmak mümkün mü?**  
-A: Kesinlikle. Düzenlemeden sonra `psdImage.save("output.png", new PngOptions())` çağrısını yapın—bu, **PSD'yi PNG'ye dışa aktarmanın** kayıpsız kaliteyle standart yoludur.
+### Hangi Java sürümü gereklidir?
+Aspose.PSD for Java, JDK 8 ve üzerini destekler; JDK 21'e kadar tüm LTS sürümlerini kapsar.
 
-**Q: Hangi Java sürümü gereklidir?**  
-A: Aspose.PSD for Java, JDK 8 ve üzerini destekler; JDK 21'e kadar tüm LTS sürümlerini kapsar.
-
-**Q: İşlem sonrası kaynakları nasıl serbest bırakırım?**  
-A: `psdImage.dispose()` metodunu çağırın ve tüm akışları (ör. `ms.close()`) kapatın; bu, yerel belleği serbest bırakır ve sızıntıları önler.
+### İşlem sonrası kaynakları nasıl serbest bırakırım?
+`psdImage.dispose()` metodunu çağırın ve tüm akışları (ör. `ms.close()`) kapatın; bu, yerel belleği serbest bırakır ve sızıntıları önler.
 
 ---
 
@@ -224,15 +218,8 @@ A: `psdImage.dispose()` metodunu çağırın ve tüm akışları (ör. `ms.close
 **Test Edilen:** Aspose.PSD for Java (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java ile Görüntüleri Akışa Kaydet](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Java ile PSD Katman Grubunu Görüntüye Dışa Aktar](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Aspose.PSD for Java'da Akış Kullanarak Görüntü Oluştur](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

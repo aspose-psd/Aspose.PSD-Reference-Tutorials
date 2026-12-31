@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/psd-drawing-techniques/creative-drawing-using-graphics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ sáng tạo bằng Đồ họa trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET có sẵn cho mục đích sử d�
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời cho Aspose.PSD cho .NET không?
 
  Câu trả lời 5: Nếu bạn cần giấy phép tạm thời, bạn có thể lấy nó[đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

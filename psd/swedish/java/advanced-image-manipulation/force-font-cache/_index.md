@@ -71,10 +71,6 @@ url: /sv/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PSD med teckensnitt och tvinga teckensnittscache – Aspose.PSD Java
 
 ## Introduktion
@@ -195,8 +191,6 @@ Du har nu lärt dig hur du **sparar PSD med teckensnitt** efter att ha tvingat t
 **Testat med:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -220,11 +214,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Ersätt saknade teckensnitt i PSD‑filer med Aspose.PSD för Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Hur man sparar PSD som PNG och ersätter saknade teckensnitt i Java med Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Skapa PSD‑bild med Aspose.PSD för Java – Kontrollera cache‑omfördelning](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /el/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα Γκρι Κλίμακας Java – Προηγμένες Τεχνικές
 
 ## Εισαγωγή
@@ -178,9 +174,3 @@ weight: 22
 - [Java Image Processing Tutorial - Ρύθμιση Φωτεινότητας Εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Πώς να Μετατρέψετε PSD σε TIFF και να Ρυθμίσετε την Αντίθεση με Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Πώς να Ρυθμίσετε το Γάμμα στην Επεξεργασία Εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

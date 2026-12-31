@@ -93,10 +93,6 @@ url: /cs/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubory PSD s výplní vzoru pomocí Javy
 
 ## Úvod
@@ -316,11 +312,3 @@ A: Můžete získat aktuální `IPatternFillSettings` z `FillLayer` a před apli
 - [Přidat výplňové vrstvy do PSD souborů v Aspose.PSD pro Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Přidat efekty překrytí vzoru v Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Přidat vrstvu barevné výplně do PSD souborů pomocí Javy](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

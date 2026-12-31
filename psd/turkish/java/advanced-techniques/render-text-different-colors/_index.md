@@ -36,10 +36,6 @@ url: /tr/java/advanced-techniques/render-text-different-colors/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java kullanarak Renkli Metinle PSD'yi PNG Olarak Kaydet
 
 Aspose.PSD for Java kullanarak farklı renkli metinle **PSD'yi PNG olarak kaydetme** konusunda adım adım rehberimize hoş geldiniz. Aspose.PSD, Photoshop dosyalarını programlı olarak manipüle etmenizi sağlayan güçlü bir Java kütüphanesidir ve PSD ve PSB dosya formatlarıyla çalışmak için kapsamlı yetenekler sunar.
@@ -144,13 +140,7 @@ A: Aspose.PSD ile kaydedilen PNG tam kayıpsız kaliteyi korur, tüm renk ve şe
 **Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 - [Aspose.PSD for Java kullanarak PSD'yi PNG olarak Dışa Aktar ve Yeni Normal Katman Ekle](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Aspose.PSD for Java'da PSD'yi PNG olarak Kaydet ve Render Gölgeli Düşme Uygula](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Aspose.PSD for Java ile Renk Katmanı Kullanarak PSD'yi PNG'ye Dönüştür](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

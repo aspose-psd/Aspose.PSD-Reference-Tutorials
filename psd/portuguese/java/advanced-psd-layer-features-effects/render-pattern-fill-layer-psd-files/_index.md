@@ -94,10 +94,6 @@ url: /pt/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar arquivos PSD de preenchimento de padrão usando Java
 
 ## Introdução
@@ -315,11 +311,3 @@ A: Você pode recuperar o `IPatternFillSettings` atual de um `FillLayer` e clona
 - [Adicionar camadas de preenchimento a arquivos PSD no Aspose.PSD para Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Adicionar efeitos de sobreposição de padrão no Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Adicionar camada de preenchimento de cor a arquivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

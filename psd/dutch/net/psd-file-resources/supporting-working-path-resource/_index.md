@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning van werkpadbronnen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -94,9 +90,3 @@ Gefeliciteerd! Je hebt het gebruik van 'WorkingPathResource' in Aspose.PSD voor 
 ### Vraag 5: Tijdelijke licentie nodig?
 
  A5: Verkrijg een tijdelijke licentie[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /de/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild per Rechteck in Aspose.PSD für Java zuschneiden
 
 ## Einführung
@@ -111,9 +107,3 @@ A1: Ja, Aspose.PSD für Java kann in verschiedene Java-Frameworks integriert wer
 ### F5: Welche Bildformate werden zum Zuschneiden in Aspose.PSD für Java unterstützt?
 
 A5: Aspose.PSD für Java unterstützt verschiedene Bildformate, darunter PSD, PNG, JPEG und mehr.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

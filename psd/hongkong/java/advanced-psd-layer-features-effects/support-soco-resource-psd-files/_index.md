@@ -73,10 +73,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-soco-resource-psd
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何編輯 soco 資源 java 並變更實心顏色
 
 ## 簡介
@@ -250,10 +246,3 @@ A: 包含 `im.dispose()` 的 `finally` 區塊會確保即使發生例外，所�
 - [使用 Aspose PSD for Java 為 PSD 檔案新增 IOPA 資源](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [使用 Java 支援 PSD 檔案中的 Clbl 資源](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [使用 Java 支援 PSD 檔案中的 Infx 資源](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

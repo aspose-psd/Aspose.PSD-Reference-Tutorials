@@ -9,10 +9,6 @@ url: /ko/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JPEG 압축 모드 및 색상 유형 설정
 
 ## 소개
@@ -106,10 +102,3 @@ A: 예, Aspose.PSD for Java는 서버 측에서 이미지 처리 작업을 수�
 **마지막 업데이트:** 2026-01-27  
 **테스트 환경:** Aspose.PSD for Java 24.11  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

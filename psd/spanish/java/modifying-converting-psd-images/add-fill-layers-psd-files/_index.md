@@ -10,10 +10,6 @@ url: /es/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar capas PSD programáticamente – Añadir capas de relleno (Java)
 
 Si deseas **modificar capas PSD programáticamente**, añadir capas de relleno es una de las formas más rápidas de enriquecer tus documentos de Photoshop sin abrir Photoshop. En este tutorial recorreremos los pasos exactos que necesitas para crear un nuevo PSD, insertar capas de relleno de color, degradado y patrón, y luego guardar el resultado, todo usando Aspose.PSD para Java.
@@ -154,10 +150,3 @@ Ahora sabes cómo **modificar capas PSD programáticamente** añadiendo diversas
 **Última actualización:** 2026-03-04  
 **Probado con:** Aspose.PSD para Java (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

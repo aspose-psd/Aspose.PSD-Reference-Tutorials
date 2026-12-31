@@ -7,10 +7,6 @@ weight: 11
 url: /sv/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Curves Adjustment Layer i PSD med Java
 
 ## Introduktion
@@ -100,9 +96,3 @@ Nej, du behöver inte Photoshop installerat på din dator för att fungera med A
 Absolut! Aspose.PSD tillåter manipulering av olika lagertyper i PSD-filer.
 ### Var kan jag hitta mer dokumentation?
  För detaljerad dokumentation, besök[Aspose.PSD för Java-dokument](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

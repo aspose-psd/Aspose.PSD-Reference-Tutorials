@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Sumber Daya Hitam Putih di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -95,9 +91,3 @@ A2: Tentu saja! Aspose.PSD memungkinkan Anda menumpuk beberapa lapisan penyesuai
 ### Q5: Apakah ada contoh gambar yang tersedia untuk menguji penyesuaian Hitam Putih?
 
 A5: Ya, Anda dapat menemukan contoh gambar di dokumentasi Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /zh/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理 – 在运行时添加效果，使用 Aspose.PSD
 
 ## 介绍
@@ -198,9 +194,3 @@ A: 有，您可以在 [此处](https://releases.aspose.com/) 试用免费版本�
 - [如何在 Aspose.PSD for Java 中应用渐变效果](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [在 Aspose.PSD for Java 中添加图案叠加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [如何在 Aspose.PSD for Java 中添加内阴影 – 高级图层效果](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ PSD फ़ाइलों में ग्रेडिएंट फ़िल लेयर जोड़ें
 
 ## परिचय
@@ -202,13 +198,6 @@ image.save(outputFile, new PsdOptions(image));
 **A:** उत्पादन परिनियोजन के लिए एक वैध Aspose.PSD लाइसेंस आवश्यक है। मूल्यांकन के लिए एक मुफ्त ट्रायल उपलब्ध है।
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **अंतिम अपडेट:** 2026-03-23  
 **परीक्षण किया गया:** Aspose.PSD for Java 24.11 (latest)  

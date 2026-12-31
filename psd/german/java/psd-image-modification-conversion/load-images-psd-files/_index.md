@@ -10,10 +10,6 @@ url: /de/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG in PSD konvertieren mit Aspose.PSD für Java
 
 ## Einführung
@@ -175,26 +171,17 @@ Sie können verschiedene Rasterbilder (wie JPEG, PNG) mit Aspose.PSD in PSD‑Eb
 
 Sie finden umfassende Dokumentation [hier](https://reference.aspose.com/psd/java/).
 
-**Additional Q&A**
+### Kann ich mehr als ein JPEG als separate Ebenen hinzufügen?
+### Absolut. Wiederholen Sie einfach die Schritte Laden‑und‑Ebene‑hinzufügen für jedes Bild.
 
-**Q: Kann ich mehr als ein JPEG als separate Ebenen hinzufügen?**  
-**A: Absolut. Wiederholen Sie einfach die Schritte Laden‑und‑Ebene‑hinzufügen für jedes Bild.**
+### Bewahrt die Bibliothek JPEG‑Metadaten beim Konvertieren?
+### Grundlegende EXIF‑Daten werden beibehalten, aber erweiterte Photoshop‑spezifische Metadaten müssen möglicherweise manuell verarbeitet werden.
 
-**Q: Bewahrt die Bibliothek JPEG‑Metadaten beim Konvertieren?**  
-**A: Grundlegende EXIF‑Daten werden beibehalten, aber erweiterte Photoshop‑spezifische Metadaten müssen möglicherweise manuell verarbeitet werden.**
-
-**Q: Gibt es eine Möglichkeit, die Ebenen‑Deckkraft programmgesteuert einzustellen?**  
-**A: Ja, nach dem Erstellen des `Layer` können Sie `layer.setOpacity(float opacity)` anpassen, wobei `opacity` zwischen 0‑1 liegt.**
+### Gibt es eine Möglichkeit, die Ebenen‑Deckkraft programmgesteuert einzustellen?
+### Ja, nach dem Erstellen des `Layer` können Sie `layer.setOpacity(float opacity)` anpassen, wobei `opacity` zwischen 0‑1 liegt.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-03-26  
 **Getestet mit:** Aspose.PSD 24.11 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

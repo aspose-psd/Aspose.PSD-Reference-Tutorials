@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 XMP 메타데이터 생성
 
 ## 소개
@@ -176,9 +172,3 @@ A3: Aspose.PSD는 다양한 크기의 이미지를 처리할 수 있지만 매�
 ### Q5: Aspose.PSD 지원을 위한 커뮤니티 포럼이 있습니까?
 
  A: 예, 다음 사이트에서 지원과 토론을 찾을 수 있습니다.[Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

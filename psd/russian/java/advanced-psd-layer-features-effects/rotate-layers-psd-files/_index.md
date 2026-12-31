@@ -88,20 +88,11 @@ url: /ru/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Связанные руководства
 
 - [Сохранить PSD как PNG и применить отбрасывание тени при рендеринге в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Как сжать PNG‑файлы с помощью Aspose.PSD для Java](/psd/java/optimizing-png-files/compress-png-files/)
 - [Как повернуть изображение в Java с Aspose.PSD](/psd/java/advanced-image-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
 
 # Сохранить PSD как PNG и повернуть слои в Java с использованием Aspose.PSD
 
@@ -244,8 +235,3 @@ A: При вращении на 90° или 270° ширина и высота �
 **Последнее обновление:** 2026-07-22  
 **Тестировано с:** Aspose.PSD for Java 24.11  
 **Автор:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

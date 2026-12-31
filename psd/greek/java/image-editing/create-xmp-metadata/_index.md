@@ -7,10 +7,6 @@ weight: 12
 url: /el/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε μεταδεδομένα XMP με το Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -161,9 +157,3 @@ A3: Το Aspose.PSD έχει σχεδιαστεί για να χειρίζετα
 ### Ε5: Πού μπορώ να αναζητήσω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.PSD;
 
  A5: Για οποιαδήποτε βοήθεια ή απορία, επισκεφθείτε τη διεύθυνση[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

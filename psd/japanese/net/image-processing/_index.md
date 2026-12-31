@@ -7,12 +7,7 @@ weight: 20
 url: /ja/net/image-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像処理
-
 
 ## 導入
 
@@ -52,9 +47,3 @@ Aspose.PSD for .NET のカラー変換について説明します。カラー �
 Aspose.PSD for .NET を使用して、画像にグレースケール効果を簡単に適用する方法を学びます。
 ### [Aspose.PSD for .NET で Bradley しきい値を適用する](./apply-bradley-threshold/)
 Aspose.PSD for .NET の Bradley Threshold を使用して画像のセグメンテーションを強化します。効果的な 2 値化のためのステップバイステップ ガイド。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

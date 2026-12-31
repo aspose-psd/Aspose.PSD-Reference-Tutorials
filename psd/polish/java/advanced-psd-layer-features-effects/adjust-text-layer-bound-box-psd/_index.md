@@ -56,10 +56,6 @@ url: /pl/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować PSD: Dostosowanie ramki warstwy tekstowej w Javie
 
 ## Wprowadzenie
@@ -217,11 +213,3 @@ A: Tak! Pobierz darmową wersję próbną ze [strony Aspose](https://releases.as
 - [Jak edytować warstwy tekstowe PSD przy użyciu Aspose.PSD dla Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Dodaj warstwę tekstową w czasie wykonywania w plikach PSD przy użyciu Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Renderuj obróconą warstwę tekstową w plikach PSD przy użyciu Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

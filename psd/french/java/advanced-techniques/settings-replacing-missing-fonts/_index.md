@@ -33,10 +33,6 @@ url: /fr/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment remplacer les polices dans les fichiers PSD avec Aspose.PSD pour Java
 
 Dans le développement Java moderne, **comment remplacer les polices** dans un fichier Photoshop (PSD) est un défi courant qui peut compromettre la mise en page visuelle de vos conceptions. Aspose.PSD pour Java propose une API robuste qui automatise la substitution des polices, vous permettant de garder vos images exactement comme prévu. Ce guide vous accompagne à chaque étape—de la configuration de l’environnement à l’enregistrement du PNG final—pour que vous puissiez gérer les polices manquantes dans les fichiers PSD en toute confiance.
@@ -159,15 +155,8 @@ R5 : Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporar
 **Testé avec**: Aspose.PSD 24.12 for Java  
 **Auteur**: Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Convertir PSD en PNG avec superposition de couleur – Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Comment convertir PSD en PNG et redimensionner proportionnellement avec Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Convertir PSD en formats d’image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

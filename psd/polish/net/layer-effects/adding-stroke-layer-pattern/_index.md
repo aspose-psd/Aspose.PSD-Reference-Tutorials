@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie warstwy obrysu ze wzorem w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -150,9 +146,3 @@ Odpowiedź 4: Oczywiście, Aspose.PSD dla .NET zapewnia solidną obsługę przet
 ### P5: Gdzie mogę szukać pomocy lub wziąć udział w dyskusjach społeczności?
 
  A5: Odwiedź[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) za wsparcie i interakcje społeczne.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم الخطوط بشكل فعال في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -121,9 +117,3 @@ using (Image image = new PsdImage(100, 100))
 ### س5: هل أحتاج إلى ترخيص مؤقت لـ Aspose.PSD لـ .NET؟
 
  ج5: إذا لزم الأمر، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

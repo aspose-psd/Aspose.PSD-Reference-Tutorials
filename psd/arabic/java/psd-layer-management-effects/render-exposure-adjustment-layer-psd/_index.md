@@ -13,10 +13,6 @@ url: /ar/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض طبقة تعديل التعرض في ملفات PSD - Java
 
 ## مقدمة
@@ -162,26 +158,17 @@ Aspose.PSD for Java هي مكتبة تتيح لك إنشاء وتعديل وتح
 
 للحصول على الدعم، يمكنك زيارة [Aspose support forum](https://forum.aspose.com/c/psd/34) حيث يمكنك طرح الأسئلة والحصول على مساعدة من المجتمع.
 
-**أسئلة إضافية**
+### هل يمكنني معالجة دفعة من ملفات PSD متعددة؟
+بالتأكيد. ضع منطق التحميل، التعديل، والحفظ داخل حلقة تتكرر على قائمة مسارات الملفات.
 
-**س: هل يمكنني معالجة دفعة من ملفات PSD متعددة؟**  
-ج: بالتأكيد. ضع منطق التحميل، التعديل، والحفظ داخل حلقة تتكرر على قائمة مسارات الملفات.
+### هل تحتفظ المكتبة بهيكل الطبقات عند إضافة طبقة تعريض جديدة؟
+نعم. تُضاف الطبقة الجديدة فوق الطبقات الموجودة، مع الحفاظ على الهيكل الأصلي.
 
-**س: هل تحتفظ المكتبة بهيكل الطبقات عند إضافة طبقة تعريض جديدة؟**  
-ج: نعم. تُضاف الطبقة الجديدة فوق الطبقات الموجودة، مع الحفاظ على الهيكل الأصلي.
-
-**س: ما هي صيغ الصور التي يمكنني التصدير إليها بخلاف PNG؟**  
-ج: يدعم Aspose.PSD صيغ JPEG، BMP، TIFF، والعديد من الصيغ الأخرى عبر الفئات المقابلة `*Options`.
+### ما هي صيغ الصور التي يمكنني التصدير إليها بخلاف PNG؟
+يدعم Aspose.PSD صيغ JPEG، BMP، TIFF، والعديد من الصيغ الأخرى عبر الفئات المقابلة `*Options`.
 
 ---
 
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.PSD for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

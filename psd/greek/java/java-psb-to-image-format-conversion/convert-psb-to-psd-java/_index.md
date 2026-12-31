@@ -10,10 +10,6 @@ url: /el/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PSB σε PSD σε Java
 
 ## Εισαγωγή
@@ -90,25 +86,17 @@ image.save(dataDir + "ConvertFromPsb_out.psd", options);
 ### Πού μπορώ να βρω περαιτέρω υποστήριξη ή βοήθεια για το Aspose.PSD for Java;
 Για περαιτέρω βοήθεια, επισκεφθείτε το [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-## Συχνές Ερωτήσεις
-**Ε: Τι κάνει μια java image conversion library διαφορετική από γενικά image APIs;**  
+### Τι κάνει μια java image conversion library διαφορετική από γενικά image APIs;
 Μια εξειδικευμένη βιβλιοθήκη όπως η Aspose.PSD κατανοεί τις Photoshop‑συγκεκριμένες δομές (επίπεδα, κανάλια, μάσκες) και μπορεί να τις διατηρήσει κατά τη μετατροπή, κάτι που τα γενικά APIs συχνά δεν μπορούν.
 
-**Ε: Υπάρχει όριο στο μέγεθος των αρχείων PSB που μπορώ να μετατρέψω;**  
+### Υπάρχει όριο στο μέγεθος των αρχείων PSB που μπορώ να μετατρέψω;
 Η βιβλιοθήκη υποστηρίζει μεγάλα αρχεία PSB (έως 2 GB). Η κατανάλωση μνήμης εξαρτάται από το μέγεθος του heap της JVM, οπότε δεσμεύστε επαρκή μνήμη για πολύ μεγάλα αρχεία.
 
-**Ε: Πώς να διαχειριστώ αρχεία PSB με προστασία κωδικού;**  
+### Πώς να διαχειριστώ αρχεία PSB με προστασία κωδικού;
 Φορτώστε το αρχείο με `Image.load(path, new LoadOptions(password))` για να παρέχετε τον απαιτούμενο κωδικό πριν από τη μετατροπή.
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-03-02  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose  

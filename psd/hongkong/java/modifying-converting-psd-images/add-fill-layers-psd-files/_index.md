@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式修改 PSD 圖層 – 新增填色圖層（Java）
 
 如果你想 **以程式方式修改 PSD 圖層**，新增填色圖層是最快速的方式之一，讓你在不開啟 Photoshop 的情況下豐富 Photoshop 文件。本教學將逐步說明如何建立新的 PSD、插入純色、漸層與圖案填色圖層，最後儲存結果——全部使用 Aspose.PSD for Java。
@@ -152,10 +148,3 @@ A: 有，請至 Aspose 論壇取得協助 [here](https://forum.aspose.com/c/psd/
 **最後更新：** 2026-03-04  
 **測試環境：** Aspose.PSD for Java（最新發行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /th/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PSD เป็น PNG และรวมเลเยอร์โดยใช้ Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -128,10 +124,3 @@ A: ได้ – สร้างอินสแตนซ์ `TiffOptions` แล
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

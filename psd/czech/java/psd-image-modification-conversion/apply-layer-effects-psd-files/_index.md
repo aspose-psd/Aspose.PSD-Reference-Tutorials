@@ -10,10 +10,6 @@ url: /cs/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte PSD jako PNG s efekty vrstev pomocí Javy
 
 ## Úvod
@@ -130,10 +126,3 @@ Nyní víte, jak **uložit PSD jako PNG** a zachovat všechny umělecké efekty 
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.PSD 24.11 pro Javu  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /pt/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar Camada de Curvas Java – Ajustar Camada de Ajuste de Curvas em Arquivos PSD
 
 ## Introdução
@@ -169,10 +165,3 @@ A: Absolutamente — envolva a lógica de carregamento e modificação em um loo
 **Última atualização:** 2026-04-05  
 **Testado com:** Aspose.PSD for Java 24.11 (mais recente no momento da escrita)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

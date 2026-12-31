@@ -7,10 +7,6 @@ weight: 14
 url: /fr/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge de la ressource Lspf dans les fichiers PSD à l'aide de Java
 
 ## Introduction
@@ -188,9 +184,3 @@ Si vous ne vérifiez pas les modifications, il existe un risque que les paramèt
 
 ### Puis-je annuler les modifications apportées à LspfResource après avoir enregistré le fichier ?  
 Une fois le fichier enregistré, il n’est pas possible d’annuler directement les modifications. Cependant, vous pouvez recharger le fichier d'origine et réappliquer les modifications si nécessaire.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ar/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط شفافية التراكب في Java باستخدام Aspose.PSD
 
 ## مقدمة
@@ -207,11 +203,3 @@ im.save(psdPathAfterChange);
 - [ضبط شفافية الطبقة ودعم أوضاع الدمج في Aspose.PSD للـ Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [ضبط شفافية التعبئة لطبقات PSD باستخدام Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [إضافة تأثيرات تراكب النمط في Aspose.PSD للـ Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

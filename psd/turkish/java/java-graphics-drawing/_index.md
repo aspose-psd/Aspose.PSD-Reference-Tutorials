@@ -50,10 +50,6 @@ url: /tr/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yayları Çizme
 
 ## Giriş
@@ -128,7 +124,7 @@ Aspose.PSD for Java kullanarak Java'da yayları nasıl çizeceğinizi öğrenin.
 ### [Java'da Bezier Eğrileri Çizme](./drawing-bezier-curves/)
 Aspose.PSD for Java kullanarak Java'da Bezier eğrileri nasıl çizeceğinizi öğrenin. Kod örnekleriyle adım adım rehberimizi izleyin.
 
-### [Java'da Elipsleri Çizme](./drawing-elipses/)
+### [Java'da Elipsleri Çizme](./drawing-ellipses/)
 Aspose.PSD for Java kullanarak Java'da elipsleri nasıl çizeceğinizi öğrenin. Kesin grafik tasarım ve görüntü işleme için adım adım öğreticiler.
 
 ### [Java'da Çizgileri Çizme](./drawing-lines/)
@@ -150,7 +146,7 @@ Aspose.PSD'nin Graphics Path sınıfını kullanarak Java'da karmaşık grafikle
 ### [Java'da Temel Çizim Özellikleri](./core-drawing-features/)
 ### [Java'da Yayları Çizme](./drawing-arcs/)
 ### [Java'da Bezier Eğrileri Çizme](./drawing-bezier-curves/)
-### [Java'da Elipsleri Çizme](./drawing-elipses/)
+### [Java'da Elipsleri Çizme](./drawing-ellipses/)
 ### [Java'da Çizgileri Çizme](./drawing-lines/)
 ### [Java'da Dikdörtgenleri Çizme](./drawing-rectangles/)
 ### [Java'da Grafik Kullanarak Çizme](./drawing-using-graphics/)
@@ -184,11 +180,3 @@ A: Kütüphanenin günlükleme özelliğini (`Logger.setLevel(Level.DEBUG)`) etk
 - [Aspose.PSD for Java Kullanarak PSD'de Bir Dikdörtgen Çiz ve Kaydet](/psd/java/basic-image-operations/simple-drawing/)
 - [Java'da Aspose.PSD Kullanarak Çizgi Rengini Değiştirme](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Aspose.PSD for Java'da Radial Gradyan Efektleri Oluşturma](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

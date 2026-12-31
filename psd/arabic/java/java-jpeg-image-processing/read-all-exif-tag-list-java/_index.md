@@ -51,10 +51,6 @@ url: /ar/java/java-jpeg-image-processing/read-all-exif-tag-list-java/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة وسوم EXIF في جافا – استخراج جميع بيانات EXIF الوصفية من ملفات PSD
 
 ### مقدمة
@@ -158,10 +154,3 @@ for(int i = 0; i < image.getImageResources().length; i++) {
 - [قراءة معلومات وسوم EXIF المحددة في جافا باستخدام Aspose (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [قراءة وتعديل وسوم JPEG EXIF في جافا](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [إنشاء بيانات XMP الوصفية في ملفات PSD باستخدام Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

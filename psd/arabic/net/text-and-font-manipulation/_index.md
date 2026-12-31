@@ -7,12 +7,7 @@ weight: 22
 url: /ar/net/text-and-font-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بالنصوص والخطوط
-
 
 ## مقدمة
 
@@ -51,9 +46,3 @@ url: /ar/net/text-and-font-manipulation/
 قم بتحسين تطبيقات .NET الخاصة بك عن طريق إتقان عرض النص بألوان متنوعة في ملفات PSD باستخدام Aspose.PSD. ارفع قدرات التصميم الخاصة بك دون عناء.
 ### [إعداد استبدال الخطوط المفقودة في Aspose.PSD لـ .NET](./replace-missing-fonts/)
 أطلق العنان لإمكانات Aspose.PSD لـ .NET! تعلم كيفية استبدال الخطوط المفقودة بسلاسة من خلال دليلنا التفصيلي خطوة بخطوة. ارفع مستوى لعبة التصميم الخاصة بك اليوم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

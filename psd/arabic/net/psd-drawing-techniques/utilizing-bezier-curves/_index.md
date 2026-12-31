@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/psd-drawing-techniques/utilizing-bezier-curves/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام منحنيات Bezier في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -112,9 +108,3 @@ image.Save(outpath, saveOptions);
 ### س5: هل توجد أي موارد مجانية لتعلم Aspose.PSD لـ .NET؟
 
  ج5: اكتشف[الوثائق](https://reference.aspose.com/psd/net/) للحصول على أدلة وأمثلة شاملة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

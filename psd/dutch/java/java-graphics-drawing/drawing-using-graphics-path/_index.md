@@ -62,10 +62,6 @@ url: /nl/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een afbeelding met Graphics Path in Java
 
 ## Inleiding
@@ -202,11 +198,3 @@ Door deze gids te volgen weet je nu **hoe je een afbeelding maakt** met complexe
 - [Genereer een PSD‑afbeelding in Java door pad in te stellen met Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Afbeelding schalen met Aspose.PSD voor Java – Vormen tekenen & basis afbeeldingsbewerkingen](/psd/java/basic-image-operations/)
 - [Handtekening toevoegen aan afbeelding – Afbeelding tekenen op canvas met Aspose.PSD voor Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ar/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PSD كـ PNG باستخدام خيوط العمل مع Aspose.PSD للـ Java
 
 ## مقدمة
@@ -184,11 +180,3 @@ public class MainApplication {
 - [دليل تصدير الصور متعدد الخيوط - Aspose.PSD للـ Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [تحويل PSD إلى صيغ صور نقطية مع Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [حفظ الصور إلى القرص مع Aspose.PSD للـ Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

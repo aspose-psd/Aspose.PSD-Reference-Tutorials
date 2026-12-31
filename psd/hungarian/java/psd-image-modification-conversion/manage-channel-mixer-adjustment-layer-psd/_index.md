@@ -9,10 +9,6 @@ url: /hu/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMYK csatornamixer korrekciós réteg létrehozása PSD-ben – Java
 
 A Photoshop csatornamixer egy hatékony eszköz a szín egyensúly finomhangolásához, de programozottan használni ijesztőnek tűnhet. Az **Aspose.PSD for Java**‑val **cmyk channel mixer** korrekciós rétegeket hozhatsz létre közvetlenül PSD fájlokban – Photoshop licenc nélkül. Ebben az útmutatóban mindent végigvezetünk, amit tudnod kell, a környezet beállításától a módosított fájl mentéséig, hogy automatizálhasd a színkeverési feladatokat Java alkalmazásaidban.
@@ -164,10 +160,3 @@ Segítséget és támogatást a [fórumukon](https://forum.aspose.com/c/psd/34) 
 **Utolsó frissítés:** 2026-03-31  
 **Tesztelve a következővel:** Aspose.PSD for Java legújabb verzió  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

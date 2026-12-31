@@ -7,10 +7,6 @@ weight: 22
 url: /pl/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizuj fragmenty tekstu w plikach PSD przy użyciu języka Java
 
 ## Wstęp
@@ -183,9 +179,3 @@ Chociaż nie jest to bezpośrednio obsługiwane, możesz osiągnąć podobne efe
 
 ### Czy są jakieś ograniczenia dotyczące liczby obsługiwanych fragmentów tekstu lub znaków?
 Praktyczne ograniczenia zależą od zasobów systemowych i złożoności pliku PSD. Jednak Aspose.PSD dla Java został zaprojektowany do wydajnej obsługi dużych plików PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

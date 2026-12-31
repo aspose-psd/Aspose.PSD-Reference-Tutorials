@@ -34,10 +34,6 @@ url: /ar/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دفق جافا آمن للخلية – مزامنة الجذر مع Aspose.PSD
 
 ## مقدمة
@@ -165,14 +161,8 @@ A5: للحصول على ترخيص مؤقت، زر [هنا](https://purchase.asp
 **تم الاختبار مع:** Aspose.PSD for Java (latest release)  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحميل الصور من الدفق باستخدام Aspose.PSD لجافا](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [حفظ الصور إلى الدفق باستخدام Aspose.PSD لجافا](/psd/java/advanced-techniques/save-images-to-stream/)
 - [إنشاء صورة باستخدام الدفق في Aspose.PSD لجافا](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

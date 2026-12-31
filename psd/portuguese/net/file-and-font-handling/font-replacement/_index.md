@@ -7,10 +7,6 @@ weight: 13
 url: /pt/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituição de fonte em Aspose.PSD para .NET
 
 ## Introdução
@@ -100,9 +96,3 @@ A4: Embora o tutorial se concentre no processo de substituição, você pode imp
 ### Q5: O Aspose.PSD oferece suporte à substituição de fontes para camadas de texto com efeitos de camada?
 
 R5: Sim, Aspose.PSD para .NET suporta substituição de fontes para camadas de texto com efeitos de camada, garantindo manuseio abrangente de fontes.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

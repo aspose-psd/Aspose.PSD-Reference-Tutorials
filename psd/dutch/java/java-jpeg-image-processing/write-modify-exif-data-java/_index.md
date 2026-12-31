@@ -7,10 +7,6 @@ weight: 22
 url: /nl/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF-gegevens schrijven en wijzigen in Java
 
 ## Invoering
@@ -90,9 +86,3 @@ U kunt de gratis proefperiode gebruiken, maar voor alle functies moet u een lice
  U kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
 ### Kan ik Aspose.PSD gebruiken voor batchverwerking van afbeeldingen?
 Ja, u kunt meerdere afbeeldingen in een batch verwerken met behulp van de robuuste functies van Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

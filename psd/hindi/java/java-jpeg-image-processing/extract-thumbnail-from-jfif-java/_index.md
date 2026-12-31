@@ -72,10 +72,6 @@ url: /hi/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JFIF से थंबनेल निकालने का तरीका Java में
 
 ## परिचय
@@ -202,10 +198,3 @@ A: लाइब्रेरी शुद्ध Java है और बिना �
 - [Java Jpeg इमेज प्रोसेसिंग](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शैप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Aspose.PSD के साथ सरल रिसाइज़िंग कैसे करें – Java इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

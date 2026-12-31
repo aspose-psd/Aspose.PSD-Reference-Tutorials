@@ -55,10 +55,6 @@ url: /zh/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何编辑 PSD：在 Java 中调整文本图层边界框
 
 ## 介绍
@@ -216,11 +212,3 @@ Assert.areEqual(correctBoundBox, boundBox);
 - [使用 Aspose.PSD for Java 编辑 PSD 文本图层](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [在运行时向 PSD 文件添加文本图层（Java）](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [使用 Java 在 PSD 文件中渲染旋转文本图层](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

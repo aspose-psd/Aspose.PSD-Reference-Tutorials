@@ -61,10 +61,6 @@ url: /th/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมรูปภาพ Java – สร้างไฟล์ PSD โดยการรวมรูปภาพด้วย Aspose.PSD
 
 ## คำแนะนำ
@@ -189,22 +185,15 @@ A: เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/34
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-06-28  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างภาพโดยกำหนดเส้นทางใน Aspose.PSD for Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [สร้างภาพโดยใช้ Stream ใน Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [ปรับขนาดภาพ Java - ใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

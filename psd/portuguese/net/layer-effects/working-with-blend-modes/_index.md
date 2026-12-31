@@ -7,10 +7,6 @@ weight: 16
 url: /pt/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com modos de mesclagem em Aspose.PSD para .NET
 
 ## Introdução
@@ -108,9 +104,3 @@ A4: Com certeza! Os modos de mesclagem podem ser combinados com outros recursos 
 ### Q5: Existe um fórum da comunidade para suporte do Aspose.PSD?
 
  R5: Sim, você pode encontrar suporte e conectar-se com outros usuários no[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

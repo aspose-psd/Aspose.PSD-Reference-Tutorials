@@ -9,20 +9,6 @@ url: /zh/java/optimizing-png-files/compress-png-files/
 weight: 12
 ---
 
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 压缩 PNG 文件的方法
 
 ## 介绍
@@ -150,10 +136,3 @@ for (int i = 0; i <= 9; i++) {
 **最后更新：** 2026-03-15  
 **测试环境：** Aspose.PSD for Java 24.12（撰写时最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

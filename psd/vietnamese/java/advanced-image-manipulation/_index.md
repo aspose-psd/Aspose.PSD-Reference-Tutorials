@@ -72,10 +72,6 @@ url: /vi/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay ảnh bất kỳ góc nào trong Java – xử lý ảnh nâng cao
 
 ## Giới thiệu
@@ -269,10 +265,3 @@ A: Aspose.PSD cho Java hỗ trợ Java 8, 11, 17 và các bản phát hành LT
 - [Cách xoay ảnh ở góc cụ thể với Aspose.PSD cho Java](./rotate-image-specific-angle/)
 - [Phóng to ảnh chất lượng cao với Bicubic Resampler trong Aspose.PSD cho Java](./implement-bicubic-resampler/)
 - [Thay thế phông chữ Aspose PSD trong Java – Thay thế phông chữ bị thiếu](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

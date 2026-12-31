@@ -73,10 +73,6 @@ url: /cs/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat miniaturu z JFIF v Javě
 
 ## Úvod
@@ -202,11 +198,3 @@ A: Knihovna je čistě Java a běží na Windows, macOS a Linuxu bez nativních 
 - [Zpracování JPEG obrázků v Javě](/psd/java/java-jpeg-image-processing/)
 - [Změna velikosti obrázku s Aspose.PSD pro Java – kreslení tvarů a základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Jak provést jednoduchou změnu velikosti s Aspose.PSD – knihovna pro manipulaci s obrázky v Javě](/psd/java/basic-image-operations/simple-resizing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

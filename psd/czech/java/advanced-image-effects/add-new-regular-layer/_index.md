@@ -75,10 +75,6 @@ url: /cs/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést PSD na PNG a přidat vrstvu pomocí Aspose.PSD pro Java
 
 V tomto **Aspose.PSD tutoriálu** se naučíte **jak převést PSD na PNG** a zároveň **přidat novou běžnou vrstvu** do stejného souboru, a to vše pomocí **dočasné licence Aspose**. Ať už vytváříte webové náhledy, připravujete aktiva pro designový pipeline, nebo experimentujete s **manipulací obrázků PSD**, tento průvodce vás provede každým krokem – od načtení zdrojového souboru až po uložení jak aktualizovaného PSD, tak kopie PNG – takže můžete okamžitě začít pracovat s vrstvami PSD.
@@ -247,10 +243,3 @@ Nyní víte **jak převést PSD na PNG** a **přidat nové běžné vrstvy** pom
 - [Exportovat PSD do PNG s efekty vrstev pomocí Aspose.PSD pro Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Exportovat PSD do PNG a sloučit vrstvy pomocí Aspose.PSD pro Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Exportovat skupinu vrstev PSD do obrázku pomocí Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

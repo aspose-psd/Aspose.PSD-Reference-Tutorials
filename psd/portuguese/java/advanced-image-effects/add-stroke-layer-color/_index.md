@@ -75,10 +75,6 @@ url: /pt/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar camada de traço Java usando Aspose.PSD
 
 ## Introdução
@@ -247,11 +243,3 @@ A: Obtenha uma [licença temporária](https://purchase.aspose.com/temporary-lice
 - [Como mudar a cor do traço Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Como adicionar sombra em PSD usando Java – Efeitos avançados de camada](/psd/java/advanced-psd-layer-features-effects/)
 - [Sobreposição de padrão PSD: adicionar efeitos com Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

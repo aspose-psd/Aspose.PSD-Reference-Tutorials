@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met tijdlijn in Aspose.PSD voor .NET
 
 ## Invoering
@@ -114,9 +110,3 @@ A2: De klasse Tijdlijn is speciaal ontworpen voor PSD-afbeeldingen. Voor GIF-man
 ### V5: Wat zijn de belangrijkste voordelen van het gebruik van Aspose.PSD voor .NET?
 
 A5: Aspose.PSD voor .NET biedt geavanceerde beeldverwerkingsmogelijkheden, manipulatie van PSD-bestanden en hoogwaardige weergave.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /el/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περικοπή εικόνας κατά Rectangle στο Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -111,9 +107,3 @@ A1: Ναι, το Aspose.PSD για Java μπορεί να ενσωματωθεί
 ### Ε5: Ποιες είναι οι υποστηριζόμενες μορφές εικόνας για περικοπή στο Aspose.PSD για Java;
 
 A5: Το Aspose.PSD για Java υποστηρίζει διάφορες μορφές εικόνας, όπως PSD, PNG, JPEG και άλλα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

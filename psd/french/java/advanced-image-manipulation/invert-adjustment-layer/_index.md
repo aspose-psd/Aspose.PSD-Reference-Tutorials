@@ -49,10 +49,6 @@ url: /fr/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.PSD pour ajouter un calque de réglage d'inversion en Java
 
 ## Introduction
@@ -158,14 +154,6 @@ A : Demandez une licence temporaire [temporary license request page](https:/
 **Testé avec :** Aspose.PSD 24.12 for Java  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.psd.Image;
 
@@ -196,11 +184,3 @@ im.save(outputPath);
 - [Ajouter un calque de réglage de niveau aux fichiers PSD avec Aspose.PSD pour Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Comment ajouter un calque de réglage – Mélangeur de canaux dans PSD (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [Comment modifier un PSD - Ajouter un calque de réglage de courbes avec Java](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

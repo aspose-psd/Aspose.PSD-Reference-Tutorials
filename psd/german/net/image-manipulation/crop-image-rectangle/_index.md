@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zuschneiden von Bildern per Rechteck in Aspose.PSD f체r .NET
 
 ## Einf체hrung
@@ -116,9 +112,3 @@ A3: Aspose.PSD f체r .NET ist f체r die Verarbeitung von Bildern verschiedener Gr�
 ### F5: Wo finde ich zus채tzliche Unterst체tzung oder Hilfe?
 
  A5: Besuchen Sie die[Aspose.PSD-Forum](https://forum.aspose.com/c/psd/34)um Kontakt mit der Community aufzunehmen und Unterst체tzung zu suchen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

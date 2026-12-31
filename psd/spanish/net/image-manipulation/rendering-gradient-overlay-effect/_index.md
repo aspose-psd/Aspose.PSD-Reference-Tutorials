@@ -7,10 +7,6 @@ weight: 17
 url: /es/net/image-manipulation/rendering-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación del efecto de superposición de degradado en Aspose.PSD para .NET
 
 En el ámbito del diseño gráfico y el procesamiento de imágenes con .NET, Aspose.PSD se destaca como una biblioteca poderosa que ofrece una gran variedad de funciones para mejorar su creatividad. Una de esas capacidades notables es la representación del efecto de superposición de degradado, que agrega profundidad y vitalidad a sus imágenes. En esta guía paso a paso, lo guiaremos a través del proceso usando Aspose.PSD para .NET.
@@ -96,9 +92,3 @@ R3: ¡Absolutamente! Aspose.PSD le permite combinar múltiples efectos de capa p
 ### P5: ¿Dónde puedo encontrar soporte para Aspose.PSD?
 
  R5: Para cualquier consulta o ayuda, visite el[Foro Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hi/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD का उपयोग करके जावा में PSD फ़ाइल को क्रॉप करें
 
 ## परिचय
@@ -178,8 +174,6 @@ A4: समर्थन के लिए [Aspose.PSD for Java forum](https://foru
 
 A5: हाँ, एक पूरी तरह कार्यात्मक फ्री ट्रायल [Aspose.PSD free trial download](https://releases.aspose.com/) से डाउनलोड किया जा सकता है।
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -192,8 +186,3 @@ image.save(exportPathPng, options);
 - [Aspose.PSD for Java में आयत द्वारा इमेज क्रॉप करें](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java में शिफ्ट्स द्वारा इमेज क्रॉप करें](/psd/java/image-editing/crop-image-by-shifts/)
 - [Aspose.PSD के साथ जावा में इमेज कैसे घुमाएँ](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

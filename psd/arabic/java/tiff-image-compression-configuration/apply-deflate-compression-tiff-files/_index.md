@@ -7,10 +7,6 @@ weight: 13
 url: /ar/java/tiff-image-compression-configuration/apply-deflate-compression-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتطبيق ضغط الانكماش على ملفات TIFF باستخدام Java
 
 ## مقدمة
@@ -98,9 +94,3 @@ psdImage.save(dataDir + "TIFFwithDeflateCompression_out.tiff", options);
 
 ### هل أحتاج إلى أي أدوات خاصة لاستخدام Aspose.PSD لـ Java؟
 ما عليك سوى بيئة تطوير Java ومكتبة Aspose.PSD لـ Java، والتي يمكنك تنزيلها من الروابط المتوفرة أعلاه.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

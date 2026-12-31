@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memburamkan Gambar di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -103,9 +99,3 @@ A4: Tentu saja! Aspose.PSD menawarkan serangkaian fitur lengkap, termasuk mengub
 ### Q5: Di mana saya dapat mencari bantuan atau terhubung dengan komunitas Aspose.PSD?
 
  A5: Untuk pertanyaan atau diskusi apa pun, kunjungi[Forum Asumsikan.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

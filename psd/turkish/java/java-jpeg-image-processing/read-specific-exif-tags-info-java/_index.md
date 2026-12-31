@@ -67,10 +67,6 @@ url: /tr/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose (asp) ile belirli EXIF etiket bilgilerini okuyun
 
 ## Giriş
@@ -186,11 +182,3 @@ Aspose.PSD [forum](https://forum.aspose.com/c/psd/34) üzerinden destek alabilir
 - [Java'da JPEG Exif Etiketlerini Oku ve Değiştir](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java JPEG Görüntü İşleme](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java ile Belirli Bir Açıda Görüntüyü Döndürme](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

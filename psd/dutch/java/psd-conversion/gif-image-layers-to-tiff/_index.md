@@ -10,10 +10,6 @@ url: /nl/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer GIF-lagen naar TIFF-tutorial - Aspose.PSD voor Java
 
 ## Inleiding
@@ -118,15 +114,13 @@ Ja, je kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.co
 ### Hoe blijf ik op de hoogte van de Aspose.PSD‑documentatie?
 Raadpleeg de documentatie [hier](https://reference.aspose.com/psd/java/) voor de nieuwste updates en handleidingen.
 
-**Aanvullende V&A**
-
-**V: Werkt deze methode direct met geanimeerde GIF‑bestanden?**  
+### Werkt deze methode direct met geanimeerde GIF‑bestanden?
 **A:** De code werkt op PSD‑bestanden die GIF‑lagen bevatten. Voor pure geanimeerde GIF's, converteer eerst de GIF naar een PSD met Aspose.Image, en pas vervolgens dezelfde laag‑extractielogica toe.
 
-**V: Kan ik het TIFF‑compressietype wijzigen?**  
+### Kan ik het TIFF‑compressietype wijzigen?
 **A:** Ja, vervang `TiffExpectedFormat.TiffDeflateRgb` door een andere enum‑waarde zoals `TiffExpectedFormat.TiffLzw` of `TiffExpectedFormat.TiffUncompressed`.
 
-**V: Hoe ga ik om met kleurprofielen tijdens de conversie?**  
+### Hoe ga ik om met kleurprofielen tijdens de conversie?
 **A:** Gebruik `TiffOptions.setColorDepth()` en `TiffOptions.setResolution()` om kleurinformatie te behouden of aan te passen zoals nodig.
 
 ---
@@ -134,10 +128,3 @@ Raadpleeg de documentatie [hier](https://reference.aspose.com/psd/java/) voor de
 **Laatst bijgewerkt:** 2026-03-21  
 **Getest met:** Aspose.PSD for Java 23.12 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 图像处理 中使用 Aspose.PSD 调整 Gamma
 
 ## 介绍
@@ -154,18 +150,11 @@ Aspose.PSD 是一个 **java image processing library**，它抽象了 PSD 格式
 **测试环境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Java 图像处理教程 - 使用 Aspose.PSD for Java 调整图像亮度](/psd/java/advanced-techniques/adjust-brightness/)
 - [如何将 PSD 转换为 TIFF 并使用 Aspose.PSD for Java 调整对比度](/psd/java/advanced-techniques/adjust-contrast/)
 - [在 Java 中将 PSD 转换为图像 – 使用 Aspose.PSD 应用调整图层](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

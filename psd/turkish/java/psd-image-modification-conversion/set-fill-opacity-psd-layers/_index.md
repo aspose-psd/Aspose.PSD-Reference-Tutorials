@@ -10,10 +10,6 @@ url: /tr/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile PSD Katman Opaklığını Değiştirin
 
 ## Giriş
@@ -134,10 +130,3 @@ C: Kapsamlı belgelere [buradan](https://reference.aspose.com/psd/java/) ulaşab
 **Son Güncelleme:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

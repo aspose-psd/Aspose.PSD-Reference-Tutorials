@@ -75,10 +75,6 @@ url: /java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert PSD to PNG and add a layer with Aspose.PSD for Java
 
 In this **Aspose.PSD tutorial** you’ll learn **how to convert PSD to PNG** while also **adding a new regular layer** to the same file, all using an **Aspose temporary license**. Whether you are building web thumbnails, preparing assets for a design pipeline, or experimenting with **PSD image manipulation**, this guide walks you through every step—from loading the source file to saving both the updated PSD and a PNG copy—so you can start working with PSD layers immediately.
@@ -221,8 +217,6 @@ A: Visit the temporary‑license page [Aspose temporary license page](https://pu
 **Q: Are there community forums for Aspose.PSD support?**  
 A: Yes, join the discussions on the Aspose PSD community forum [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Additional frequently asked questions
-
 **Q: Does converting PSD to PNG preserve transparency?**  
 A: Yes, the PNG export retains transparency from any visible layers, producing a fully composited image with an alpha channel when appropriate.
 
@@ -247,10 +241,3 @@ You now know **how to convert PSD to PNG** while **adding new regular layers** u
 - [Export PSD to PNG with Layer Effects using Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Export PSD to PNG & Merge Layers using Aspose.PSD for Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

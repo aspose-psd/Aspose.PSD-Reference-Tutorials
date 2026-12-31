@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 文件操作
 
 ## 介绍
@@ -83,9 +79,3 @@ url: /zh/net/psd-file-manipulation/
 使用多功能工具包 Aspose.PSD 探索 .NET 中 PSD 文件裁剪的艺术。轻松提升您的图像处理能力。
 ### [使用 Aspose.PSD for .NET 在多线程环境中导出图像](./export-images-multi-thread/)
 使用 Aspose.PSD 增强 .NET 图像处理：在多线程环境中导出图像。轻松提高性能和效率。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

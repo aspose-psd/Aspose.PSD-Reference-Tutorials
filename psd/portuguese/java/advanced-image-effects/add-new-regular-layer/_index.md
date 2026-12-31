@@ -75,10 +75,6 @@ url: /pt/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter PSD para PNG e adicionar uma camada com Aspose.PSD para Java
 
 Neste **tutorial Aspose.PSD** você aprenderá **como converter PSD para PNG** enquanto também **adiciona uma nova camada regular** ao mesmo arquivo, tudo usando uma **licença temporária da Aspose**. Seja você quem está criando miniaturas para web, preparando ativos para um pipeline de design ou experimentando com **manipulação de imagens PSD**, este guia o conduz por cada passo — desde o carregamento do arquivo fonte até a gravação tanto do PSD atualizado quanto de uma cópia PNG — para que você possa começar a trabalhar com camadas PSD imediatamente.
@@ -221,8 +217,6 @@ A: Visite a página de licença temporária [Aspose temporary license page](http
 **Q: Existem fóruns da comunidade para suporte ao Aspose.PSD?**  
 A: Sim, participe das discussões no fórum da comunidade Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Perguntas frequentes adicionais
-
 **Q: A conversão de PSD para PNG preserva a transparência?**  
 A: Sim, a exportação PNG mantém a transparência de quaisquer camadas visíveis, produzindo uma imagem totalmente composta com canal alfa quando apropriado.
 
@@ -238,19 +232,12 @@ Agora você sabe **como converter PSD para PNG** enquanto **adiciona novas camad
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-12-23  
+**Testado com:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 
 - [Exportar PSD para PNG com Efeitos de Camada usando Aspose.PSD para Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Exportar PSD para PNG e Mesclar Camadas usando Aspose.PSD para Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Exportar Grupo de Camadas PSD para Imagem usando Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cropping Images by Rectangle in Aspose.PSD for .NET
 
 ## Introduction
@@ -116,10 +112,3 @@ A4: Yes, you can explore the library's features by obtaining a free trial [here]
 ### Q5: Where can I find additional support or assistance?
 
 A5: Visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) to connect with the community and seek support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

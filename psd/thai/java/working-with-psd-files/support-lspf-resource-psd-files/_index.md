@@ -7,10 +7,6 @@ weight: 14
 url: /th/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับทรัพยากร Lspf ในไฟล์ PSD โดยใช้ Java
 
 ## การแนะนำ
@@ -188,9 +184,3 @@ LspfResource ในไฟล์ PSD จัดการการตั้งค�
 
 ### ฉันสามารถยกเลิกการเปลี่ยนแปลงที่ทำกับ LspfResource หลังจากบันทึกไฟล์ได้หรือไม่  
 เมื่อบันทึกไฟล์แล้ว คุณจะไม่สามารถเลิกทำการเปลี่ยนแปลงโดยตรงได้ อย่างไรก็ตาม คุณสามารถโหลดไฟล์ต้นฉบับซ้ำและนำการเปลี่ยนแปลงไปใช้ใหม่ได้ตามต้องการ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

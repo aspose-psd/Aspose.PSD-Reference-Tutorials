@@ -11,10 +11,6 @@ url: /hu/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG konvertálása PSD-re az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -174,26 +170,17 @@ Az Aspose.PSD segítségével különböző raszteres képeket (például JPEG, 
 
 Átfogó dokumentációt [itt](https://reference.aspose.com/psd/java/) találsz.
 
-**Additional Q&A**
+### Hozzáadhatok több JPEG-et különálló rétegekként?
+Természetesen. Egyszerűen ismételd meg a load‑and‑add‑layer lépéseket minden egyes képhez.
 
-**Q: Hozzáadhatok több JPEG-et különálló rétegekként?**  
-A: Természetesen. Egyszerűen ismételd meg a load‑and‑add‑layer lépéseket minden egyes képhez.
+### Megőrzi a könyvtár a JPEG metaadatokat a konvertálás során?
+Az alapvető EXIF adatok megmaradnak, de a fejlett, Photoshop‑specifikus metaadatokhoz manuális kezelésre lehet szükség.
 
-**Q: Megőrzi a könyvtár a JPEG metaadatokat a konvertálás során?**  
-A: Az alapvető EXIF adatok megmaradnak, de a fejlett, Photoshop‑specifikus metaadatokhoz manuális kezelésre lehet szükség.
-
-**Q: Van mód a réteg átlátszóságának programozott beállítására?**  
-A: Igen, a `Layer` létrehozása után beállíthatod a `layer.setOpacity(float opacity)` metódussal, ahol az `opacity` 0‑1 között van.
+### Van mód a réteg átlátszóságának programozott beállítására?
+Igen, a `Layer` létrehozása után beállíthatod a `layer.setOpacity(float opacity)` metódussal, ahol az `opacity` 0‑1 között van.
 
 ---
 
 **Utolsó frissítés:** 2026-03-26  
 **Tesztelve:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

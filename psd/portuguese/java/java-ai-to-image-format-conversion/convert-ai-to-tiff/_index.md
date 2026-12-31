@@ -61,10 +61,6 @@ url: /pt/java/java-ai-to-image-format-conversion/convert-ai-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter AI para TIFF em Java
 
 ## Introdução
@@ -186,10 +182,3 @@ Converter arquivos AI para TIFF com **Aspose.PSD para Java** é simples e confi�
 - [Converter Illustrator para PNG em Java – Guia Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Configurar opções TIFF no Aspose.PSD para Java](/psd/java/tiff-image-compression-configuration/configure-tiff-options/)
 - [Como converter PSD para TIFF usando Aspose.PSD para Java](/psd/java/psd-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

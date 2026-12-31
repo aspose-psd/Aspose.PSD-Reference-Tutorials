@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa osi czasu obrazu PSD w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -86,9 +82,3 @@ O1: Nie, Aspose.PSD jest specjalnie zaprojektowany dla aplikacji .NET.
 ### P5: Potrzebujesz pomocy lub masz pytania?
 
  A5: Odwiedź forum społeczności Aspose.PSD[Tutaj](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /hi/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Resize Type Enumeration का उपयोग करके इमेज का आकार बदलना कैसे करें
 
 ## परिचय
@@ -201,16 +197,17 @@ A4: हाँ, आप एक **free trial version** [free trial version](https:/
 
 A5: अस्थायी लाइसेंस प्राप्त करने के लिए, **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/) पर जाएँ।
 
-## अक्सर पूछे जाने वाले प्रश्न
+### Q6: मैं प्रोग्रामेटिक रूप से PSD फ़ाइल को बिना रिसाइज़ किए JPEG में कैसे बदलूँ?
 
-**Q: मैं प्रोग्रामेटिक रूप से PSD फ़ाइल को बिना रिसाइज़ किए JPEG में कैसे बदलूँ?**  
-A: `Image.load` से PSD लोड करें, फिर `image.save("output.jpg", new JpegOptions());` को कॉल करें।
+A6: `Image.load` से PSD लोड करें, फिर `image.save("output.jpg", new JpegOptions());` को कॉल करें।
 
-**Q: क्या रिसाइज़ करते समय मूल DPI बनाए रखना संभव है?**  
-A: हाँ, आप सेव करने से पहले `Image` ऑब्जेक्ट पर `Resolution` प्रॉपर्टी सेट कर सकते हैं।
+### Q7: क्या रिसाइज़ करते समय मूल DPI बनाए रखना संभव है?
 
-**Q: क्या मैं कई रिसाइज़ ऑपरेशन्स को चेन कर सकता हूँ?**  
-A: जबकि आप `resize` को कई बार कॉल कर सकते हैं, अंतिम आयामों की गणना करके एक बार रिसाइज़ करना अधिक कुशल है।
+A7: हाँ, आप सेव करने से पहले `Image` ऑब्जेक्ट पर `Resolution` प्रॉपर्टी सेट कर सकते हैं।
+
+### Q8: क्या मैं कई रिसाइज़ ऑपरेशन्स को चेन कर सकता हूँ?
+
+A8: जबकि आप `resize` को कई बार कॉल कर सकते हैं, अंतिम आयामों की गणना करके एक बार रिसाइज़ करना अधिक कुशल है।
 
 ---
 
@@ -223,10 +220,3 @@ A: जबकि आप `resize` को कई बार कॉल कर सक�
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – जावा इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java में Bicubic Resampler के साथ उच्च गुणवत्ता वाली इमेज स्केलिंग](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java के साथ PSD को PNG में बदलना और अनुपातिक रूप से रिसाइज़ करना](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

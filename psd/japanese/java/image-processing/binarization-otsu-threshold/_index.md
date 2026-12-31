@@ -37,8 +37,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -65,10 +64,6 @@ title: Aspose.PSD を使用した Java の Otsu しきい値適用
 url: /ja/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.PSD を使用した Otsu 閾値適用（Java）
 
@@ -154,8 +149,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 一般的な問題と解決策
 
 - **Memory‑out‑of‑bounds errors** – 大きなレイヤーを処理する前に `cache()` を呼び出してください。これにより Aspose.PSD がストリーミング方式を使用します。  
@@ -194,7 +187,3 @@ Aspose.PSD for Java は商用ライブラリですが、無料トライアルで
 - [Aspose.PSD for Java を使用した画像のグレースケール化](/psd/java/advanced-techniques/grayscale-image/)
 - [Java 画像処理チュートリアル - Aspose.PSD for Java で画像の明るさを調整](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD を使用した Java 画像処理でガンマを調整する方法](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

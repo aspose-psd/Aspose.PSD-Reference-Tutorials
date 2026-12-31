@@ -51,10 +51,6 @@ url: /sv/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa binär bild med Aspose.PSD för Java
 
 Image processing becomes an exciting journey with Aspose.PSD for Java, a toolkit that empowers developers to **create binary image** files and enhance visual content. Whether you need to segment photos, prepare data for OCR, or simply reduce file size, this tutorial series walks you through the most effective filters and techniques, all while keeping performance high on the Java platform.
@@ -138,19 +134,12 @@ A: Biblioteket stöder Java 8 till Java 21, inklusive alla LTS‑utgåvor.
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-08  
+**Testad med:** Aspose.PSD 24.12 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Java bildbehandlingshandledning – Gaussian & Wiener-filter](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Steg‑för‑steg‑filter – Applicera Motion Wiener-filter med Aspose.PSD för Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Steg‑för‑steg‑filter – Applicera Median‑ & Wiener‑filter (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

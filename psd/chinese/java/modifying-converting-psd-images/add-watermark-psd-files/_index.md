@@ -8,10 +8,6 @@ url: /zh/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 为 PSD 文件添加水印
 
 ## 介绍
@@ -155,10 +151,3 @@ psdImage.save(dataDir + "AddWatermark_output.png", new PngOptions());
 **最后更新：** 2026-03-07  
 **测试环境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

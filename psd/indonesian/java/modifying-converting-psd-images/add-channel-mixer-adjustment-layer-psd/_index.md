@@ -10,10 +10,6 @@ url: /id/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Layer Penyesuaian – Channel Mixer di PSD (Java)
 
 ## Pendahuluan
@@ -193,10 +189,3 @@ J: Ya – Anda dapat meminta satu [di sini](https://purchase.aspose.com/temporar
 **Terakhir Diperbarui:** 2026-03-02  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.12 (terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

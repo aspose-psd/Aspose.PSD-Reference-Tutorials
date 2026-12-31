@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ छवियों में हस्ताक्षर जोड़ना
 
 ## परिचय
@@ -109,9 +105,3 @@ A3: आप अपवादों को सुचारू रूप से स�
 ### प्रश्न 5: क्या मैं खरीदने से पहले Aspose.PSD आज़मा सकता हूँ?
 
  A5: निश्चित रूप से, एक निःशुल्क परीक्षण उपलब्ध है[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

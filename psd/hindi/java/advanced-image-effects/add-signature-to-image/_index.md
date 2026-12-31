@@ -48,10 +48,6 @@ url: /hi/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java इमेज प्रोसेसिंग ट्यूटोरियल: कैनवास बनाएं और Java में सिग्नेचर जोड़ें
 
 ## परिचय
@@ -213,10 +209,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

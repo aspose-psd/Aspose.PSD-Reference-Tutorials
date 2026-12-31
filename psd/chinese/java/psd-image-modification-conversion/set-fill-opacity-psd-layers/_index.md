@@ -9,10 +9,6 @@ url: /zh/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 更改 PSD 图层不透明度
 
 ## 介绍
@@ -131,10 +127,3 @@ A: 请参阅完整的文档 [此处](https://reference.aspose.com/psd/java/)。
 **最后更新：** 2026-03-31  
 **测试环境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melapisi Efek Warna pada Gambar di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -104,9 +100,3 @@ A3: Ya, Anda dapat menjelajahi kemampuan Aspose.PSD untuk .NET dengan mengunduh 
 ### Q5: Bisakah saya mendapatkan lisensi sementara Aspose.PSD untuk .NET?
 
  A5: Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/) untuk tujuan evaluasi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

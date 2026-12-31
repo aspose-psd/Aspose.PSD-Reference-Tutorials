@@ -74,10 +74,6 @@ url: /sv/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar PSD till PNG med urklippsmask med Aspose.PSD
 
 ## Introduktion
@@ -197,11 +193,3 @@ Du har nu lärt dig **hur man exporterar PSD till PNG** samtidigt som du bevarar
 - [Konvertera PSD till PNG med lagermaskstöd med Aspose.PSD för Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Exportera PSD till PNG med lagereffekter med Aspose.PSD för Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Konvertera PSD till PNG och skapa vektormask Java – Vmsk-resurs i PSD-filer](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

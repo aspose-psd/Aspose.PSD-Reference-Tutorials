@@ -31,10 +31,6 @@ url: /cs/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření průhlednosti obrázku v Javě s Aspose.PSD
 
 ## Úvod
@@ -155,15 +151,8 @@ A: Rozhodně. Můžete nastavit novou neprůhlednost pomocí `image.setImageOpac
 **Testováno s:** Aspose.PSD 24.12 pro Javu  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak kreslit tvary v Javě – Základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Jednoduché změny velikosti s Aspose.PSD – Knihovna pro manipulaci s obrázky v Javě](/psd/java/basic-image-operations/simple-resizing/)
 - [Změna velikosti obrázku v Javě – Použití výčtu Resize Type v Aspose.PSD pro Javu](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

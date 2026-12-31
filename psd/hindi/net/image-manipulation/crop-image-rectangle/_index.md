@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में Rectangle द्वारा छवियों को क्रॉप करना
 
 ## परिचय
@@ -116,9 +112,3 @@ A3: .NET के लिए Aspose.PSD को विभिन्न आकार�
 ### प्रश्न 5: मुझे अतिरिक्त समर्थन या सहायता कहां मिल सकती है?
 
  A5: पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34)समुदाय से जुड़ने और समर्थन प्राप्त करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

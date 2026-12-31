@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ PSD फ़ाइलें क्रॉप करना
 
 ## परिचय
@@ -78,9 +74,3 @@ A1: हां, नवीनतम .NET फ्रेमवर्क के सा
 ### प्रश्न 5: क्या मुझे परीक्षण प्रयोजनों के लिए अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: हां, यदि आपको अस्थायी लाइसेंस की आवश्यकता है, तो आप इसे प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

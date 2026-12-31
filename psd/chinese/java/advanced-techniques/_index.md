@@ -48,10 +48,6 @@ url: /zh/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 灰度图像 Java – 高级技术
 
 ## 介绍
@@ -175,8 +171,3 @@ A: 请访问官方 Aspose 网站的下载页面或使用 Maven Central 获取最
 - [Java 图像处理教程 - 使用 Aspose.PSD for Java 调整图像亮度](/psd/java/advanced-techniques/adjust-brightness/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为 TIFF 并调整对比度](/psd/java/advanced-techniques/adjust-contrast/)
 - [如何在 Java 图像处理使用 Aspose.PSD 调整伽马](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

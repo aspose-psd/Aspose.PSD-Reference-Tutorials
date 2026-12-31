@@ -42,10 +42,6 @@ url: /el/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PSD σε PNG και Δημιουργία Vector Mask Java – Πόρος Vmsk σε Αρχεία PSD
 
 ## Εισαγωγή
@@ -205,8 +201,6 @@ im.dispose();
 ## Καθαρισμός Πόρων
 Τέλος, πρέπει να διασφαλίσουμε ότι απελευθερώνουμε σωστά την εικόνα για να ελευθερωθούν οι πόροι.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Είναι πάντα καλή πρακτική να απελευθερώνετε οποιουσδήποτε πόρους μόλις τελειώσετε. Αυτό βοηθά στην αποφυγή διαρροών μνήμης στις εφαρμογές σας.
 
 ## Συχνά Προβλήματα και Λύσεις
@@ -234,20 +228,12 @@ A: Όλες οι πρόσφατες κυκλοφορίες (2024‑2025) υπο�
 **Q: Χρειάζομαι άδεια για builds ανάπτυξης;**  
 A: Μια δωρεάν άδεια αξιολόγησης λειτουργεί για ανάπτυξη και δοκιμές. Για παραγωγικές εγκαταστάσεις, απαιτείται εμπορική άδεια.
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-03  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή PSD σε PNG με Υποστήριξη Layer Mask σε Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Πώς να Μετατρέψετε PSD σε PNG και να Αλλάξετε το Μέγεθος Αναλογικά με Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Μετατροπή PSD σε PNG με Επικάλυψη Χρώματος – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

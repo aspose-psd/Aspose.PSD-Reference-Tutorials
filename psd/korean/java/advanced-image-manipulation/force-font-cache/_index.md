@@ -69,10 +69,6 @@ url: /ko/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 폰트와 폰트 캐시 강제 적용으로 PSD 저장 – Aspose.PSD Java
 
 ## 소개
@@ -196,8 +192,6 @@ A: [temporary license page](https://purchase.aspose.com/temporary-license/)에�
 **테스트 환경:** Aspose.PSD for Java 24.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -221,11 +215,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Aspose.PSD for Java를 사용하여 PSD 파일에서 누락된 폰트 교체](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Java에서 Aspose를 사용해 PSD를 PNG로 저장하고 누락된 폰트 교체하는 방법](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Aspose.PSD for Java로 PSD 이미지 생성 – 캐시 재할당 제어](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

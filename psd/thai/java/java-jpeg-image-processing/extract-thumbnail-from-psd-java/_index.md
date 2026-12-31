@@ -49,10 +49,6 @@ url: /th/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงภาพย่อจากไฟล์ PSD ด้วย Java
 
 ## บทนำ
@@ -82,7 +78,6 @@ Aspose.PSD รองรับ **รูปแบบภาพกว่า 30 ป�
 ## นำเข้าแพ็กเกจ
 `Image` is the base class for loading images. `PsdImage` represents a PSD document. `ThumbnailResource` and `Thumbnail4Resource` represent thumbnail resources. `JpegOptions` specifies JPEG save options.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -90,16 +85,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## ขั้นตอนที่ 1: โหลดไฟล์ PSD
 ขั้นแรก, สร้างอินสแตนซ์ `PsdImage` ที่ชี้ไปยังไฟล์ PSD ของคุณ ตัวสร้างจะอ่านเฉพาะส่วนหัวและทรัพยากรที่จำเป็น ทำให้การใช้หน่วยความจำน้อยที่สุด
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Replace `"Your_Document_Directory/"` with the directory path where your PSD file is located, and `"your_file.psd"` with the name of your PSD file.
@@ -107,7 +99,6 @@ Replace `"Your_Document_Directory/"` with the directory path where your PSD file
 ## ขั้นตอนที่ 2: วนลูปทรัพยากรภาพ
 Aspose.PSD เก็บภาพย่อเป็นอ็อบเจ็กต์ `ThumbnailResource` ภายในคอลเลกชันทรัพยากรของภาพ. วนลูปผ่านคอลเลกชัน, ตรวจสอบประเภทของทรัพยากร, และจับภาพย่อแรกที่พบ
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -129,7 +120,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## ขั้นตอนที่ 3: บันทึกภาพย่อที่ดึงออกมา
@@ -162,19 +152,12 @@ A: ใช่, Aspose.PSD สามารถใช้ได้ทั้งใน�
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-03  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลง PSD เป็นรูปแบบภาพราสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [บันทึก PSD เป็น JPEG และรองรับสี RGB ด้วย Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปและการดำเนินการพื้นฐานของภาพ](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /el/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εφέ ακτινικής διαβάθμισης java με το Aspose.PSD
 
 ## Εισαγωγή
@@ -248,8 +244,6 @@ A: Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή [
 **Q: Πού μπορώ να αγοράσω άδεια για το Aspose.PSD for Java;**  
 A: Επισκεφθείτε τη [purchase page](https://purchase.aspose.com/buy) για πληροφορίες αδειοδότησης.
 
-## Επιπλέον Συχνές Ερωτήσεις
-
 **Q: Μπορώ να αλλάξω την κατεύθυνση της διαβάθμισης προγραμματιστικά;**  
 A: Ναι. Χρησιμοποιήστε τη μέθοδο `GradientOverlayEffect.setAngle(float angle)` για να ορίσετε τη γωνία της διαβάθμισης σε μοίρες. Για ακτινικές διαβάθμιση η γωνία αγνοείται, αλλά η μέθοδος πρέπει να κληθεί.
 
@@ -271,9 +265,9 @@ A: Αν και το Aspose.PSD δεν διαχειρίζεται άμεσα anim
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-18  
+**Δοκιμή με:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -314,9 +308,3 @@ import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 - [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

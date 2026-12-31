@@ -14,10 +14,6 @@ url: /vi/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất lớp điều chỉnh phơi sáng trong tệp PSD - Java
 
 ## Giới thiệu
@@ -164,26 +160,17 @@ Có, bản dùng thử miễn phí có sẵn. Bạn có thể tải xuống [her
 
 Để được hỗ trợ, bạn có thể truy cập [Aspose support forum](https://forum.aspose.com/c/psd/34) nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng.
 
-**Câu hỏi bổ sung**
+### Tôi có thể batch‑process nhiều tệp PSD không?
+Chắc chắn. Đặt logic tải, chỉnh sửa và lưu trong một vòng lặp lặp qua danh sách các đường dẫn tệp.
 
-**Q: Tôi có thể batch‑process nhiều tệp PSD không?**  
-A: Chắc chắn. Đặt logic tải, chỉnh sửa và lưu trong một vòng lặp lặp qua danh sách các đường dẫn tệp.
+### Thư viện có giữ nguyên cấu trúc lớp khi tôi thêm lớp exposure mới không?
+Có. Lớp mới được thêm lên trên các lớp hiện có, duy trì cấu trúc gốc.
 
-**Q: Thư viện có giữ nguyên cấu trúc lớp khi tôi thêm lớp exposure mới không?**  
-A: Có. Lớp mới được thêm lên trên các lớp hiện có, duy trì cấu trúc gốc.
-
-**Q: Tôi có thể xuất sang những định dạng ảnh nào ngoài PNG?**  
-A: Aspose.PSD hỗ trợ JPEG, BMP, TIFF và một số định dạng khác thông qua các lớp `*Options` tương ứng.
+### Tôi có thể xuất sang những định dạng ảnh nào ngoài PNG?
+Aspose.PSD hỗ trợ JPEG, BMP, TIFF và một số định dạng khác thông qua các lớp `*Options` tương ứng.
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-04-05  
+**Kiểm tra với:** Aspose.PSD for Java 24.10  
+**Tác giả:** Aspose  

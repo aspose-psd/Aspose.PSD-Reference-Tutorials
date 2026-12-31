@@ -37,10 +37,6 @@ url: /ko/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD에서 사각형 그리기
 
 ## 소개
@@ -190,19 +186,17 @@ A4: [Aspose.PSD Purchase Page](https://purchase.aspose.com/buy)에서 라이선�
 **Q5: Aspose.PSD for Java에 임시 라이선스가 있나요?**  
 A5: 예, [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 받을 수 있습니다.
 
-## 추가 자주 묻는 질문
+**Q6: 사각형 외에 다른 도형을 그릴 수 있나요?**  
+A6: 예, `Graphics` 클래스는 `drawPath` 메서드를 통해 타원, 선 및 사용자 정의 경로 그리기도 지원합니다.
 
-**Q: 사각형 외에 다른 도형을 그릴 수 있나요?**  
-A: 예, `Graphics` 클래스는 `drawPath` 메서드를 통해 타원, 선 및 사용자 정의 경로 그리기도 지원합니다.
+**Q7: 그린 도형에 투명도를 지원하나요?**  
+A7: 물론입니다. `SolidBrush`에 ARGB 색상을 사용하면 알파 투명도를 포함할 수 있어 반투명 오버레이를 만들 수 있습니다.
 
-**Q: 그린 도형에 투명도를 지원하나요?**  
-A: 물론입니다. `SolidBrush`에 ARGB 색상을 사용하면 알파 투명도를 포함할 수 있어 반투명 오버레이를 만들 수 있습니다.
+**Q8: 레이어의 불투명도를 편집할 수 있나요?**  
+A8: 예, 각 `Layer` 객체에는 0부터 255까지 값을 받아 레이어 투명도를 세밀하게 제어할 수 있는 `setOpacity` 메서드가 있습니다.
 
-**Q: 레이어의 불투명도를 편집할 수 있나요?**  
-A: 예, 각 `Layer` 객체에는 0부터 255까지 값을 받아 레이어 투명도를 세밀하게 제어할 수 있는 `setOpacity` 메서드가 있습니다.
-
-**Q: 새 파일을 만들지 않고 기존 PSD 파일을 로드하려면 어떻게 하나요?**  
-A: 레이어를 조작하기 전에 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");`를 사용하세요. 로드된 이미지는 모든 원본 레이어와 마스크를 유지합니다.
+**Q9: 새 파일을 만들지 않고 기존 PSD 파일을 로드하려면 어떻게 하나요?**  
+A9: 레이어를 조작하기 전에 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");`를 사용하세요. 로드된 이미지는 모든 원본 레이어와 마스크를 유지합니다.
 
 ## 결론
 
@@ -214,18 +208,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

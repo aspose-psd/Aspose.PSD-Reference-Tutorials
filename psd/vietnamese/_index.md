@@ -53,10 +53,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện thao tác xử lý ảnh nâng cao với Aspose.PSD
 
 Trong hướng dẫn toàn diện này, bạn sẽ khám phá cách sử dụng **Aspose.PSD advanced image manipulation** để chuyển đổi, chỉnh sửa và xuất các tệp Photoshop một cách lập trình. Dù bạn nhắm tới .NET hay Java, API cho phép tự động hoá việc chuyển đổi PSD‑to‑PNG, xuất JPEG, điều chỉnh độ sáng, thêm hiệu ứng lớp và tạo PDF mà không cần khởi chạy Photoshop.
@@ -88,9 +84,8 @@ Aspose.PSD giữ nguyên 100 % độ trung thực của tệp PSD gốc đồn
 - **Batch conversion** – xử lý hàng loạt các thư mục lớn chứa PSD qua đêm cho các dự án lưu trữ hoặc di chuyển.
 
 ## Hướng dẫn Aspose.PSD cho .NET
-{{% alert color="primary" %}}
-Khám phá thế giới năng động của Aspose.PSD cho .NET qua các hướng dẫn ngắn gọn và đầy thông tin của chúng tôi. Được thiết kế cho các nhà phát triển ở mọi cấp độ, những hướng dẫn này cung cấp chỉ dẫn thực hành để khai thác khả năng của Aspose.PSD trong các ứng dụng .NET của bạn. Từ các khái niệm cơ bản đến các kỹ thuật nâng cao, bạn sẽ nắm bắt được những hiểu biết về xử lý ảnh hiệu quả, thao tác và chuyển đổi. Dù bạn là chuyên gia dày dặn kinh nghiệm hay mới bắt đầu, các hướng dẫn này cung cấp con đường gọn gàng để thành thạo Aspose.PSD, cho phép bạn tích hợp liền mạch các chức năng chỉnh sửa ảnh mạnh mẽ vào dự án .NET của mình. Bắt đầu hành trình nâng cao phát triển .NET của bạn với Aspose.PSD ngay hôm nay!
-{{% /alert %}}
+> [!NOTE]
+> Khám phá thế giới năng động của Aspose.PSD cho .NET qua các hướng dẫn ngắn gọn và đầy thông tin của chúng tôi. Được thiết kế cho các nhà phát triển ở mọi cấp độ, những hướng dẫn này cung cấp chỉ dẫn thực hành để khai thác khả năng của Aspose.PSD trong các ứng dụng .NET của bạn. Từ các khái niệm cơ bản đến các kỹ thuật nâng cao, bạn sẽ nắm bắt được những hiểu biết về xử lý ảnh hiệu quả, thao tác và chuyển đổi. Dù bạn là chuyên gia dày dặn kinh nghiệm hay mới bắt đầu, các hướng dẫn này cung cấp con đường gọn gàng để thành thạo Aspose.PSD, cho phép bạn tích hợp liền mạch các chức năng chỉnh sửa ảnh mạnh mẽ vào dự án .NET của mình. Bắt đầu hành trình nâng cao phát triển .NET của bạn với Aspose.PSD ngay hôm nay!
 
 Đây là các liên kết tới một số tài nguyên hữu ích:
 
@@ -130,9 +125,8 @@ Tạo một hiệu ứng cụ thể như `new DropShadowEffect()` hoặc `new Ou
 Gọi `psdImage.Save("output.pdf", new PdfOptions())`. Quá trình chuyển đổi giữ lại các lớp văn bản vector, nhúng hồ sơ ICC, và tạo ra một PDF sẵn sàng in phản ánh bố cục gốc.
 
 ## Hướng dẫn Aspose.PSD cho Java
-{{% alert color="primary" %}}
-Bắt đầu hành trình sáng tạo với Aspose.PSD cho Java! Các hướng dẫn toàn diện của chúng tôi bao phủ mọi thứ từ việc thành thạo các bộ lọc xử lý ảnh nâng cao đến khám phá bí quyết chuyển đổi PSD và tìm hiểu sâu về thiết kế đồ họa. Nâng cao kỹ năng của bạn từng bước, dù bạn đang khám phá phép thuật chỉnh sửa ảnh, thao tác nâng cao, hay các thao tác thiết kế đồ họa cơ bản. Aspose.PSD cho phép bạn hiện thực hoá những ý tưởng sáng tạo, biến việc xử lý ảnh Java trở nên thú vị và đáng giá. Hãy khám phá các hướng dẫn của chúng tôi, tìm hiểu các khả năng, và khai thác tối đa tiềm năng của bạn trong thế giới thiết kế đồ họa và xử lý ảnh!
-{{% /alert %}}
+> [!NOTE]
+> Bắt đầu hành trình sáng tạo với Aspose.PSD cho Java! Các hướng dẫn toàn diện của chúng tôi bao phủ mọi thứ từ việc thành thạo các bộ lọc xử lý ảnh nâng cao đến khám phá bí quyết chuyển đổi PSD và tìm hiểu sâu về thiết kế đồ họa. Nâng cao kỹ năng của bạn từng bước, dù bạn đang khám phá phép thuật chỉnh sửa ảnh, thao tác nâng cao, hay các thao tác thiết kế đồ họa cơ bản. Aspose.PSD cho phép bạn hiện thực hoá những ý tưởng sáng tạo, biến việc xử lý ảnh Java trở nên thú vị và đáng giá. Hãy khám phá các hướng dẫn của chúng tôi, tìm hiểu các khả năng, và khai thác tối đa tiềm năng của bạn trong thế giới thiết kế đồ họa và xử lý ảnh!
 
 Đây là các liên kết tới một số tài nguyên hữu ích:
 
@@ -181,10 +175,3 @@ A: API cũng hỗ trợ TIFF, BMP, GIF và WebP, cung cấp cho bạn tính linh
 **Cập nhật lần cuối:** 2026-12-23  
 **Kiểm tra với:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

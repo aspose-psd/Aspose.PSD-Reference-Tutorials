@@ -38,10 +38,6 @@ url: /sv/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ritar du en rektangel i PSD med Aspose.PSD för Java
 
 ## Introduktion
@@ -191,19 +187,17 @@ A4: Du kan köpa en licens via [Aspose.PSD Purchase Page](https://purchase.aspos
 **Q5: Finns tillfälliga licenser för Aspose.PSD för Java?**  
 A5: Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 
-## Ytterligare vanliga frågor
+**Q6: Kan jag rita andra former än rektanglar?**  
+A6: Ja, `Graphics`‑klassen stödjer även ritning av ellipser, linjer och anpassade banor via `drawPath`‑metoden.
 
-**Q: Kan jag rita andra former än rektanglar?**  
-A: Ja, `Graphics`‑klassen stödjer även ritning av ellipser, linjer och anpassade banor via `drawPath`‑metoden.
+**Q7: Stöder Aspose.PSD transparens i ritade former?**  
+A7: Absolut; du kan använda `SolidBrush` med en ARGB‑färg för att inkludera alfa‑transparens, vilket möjliggör halvtransparenta överlägg.
 
-**Q: Stöder Aspose.PSD transparens i ritade former?**  
-A: Absolut; du kan använda `SolidBrush` med en ARGB‑färg för att inkludera alfa‑transparens, vilket möjliggör halvtransparenta överlägg.
+**Q8: Är det möjligt att redigera opaciteten för ett lager?**  
+A8: Ja, varje `Layer`‑objekt har en `setOpacity`‑metod som accepterar ett värde mellan 0 och 255, vilket ger finjusterad kontroll över lagrets transparens.
 
-**Q: Är det möjligt att redigera opaciteten för ett lager?**  
-A: Ja, varje `Layer`‑objekt har en `setOpacity`‑metod som accepterar ett värde mellan 0 och 255, vilket ger finjusterad kontroll över lagrets transparens.
-
-**Q: Hur laddar jag en befintlig PSD‑fil istället för att skapa en ny?**  
-A: Använd `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` innan du manipulerar lager. Den laddade bilden behåller alla ursprungliga lager och masker.
+**Q9: Hur laddar jag en befintlig PSD‑fil istället för att skapa en ny?**  
+A9: Använd `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` innan du manipulerar lager. Den laddade bilden behåller alla ursprungliga lager och masker.
 
 ## Slutsats
 
@@ -215,18 +209,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

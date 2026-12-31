@@ -11,10 +11,6 @@ url: /id/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Mengonversi Lapisan GIF ke TIFF - Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -119,26 +115,17 @@ Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 ### Bagaimana saya dapat tetap memperbarui dokumentasi Aspose.PSD?
 Lihat dokumentasi [di sini](https://reference.aspose.com/psd/java/) untuk pembaruan dan panduan terbaru.
 
-**Tanya Jawab Tambahan**
+### Apakah metode ini bekerja langsung dengan file GIF animasi?
+Kode ini bekerja pada file PSD yang berisi lapisan GIF. Untuk GIF animasi murni, pertama konversi GIF ke PSD menggunakan Aspose.Image, lalu terapkan logika ekstraksi lapisan yang sama.
 
-**Q: Apakah metode ini bekerja langsung dengan file GIF animasi?**  
-A: Kode ini bekerja pada file PSD yang berisi lapisan GIF. Untuk GIF animasi murni, pertama konversi GIF ke PSD menggunakan Aspose.Image, lalu terapkan logika ekstraksi lapisan yang sama.
+### Bisakah saya mengubah tipe kompresi TIFF?
+Ya, ganti `TiffExpectedFormat.TiffDeflateRgb` dengan nilai enum lain seperti `TiffExpectedFormat.TiffLzw` atau `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Bisakah saya mengubah tipe kompresi TIFF?**  
-A: Ya, ganti `TiffExpectedFormat.TiffDeflateRgb` dengan nilai enum lain seperti `TiffExpectedFormat.TiffLzw` atau `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: Bagaimana cara menangani profil warna selama konversi?**  
-A: Gunakan `TiffOptions.setColorDepth()` dan `TiffOptions.setResolution()` untuk mempertahankan atau memodifikasi informasi warna sesuai kebutuhan.
+### Bagaimana cara menangani profil warna selama konversi?
+Gunakan `TiffOptions.setColorDepth()` dan `TiffOptions.setResolution()` untuk mempertahankan atau memodifikasi informasi warna sesuai kebutuhan.
 
 ---
 
 **Terakhir Diperbarui:** 2026-03-21  
 **Diuji Dengan:** Aspose.PSD untuk Java 23.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

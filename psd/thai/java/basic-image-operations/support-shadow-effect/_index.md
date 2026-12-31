@@ -56,10 +56,6 @@ url: /th/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนสีเงา Java ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -202,15 +198,8 @@ im.save(psdPathAfterChange);
 **ทดสอบด้วย:** Aspose.PSD for Java 24.10  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [การจัดการภาพ Java - เพิ่มเอฟเฟกต์ขณะทำงานด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [บันทึก PSD เป็น PNG และใช้การเรนเดอร์ Drop Shadow ใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [เบลอภาพ Java ด้วย Aspose.PSD – เพิ่มเอฟเฟกต์เบลอ](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

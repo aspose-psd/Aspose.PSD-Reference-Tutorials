@@ -86,10 +86,6 @@ url: /ja/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した Java の放射状グラデーション効果の作成方法
 
 ## はじめに
@@ -245,8 +241,6 @@ A: はい、無料トライアルは [here](https://releases.aspose.com/) から
 **Q: Aspose.PSD for Java のライセンスはどこで購入できますか？**  
 A: ライセンス情報は [purchase page](https://purchase.aspose.com/buy) をご覧ください。
 
-## 追加のFAQ
-
 **Q: プログラムからグラデーションの方向を変更できますか？**  
 A: はい。`GradientOverlayEffect.setAngle(float angle)` メソッドで角度（度）を設定します。放射状グラデーションでは角度は無視されますが、メソッドは呼び出す必要があります。
 
@@ -311,9 +305,3 @@ Aspose.PSD は **50+** の入力および出力フォーマット（PSD、PSB、
 - [Aspose.PSD を使用した Java でのグラデーション フィル PSD の作成 – グラデーション フィル レイヤーを追加](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [パターン オーバーレイ PSD: Aspose.PSD for Java でエフェクトを追加](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD を使用した Java でのカラー オーバーレイ適用と不透明度設定](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

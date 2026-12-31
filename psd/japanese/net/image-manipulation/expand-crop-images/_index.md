@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像を拡大および切り取る
 
 ## 導入
@@ -104,9 +100,3 @@ A4: 臨時免許証は[Aspose.PSD 一時ライセンス](https://purchase.aspose
 ### Q5: Aspose.PSD for .NET はどこで購入できますか?
 
 A5: 図書館は[Aspose.PSD 購入ページ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

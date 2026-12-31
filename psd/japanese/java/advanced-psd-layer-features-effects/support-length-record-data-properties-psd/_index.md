@@ -72,10 +72,6 @@ url: /ja/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した PSD ベクターシェイプの変更
 
 ## はじめに
@@ -214,11 +210,3 @@ A: `LengthRecord` と `PathOperations` クラスは Aspose.PSD 20.10 以降で
 - [PSD を PNG に変換し、Java でベクトルマスクを作成 – PSD ファイルの Vmsk リソース](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java を使用してレイヤーマスクサポート付きで PSD を PNG に変換](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [PSD ファイルにレイヤーサポートを追加](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

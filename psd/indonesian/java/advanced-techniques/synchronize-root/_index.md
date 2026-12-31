@@ -35,10 +35,6 @@ url: /id/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aliran Java Aman untuk Thread – Sinkronkan Root dengan Aspose.PSD
 
 ## Pendahuluan
@@ -155,19 +151,12 @@ A5: Untuk mendapatkan lisensi sementara, kunjungi [here](https://purchase.aspose
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-06-08  
+**Diuji Dengan:** Aspose.PSD for Java (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Loading Images from Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

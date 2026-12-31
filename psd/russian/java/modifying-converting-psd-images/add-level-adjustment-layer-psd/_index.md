@@ -9,10 +9,6 @@ url: /ru/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить слой коррекции уровней в PSD
 
 ## Введение
@@ -131,13 +127,6 @@ A: Вы можете запросить временную лицензию [з�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD latest version (Java)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.PSD latest version (Java)  
+**Автор:** Aspose  

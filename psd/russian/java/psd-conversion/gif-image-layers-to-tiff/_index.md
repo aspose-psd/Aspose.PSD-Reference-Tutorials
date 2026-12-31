@@ -11,10 +11,6 @@ url: /ru/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация слоёв GIF в TIFF – руководство Aspose.PSD для Java
 
 ## Введение
@@ -119,15 +115,13 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### Как я могу быть в курсе обновлений документации Aspose.PSD?
 Обратитесь к документации [здесь](https://reference.aspose.com/psd/java/) для получения последних обновлений и руководств.
 
-**Дополнительные вопросы и ответы**
-
-**В: Этот метод работает напрямую с анимированными GIF‑файлами?**  
+### Этот метод работает напрямую с анимированными GIF‑файлами?
 **О:** Код работает с PSD‑файлами, содержащими слои GIF. Для чистых анимированных GIF сначала конвертируйте GIF в PSD с помощью Aspose.Image, затем примените ту же логику извлечения слоёв.
 
-**В: Могу ли я изменить тип сжатия TIFF?**  
+### Могу ли я изменить тип сжатия TIFF?
 **О:** Да, замените `TiffExpectedFormat.TiffDeflateRgb` на любое другое значение перечисления, например `TiffExpectedFormat.TiffLzw` или `TiffExpectedFormat.TiffUncompressed`.
 
-**В: Как обрабатывать цветовые профили при конвертации?**  
+### Как обрабатывать цветовые профили при конвертации?
 **О:** Используйте `TiffOptions.setColorDepth()` и `TiffOptions.setResolution()` для сохранения или изменения цветовой информации по необходимости.
 
 ---
@@ -135,10 +129,3 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 **Последнее обновление:** 2026-03-21  
 **Тестировано с:** Aspose.PSD for Java 23.12 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

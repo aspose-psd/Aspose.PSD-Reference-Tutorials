@@ -11,10 +11,6 @@ url: /fr/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer les couleurs dans les fichiers PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -134,10 +130,3 @@ R : Les objets dynamiques sont traités comme des calques séparés ; vous p
 **Dernière mise à jour :** 2026-03-13  
 **Testé avec :** Aspose.PSD pour Java (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเอฟเฟกต์การไล่ระดับสีให้กับรูปภาพใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -154,9 +150,3 @@ A3: ได้ คุณสามารถสำรวจความสามา
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถซื้อห้องสมุดได้จาก[Aspose.PSD สำหรับหน้าการซื้อ .NET](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

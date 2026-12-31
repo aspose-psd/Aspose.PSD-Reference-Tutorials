@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικάλυψη χρωματικών εφέ σε εικόνες στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A3: Ναι, μπορείτε να εξερευνήσετε τις δυνατότ
 ### Ε5: Μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.PSD για .NET;
 
  A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/) για σκοπούς αξιολόγησης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

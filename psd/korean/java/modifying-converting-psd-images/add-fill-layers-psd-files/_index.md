@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그램적으로 PSD 레이어 수정 – 채우기 레이어 추가 (Java)
 
 PSD 레이어를 **프로그램적으로 수정**하려는 경우, 채우기 레이어를 추가하는 것이 Photoshop 자체를 열지 않고도 Photoshop 문서를 풍부하게 만드는 가장 빠른 방법 중 하나입니다. 이 튜토리얼에서는 새로운 PSD를 만들고, 색상, 그라디언트 및 패턴 채우기 레이어를 삽입한 뒤 결과를 저장하는 정확한 단계를 Aspose.PSD for Java를 사용해 단계별로 안내합니다.
@@ -153,10 +149,3 @@ A: 네, Aspose의 커뮤니티에서 도움을 받을 수 있습니다. [여기]
 **최종 업데이트:** 2026년 3월 4일
 **테스트 환경:** Aspose.PSD for Java (최신 버전)
 **개발자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

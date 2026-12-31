@@ -10,10 +10,6 @@ url: /it/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere filigrana diagonale ai file PSD con Java
 
 ## Introduzione
@@ -154,10 +150,3 @@ Puoi consultare la documentazione [qui](https://reference.aspose.com/psd/java/).
 **Ultimo aggiornamento:** 2026-03-04  
 **Testato con:** Aspose.PSD 24.12 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

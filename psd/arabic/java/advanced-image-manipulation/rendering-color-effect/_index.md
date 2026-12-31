@@ -75,10 +75,6 @@ url: /ar/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير PNG مع قناة ألفا وتراكب من PSD في Java
 
 إذا كنت بحاجة إلى **export PNG with alpha** مع إضافة تراكب لون ديناميكي، فأنت في المكان الصحيح. في هذا الدرس سنستعرض العملية بالكامل — من تحميل ملف PSD، ومعالجة طبقاته، إلى تصدير PNG مع شفافية ألفا — باستخدام Aspose.PSD for Java. في النهاية ستحصل على نمط ثابت وقابل لإعادة الاستخدام لـ **Java image manipulation** يمكنك إدراجه في أي مشروع.
@@ -232,19 +228,12 @@ im.save(pngExportPath, saveOptions);
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-11-04  
+**تم الاختبار مع:** Aspose.PSD 24.12 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [تصدير PSD إلى PNG مع تأثيرات الطبقة باستخدام Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [تطبيق تراكب لون وتعيين الشفافية في Java باستخدام Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [حفظ PSD كـ PNG وتطبيق ظل إسقاط Rendering في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

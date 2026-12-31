@@ -7,10 +7,6 @@ weight: 29
 url: /el/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ επιπέδου
 
 ## Εισαγωγή
@@ -23,7 +19,7 @@ url: /el/net/layer-effects/
 
 ## [Προσθήκη Stroke Layer με συμπαγές χρώμα](./adding-stroke-layer-solid-color/)
 
-Βουτήξτε βαθύτερα στη χειραγώγηση εικόνας .NET καθώς μαθαίνετε να προσθέτετε στρώσεις stroke με συμπαγή χρώματα χρησιμοποιώντας το Aspose.PSD](./aspose-psd/). Αναβαθμίστε το σχεδιαστικό σας παιχνίδι με αυτόν τον οδηγό βήμα προς βήμα, εμπλουτίζοντας το σετ δεξιοτήτων σας με κάθε χτύπημα. Απελευθερώστε τις δημιουργικές δυνατότητες στα χέρια σας.
+Βουτήξτε βαθύτερα στη χειραγώγηση εικόνας .NET καθώς μαθαίνετε να προσθέτετε στρώσεις stroke με συμπαγή χρώματα χρησιμοποιώντας το Aspose.PSD. Αναβαθμίστε το σχεδιαστικό σας παιχνίδι με αυτόν τον οδηγό βήμα προς βήμα, εμπλουτίζοντας το σετ δεξιοτήτων σας με κάθε χτύπημα. Απελευθερώστε τις δημιουργικές δυνατότητες στα χέρια σας.
 
 ## [Προσθήκη Stroke Layer με Gradient](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ url: /el/net/layer-effects/
 Μάθετε πώς να προσαρμόζετε την αδιαφάνεια του εφέ σκιάς στο Aspose.PSD για .NET με αυτό το ολοκληρωμένο σεμινάριο.
 ### [Εργασία με Blend Modes στο Aspose.PSD για .NET](./working-with-blend-modes/)
 Εξερευνήστε τη δύναμη των λειτουργιών ανάμειξης στο Aspose.PSD για .NET. Αυτό το σεμινάριο σάς καθοδηγεί στην εφαρμογή διαφόρων τρόπων ανάμειξης με παραδείγματα βήμα προς βήμα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

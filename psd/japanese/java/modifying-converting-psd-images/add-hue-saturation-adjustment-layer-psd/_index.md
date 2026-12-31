@@ -9,10 +9,6 @@ url: /ja/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD に色相・彩度レイヤーを追加する
 
 ## はじめに
@@ -164,17 +160,10 @@ A: 無料トライアルは提供されていますが、長期利用にはラ�
 
 Aspose.PSD のさらなる機能は [documentation](https://reference.aspose.com/psd/java/) を参照するか、[temporary license](https://purchase.aspose.com/temporary-license/) を取得してライブラリのフルパワーを体験してください。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-13  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者:** Aspose  
 
 ---

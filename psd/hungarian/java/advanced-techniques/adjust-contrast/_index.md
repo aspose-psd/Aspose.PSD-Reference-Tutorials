@@ -47,10 +47,6 @@ url: /hu/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PSD‑t TIFF‑re és állítsuk be a kontrasztot az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -190,11 +186,3 @@ Most már tudod, **hogyan konvertálj PSD‑t TIFF‑re**, és hogyan végezz **
 - [Java képfeldolgozási oktatóanyag – Kép fényerősségének beállítása Aspose.PSD for Java-val](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hogyan állítsuk be a Gamma értéket Java képfeldolgozásban az Aspose.PSD-vel](/psd/java/advanced-techniques/adjust-gamma/)
 - [PSD konvertálása raszter képformátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

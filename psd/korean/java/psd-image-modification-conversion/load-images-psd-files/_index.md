@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 JPEG를 PSD로 변환하기
 
 ## 소개
@@ -174,24 +170,15 @@ JPEG, PNG 등 다양한 래스터 이미지를 Aspose.PSD를 이용해 PSD 레�
 
 포괄적인 문서는 [여기](https://reference.aspose.com/psd/java/)에서 확인할 수 있습니다.
 
-**추가 Q&A**
+### 하나 이상의 JPEG를 별도 레이어로 추가할 수 있나요?
+물론입니다. 각 이미지에 대해 로드‑및‑레이어‑추가 단계를 반복하면 됩니다.
 
-**Q: 하나 이상의 JPEG를 별도 레이어로 추가할 수 있나요?**  
-A: 물론입니다. 각 이미지에 대해 로드‑및‑레이어‑추가 단계를 반복하면 됩니다.
+### 변환 시 라이브러리가 JPEG 메타데이터를 보존하나요?
+기본 EXIF 데이터는 유지되지만, 고급 Photoshop‑전용 메타데이터는 수동으로 처리해야 할 수 있습니다.
 
-**Q: 변환 시 라이브러리가 JPEG 메타데이터를 보존하나요?**  
-A: 기본 EXIF 데이터는 유지되지만, 고급 Photoshop‑전용 메타데이터는 수동으로 처리해야 할 수 있습니다.
+### 레이어 불투명도를 프로그래밍 방식으로 설정할 방법이 있나요?
+예, `Layer`를 만든 후 `layer.setOpacity(float opacity)`를 호출하면 되며, `opacity` 값은 0‑1 사이여야 합니다.
 
-**Q: 레이어 불투명도를 프로그래밍 방식으로 설정할 방법이 있나요?**  
-A: 예, `Layer`를 만든 후 `layer.setOpacity(float opacity)`를 호출하면 되며, `opacity` 값은 0‑1 사이여야 합니다.
-
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose  

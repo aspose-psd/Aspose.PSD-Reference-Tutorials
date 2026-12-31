@@ -75,10 +75,6 @@ url: /vi/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo lớp viền Java bằng Aspose.PSD
 
 ## Giới thiệu
@@ -250,11 +246,3 @@ A: Nhận một [giấy phép tạm thời](https://purchase.aspose.com/temporar
 - [Cách thay đổi màu viền Java bằng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Cách thêm bóng trong PSD bằng Java – Hiệu ứng lớp nâng cao](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Thêm hiệu ứng với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

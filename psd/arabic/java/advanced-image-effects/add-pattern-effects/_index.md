@@ -86,10 +86,6 @@ url: /ar/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نمط مخصص في PSD باستخدام Aspose.PSD للـ Java
 
 إذا كنت بحاجة إلى **إضافة تغطية نمط** إلى ملفات Photoshop (PSD) من تطبيق Java، فإن Aspose.PSD للـ Java يجعل المهمة بسيطة. في هذا البرنامج التعليمي ستتعلم كيفية تحميل ملف PSD، تعديل إعدادات تغطية النمط، وحفظ النتيجة — كل ذلك باستخدام شفرة واضحة وجاهزة للإنتاج. في النهاية ستفهم لماذا تُعد تغطية الأنماط مفيدة للعلامات التجارية، إنشاء القوام، وتوليد الصور الديناميكية. لمزيد من المعلومات، زر [موقع Aspose.PSD](https://releases.aspose.com/psd/java/).
@@ -285,10 +281,3 @@ PatternOverlayEffect patternOverlayEffect = (PatternOverlayEffect)img.getLayers(
 - [تغطية نمط PSD: إضافة تأثيرات باستخدام Aspose.PSD للـ Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [تطبيق تغطية لون وتعيين الشفافية في Java باستخدام Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [كيفية إضافة تعبئة: إضافة طبقة تعبئة لون إلى ملفات PSD باستخدام Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /hu/java/image-processing/apply-gaussian-wiener-filters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képfeldolgozási útmutató – Gaussi és Wiener szűrők alkalmazása az Aspose.PSD-vel
 
 ## Bevezetés
@@ -168,20 +164,12 @@ Most befejezte a teljes **java képfeldolgozási útmutatót**, amely bemutatja,
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Lépésről‑lépésre szűrő – Mozgó Wiener szűrők alkalmazása az Aspose.PSD for Java‑val](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Lépésről‑lépésre szűrő – Medián és Wiener szűrők alkalmazása (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
 - [Hogyan szűrjünk PNG fájlokat az Aspose.PSD for Java‑ban](/psd/java/optimizing-png-files/apply-filters-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

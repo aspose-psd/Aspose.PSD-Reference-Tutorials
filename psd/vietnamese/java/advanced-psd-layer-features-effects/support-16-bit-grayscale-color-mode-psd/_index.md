@@ -69,10 +69,6 @@ url: /vi/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-color
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD dưới dạng PNG với chế độ màu xám 16‑bit trong Java
 
 ## Giới thiệu
@@ -269,11 +265,3 @@ A: Bạn có thể mua giấy phép bằng cách truy cập [Aspose purchase pag
 - [Chuyển đổi PSD sang PNG với độ sâu bit được chỉ định bằng Aspose.PSD cho Java](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [Export PSD sang PNG với hiệu ứng lớp bằng Aspose.PSD cho Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Lưu PSD dưới dạng JPEG và hỗ trợ màu RGB với Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

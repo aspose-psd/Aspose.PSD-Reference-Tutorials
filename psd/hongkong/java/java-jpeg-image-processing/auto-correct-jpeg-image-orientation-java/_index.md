@@ -42,10 +42,6 @@ url: /zh-hant/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientatio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動校正 JPEG 圖像方向（Java）
 
 ## 介紹
@@ -166,11 +162,3 @@ A: 迭代目錄，載入每個 PSD，套用自動旋轉步驟後儲存；函式�
 - [Java JPEG 圖像處理](/psd/java/java-jpeg-image-processing/)
 - [將 PSD 轉換為 JPEG 並以 Aspose.PSD for Java 旋轉 270°](/psd/java/advanced-image-manipulation/rotate-image/)
 - [如何使用 Aspose.PSD for Java 以特定角度旋轉圖像](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

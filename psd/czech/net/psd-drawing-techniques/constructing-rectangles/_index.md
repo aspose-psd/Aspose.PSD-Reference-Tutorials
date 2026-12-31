@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konstrukce obdélníků v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -100,9 +96,3 @@ A4: Použití 32 Bpp umožňuje bohatší zobrazení barev, což umožňuje deta
 ### Q5: Je k dispozici bezplatná zkušební verze pro Aspose.PSD?
 
  A5: Ano, můžete prozkoumat Aspose.PSD s bezplatnou zkušební verzí. Stáhněte si to[zde](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

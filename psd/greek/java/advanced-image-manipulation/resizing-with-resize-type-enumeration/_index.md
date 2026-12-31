@@ -88,10 +88,6 @@ url: /el/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το μέγεθος εικόνας Java χρησιμοποιώντας το Resize Type Enumeration
 
 ## Εισαγωγή
@@ -194,16 +190,14 @@ image.save(destName, new JpegOptions());
 ### Ε5: Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.PSD for Java;
 Α5: Για να αποκτήσετε προσωρινή άδεια, επισκεφθείτε τη **σελίδα προσωρινής άδειας** [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 
-## Συχνές ερωτήσεις
+### Ε6: Πώς μπορώ προγραμματιστικά να μετατρέψω ένα αρχείο PSD σε JPEG χωρίς αλλαγή μεγέθους;
+Α6: Φορτώστε το PSD με `Image.load`, έπειτα καλέστε `image.save("output.jpg", new JpegOptions());`.
 
-**Ε: Πώς μπορώ προγραμματιστικά να μετατρέψω ένα αρχείο PSD σε JPEG χωρίς αλλαγή μεγέθους;**  
-Α: Φορτώστε το PSD με `Image.load`, έπειτα καλέστε `image.save("output.jpg", new JpegOptions());`.
+### Ε7: Είναι δυνατόν να διατηρηθεί το αρχικό DPI κατά την αλλαγή μεγέθους;
+Α7: Ναι, μπορείτε να ορίσετε την ιδιότητα `Resolution` στο αντικείμενο `Image` πριν από την αποθήκευση.
 
-**Ε: Είναι δυνατόν να διατηρηθεί το αρχικό DPI κατά την αλλαγή μεγέθους;**  
-Α: Ναι, μπορείτε να ορίσετε την ιδιότητα `Resolution` στο αντικείμενο `Image` πριν από την αποθήκευση.
-
-**Ε: Μπορώ να αλυσίσω πολλαπλές λειτουργίες αλλαγής μεγέθους;**  
-Α: Αν και μπορείτε να καλέσετε `resize` πολλές φορές, είναι πιο αποδοτικό να υπολογίσετε τις τελικές διαστάσεις και να αλλάξετε το μέγεθος μία φορά.
+### Ε8: Μπορώ να αλυσίσω πολλαπλές λειτουργίες αλλαγής μεγέθους;
+Α8: Αν και μπορείτε να καλέσετε `resize` πολλές φορές, είναι πιο αποδοτικό να υπολογίσετε τις τελικές διαστάσεις και να αλλάξετε το μέγεθος μία φορά.
 
 ---
 
@@ -216,10 +210,3 @@ image.save(destName, new JpegOptions());
 - [Απλή αλλαγή μεγέθους με Aspose.PSD – Βιβλιοθήκη Επεξεργασίας Εικόνας Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Κλιμάκωση εικόνας υψηλής ποιότητας με Bicubic Resampler στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Πώς να μετατρέψετε PSD σε PNG και να αλλάξετε το μέγεθος αναλογικά με Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,20 +88,11 @@ url: /el/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Σκιάς Rendering Drop Shadow στο Aspose.PSD για Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Πώς να συμπιέσετε αρχεία PNG χρησιμοποιώντας το Aspose.PSD για Java](/psd/java/optimizing-png-files/compress-png-files/)
 - [Πώς να Περιστρέψετε Εικόνα σε Java με το Aspose.PSD](/psd/java/advanced-image-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
 
 # αποθήκευση psd ως png και περιστροφή επιπέδων σε Java χρησιμοποιώντας το Aspose.PSD
 
@@ -241,11 +232,6 @@ im.save(psdPath);
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-07-22  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose  

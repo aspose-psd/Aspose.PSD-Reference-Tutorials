@@ -10,17 +10,6 @@ url: /id/java/optimizing-png-files/apply-filters-png-files/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memfilter File PNG di Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -129,10 +118,3 @@ Anda kini mengetahui **cara memfilter file PNG** menggunakan Aspose.PSD untuk Ja
 **Terakhir Diperbarui:** 2026-03-15  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.10  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

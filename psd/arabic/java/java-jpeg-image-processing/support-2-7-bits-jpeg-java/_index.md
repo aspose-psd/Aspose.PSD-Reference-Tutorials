@@ -66,10 +66,6 @@ url: /ar/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل معالجة الصور بجافا: دعم JPEG بعمق 2‑ و 7‑بت
 
 ## مقدمة
@@ -183,11 +179,3 @@ image.save(dataDir + "2_7BitsJPEG_output.jpg", options);
 - [معالجة الصور بجافا – دعم JPEG-LS مع CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [حفظ PSD كـ JPEG ودعم اللون RGB مع Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

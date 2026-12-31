@@ -9,10 +9,6 @@ url: /vi/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSB sang JPG trong Java
 
 ## Giới thiệu
@@ -119,10 +115,3 @@ Chúc mừng! Bạn vừa học cách **chuyển đổi psb jpg java** bằng As
 **Cập nhật lần cuối:** 2026-02-27  
 **Đã kiểm tra với:** Aspose.PSD for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

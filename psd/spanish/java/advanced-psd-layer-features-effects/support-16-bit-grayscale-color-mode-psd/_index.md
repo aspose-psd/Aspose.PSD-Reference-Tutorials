@@ -70,10 +70,6 @@ url: /es/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-color
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar PSD como PNG con modo de color gris de 16‑bit en Java
 
 ## Introducción
@@ -266,11 +262,3 @@ A: Puede adquirir una licencia visitando la [página de compra de Aspose](https:
 - [Convertir PSD a PNG con profundidad de bits especificada usando Aspose.PSD para Java](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [Exportar PSD a PNG con efectos de capa usando Aspose.PSD para Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Guardar PSD como JPEG y soportar color RGB con Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

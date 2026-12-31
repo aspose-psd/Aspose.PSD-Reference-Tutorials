@@ -11,10 +11,6 @@ url: /el/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Στρώματος Γέμισης Χρώματος σε Αρχεία PSD χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -148,10 +144,3 @@ A: Οι άδειες πωλούνται μέσω της [Aspose Purchase page](h
 **Συγγραφέας:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

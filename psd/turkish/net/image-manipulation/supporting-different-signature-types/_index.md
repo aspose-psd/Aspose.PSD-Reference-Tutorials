@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Farklı İmza Türlerini Destekleme
 
 ## giriiş
@@ -85,10 +81,3 @@ Tebrikler! Aspose.PSD for .NET'te farklı imza türlerini başarıyla destekledi
 ### S5: Geçici bir lisans mı arıyorsunuz?
 
  Cevap5: Geçici bir lisans edinin[Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

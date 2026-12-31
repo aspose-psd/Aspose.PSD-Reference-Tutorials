@@ -57,10 +57,6 @@ url: /th/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ภาพเป็นสีเทาโดยใช้ Aspose.PSD for Java
 
 ## บทนำ
@@ -183,13 +179,6 @@ A: เยี่ยมชมฟอรั่ม Aspose.PSD ที่ [here](https:
 - [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [วิธีปรับค่า Gamma ในการประมวลผลภาพ Java ด้วย Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [ไลบรารีการประมวลผลภาพ Java: กลับด้านเลเยอร์โดยใช้ Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

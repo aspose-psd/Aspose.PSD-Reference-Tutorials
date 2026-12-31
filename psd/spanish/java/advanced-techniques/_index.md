@@ -50,10 +50,6 @@ url: /es/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen en escala de grises Java – Técnicas avanzadas
 
 ## Introducción
@@ -179,8 +175,3 @@ A: Visita la página de descargas del sitio web oficial de Aspose o usa Maven Ce
 - [Tutorial de procesamiento de imágenes Java - Ajustar brillo de una imagen con Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cómo convertir PSD a TIFF y ajustar contraste con Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Cómo ajustar gamma en procesamiento de imágenes Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

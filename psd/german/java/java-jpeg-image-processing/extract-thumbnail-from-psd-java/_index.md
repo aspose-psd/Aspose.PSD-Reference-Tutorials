@@ -51,10 +51,6 @@ url: /de/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorschaubild aus PSD in Java extrahieren
 
 ## Einführung
@@ -84,7 +80,6 @@ Laden Sie die PSD‑Datei mit `PsdImage`, finden Sie die `ThumbnailResource` und
 ## Pakete importieren
 `Image` ist die Basisklasse zum Laden von Bildern. `PsdImage` repräsentiert ein PSD‑Dokument. `ThumbnailResource` und `Thumbnail4Resource` repräsentieren Vorschaubild‑Ressourcen. `JpegOptions` gibt JPEG‑Speicheroptionen an.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Schritt 1: PSD‑Datei laden
 Zuerst erstellen Sie eine `PsdImage`‑Instanz, die auf Ihre PSD‑Datei verweist. Der Konstruktor liest nur den Header und die benötigten Ressourcen, wodurch der Speicherverbrauch minimal bleibt.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Ersetzen Sie `"Your_Document_Directory/"` durch den Verzeichnispfad, in dem sich Ihre PSD‑Datei befindet, und `"your_file.psd"` durch den Namen Ihrer PSD‑Datei.
@@ -109,7 +101,6 @@ Ersetzen Sie `"Your_Document_Directory/"` durch den Verzeichnispfad, in dem sich
 ## Schritt 2: Bildressourcen durchlaufen
 Aspose.PSD speichert Vorschaubilder als `ThumbnailResource`‑Objekte innerhalb der Bild‑Ressourcensammlung. Durchlaufen Sie die Sammlung, prüfen Sie den Ressourcentyp und erfassen Sie das erste gefundene Vorschaubild.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Schritt 3: Extrahiertes Vorschaubild speichern
@@ -173,11 +163,3 @@ A: Ja, Aspose.PSD kann sowohl in privaten als auch in kommerziellen Projekten ge
 - [Wie man PSD in Rasterbildformate mit Aspose.PSD für Java konvertiert](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD als JPEG speichern und RGB‑Farbe mit Aspose.PSD Java unterstützen](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Bildgröße ändern mit Aspose.PSD für Java – Formen zeichnen & grundlegende Bildoperationen](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

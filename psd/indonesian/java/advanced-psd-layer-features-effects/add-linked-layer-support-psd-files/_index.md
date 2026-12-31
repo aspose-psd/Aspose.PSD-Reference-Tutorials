@@ -74,10 +74,6 @@ url: /id/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat File PSD Lapisan Tertaut Menggunakan Java  
 
 ## Pendahuluan  
@@ -237,19 +233,12 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **cara membuat fil
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 
 - [Ekstrak Lapisan PSD dan Tambahkan Dukungan Lapisan untuk File PSD menggunakan Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Tambahkan Lapisan Isi ke File PSD di Aspose.PSD untuk Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Terapkan Lapisan Penyesuaian Java - Memanipulasi File PSD dengan Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

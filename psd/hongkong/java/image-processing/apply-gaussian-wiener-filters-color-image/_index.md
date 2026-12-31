@@ -50,10 +50,6 @@ url: /zh-hant/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 PSD 為 GIF：對彩色圖像套用 Gaussian 與 Wiener 濾鏡（使用 Aspose.PSD for Java）
 
 ## 介紹
@@ -153,59 +149,54 @@ image.save(destName, new GifOptions());
 
 ## 常見問答
 
-### Q1：我可以將這些濾鏡用於黑白影像嗎？
+### Q1: 我可以將這些濾鏡用於黑白影像嗎？
 
-A: 可以，Gaussian 與 Wiener 濾鏡同樣適用於灰階影像，能抑制顆粒且不犧牲對比度。
+A1: 可以，Gaussian 與 Wiener 濾鏡同樣適用於灰階影像，能抑制顆粒且不犧牲對比度。
 
-### Q2：Aspose.PSD 還提供其他濾鏡選項嗎？
+### Q2: Aspose.PSD 還提供其他濾鏡選項嗎？
 
-A: Aspose.PSD 提供一系列濾鏡，包括 Median、Sharpen 與 Sobel 邊緣偵測器，讓您在各種影像處理情境中具備彈性。
+A2: Aspose.PSD 提供一系列濾鏡，包括 Median、Sharpen 與 Sobel 邊緣偵測器，讓您在各種影像處理情境中具備彈性。
 
-### Q3：如何在影像處理期間處理例外情況？
+### Q3: 如何在影像處理期間處理例外情況？
 
-A: 將程式碼包裹於 try‑catch 區塊，以捕捉 `IOException`、`UnsupportedFormatException` 或 `RuntimeException`。例外訊息中提供詳細錯誤資訊，您亦可參考 [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) 取得特定錯誤代碼說明。
+A3: 將程式碼包裹於 try‑catch 區塊，以捕捉 `IOException`、`UnsupportedFormatException` 或 `RuntimeException`。例外訊息中提供詳細錯誤資訊，您亦可參考 [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) 取得特定錯誤代碼說明。
 
-### Q4：我可以連續套用多個濾鏡嗎？
+### Q4: 我可以連續套用多個濾鏡嗎？
 
-A: 當然可以。您可在同一個 `RasterImage` 實例上連續呼叫濾鏡方法，將降噪與銳化結合，產生自訂效果。
+A4: 當然可以。您可在同一個 `RasterImage` 實例上連續呼叫濾鏡方法，將降噪與銳化結合，產生自訂效果。
 
-### Q5：我可以從哪裡取得 Aspose.PSD 相關支援？
+### Q5: 我可以從哪裡取得 Aspose.PSD 相關支援？
 
-A: 前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) 取得社群協助，或透過 Aspose 入口網站提交支援票，直接向產品團隊求助。
+A5: 前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) 取得社群協助，或透過 Aspose 入口網站提交支援票，直接向產品團隊求助。
 
-## 常見問答（補充）
+### Q6: Does converting PSD to GIF preserve layer transparency?
 
-**Q: Does converting PSD to GIF preserve layer transparency?**  
-A: GIF 格式支援二值透明度。含有透明像素的圖層會在輸出 GIF 中合併為單一透明圖層，保留視覺意圖。
+A6: GIF 格式支援二值透明度。含有透明像素的圖層會在輸出 GIF 中合併為單一透明圖層，保留視覺意圖。
 
-**Q: Can I control the color palette of the resulting GIF?**  
-A: 可以——使用 `GifOptions` 指定所需的色彩深度（例如 8‑bit），或在儲存前提供自訂調色盤。
+### Q7: Can I control the color palette of the resulting GIF?
 
-**Q: Is it possible to batch‑process multiple PSD files?**  
-A: 完全可以。將程式碼包在迴圈中，遍歷 PSD 檔案目錄，對每個檔案以程式方式套用相同的濾鏡設定。
+A7: 可以——使用 `GifOptions` 指定所需的色彩深度（例如 8‑bit），或在儲存前提供自訂調色盤。
 
-**Q: What performance considerations should I keep in mind?**  
-A: 大型 PSD 檔案會佔用較多記憶體。處理多個檔案時，請及時釋放 `Image` 物件（`image.dispose()`），對於超過 200 MB 的檔案，建議使用串流 API，以避免 OutOfMemory 錯誤。
+### Q8: Is it possible to batch‑process multiple PSD files?
 
-**Q: Does Aspose.PSD support high‑resolution images?**  
-A: 可以——Aspose.PSD 能處理最高 10,000 × 10,000 像素的影像，且能有效率地處理而不需將整個檔案載入記憶體。
+A8: 完全可以。將程式碼包在迴圈中，遍歷 PSD 檔案目錄，對每個檔案以程式方式套用相同的濾鏡設定。
+
+### Q9: What performance considerations should I keep in mind?
+
+A9: 大型 PSD 檔案會佔用較多記憶體。處理多個檔案時，請及時釋放 `Image` 物件（`image.dispose()`），對於超過 200 MB 的檔案，建議使用串流 API，以避免 OutOfMemory 錯誤。
+
+### Q10: Does Aspose.PSD support high‑resolution images?
+
+A10: 可以——Aspose.PSD 能處理最高 10,000 × 10,000 像素的影像，且能有效率地處理而不需將整個檔案載入記憶體。
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-07-08  
+**測試環境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [Java 圖像處理教學 – Gaussian 與 Wiener 濾鏡](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [使用 Aspose.PSD for Java 轉換 PSD 為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 將影像儲存至磁碟](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

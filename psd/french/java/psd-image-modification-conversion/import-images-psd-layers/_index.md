@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment importer des images PSD dans des calques à l'aide d'Aspose.PSD Java
 
 ## Introduction
@@ -151,10 +147,3 @@ R : Vous pouvez acheter une licence en visitant la [page d’achat Aspose](htt
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.PSD for Java (latest release)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

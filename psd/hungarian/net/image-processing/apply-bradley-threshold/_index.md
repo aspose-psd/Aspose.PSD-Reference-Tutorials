@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Bradley Threshold alkalmazása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Nyugodtan fedezze fel az Aspose.PSD for .NET által biztosított további szolg�
 ### 5. kérdés: Hol vásárolhatok licencet az Aspose.PSD-hez?
 
  V5: Vásárolhat licencet[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

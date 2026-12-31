@@ -14,10 +14,6 @@ url: /fr/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu du calque d'ajustement d'exposition dans les fichiers PSD - Java
 
 ## Introduction
@@ -163,26 +159,17 @@ Oui, un essai gratuit est disponible. Vous pouvez le télécharger [ici](https:/
 
 Pour obtenir du support, vous pouvez visiter le [forum de support Aspose](https://forum.aspose.com/c/psd/34) où vous pouvez poser des questions et obtenir de l’aide de la communauté.
 
-**Questions supplémentaires**
+### Puis‑je traiter par lots plusieurs fichiers PSD ?
+Absolument. Enveloppez la logique de chargement, de modification et d’enregistrement dans une boucle qui parcourt une liste de chemins de fichiers.
 
-**Q : Puis‑je traiter par lots plusieurs fichiers PSD ?**  
-R : Absolument. Enveloppez la logique de chargement, de modification et d’enregistrement dans une boucle qui parcourt une liste de chemins de fichiers.
+### La bibliothèque préserve‑t‑elle la hiérarchie des calques lorsque j’ajoute un nouveau calque d’exposition ?
+Oui. Le nouveau calque est ajouté au-dessus des calques existants, en conservant la hiérarchie originale.
 
-**Q : La bibliothèque préserve‑t‑elle la hiérarchie des calques lorsque j’ajoute un nouveau calque d’exposition ?**  
-R : Oui. Le nouveau calque est ajouté au-dessus des calques existants, en conservant la hiérarchie originale.
-
-**Q : Quels formats d’image puis‑je exporter en plus du PNG ?**  
-R : Aspose.PSD prend en charge JPEG, BMP, TIFF et plusieurs autres formats via les classes `*Options` correspondantes.
+### Quels formats d’image puis‑je exporter en plus du PNG ?
+Aspose.PSD prend en charge JPEG, BMP, TIFF et plusieurs autres formats via les classes `*Options` correspondantes.
 
 ---
 
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.PSD for Java 24.10  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

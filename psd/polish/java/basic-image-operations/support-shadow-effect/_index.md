@@ -57,10 +57,6 @@ url: /pl/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana koloru cienia w Javie z Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -199,19 +195,12 @@ Postępując zgodnie z tymi krokami, możesz **zmienić kolor cienia**, **ustawi
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-06-18  
+**Testowano z:** Aspose.PSD for Java 24.10  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 
 - [Manipulacja obrazem w Javie – Dodawanie efektów w czasie rzeczywistym z Aspose.PSD for Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Zapisz PSD jako PNG i zastosuj renderowanie cienia w Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Rozmycie obrazu w Javie z Aspose.PSD – Dodaj efekt rozmycia](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

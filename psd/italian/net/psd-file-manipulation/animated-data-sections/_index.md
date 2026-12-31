@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/psd-file-manipulation/animated-data-sections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire i PSD animati in Aspose.PSD per .NET
 
 ## Introduzione
@@ -113,9 +109,3 @@ A4: Aspose.PSD per .NET può gestire file PSD di varie dimensioni, ma file estre
 ### D5: Come posso richiedere ulteriore supporto o assistenza?
 
  A5: Visita il nostro[foro](https://forum.aspose.com/c/psd/34) per il supporto della comunità o fare riferimento a[documentazione](https://reference.aspose.com/psd/net/) per informazioni dettagliate.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Στρώματος Ρύθμισης Έκθεσης σε PSD με Java
 
 ## Εισαγωγή
@@ -141,10 +137,3 @@ img.save(psdPathAfterChange);
 **Τελευταία Ενημέρωση:** 2026-03-28  
 **Δοκιμάστηκε Με:** Aspose.PSD for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

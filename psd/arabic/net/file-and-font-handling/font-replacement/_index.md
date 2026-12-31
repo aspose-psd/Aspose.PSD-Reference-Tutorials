@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخط في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -100,9 +96,3 @@ A1: نعم، Aspose.PSD for .NET يسمح لك باستبدال الخطوط ب�
 ### س5: هل يدعم Aspose.PSD استبدال الخط لطبقات النص ذات تأثيرات الطبقة؟
 
 ج5: نعم، يدعم Aspose.PSD for .NET استبدال الخط لطبقات النص بتأثيرات الطبقة، مما يضمن معالجة شاملة للخط.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

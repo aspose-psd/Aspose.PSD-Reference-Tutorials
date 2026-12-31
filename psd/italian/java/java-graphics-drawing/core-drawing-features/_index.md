@@ -50,10 +50,6 @@ url: /it/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire PSD in BMP e disegnare con Java
 
 ## Introduzione
@@ -155,9 +151,3 @@ A: Esplora il [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) per supporto
 - [Come creare effetti di gradiente radiale in Aspose.PSD per Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Disegnare e salvare un rettangolo in un PSD usando Aspose.PSD per Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Come convertire PSD in formati immagine raster con Aspose.PSD per Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข soco resource java และเปลี่ยนสีทึบ
 
 ## บทนำ
@@ -250,11 +246,3 @@ To **batch edit PSD** files, simply wrap the entire step‑by‑step block insid
 - [เพิ่ม IOPA Resource ไปยังไฟล์ PSD ด้วย Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [สนับสนุน Clbl Resource ในไฟล์ PSD ด้วย Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [สนับสนุน Infx Resource ในไฟล์ PSD ด้วย Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layer Effects
 
 ## Introduction
@@ -23,7 +19,7 @@ Give your images a professional touch by mastering stroke effects with . This st
 
 ## [Adding Stroke Layer with Solid Color](./adding-stroke-layer-solid-color/)
 
-Dive deeper into .NET image manipulation as you learn to add stroke layers with solid colors using Aspose.PSD](./aspose-psd/). Elevate your design game with this step-by-step guide, enriching your skill set with every stroke. Unleash the creative possibilities at your fingertips.
+Dive deeper into .NET image manipulation as you learn to add stroke layers with solid colors using Aspose.PSD. Elevate your design game with this step-by-step guide, enriching your skill set with every stroke. Unleash the creative possibilities at your fingertips.
 
 ## [Adding Stroke Layer with Gradient](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Enhance your images with Aspose.PSD for .NET! Learn to support shadow effects st
 Learn how to adjust shadow effect opacity in Aspose.PSD for .NET with this comprehensive tutorial.
 ### [Working with Blend Modes in Aspose.PSD for .NET](./working-with-blend-modes/)
 Explore the power of blend modes in Aspose.PSD for .NET. This tutorial guides you through applying various blend modes with step-by-step examples.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

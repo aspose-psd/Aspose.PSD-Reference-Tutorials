@@ -38,10 +38,6 @@ url: /ru/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PNG с использованием потоков‑работников в Aspose.PSD для Java
 
 ## Введение
@@ -184,11 +180,3 @@ A: Чтобы приобрести Aspose.PSD для Java, посетите [с�
 - [Руководство по многопоточной экспорту изображений - Aspose.PSD для Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Конвертация PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Сохранение изображений на диск с Aspose.PSD для Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

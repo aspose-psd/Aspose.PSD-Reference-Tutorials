@@ -13,10 +13,6 @@ url: /ko/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java를 사용한 PSD 파일의 시트 색상 강조
 
 ## 소개
@@ -146,13 +142,6 @@ A: 물론입니다. `im.getLayers()`를 순회하면서 필요에 따라 각 레
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose  

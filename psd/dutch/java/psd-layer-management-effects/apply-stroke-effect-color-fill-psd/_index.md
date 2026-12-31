@@ -16,10 +16,6 @@ url: /nl/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan van PSD als PNG met Stroke-effect en Kleurvulling – Java
 
 ## Introductie
@@ -156,10 +152,3 @@ A: Een gratis proefversie is beschikbaar voor evaluatie. Volledige functionalite
 **Laatst bijgewerkt:** 2026-04-03  
 **Getest met:** Aspose.PSD 24.12 voor Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

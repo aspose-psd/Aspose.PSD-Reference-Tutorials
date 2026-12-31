@@ -50,10 +50,6 @@ url: /zh-hant/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 建立二值影像
 
 Image processing becomes an exciting journey with Aspose.PSD for Java, a toolkit that empowers developers to **create binary image** files and enhance visual content. Whether you need to segment photos, prepare data for OCR, or simply reduce file size, this tutorial series walks you through the most effective filters and techniques, all while keeping performance high on the Java platform.
@@ -156,11 +152,3 @@ A: 此函式庫支援 Java 8 至 Java 21，包含所有 LTS 版本。
 - [Java 影像處理教學 – Gaussian 與 Wiener 濾鏡](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [逐步篩選 - 使用 Aspose.PSD for Java 套用 Motion Wiener 濾鏡](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [逐步篩選 - 套用 Median 與 Wiener 濾鏡 (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

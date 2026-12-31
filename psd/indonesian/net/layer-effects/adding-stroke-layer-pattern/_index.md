@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Layer Stroke dengan Pola di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -150,9 +146,3 @@ A4: Tentu saja, Aspose.PSD untuk .NET memberikan dukungan kuat untuk pemrosesan 
 ### Q5: Dimana saya bisa mencari bantuan atau berpartisipasi dalam diskusi komunitas?
 
  A5: Kunjungi[Forum Asumsikan.PSD](https://forum.aspose.com/c/psd/34) untuk dukungan dan interaksi komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

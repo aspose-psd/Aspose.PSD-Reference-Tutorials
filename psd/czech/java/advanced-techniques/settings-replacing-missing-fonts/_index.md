@@ -33,10 +33,6 @@ url: /cs/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nahradit písma v souborech PSD pomocí Aspose.PSD pro Java
 
 V moderním vývoji v Javě je **jak nahradit písma** v souboru Photoshop (PSD) běžnou výzvou, která může narušit vizuální rozvržení vašich návrhů. Aspose.PSD pro Java nabízí robustní API, které automatizuje substituci písem, což vám umožní zachovat obrázky přesně tak, jak mají vypadat. Tento průvodce vás provede každým krokem – od nastavení prostředí až po uložení finálního PNG – abyste s jistotou zvládli chybějící písma v souborech PSD.
@@ -159,15 +155,8 @@ A5: Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-lice
 **Testováno s:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Převést PSD na PNG s barevným překrytím – Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Jak převést PSD na PNG a změnit velikost proporcionálně s Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Převést PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /id/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Gambar Java – Membuat File PSD dengan Menggabungkan Gambar menggunakan Aspose.PSD
 
 ## Pendahuluan
@@ -196,18 +192,11 @@ A: Kunjungi [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) untuk dukungan
 **Diuji Dengan:** Aspose.PSD 24.11 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Gambar dengan Menetapkan Path di Aspose.PSD untuk Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [Buat Gambar menggunakan Stream di Aspose.PSD untuk Java](/psd/java/image-editing/create-image-using-stream/)
 - [Ubah Ukuran Gambar Java - Menggunakan Enumerasi Resize Type di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

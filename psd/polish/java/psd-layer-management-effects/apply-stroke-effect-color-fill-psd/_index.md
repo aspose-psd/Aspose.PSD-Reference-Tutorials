@@ -16,10 +16,6 @@ url: /pl/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PSD jako PNG z efektem obramowania i wypełnieniem kolorem – Java
 
 ## Wprowadzenie
@@ -151,13 +147,6 @@ A: Tak. Użyj `effect.setWidth(float)` i `effect.setPosition(StrokeEffect.Positi
 **Q: Czy biblioteka Aspose.PSD for Java jest darmowa?**  
 A: Dostępna jest darmowa wersja próbna do oceny. Pełna funkcjonalność wymaga zakupionej licencji. Zobacz [opcje zakupu](https://purchase.aspose.com/buy) po szczegóły.
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-04-03  
+**Testowano z:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  

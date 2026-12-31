@@ -7,10 +7,6 @@ weight: 29
 url: /zh/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图层效果
 
 ## 介绍
@@ -23,7 +19,7 @@ url: /zh/net/layer-effects/
 
 ## [添加纯色描边层](./adding-stroke-layer-solid-color/)
 
-学习使用 Aspose.PSD](./aspose-psd/) 添加纯色描边图层，深入了解 .NET 图像处理。通过此分步指南提升您的设计水平，通过每一次描边丰富您的技能组合。释放触手可及的创意可能性。
+学习使用 Aspose.PSD 添加纯色描边图层，深入了解 .NET 图像处理。通过此分步指南提升您的设计水平，通过每一次描边丰富您的技能组合。释放触手可及的创意可能性。
 
 ## [添加渐变描边图层](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ url: /zh/net/layer-effects/
 通过本综合教程学习如何调整 Aspose.PSD for .NET 中的阴影效果不透明度。
 ### [在 Aspose.PSD for .NET 中使用混合模式](./working-with-blend-modes/)
 探索 Aspose.PSD for .NET 中混合模式的强大功能。本教程通过分步示例指导您应用各种混合模式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

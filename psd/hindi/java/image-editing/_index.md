@@ -40,10 +40,6 @@ url: /hi/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों को मिलाना कैसे – इमेज एडिटिंग
 
 ## परिचय
@@ -132,15 +128,8 @@ A: स्ट्रीमिंग API का उपयोग करें, म�
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java में ओवरले इफ़ेक्ट कैसे लागू करें](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java में आयत द्वारा इमेज क्रॉप करें](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java के साथ XMP मेटाडेटा बनाएं](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

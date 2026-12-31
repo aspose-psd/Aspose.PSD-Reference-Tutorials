@@ -75,10 +75,6 @@ url: /es/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo rotar una imagen en un ángulo específico con Aspose.PSD para Java
 
 Si necesita **cómo rotar una imagen** programáticamente en una aplicación Java, Aspose.PSD para Java ofrece una API limpia y de alto rendimiento que se encarga del trabajo pesado. Ya sea que esté construyendo un editor de fotos, generando miniaturas o preparando recursos para un servicio web, rotar una imagen un grado exacto es un requisito común. En este tutorial recorreremos el proceso completo—desde cargar un archivo PSD hasta guardar el resultado rotado—destacando buenas prácticas como el almacenamiento en caché y el manejo del fondo.
@@ -218,8 +214,6 @@ R: Sí, visite el [foro de Aspose.PSD](https://forum.aspose.com/c/psd/34) para h
 **Probado con:** Aspose.PSD para Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Escalado de imagen de alta calidad con re-muestreador bicúbico en Aspose.PSD para Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Redimensionar imagen Java - Usando la enumeración Resize Type en Aspose.PSD para Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Desenfocar imagen Java con Aspose.PSD – Añadir efecto de desenfoque](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

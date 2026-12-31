@@ -7,10 +7,6 @@ weight: 12
 url: /net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporting Working Path Resource in Aspose.PSD for .NET
 
 ## Introduction
@@ -94,10 +90,3 @@ A4: Seek support on the [Aspose.PSD forums](https://forum.aspose.com/c/psd/34).
 ### Q5: Need a temporary license?
 
 A5: Obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

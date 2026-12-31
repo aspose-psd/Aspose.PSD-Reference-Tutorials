@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-hue-saturation-adjustment-layer-p
 date: 2026-03-13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Hue Saturation Layer to PSD
 
 ## Introduction
@@ -163,13 +159,6 @@ Working with graphics programmatically opens up a world of possibilities. Using 
 
 Feel free to explore more functionalities of Aspose.PSD by diving into [documentation](https://reference.aspose.com/psd/java/) or consider snagging a [temporary license](https://purchase.aspose.com/temporary-license/) to test out the full power of the library.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-13  
@@ -177,10 +166,3 @@ Feel free to explore more functionalities of Aspose.PSD by diving into [document
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

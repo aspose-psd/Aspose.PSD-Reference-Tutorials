@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تأثيرات النمط إلى الصور في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -114,9 +110,3 @@ A4: أبعاد النمط مرنة، مما يسمح لك بإنشاء أنما�
 ### س5: هل يمكنني استخدام Aspose.PSD لـ .NET في المشاريع التجارية؟
 
 ج5: نعم، يمكنك استخدام Aspose.PSD لـ .NET في المشاريع التجارية. للحصول على تفاصيل الترخيص، قم بزيارة[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása TIFF-re – Szürkeárnyalatos kép Java – Átfogó oktatóanyagok és példák az Aspose.PSD-vel
 
 ## Bevezetés  
@@ -250,10 +246,3 @@ A: Csökkentse a bitmélységet, alkalmazzon megfelelő tömörítési szűrőke
 - [Kép szürkeárnyalatos konvertálása Aspose.PSD for Java használatával](/psd/java/advanced-techniques/grayscale-image/)
 - [Hogyan konvertáljunk PSD-t raszteres képadformátumokra Aspose.PSD for Java használatával](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD rétegek PNG-re konvertálása Aspose.PSD for Java használatával – Képmódosítás és konvertálás](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

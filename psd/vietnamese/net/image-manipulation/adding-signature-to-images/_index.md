@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký vào hình ảnh bằng Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -109,9 +105,3 @@ Câu trả lời 3: Bạn có thể triển khai các khối thử bắt để x
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.PSD trước khi mua không?
 
  Câu trả lời 5: Chắc chắn, có bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

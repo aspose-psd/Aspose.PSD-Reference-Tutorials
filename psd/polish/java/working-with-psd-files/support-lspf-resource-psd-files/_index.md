@@ -7,10 +7,6 @@ weight: 14
 url: /pl/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa zasobów Lspf w plikach PSD przy użyciu języka Java
 
 ## Wstęp
@@ -188,9 +184,3 @@ Jeśli nie zweryfikujesz zmian, istnieje ryzyko, że ustawienia mogą nie zosta�
 
 ### Czy mogę cofnąć zmiany wprowadzone w LspfResource po zapisaniu pliku?  
 Po zapisaniu pliku bezpośrednie cofnięcie zmian nie jest możliwe. Można jednak ponownie załadować oryginalny plik i ponownie zastosować zmiany, jeśli zajdzie taka potrzeba.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

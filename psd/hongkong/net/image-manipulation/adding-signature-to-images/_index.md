@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 新增簽名到映像
 
 ## 介紹
@@ -109,9 +105,3 @@ A3：您可以實作 try-catch 區塊來優雅地處理異常。
 ### Q5: 我可以在購買前試用Aspose.PSD嗎？
 
  A5: 當然，可以免費試用[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

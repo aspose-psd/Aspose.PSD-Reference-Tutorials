@@ -75,10 +75,6 @@ url: /zh/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何编辑 soco 资源 java 并更改纯色
 
 ## 介绍
@@ -252,11 +248,3 @@ A: `finally` 块中的 `im.dispose()` 已确保即使出现异常也会释放所
 - [Add IOPA Resource to PSD Files using Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Support Clbl Resource in PSD Files using Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Support Infx Resource in PSD Files with Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

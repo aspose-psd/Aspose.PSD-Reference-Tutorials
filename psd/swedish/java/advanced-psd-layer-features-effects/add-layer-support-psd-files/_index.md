@@ -69,10 +69,6 @@ url: /sv/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera PSD‑lager och lägg till lagersupport för PSD‑filer med Aspose.PSD Java
 
 ## Introduktion
@@ -214,9 +210,3 @@ Du har nu lärt dig hur man **extract PSD layers**, aktiverar full lagersupport 
 - [Exportera PSD till PNG & lägg till ett nytt vanligt lager med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Exportera PSD till PNG med stöd för lagermask i Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Konvertera PSD till bild i Java – tillämpa justeringslager med Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

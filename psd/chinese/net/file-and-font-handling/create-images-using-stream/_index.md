@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 中的 Stream 创建图像
 
 ## 介绍
@@ -117,9 +113,3 @@ A2：尺寸是可自定义的；相应地调整 Image.Create 方法中的参数�
 ### Q5：有临时执照吗？
 
  A5：是的，您可以获得临时驾照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

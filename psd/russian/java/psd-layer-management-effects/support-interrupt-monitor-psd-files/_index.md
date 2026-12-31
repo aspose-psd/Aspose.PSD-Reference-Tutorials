@@ -7,10 +7,6 @@ weight: 24
 url: /ru/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка монитора прерываний в PSD-файлах — Java
 
 ## Введение
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### Есть ли какие-либо последствия для производительности при использовании монитора прерываний?
 
  Накладные расходы на производительность при использовании монитора прерываний обычно минимальны. Однако частота проверок прерываний в`SaveImageWorker` может повлиять на производительность. Очень важно найти баланс между оперативностью и эффективностью.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

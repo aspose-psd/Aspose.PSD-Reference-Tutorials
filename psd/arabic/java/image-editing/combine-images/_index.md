@@ -61,10 +61,6 @@ url: /ar/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الصور Java – إنشاء ملف PSD بدمج الصور باستخدام Aspose.PSD
 
 ## مقدمة
@@ -191,18 +187,11 @@ Aspose.PSD يقرأ ويكتب **15+ تنسيقات** أصلاً، بما في �
 **تم الاختبار مع:** Aspose.PSD 24.11 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء صورة بتحديد المسار في Aspose.PSD for Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [إنشاء صورة باستخدام التدفق في Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [تغيير حجم الصورة Java - باستخدام تعداد نوع التحجيم في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

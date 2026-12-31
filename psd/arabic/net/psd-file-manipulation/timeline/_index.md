@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الجدول الزمني في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -114,9 +110,3 @@ File.Delete(outputPsd);
 ### س5: ما هي الفوائد الأساسية لاستخدام Aspose.PSD لـ .NET؟
 
 ج5: يوفر Aspose.PSD for .NET إمكانات معالجة الصور المتقدمة ومعالجة ملفات PSD والعرض عالي الأداء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

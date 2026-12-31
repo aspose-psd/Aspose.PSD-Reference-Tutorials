@@ -7,10 +7,6 @@ weight: 29
 url: /nl/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laageffecten
 
 ## Invoering
@@ -23,7 +19,7 @@ Geef uw afbeeldingen een professioneel tintje door lijneffecten onder de knie te
 
 ## [Lijnlaag met effen kleur toevoegen](./adding-stroke-layer-solid-color/)
 
-Duik dieper in .NET-beeldmanipulatie terwijl u leert lijnlagen met effen kleuren toe te voegen met behulp van Aspose.PSD](./aspose-psd/). Verbeter uw ontwerpspel met deze stapsgewijze handleiding en verrijk uw vaardigheden met elke slag. Ontketen de creatieve mogelijkheden binnen handbereik.
+Duik dieper in .NET-beeldmanipulatie terwijl u leert lijnlagen met effen kleuren toe te voegen met behulp van Aspose.PSD. Verbeter uw ontwerpspel met deze stapsgewijze handleiding en verrijk uw vaardigheden met elke slag. Ontketen de creatieve mogelijkheden binnen handbereik.
 
 ## [Lijnlaag met verloop toevoegen](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Verbeter uw afbeeldingen met Aspose.PSD voor .NET! Leer stap voor stap schaduwef
 Leer hoe u de dekking van schaduweffecten in Aspose.PSD voor .NET kunt aanpassen met deze uitgebreide zelfstudie.
 ### [Werken met overvloeimodi in Aspose.PSD voor .NET](./working-with-blend-modes/)
 Ontdek de kracht van overvloeimodi in Aspose.PSD voor .NET. Deze tutorial begeleidt u bij het toepassen van verschillende overvloeimodi met stapsgewijze voorbeelden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

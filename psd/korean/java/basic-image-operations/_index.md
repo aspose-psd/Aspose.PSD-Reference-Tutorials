@@ -56,10 +56,6 @@ url: /ko/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 리사이즈 Java – 도형 그리기 및 기본 이미지 작업
 
 ## 소개
@@ -136,21 +132,12 @@ A: The official Aspose.PSD documentation and API reference include advanced shap
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
-
-
+**마지막 업데이트:** 2026-06-13  
+**테스트 환경:** Aspose.PSD for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Set Layer Opacity and Support Blend Modes in Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Verify Image Transparency Java with Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

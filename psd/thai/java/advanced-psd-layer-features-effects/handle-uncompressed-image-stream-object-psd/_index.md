@@ -50,10 +50,6 @@ url: /th/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PSD เป็น PNG – สร้างอ็อบเจ็กต์กราฟิก PSD – สตรีมที่ไม่ได้บีบอัดใน Java
 
 ## บทนำ
@@ -183,22 +179,6 @@ Graphics graphics = new Graphics(psdImage);
 - **OutOfMemoryError on large files** – ใช้ `PsdImage.load(dataDir, LoadOptions)` พร้อม `loadOptions.setLoadMode(LoadMode.Memory)` เพื่อสตรีมไฟล์ขนาดใหญ่โดยไม่ต้องโหลดเอกสารทั้งหมดเข้าสู่ RAM
 
 ## คำถามที่พบบ่อย
-### Aspose.PSD คืออะไร
-Aspose.PSD เป็นไลบรารี Java ที่ช่วยให้นักพัฒนาสร้าง, แก้ไข, และแปลงไฟล์ Photoshop PSD ได้โดยไม่ต้องใช้ Adobe Photoshop รองรับการอ่านและเขียนไฟล์ PSD, จัดการเลเยอร์, มาสก์, ช่องสี, และทรัพยากรภาพต่าง ๆ พร้อม API สำหรับการทำงานแบบเรสเตอร์และเวกเตอร์ เหมาะสำหรับการประมวลผลภาพฝั่งเซิร์ฟเวอร์และงานอัตโนมัติ
-
-### ฉันจะดาวน์โหลด Aspose.PSD สำหรับ Java ได้อย่างไร
-คุณสามารถดาวน์โหลดได้จากหน้าปล่อยอย่างเป็นทางการ: [ดาวน์โหลด Aspose.PSD Java](https://releases.aspose.com/psd/java/)
-
-### มีรุ่นทดลองฟรีสำหรับ Aspose.PSD หรือไม่
-มี รุ่นทดลองเต็มรูปแบบที่พร้อมใช้งานบนหน้าดาวน์โหลดเดียวกัน ใช้สำหรับการพัฒนาและการประเมินผล
-
-### ฉันสามารถรับการสนับสนุนสำหรับ Aspose.PSD ได้หรือไม่
-แน่นอน! ฟอรั่มสนับสนุนของ Aspose มีคำตอบจากทีมผลิตภัณฑ์และชุมชน: [Aspose support forum](https://forum.aspose.com/c/psd/34)
-
-### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.PSD ได้อย่างไร
-คุณสามารถขอใบอนุญาตชั่วคราวได้โดยตรงจากพอร์ทัลการออกใบอนุญาตของ Aspose ซึ่งจะให้คีย์ที่มีอายุจำกัด 30 วัน เพื่อประเมินฟังก์ชันทั้งหมดของ Aspose.PSD หลังระยะทดลองคุณต้องเปลี่ยนคีย์ชั่วคราวเป็นใบอนุญาตถาวรเพื่อใช้งานต่อในสภาพแวดล้อมการผลิต เยี่ยมชมพอร์ทัลใบอนุญาตชั่วคราวเพื่อสร้างคีย์ที่มีระยะเวลาจำกัด: [temporary license page](https://purchase.aspose.com/temporary-license/)
-
-## คำถามที่พบบ่อย
 
 **Q: Can I use the graphics object to edit only one specific layer?**  
 A: Yes. After loading the PSD, retrieve the desired layer via `psdImage.getLayers().get_Item(index)` and pass that layer to the `Graphics` constructor.
@@ -215,19 +195,27 @@ A: Aspose.PSD for Java supports JDK 8 and later, including all LTS releases up
 **Q: How do I release resources after processing?**  
 A: Invoke `psdImage.dispose()` and close any streams (e.g., `ms.close()`) to free native memory and avoid leaks.
 
+### Aspose.PSD คืออะไร
+Aspose.PSD เป็นไลบรารี Java ที่ช่วยให้นักพัฒนาสร้าง, แก้ไข, และแปลงไฟล์ Photoshop PSD ได้โดยไม่ต้องใช้ Adobe Photoshop รองรับการอ่านและเขียนไฟล์ PSD, จัดการเลเยอร์, มาสก์, ช่องสี, และทรัพยากรภาพต่าง ๆ พร้อม API สำหรับการทำงานแบบเรสเตอร์และเวกเตอร์ เหมาะสำหรับการประมวลผลภาพฝั่งเซิร์ฟเวอร์และงานอัตโนมัติ
+
+### ฉันจะดาวน์โหลด Aspose.PSD สำหรับ Java ได้อย่างไร
+คุณสามารถดาวน์โหลดได้จากหน้าปล่อยอย่างเป็นทางการ: [ดาวน์โหลด Aspose.PSD Java](https://releases.aspose.com/psd/java/)
+
+### มีรุ่นทดลองฟรีสำหรับ Aspose.PSD หรือไม่
+มี รุ่นทดลองเต็มรูปแบบที่พร้อมใช้งานบนหน้าดาวน์โหลดเดียวกัน ใช้สำหรับการพัฒนาและการประเมินผล
+
+### ฉันสามารถรับการสนับสนุนสำหรับ Aspose.PSD ได้หรือไม่
+แน่นอน! ฟอรั่มสนับสนุนของ Aspose มีคำตอบจากทีมผลิตภัณฑ์และชุมชน: [Aspose support forum](https://forum.aspose.com/c/psd/34)
+
+### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.PSD ได้อย่างไร
+คุณสามารถขอใบอนุญาตชั่วคราวได้โดยตรงจากพอร์ทัลการออกใบอนุญาตของ Aspose ซึ่งจะให้คีย์ที่มีอายุจำกัด 30 วัน เพื่อประเมินฟังก์ชันทั้งหมดของ Aspose.PSD หลังระยะทดลองคุณต้องเปลี่ยนคีย์ชั่วคราวเป็นใบอนุญาตถาวรเพื่อใช้งานต่อในสภาพแวดล้อมการผลิต เยี่ยมชมพอร์ทัลใบอนุญาตชั่วคราวเพื่อสร้างคีย์ที่มีระยะเวลาจำกัด: [temporary license page](https://purchase.aspose.com/temporary-license/)
+
 **อัปเดตล่าสุด:** 2026-08-01  
 **ทดสอบกับ:** Aspose.PSD for Java (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع أوضاع المزج في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -108,9 +104,3 @@ A1: نعم، يدعم Aspose.PSD for .NET أوضاع المزج للصور ذا�
 ### س5: هل يوجد منتدى مجتمعي لدعم Aspose.PSD؟
 
  ج5: نعم، يمكنك العثور على الدعم والتواصل مع المستخدمين الآخرين على[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

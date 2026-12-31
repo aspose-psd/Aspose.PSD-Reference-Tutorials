@@ -67,10 +67,6 @@ url: /pt/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar traço gradiente Java com Aspose.PSD
 
 ## Introdução
@@ -98,7 +94,6 @@ Aspose.PSD for Java fornece **full PSD support** para mais de 100 recursos —
 ## Importar pacotes
 As declarações `import` trazem as classes necessárias para o escopo.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +110,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Agora vamos dividir o processo em etapas claras.
 
 ## Etapa 1: Carregar o arquivo PSD
 Carregar o arquivo de origem é a primeira etapa; você deve habilitar os recursos de efeito para que as informações de traço estejam disponíveis para edição. **PsdLoadOptions** configura como um arquivo PSD é carregado, permitindo habilitar ou desabilitar recursos específicos.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +124,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Etapa 2: Acessar o efeito de traço
 **StrokeEffect** representa o estilo de contorno aplicado a uma camada, incluindo largura, cor e preenchimento gradiente.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Etapa 3: Verificar propriedades do efeito de traço
 Antes de modificar qualquer coisa, é uma boa prática ler as propriedades existentes. Isso ajuda a entender a configuração atual e evitar sobrescrever inadvertidamente configurações importantes. **GradientFillSettings** contém a configuração de preenchimento gradiente para um efeito de traço.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +150,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Etapa 4: Modificar as configurações de preenchimento gradiente
 `GradientFill` define como as cores transitam ao longo do traço. Você pode mudar seu tipo (linear, radial), ângulo e modo de mesclagem, e então atribuir novos pontos de cor e transparência.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +166,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Etapa 5: Adicionar e modificar pontos de cor e transparência
 Um gradiente é construído a partir de uma série de pontos de parada de cor e de opacidade. **GradientColorPoint** define uma parada de cor em um gradiente, especificando sua cor e posição. **GradientTransparencyPoint** define uma parada de opacidade em um gradiente, especificando sua opacidade e posição. Adicionar ou ajustar esses pontos permite modelar o fluxo visual do traço.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +186,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Etapa 6: Salvar o arquivo PSD modificado
 Após todos os ajustes, escreva o documento atualizado de volta ao disco. Aspose.PSD preserva automaticamente todas as demais camadas e recursos.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Etapa 7: Verificar as modificações
 Recarregue o arquivo salvo e verifique que as propriedades de gradiente do traço correspondem aos valores que você definiu. Esta etapa de verificação é essencial para pipelines automatizados. **Assert** fornece simples asserções de teste para validar condições durante a execução.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -254,7 +235,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## Problemas comuns e dicas de solução
 - **Missing license error** – Se você vir uma exceção de licença, verifique novamente se o arquivo de licença temporária está carregado corretamente antes de qualquer chamada de API.  
@@ -292,11 +272,3 @@ Agora você tem uma solução completa, de ponta a ponta, para **create gradient
 - [Criar preenchimento gradiente PSD com Java usando Aspose.PSD – Adicionar camada de preenchimento gradiente](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Como criar efeitos de gradiente radial no Aspose.PSD para Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Como mudar a cor do traço Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

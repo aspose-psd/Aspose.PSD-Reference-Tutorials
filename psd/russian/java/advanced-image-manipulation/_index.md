@@ -72,10 +72,6 @@ url: /ru/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот изображения под любым углом в Java – продвинутая обработка изображений
 
 ## Введение
@@ -280,10 +276,3 @@ A: Aspose.PSD for Java поддерживает Java 8, 11, 17 и более �
 - [Как повернуть изображение под определённым углом с Aspose.PSD for Java](./rotate-image-specific-angle/)
 - [Масштабирование изображений высокого качества с бикубическим ресемплером в Aspose.PSD for Java](./implement-bicubic-resampler/)
 - [Замена шрифтов в Aspose.PSD для Java – Замена отсутствующих шрифтов](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

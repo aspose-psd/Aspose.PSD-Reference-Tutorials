@@ -9,10 +9,6 @@ url: /ja/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.PSD を使用して画像を PSD として保存する方法
 
 ## Java で画像を PSD として保存する方法
@@ -161,13 +157,6 @@ A: [Aspose フォーラム](https://forum.aspose.com/c/psd/34)でサポートを
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者:** Aspose  

@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقة السكتة الدماغية مع التدرج في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -125,9 +121,3 @@ A1: نعم، Aspose.PSD لـ .NET متوافق مع أطر عمل .NET المخ�
 ### س5: كيف يمكنني شراء ترخيص Aspose.PSD لـ .NET؟
 
  ج5: يمكنك شراء ترخيص[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

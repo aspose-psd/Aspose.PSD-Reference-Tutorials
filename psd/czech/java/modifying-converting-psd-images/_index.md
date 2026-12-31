@@ -10,10 +10,6 @@ url: /cs/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání šikmé vodoznaku – úprava a konverze PSD obrázků
 
 ## Úvod
@@ -151,10 +147,3 @@ A: Všechny nedávné vydání (2023‑2025) podporují Java 8+, včetně Java
 **Poslední aktualizace:** 2026-03-02  
 **Testováno s:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

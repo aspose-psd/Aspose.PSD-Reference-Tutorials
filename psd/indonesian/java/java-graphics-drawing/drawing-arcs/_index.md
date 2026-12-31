@@ -76,10 +76,6 @@ url: /id/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar busur dengan Java graphics di Java
 
 ## Pendahuluan
@@ -191,11 +187,3 @@ A: Ya, dapat memproses file hingga 2 GB dan merender busur tanpa memuat seluru
 - [Menggambar dan Menyimpan Persegi Panjang dalam PSD menggunakan Aspose.PSD untuk Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Ubah Ukuran Gambar dengan Aspose.PSD untuk Java – Menggambar Bentuk & Operasi Gambar Dasar](/psd/java/basic-image-operations/)
 - [Cara Mengubah Warna Garis Java Menggunakan Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

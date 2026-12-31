@@ -7,10 +7,6 @@ weight: 11
 url: /ja/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して PSD に曲線調整レイヤーを追加する
 
 ## 導入
@@ -100,9 +96,3 @@ Aspose.PSD は、Java を含むさまざまなプログラミング言語で Pho
 もちろんです! Aspose.PSD では、PSD ファイル内のさまざまなレイヤー タイプを操作できます。
 ### さらに詳しいドキュメントはどこで見つかりますか?
 詳細なドキュメントについては、[Aspose.PSD for Java ドキュメント](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

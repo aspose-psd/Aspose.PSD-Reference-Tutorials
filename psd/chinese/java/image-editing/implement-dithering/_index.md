@@ -42,10 +42,6 @@ url: /zh/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.PSD for Java 中使用抖动消除颜色带状现象
 
 如果您是一名希望**提升图像质量**的 Java 开发者，Aspose.PSD 提供了一种简单而强大的方法来消除颜色带状现象。在本教程中，我们将演示如何对光栅图像应用 Floyd‑Steinberg 抖动，这不仅可以去除不需要的带状现象，还能为 Java 应用**提升图像质量**。完成后，您将拥有一个可直接运行的代码示例，生成更平滑的渐变和更丰富的视觉效果。
@@ -157,15 +153,8 @@ image.save(destName, new BmpOptions());
 **测试版本：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [How to Adjust Contrast of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

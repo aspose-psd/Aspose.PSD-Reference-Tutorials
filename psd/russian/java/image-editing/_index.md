@@ -40,10 +40,6 @@ url: /ru/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как объединять изображения – редактирование изображений
 
 ## Введение
@@ -142,15 +138,8 @@ A: Use the streaming APIs, dispose of intermediate objects promptly, and limit t
 **Тестировано с:** Aspose.PSD for Java 24.12  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебные материалы
 
 - [How to Apply Overlay Effect in Aspose.PSD for Java](/psd/java/image-editing/color-overlay-effect/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Create XMP Metadata with Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

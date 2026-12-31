@@ -66,10 +66,6 @@ url: /nl/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeelding te schalen en PSD naar PNG te converteren met Aspose.PSD
 
 ## Inleiding
@@ -210,17 +206,8 @@ Je weet nu hoe je **PSD naar PNG kunt converteren**, **afbeeldingen proportionee
 **Getest met:** Aspose.PSD 24.12 for Java  
 **Auteur:** Aspose
 
-
-
 ## Gerelateerde tutorials
 
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

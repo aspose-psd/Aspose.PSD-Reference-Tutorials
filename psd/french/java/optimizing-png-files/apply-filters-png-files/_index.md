@@ -10,10 +10,6 @@ url: /fr/java/optimizing-png-files/apply-filters-png-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment filtrer les fichiers PNG avec Aspose.PSD pour Java
 
 ## Introduction
@@ -122,10 +118,3 @@ Vous savez maintenant **comment filtrer les fichiers PNG** avec Aspose.PSD pour 
 **Dernière mise à jour :** 2026-03-15  
 **Testé avec :** Aspose.PSD for Java 24.10  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

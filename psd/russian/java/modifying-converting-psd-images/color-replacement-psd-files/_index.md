@@ -9,12 +9,6 @@ url: /ru/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена цветов в PSD‑файлах с помощью Aspose.PSD для Java
 
 ## Introduction
@@ -131,13 +125,6 @@ A: Smart objects рассматриваются как отдельные сло
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-13  
+**Тестировано с:** Aspose.PSD for Java (latest release)  
+**Автор:** Aspose  

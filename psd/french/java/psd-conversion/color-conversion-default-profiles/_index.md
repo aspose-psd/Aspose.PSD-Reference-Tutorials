@@ -9,10 +9,6 @@ url: /fr/java/psd-conversion/color-conversion-default-profiles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rgb to cmyk java : Maîtriser le tutoriel de conversion de couleur - Aspose.PSD for Java
 
 ## Introduction
@@ -134,10 +130,3 @@ Félicitations ! Vous avez parcouru avec succès le flux de travail de **rgb t
 **Dernière mise à jour :** 2026-03-21  
 **Testé avec :** Aspose.PSD for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

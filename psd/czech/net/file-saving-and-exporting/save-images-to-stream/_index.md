@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání obrázků do streamu pomocí Aspose.PSD pro .NET
 
 ## Zavedení
@@ -97,9 +93,3 @@ Gratuluji! Úspěšně jste se naučili, jak ukládat obrázky do streamu pomoc�
 ### Q5: Kde mohu koupit Aspose.PSD?
 
  A5: Můžete zakoupit Aspose.PSD[zde](https://purchase.aspose.com/buy) odemknout jeho plný potenciál pro vaše potřeby rozvoje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

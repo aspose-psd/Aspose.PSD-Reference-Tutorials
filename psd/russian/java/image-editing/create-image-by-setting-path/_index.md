@@ -35,10 +35,6 @@ url: /ru/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PSD‑изображения Java с указанием пути с Aspose.PSD
 
 ## Введение
@@ -151,8 +147,6 @@ image.save();
 
 Свойство `Source` сообщает Aspose.PSD, является ли выходной файл временным рабочим пространством или конечным продуктом. Передавая `false` для флага `isTemporary`, вы гарантируете, что файл будет записан постоянно в указанное вами место, делая его сразу доступным для других процессов.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Шаг 4: Установить свойство Source
 
 Определите свойство source для экземпляра PsdOptions, указывая выходной файл и является ли он временным.
@@ -161,13 +155,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Как создать PSD‑изображение с заданными размерами?
 
 `Image.create` создаёт новый пустой холст с указанными размерами, применяя параметры, настроенные в `PsdOptions`. Этот метод возвращает объект `Image`, который вы можете дальше модифицировать, добавлять слои или сразу сохранять на диск, когда холст готов.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Шаг 5: Создать изображение
 
@@ -177,13 +167,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Как сохранить сгенерированный PSD‑файл на диск?
 
 Вызов метода `save` у экземпляра `Image` записывает данные изображения по ранее определённому пути. Метод учитывает настройки сжатия и гарантирует корректное закрытие файла, делая его готовым к немедленному использованию или распространению.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Шаг 6: Сохранить изображение
 
@@ -226,15 +212,8 @@ A: Вы можете получить временную лицензию для
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать изображение с использованием потока в Aspose.PSD для Java](/psd/java/image-editing/create-image-using-stream/)
 - [Простое изменение размера с Aspose.PSD – библиотека Java для обработки изображений](/psd/java/basic-image-operations/simple-resizing/)
 - [Проверка прозрачности изображения Java с Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

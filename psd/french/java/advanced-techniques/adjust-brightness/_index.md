@@ -75,10 +75,6 @@ url: /fr/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster la luminosité d'une image avec Aspose.PSD pour Java
 
 ## Introduction
@@ -233,11 +229,3 @@ R : Absolument. Après avoir ajusté la luminosité, vous pouvez appeler `adju
 - [Bibliothèque de traitement d'image Java : Inverser le calque avec Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Convertir l'image en niveaux de gris avec Aspose.PSD pour Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Comment faire pivoter une image à un angle spécifique avec Aspose.PSD pour Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

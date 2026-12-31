@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacement de police dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -100,9 +96,3 @@ A4 : Bien que le didacticiel se concentre sur le processus de remplacement, vou
 ### Q5 : Aspose.PSD prend-il en charge le remplacement des polices pour les calques de texte avec des effets de calque ?
 
 A5 : Oui, Aspose.PSD pour .NET prend en charge le remplacement des polices pour les calques de texte avec des effets de calque, garantissant ainsi une gestion complète des polices.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

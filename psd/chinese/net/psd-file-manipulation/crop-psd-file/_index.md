@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 裁剪 PSD 文件
 
 ## 介绍
@@ -78,9 +74,3 @@ A3：是的，您可以免费试用 Aspose.PSD。下载[这里](https://releases
 ### Q5：我需要临时执照来进行测试吗？
 
  A5：是的，如果您需要临时执照，您可以申请一个[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

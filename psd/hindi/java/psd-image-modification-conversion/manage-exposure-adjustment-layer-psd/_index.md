@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD में एक्सपोज़र एडजस्टमेंट लेयर को जावा का उपयोग करके प्रबंधित करें
 
 ## परिचय
@@ -138,13 +134,6 @@ A: हाँ, आप [Aspose.PSD रेफ़रेंस पेज](https://ref
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest)  
+**लेखक:** Aspose  

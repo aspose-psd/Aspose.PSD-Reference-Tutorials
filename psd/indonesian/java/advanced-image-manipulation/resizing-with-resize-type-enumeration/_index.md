@@ -88,10 +88,6 @@ url: /id/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah ukuran gambar Java menggunakan Enumerasi Tipe Resize
 
 ## Pendahuluan
@@ -194,16 +190,14 @@ A4: Ya, Anda dapat mengakses **versi percobaan gratis** [versi percobaan gratis]
 ### Q5: Bagaimana saya dapat memperoleh lisensi sementara untuk Aspose.PSD untuk Java?
 A5: Untuk memperoleh lisensi sementara, kunjungi **halaman lisensi sementara** [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara saya secara programatik mengonversi file PSD ke JPEG tanpa mengubah ukuran?
+A6: Muat PSD dengan `Image.load`, lalu panggil `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Bagaimana cara saya secara programatik mengonversi file PSD ke JPEG tanpa mengubah ukuran?**  
-A: Muat PSD dengan `Image.load`, lalu panggil `image.save("output.jpg", new JpegOptions());`.
+### Q7: Apakah memungkinkan mempertahankan DPI asli saat mengubah ukuran?
+A7: Ya, Anda dapat mengatur properti `Resolution` pada objek `Image` sebelum menyimpan.
 
-**Q: Apakah memungkinkan mempertahankan DPI asli saat mengubah ukuran?**  
-A: Ya, Anda dapat mengatur properti `Resolution` pada objek `Image` sebelum menyimpan.
-
-**Q: Bisakah saya menggabungkan beberapa operasi resize?**  
-A: Meskipun Anda dapat memanggil `resize` berkali‑kali, lebih efisien menghitung dimensi akhir dan melakukan resize sekali saja.
+### Q8: Bisakah saya menggabungkan beberapa operasi resize?
+A8: Meskipun Anda dapat memanggil `resize` berkali‑kali, lebih efisien menghitung dimensi akhir dan melakukan resize sekali saja.
 
 ---
 
@@ -216,10 +210,3 @@ A: Meskipun Anda dapat memanggil `resize` berkali‑kali, lebih efisien menghitu
 - [Pengubahan Ukuran Sederhana dengan Aspose.PSD – Perpustakaan Manipulasi Gambar Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Skala Gambar Berkualitas Tinggi dengan Bicubic Resampler di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Cara Mengonversi PSD ke PNG dan Mengubah Ukuran Proporsional dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD rétegkezelés és hatások
 
 ## Bevezetés
@@ -122,10 +118,3 @@ A: A próbaverzió licenc elegendő értékeléshez, de a teljes kereskedelmi li
 **Legutóbb frissítve:** 2026-03-31  
 **Tesztelt verzió:** Aspose.PSD for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

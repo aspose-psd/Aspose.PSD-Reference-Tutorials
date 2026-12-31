@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színegyensúly-beállítás alkalmazása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -103,10 +99,3 @@ A2: Abszolút! Az Aspose.PSD hatékony kötegelt feldolgozási képességeket bi
 ### 5. kérdés: Milyen támogatási lehetőségek állnak rendelkezésre az Aspose.PSD for .NET számára?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34) közösségi támogatásra és beszélgetésekre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

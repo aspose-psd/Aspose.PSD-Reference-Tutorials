@@ -75,10 +75,6 @@ url: /nl/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PNG met alfa en overlay te exporteren vanuit PSD in Java
 
 Als je **PNG met alfa** moet exporteren terwijl je een dynamische kleuroverlay toevoegt, ben je hier aan het juiste adres. In deze tutorial lopen we het volledige proces door — van het laden van een PSD‑bestand, het manipuleren van de lagen, tot het exporteren van een PNG met alfa‑transparantie — met behulp van Aspose.PSD voor Java. Aan het einde heb je een solide, herbruikbaar patroon voor **Java‑afbeeldingsmanipulatie** dat je in elk project kunt gebruiken.
@@ -231,20 +227,12 @@ Je hebt nu geleerd hoe je **PNG met alfa** kunt exporteren terwijl je een render
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Export PSD naar PNG met Laageffecten met Aspose.PSD voor Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Een kleuroverlay toepassen en doorzichtigheid instellen in Java met Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [PSD opslaan als PNG en Rendering Drop Shadow toepassen in Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

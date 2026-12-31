@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเลเยอร์สีเติมในไฟล์ PSD ด้วย Java
 
 ## บทนำ
@@ -144,10 +140,3 @@ A: ไลเซนส์จำหน่ายผ่าน [Aspose Purchase page]
 **อัปเดตล่าสุด:** 2026-03-02  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

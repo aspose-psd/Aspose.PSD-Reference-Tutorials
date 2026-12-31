@@ -69,10 +69,6 @@ url: /cs/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak binarizovat obrázek v Javě pomocí Bradleyova prahování
 
 ## Úvod
@@ -194,15 +190,8 @@ A: Navštivte [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pro komunitn
 **Testováno s:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Tutoriál zpracování obrazu v Javě – Úprava jasu obrázku pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak upravit gama v zpracování obrazu v Javě s Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Knihovna pro zpracování obrazu v Javě: Inverze vrstvy pomocí Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

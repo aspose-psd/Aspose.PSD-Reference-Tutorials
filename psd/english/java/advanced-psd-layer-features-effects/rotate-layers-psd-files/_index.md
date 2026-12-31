@@ -82,14 +82,6 @@ url: /java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-
 # save psd as png and rotate layers in Java using Aspose.PSD
 
 ## Introduction
@@ -231,8 +223,3 @@ By leveraging Aspose.PSD for Java, you can **save PSD as PNG**, **preserve PNG t
 **Last Updated:** 2026-07-22  
 **Tested With:** Aspose.PSD for Java 24.11  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

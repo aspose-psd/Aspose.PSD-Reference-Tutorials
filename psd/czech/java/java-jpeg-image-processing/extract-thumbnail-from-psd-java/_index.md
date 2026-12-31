@@ -51,10 +51,6 @@ url: /cs/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat miniaturu z PSD v Javě
 
 ## Úvod
@@ -84,7 +80,6 @@ Načtěte soubor PSD pomocí `PsdImage`, najděte `ThumbnailResource` a uložte 
 ## Importovat balíčky
 `Image` je základní třída pro načítání obrázků. `PsdImage` představuje dokument PSD. `ThumbnailResource` a `Thumbnail4Resource` představují zdroje miniatur. `JpegOptions` určuje možnosti uložení JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Krok 1: načíst soubor PSD
 Nejprve vytvořte instanci `PsdImage`, která ukazuje na váš soubor PSD. Konstruktor načte pouze hlavičku a potřebné zdroje, čímž minimalizuje využití paměti.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Nahraďte `"Your_Document_Directory/"` cestou ke složce, kde se nachází váš soubor PSD, a `"your_file.psd"` názvem vašeho souboru PSD.
@@ -109,7 +101,6 @@ Nahraďte `"Your_Document_Directory/"` cestou ke složce, kde se nachází váš
 ## Krok 2: iterovat přes zdroje obrázku
 Aspose.PSD ukládá miniatury jako objekty `ThumbnailResource` uvnitř kolekce zdrojů obrázku. Projděte kolekci, zkontrolujte typ zdroje a zachyťte první nalezenou miniaturu.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Krok 3: uložit extrahovanou miniaturu
@@ -173,11 +163,3 @@ A: Ano, Aspose.PSD může být používán jak v osobních, tak v komerčních p
 - [Jak převést PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Uložit PSD jako JPEG a podpora RGB barev s Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Změna velikosti obrázku s Aspose.PSD pro Java – kreslení tvarů a základní operace s obrázkem](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar firma a imágenes con Aspose.PSD para .NET
 
 ## Introducción
@@ -109,9 +105,3 @@ R3: Puede implementar bloques try-catch para manejar las excepciones con eleganc
 ### P5: ¿Puedo probar Aspose.PSD antes de comprarlo?
 
  R5: Ciertamente, hay una prueba gratuita disponible[aquí](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

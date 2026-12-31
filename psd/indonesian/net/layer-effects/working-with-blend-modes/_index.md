@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Blend Mode di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -108,9 +104,3 @@ A4: Tentu saja! Mode campuran dapat dikombinasikan dengan fitur Aspose.PSD lainn
 ### Q5: Apakah ada forum komunitas untuk dukungan Aspose.PSD?
 
  A5: Ya, Anda dapat menemukan dukungan dan terhubung dengan pengguna lain di[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/image-processing/apply-median-wiener-filters-color-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ रंगीन छवियों में मीडियन और वीनर फ़िल्टर लागू करना
 
 ## परिचय
@@ -101,9 +97,3 @@ A2: आप Aspose.PSD का उपयोग करके छवि प्रस
 ### प्रश्न 5: मैं Aspose.PSD के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 
  A5: आप यहाँ से अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /id/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PSD ke JPEG dengan binarisasi ambang tetap di Java
 
 ## Pendahuluan
@@ -179,8 +175,6 @@ A: Anda dapat membeli perpustakaan Aspose.PSD **[halaman pembelian Aspose.PSD](h
 **Q: Apakah ada versi percobaan gratis yang tersedia?**  
 A: Ya, Anda dapat menjelajahi kemampuan Aspose.PSD dengan versi percobaan gratis **[halaman rilis Aspose.PSD](https://releases.aspose.com/)**.
 
-## FAQ Tambahan (baru)
-
 **Q: Apakah proses binarisasi memengaruhi metadata gambar?**  
 A: Tidak. Aspose.PSD mempertahankan metadata EXIF dan XMP saat Anda menyimpan JPEG output, kecuali Anda secara eksplisit memodifikasinya.
 
@@ -210,8 +204,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarisasi dengan Ambang Otsu di Aspose.PSD untuk Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Mengonversi PSD ke JPEG dan Mendukung Warna RGB dengan Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

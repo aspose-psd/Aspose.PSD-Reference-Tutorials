@@ -65,10 +65,6 @@ url: /id/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong file psd java menggunakan Aspose.PSD
 
 ## Pendahuluan
@@ -177,8 +173,6 @@ A4: Kunjungi [forum Aspose.PSD untuk Java](https://forum.aspose.com/c/psd/34) un
 
 A5: Ya, percobaan gratis yang berfungsi penuh dapat diunduh di [unduhan percobaan gratis Aspose.PSD](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -191,8 +185,3 @@ image.save(exportPathPng, options);
 - [Memotong Gambar dengan Persegi Panjang di Aspose.PSD untuk Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Memotong Gambar dengan Pergeseran di Aspose.PSD untuk Java](/psd/java/image-editing/crop-image-by-shifts/)
 - [Cara Memutar Gambar di Java dengan Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

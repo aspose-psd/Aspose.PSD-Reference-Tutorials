@@ -63,10 +63,6 @@ url: /zh-hant/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 的 Java 裁剪 PSD 檔案
 
 ## 介紹
@@ -175,8 +171,6 @@ A4: 前往 [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/34) 提問
 
 A5: 可以，您可下載功能完整的免費試用版 [Aspose.PSD free trial download](https://releases.aspose.com/)。
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -189,8 +183,3 @@ image.save(exportPathPng, options);
 - [在 Aspose.PSD for Java 中以矩形裁剪影像](/psd/java/image-editing/crop-image-by-rectangle/)
 - [在 Aspose.PSD for Java 中以位移裁剪影像](/psd/java/image-editing/crop-image-by-shifts/)
 - [使用 Aspose.PSD 在 Java 中旋轉影像](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

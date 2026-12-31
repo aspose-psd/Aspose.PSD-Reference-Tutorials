@@ -62,10 +62,6 @@ url: /ko/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 AI를 PNG로 저장하기
 
 ## 소개
@@ -162,19 +158,12 @@ Aspose.PSD는 PSD, PSB, AI, PDF, JPEG, PNG, BMP, TIFF, GIF, SVG 등 **12개 이�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose.PSD for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용하여 PSD 레이어를 PNG로 변환 – 이미지 수정 및 변환](/psd/java/psd-image-modification-conversion/)
 - [Aspose.PSD for Java로 PSD를 PNG로 저장](/psd/java/advanced-techniques/save-images-to-disk/)
 - [색상 오버레이로 PSD를 PNG로 변환 – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

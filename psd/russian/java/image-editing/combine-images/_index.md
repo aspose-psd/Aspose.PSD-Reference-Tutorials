@@ -62,10 +62,6 @@ url: /ru/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение изображений Java – Создание PSD‑файла путем объединения картинок с Aspose.PSD
 
 ## Введение
@@ -185,18 +181,11 @@ A: Посетите [форум Aspose.PSD](https://forum.aspose.com/c/psd/34) �
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать изображение, задав путь в Aspose.PSD для Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [Создать изображение, используя поток в Aspose.PSD для Java](/psd/java/image-editing/create-image-using-stream/)
 - [Изменить размер изображения Java — используя перечисление Resize Type в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

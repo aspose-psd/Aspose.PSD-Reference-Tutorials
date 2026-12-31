@@ -13,10 +13,6 @@ url: /th/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PSD เป็น PNG และเรนเดอร์เลเยอร์ปรับระดับใน Java
 
 ## บทนำ
@@ -177,10 +173,3 @@ A: เยี่ยมชมเอกสารอ้างอิงอย่า�
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

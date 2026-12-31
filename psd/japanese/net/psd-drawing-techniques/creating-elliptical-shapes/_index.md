@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で楕円形を作成する
 
 ## 導入
@@ -107,9 +103,3 @@ using (Image image = new PsdImage(100, 100))
 ### Q5: テストには一時ライセンスが必要ですか?
 
  A5: はい、臨時免許証を取得することができます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

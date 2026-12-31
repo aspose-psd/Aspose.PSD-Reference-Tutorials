@@ -74,10 +74,6 @@ url: /it/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare PSD in PNG con maschera di ritaglio usando Aspose.PSD
 
 ## Introduzione
@@ -188,20 +184,12 @@ Ora sai **come esportare PSD in PNG** mantenendo le maschere di ritaglio usando 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-23  
+**Testato con:** Aspose.PSD 24.12 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Converti PSD in PNG con supporto maschera di livello usando Aspose.PSD per Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Esporta PSD in PNG con effetti di livello usando Aspose.PSD per Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Converti PSD in PNG e crea maschera vettoriale Java – Risorsa Vmsk nei file PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

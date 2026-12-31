@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像にカラー効果を重ねる
 
 ## 導入
@@ -104,9 +100,3 @@ A3: はい、無料トライアルをダウンロードしてAspose.PSD for .NET
 ### Q5: Aspose.PSD for .NET の一時ライセンスを取得できますか?
 
  A5: はい、臨時免許証を取得することができます[ここ](https://purchase.aspose.com/temporary-license/)評価目的のため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

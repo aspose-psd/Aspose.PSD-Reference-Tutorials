@@ -7,10 +7,6 @@ weight: 12
 url: /tr/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adobe Deflate Sıkıştırmasını TIFF'e Uygulama - Java
 
 ## giriiş
@@ -131,9 +127,3 @@ Evet, Aspose.PSD, LZW, CCITT ve JPEG gibi çeşitli sıkıştırma yöntemlerini
 
 ### Aspose.PSD for Java ile diğer görüntü formatlarını değiştirebilir miyim?
 Kesinlikle! Aspose.PSD, PSD, PNG, JPEG ve daha fazlası gibi çeşitli formatları destekler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

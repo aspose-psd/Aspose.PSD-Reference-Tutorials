@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong File PSD dengan Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -78,9 +74,3 @@ A1: Ya, Aspose.PSD diperbarui secara berkala untuk memastikan kompatibilitas den
 ### Q5: Apakah saya memerlukan lisensi sementara untuk tujuan pengujian?
 
  A5: Ya, jika Anda memerlukan lisensi sementara, Anda bisa mendapatkannya[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

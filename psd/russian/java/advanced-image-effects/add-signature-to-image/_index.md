@@ -49,10 +49,6 @@ url: /ru/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по обработке изображений Java: рисование холста и добавление подписи в Java
 
 ## Введение
@@ -152,9 +148,9 @@ A: Конечно. Замените `PngOptions` на `JpegOptions` и укаж�
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-29  
+**Тестировано с:** Aspose.PSD for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные учебники
 
@@ -201,10 +197,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

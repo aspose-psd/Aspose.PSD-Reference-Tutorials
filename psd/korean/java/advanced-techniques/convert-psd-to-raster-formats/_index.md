@@ -13,10 +13,6 @@ url: /ko/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 형식으로 변환하는 방법
 
 ## 소개
@@ -169,10 +165,3 @@ A5: 지원, 토론 및 커뮤니티 활동은 [Aspose.PSD 포럼](https://forum.
 **마지막 업데이트:** 2026-05-04  
 **테스트 환경:** Aspose.PSD for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

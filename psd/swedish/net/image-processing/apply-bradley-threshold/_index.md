@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använder Bradley Threshold i Aspose.PSD för .NET
 
 ## Introduktion
@@ -96,9 +92,3 @@ S1: Ja, Bradley Thresholding är en mångsidig teknik som lämpar sig för olika
 ### F5: Var kan jag köpa en licens för Aspose.PSD?
 
  A5: Du kan köpa en licens[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

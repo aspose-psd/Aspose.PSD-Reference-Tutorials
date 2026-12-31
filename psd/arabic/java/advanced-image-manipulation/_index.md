@@ -72,10 +72,6 @@ url: /ar/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير الصورة بأي زاوية في Java – معالجة صور متقدمة
 
 ## مقدمة
@@ -246,10 +242,3 @@ image.save("output.psd");
 - [كيفية تدوير الصورة بزاوية محددة مع Aspose.PSD for Java](./rotate-image-specific-angle/)
 - [تحجيم صورة عالي الجودة باستخدام مُعيد التحجيم البيكوبيكي في Aspose.PSD for Java](./implement-bicubic-resampler/)
 - [استبدال خطوط Aspose PSD في Java – استبدال الخطوط المفقودة](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

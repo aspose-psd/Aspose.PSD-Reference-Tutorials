@@ -36,10 +36,6 @@ url: /ja/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDで矩形を描画する方法（Aspose.PSD for Java）
 
 ## はじめに
@@ -189,19 +185,17 @@ A4: [Aspose.PSD Purchase Page](https://purchase.aspose.com/buy) からライセ�
 **Q5: Aspose.PSD for Java の一時ライセンスは利用可能ですか？**  
 A5: はい、[here](https://purchase.aspose.com/temporary-license/) から一時ライセンスを取得できます。
 
-## 追加のよくある質問
+**Q6: 矩形以外の形状も描画できますか？**  
+A6: はい、`Graphics` クラスは楕円、直線、`drawPath` メソッドによるカスタムパスの描画もサポートしています。
 
-**Q: 矩形以外の形状も描画できますか？**  
-A: はい、`Graphics` クラスは楕円、直線、`drawPath` メソッドによるカスタムパスの描画もサポートしています。
+**Q7: 描画した形状で透明度はサポートされていますか？**  
+A7: 完全にサポートしています。`SolidBrush` に ARGB カラーを使用すればアルファ透明度を含めることができ、半透明オーバーレイを実現できます。
 
-**Q: 描画した形状で透明度はサポートされていますか？**  
-A: 完全にサポートしています。`SolidBrush` に ARGB カラーを使用すればアルファ透明度を含めることができ、半透明オーバーレイを実現できます。
+**Q8: レイヤーの不透明度を編集できますか？**  
+A8: はい、各 `Layer` オブジェクトには 0 から 255 の範囲で不透明度を設定できる `setOpacity` メソッドがあります。
 
-**Q: レイヤーの不透明度を編集できますか？**  
-A: はい、各 `Layer` オブジェクトには 0 から 255 の範囲で不透明度を設定できる `setOpacity` メソッドがあります。
-
-**Q: 新規作成ではなく既存の PSD ファイルを読み込むには？**  
-A: レイヤー操作の前に `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` を使用してください。読み込んだ画像は元のすべてのレイヤーとマスクを保持します。
+**Q9: 新規作成ではなく既存の PSD ファイルを読み込むには？**  
+A9: レイヤー操作の前に `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` を使用してください。読み込んだ画像は元のすべてのレイヤーとマスクを保持します。
 
 ## 結論
 
@@ -213,18 +207,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Javaで図形を描く方法 – 基本画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD を使用したシンプルなリサイズ – Java 画像操作ライブラリ](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java で矩形による画像の切り抜き](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

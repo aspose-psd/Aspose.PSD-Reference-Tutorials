@@ -73,10 +73,6 @@ url: /hu/java/advanced-image-manipulation/implement-lossy-gif-compressor/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre animált GIF-et PSD-ből az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -193,20 +189,12 @@ Ezzel a lépésről‑lépésre útmutatóval drámaian **csökkentheted a GIF f
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-29  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljunk PSD-t raszter képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Hogyan végezzünk egyszerű átméretezést az Aspose.PSD – Java képmanipulációs könyvtár](/psd/java/basic-image-operations/simple-resizing/)
 - [Hogyan forgassunk képet egy adott szögben az Aspose.PSD for Java segítségével](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

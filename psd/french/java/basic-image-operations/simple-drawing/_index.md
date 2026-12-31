@@ -38,10 +38,6 @@ url: /fr/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un rectangle dans un PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -176,34 +172,32 @@ graphic.drawRectangle(new Pen(new SolidBrush(Color.getBlue())), new Rectangle(10
 
 ## Questions fréquemment posées
 
-**Q1 : Puis‑je utiliser Aspose.PSD pour Java afin de manipuler des fichiers PSD existants ?**  
-**R1 :** Oui, Aspose.PSD pour Java offre une fonctionnalité étendue pour éditer et manipuler des fichiers PSD existants, y compris le réordonnancement des calques, les ajustements de masques et le dessin vectoriel.
+**Q1: Puis‑je utiliser Aspose.PSD pour Java afin de manipuler des fichiers PSD existants ?**  
+**R1:** Oui, Aspose.PSD pour Java offre une fonctionnalité étendue pour éditer et manipuler des fichiers PSD existants, y compris le réordonnancement des calques, les ajustements de masques et le dessin vectoriel.
 
-**Q2 : Où puis‑je trouver du support pour Aspose.PSD pour Java ?**  
-**R2 :** Vous pouvez consulter le [Forum Aspose.PSD pour Java](https://forum.aspose.com/c/psd/34) pour obtenir de l’aide communautaire et les réponses officielles d’Aspose.
+**Q2: Où puis‑je trouver du support pour Aspose.PSD pour Java ?**  
+**R2:** Vous pouvez consulter le [Forum Aspose.PSD pour Java](https://forum.aspose.com/c/psd/34) pour obtenir de l’aide communautaire et les réponses officielles d’Aspose.
 
-**Q3 : Existe‑t‑il une version d’essai gratuite d’Aspose.PSD pour Java ?**  
-**R3 :** Oui, vous pouvez accéder à la version d’essai gratuite [ici](https://releases.aspose.com/). L’essai comprend toutes les fonctionnalités mais ajoute un filigrane aux fichiers enregistrés.
+**Q3: Existe‑t‑il une version d’essai gratuite d’Aspose.PSD pour Java ?**  
+**R3:** Oui, vous pouvez accéder à la version d’essai gratuite [ici](https://releases.aspose.com/). L’essai comprend toutes les fonctionnalités mais ajoute un filigrane aux fichiers enregistrés.
 
-**Q4 : Comment puis‑je acheter une licence pour Aspose.PSD pour Java ?**  
-**R4 :** Vous pouvez acheter une licence sur la [Page d’achat Aspose.PSD](https://purchase.aspose.com/buy). Les options de licence comprennent les licences perpétuelles, d’abonnement et site.
+**Q4: Comment puis‑je acheter une licence pour Aspose.PSD pour Java ?**  
+**R4:** Vous pouvez acheter une licence sur la [Page d’achat Aspose.PSD](https://purchase.aspose.com/buy). Les options de licence comprennent les licences perpétuelles, d’abonnement et site.
 
-**Q5 : Des licences temporaires sont‑elles disponibles pour Aspose.PSD pour Java ?**  
-**R5 :** Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+**Q5: Des licences temporaires sont‑elles disponibles pour Aspose.PSD pour Java ?**  
+**R5:** Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées supplémentaires
+**Q6: Puis‑je dessiner d’autres formes que des rectangles ?**  
+**R6:** Oui, la classe `Graphics` prend également en charge le dessin d’ellipses, de lignes et de chemins personnalisés via la méthode `drawPath`.
 
-**Q : Puis‑je dessiner d’autres formes que des rectangles ?**  
-**R :** Oui, la classe `Graphics` prend également en charge le dessin d’ellipses, de lignes et de chemins personnalisés via la méthode `drawPath`.
+**Q7: Aspose.PSD prend‑il en charge la transparence dans les formes dessinées ?**  
+**R7:** Absolument ; vous pouvez utiliser `SolidBrush` avec une couleur ARGB pour inclure la transparence alpha, permettant des superpositions semi‑transparentes.
 
-**Q : Aspose.PSD prend‑il en charge la transparence dans les formes dessinées ?**  
-**R :** Absolument ; vous pouvez utiliser `SolidBrush` avec une couleur ARGB pour inclure la transparence alpha, permettant des superpositions semi‑transparentes.
+**Q8: Est‑il possible de modifier l’opacité d’un calque ?**  
+**R8:** Oui, chaque objet `Layer` possède une méthode `setOpacity` qui accepte une valeur de 0 à 255, offrant un contrôle fin de la transparence du calque.
 
-**Q : Est‑il possible de modifier l’opacité d’un calque ?**  
-**R :** Oui, chaque objet `Layer` possède une méthode `setOpacity` qui accepte une valeur de 0 à 255, offrant un contrôle fin de la transparence du calque.
-
-**Q : Comment charger un fichier PSD existant au lieu d’en créer un nouveau ?**  
-**R :** Utilisez `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` avant de manipuler les calques. L’image chargée conserve tous les calques et masques d’origine.
+**Q9: Comment charger un fichier PSD existant au lieu d’en créer un nouveau ?**  
+**R9:** Utilisez `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` avant de manipuler les calques. L’image chargée conserve tous les calques et masques d’origine.
 
 ## Conclusion
 
@@ -215,21 +209,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment dessiner des formes Java – Opérations d’image de base](/psd/java/basic-image-operations/)
 - [Redimensionnement simple avec Aspose.PSD – Bibliothèque de manipulation d’images Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Recadrer une image par rectangle avec Aspose.PSD pour Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
 ---
 
-**Last Updated:** 2026-06-13  
+**Dernière mise à jour :** 2026-06-13  
 **Testé avec:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose

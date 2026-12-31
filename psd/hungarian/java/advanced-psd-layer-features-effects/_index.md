@@ -14,10 +14,6 @@ url: /hu/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD rétegek fejlett funkciói és effektusai
 
 ## Bevezetés
@@ -166,10 +162,3 @@ Tanuld meg, hogyan használhatsz egyedi nyers adatbetöltőt PSD fájlokban Java
 **Utoljára frissítve:** 2026-05-04  
 **Tesztelt verzió:** Aspose.PSD for Java 24.12 (legújabb)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

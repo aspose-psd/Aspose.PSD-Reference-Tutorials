@@ -73,10 +73,6 @@ url: /tr/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Bağlantılı Katmanlı PSD Dosyaları Nasıl Oluşturulur  
 
 ## Giriş  
@@ -235,19 +231,12 @@ Artık Aspose.PSD for Java kullanarak **bağlantılı katmanlı PSD** dosyaları
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-06-23  
+**Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 
 - [Aspose.PSD Java Kullanarak PSD Katmanlarını Çıkarın ve PSD Dosyalarına Katman Desteği Ekleyin](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Aspose.PSD for Java'da PSD Dosyalarına Doldurma Katmanları Ekleyin](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Ayar Katmanlarını Uygulama Java - Aspose.PSD ile PSD Dosyalarını Manipüle Etme](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

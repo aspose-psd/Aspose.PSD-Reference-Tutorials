@@ -8,10 +8,6 @@ url: /zh/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像处理 Java：支持 JPEG-LS 与 CMYK
 
 ## 介绍
@@ -126,29 +122,20 @@ JPEG-LS 是一种连续像的无损/近无损压缩标准。
 ### 在哪里可以找到更多关于 Aspose.PSD 的文档？
 完整文档可在 [here](https://reference.aspose.com/psd/java/) 查看。
 
-**附加问答**
+### JPEG‑LS 适合大型摄影文件吗？
+绝对适合。JPEG‑LS 提供高效的无损压缩，非常适合对质量要求极高的高分辨率照片。
 
-**Q: JPEG‑LS 适合大型摄影文件吗？**  
-A: 绝对适合。JPEG‑LS 提供高效的无损压缩，非常适合对质量要求极高的高分辨率照片。
+### 我可以批量处理多个 PSD 文件吗？
+可以。将加载和保存逻辑放入遍历 PSD 文件目录的循环中即可。
 
-**Q: 我可以批量处理多个 PSD 文件吗？**  
-A: 可以。将加载和保存逻辑放入遍历 PSD 文件目录的循环中即可。
-
-**Q: API 是否支持其他颜色空间，如 Lab 或 XYZ？**  
-A: Aspose.PSD 主要在 JPEG 输出时支持 RGB 和 CMYK。若需使用其他颜色空间，可能需要在保存前先转换图像。
+### API 是否支持其他颜色空间，如 Lab 或 XYZ？
+Aspose.PSD 主要在 JPEG 输出时支持 RGB 和 CMYK。若需使用其他颜色空间，可能需要在保存前先转换图像。
 
 ## 结论
 恭喜！您已成功学习如何使用 Aspose.PSD for Java 支持带 CMYK 颜色模式的 JPEG‑LS。通过本 **image processing java** 教程，您现在可以处理 PSD 文件并将其转换为不同压缩设置的 JPEG，同时保留可打印的颜色保真度。这个强大的库让图像操作变得直观，按照上述步骤，您已踏上掌握基于 Java 的图像处理工作流的道路。
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-01-27  
+**测试环境：** Aspose.PSD for Java (latest release)  
+**作者：** Aspose  

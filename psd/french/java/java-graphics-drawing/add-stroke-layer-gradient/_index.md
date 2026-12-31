@@ -68,10 +68,6 @@ url: /fr/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un contour dégradé java avec Aspose.PSD
 
 ## Introduction
@@ -99,7 +95,6 @@ Aspose.PSD for Java offre **une prise en charge complète du PSD** pour plus de 
 ## Importer les packages
 Les instructions `import` importent les classes nécessaires dans le scope.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -116,14 +111,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Maintenant, décomposons le processus en étapes claires.
 
 ## Étape 1 : Charger le fichier PSD
 Charger le fichier source est la première étape ; vous devez activer les ressources d’effets afin que les informations de contour soient disponibles pour la modification. **PsdLoadOptions** configure la façon dont un fichier PSD est chargé, vous permettant d’activer ou de désactiver des ressources spécifiques.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -132,21 +125,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Étape 2 : Accéder à l'effet de contour
 **StrokeEffect** représente le style de contour appliqué à un calque, incluant la largeur, la couleur et le remplissage dégradé.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Étape 3 : Vérifier les propriétés de l'effet de contour
 Avant de modifier quoi que ce soit, il est recommandé de lire les propriétés existantes. Cela vous aide à comprendre la configuration actuelle et à éviter d’écraser involontairement des paramètres importants. **GradientFillSettings** contient la configuration du remplissage dégradé pour un effet de contour.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -162,12 +151,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Étape 4 : Modifier les paramètres du remplissage dégradé
 `GradientFill` définit comment les couleurs transitent le long du contour. Vous pouvez changer son type (linéaire, radial), son angle et son mode de fusion, puis attribuer de nouveaux points de couleur et de transparence.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -180,12 +167,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Étape 5 : Ajouter et modifier les points de couleur et de transparence
 Un dégradé est construit à partir d’une série de points d’arrêt de couleur et d’opacité. **GradientColorPoint** définit un point d’arrêt de couleur dans un dégradé, en spécifiant sa couleur et sa position. **GradientTransparencyPoint** définit un point d’arrêt d’opacité dans un dégradé, en spécifiant son opacité et sa position. Ajouter ou ajuster ces points vous permet de façonner le flux visuel du contour.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -202,21 +187,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Étape 6 : Enregistrer le fichier PSD modifié
 Après tous les ajustements, écrivez le document mis à jour sur le disque. Aspose.PSD préserve automatiquement toutes les autres calques et ressources.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Étape 7 : Vérifier les modifications
 Rechargez le fichier enregistré et vérifiez que les propriétés du dégradé du contour correspondent aux valeurs que vous avez définies. Cette étape de vérification est essentielle pour les pipelines automatisés. **Assert** fournit des assertions de test simples pour vérifier les conditions pendant l’exécution.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -255,7 +236,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## Pièges courants et conseils de dépannage
 - **Erreur de licence manquante** – Si vous voyez une exception de licence, vérifiez que le fichier de licence temporaire est correctement chargé avant tout appel d’API.  
@@ -284,20 +264,12 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **cre
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-03  
+**Testé avec :** Aspose.PSD for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [How to Create Radial Gradient Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [How to Change Stroke Color Java Using Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

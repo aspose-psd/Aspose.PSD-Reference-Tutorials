@@ -49,10 +49,6 @@ url: /es/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar arcos
 
 ## Introducción
@@ -181,11 +177,3 @@ Aprende cómo crear gráficos complejos en Java usando la clase GraphicsPath de 
 - [Dibujar y guardar un rectángulo en un PSD usando Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Cómo cambiar el color del trazo en Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Cómo crear efectos de degradado radial en Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

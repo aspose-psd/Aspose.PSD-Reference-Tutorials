@@ -7,10 +7,6 @@ weight: 20
 url: /ko/java/psd-layer-management-effects/show-conversion-progress-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일에 변환 진행률 표시 - Java
 
 ## 소개
@@ -160,9 +156,3 @@ Aspose.PSD는 오류 처리에 대한 예외를 제공합니다. 예외를 정�
 
 ### 고급 예제와 문서는 어디에서 찾을 수 있나요?
 Aspose.PSD 문서([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/))는 추가 기능을 탐색할 수 있는 포괄적인 정보와 코드 예제를 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

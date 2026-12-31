@@ -7,10 +7,6 @@ weight: 26
 url: /hi/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि हेरफेर
 
 ## परिचय
@@ -120,9 +116,3 @@ ObAr और UnFl सिग्नेचर को सपोर्ट करने
 .NET के लिए Aspose.PSD में ग्रेडिएंट ओवरले इफ़ेक्ट रेंडर करने की कला में महारत हासिल करें। इस चरण-दर-चरण ट्यूटोरियल के साथ अपने ग्राफ़िक डिज़ाइन कौशल को बढ़ाएँ।
 ### [.NET के लिए Aspose.PSD में ग्रेडिएंट ओवरले प्रभाव का समर्थन करना](./supporting-gradient-overlay-effect/)
 Aspose.PSD के साथ .NET में ग्राफ़िक्स को बेहतर बनाएँ। यह ट्यूटोरियल आपको ग्रेडिएंट ओवरले इफ़ेक्ट का समर्थन करने में मार्गदर्शन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

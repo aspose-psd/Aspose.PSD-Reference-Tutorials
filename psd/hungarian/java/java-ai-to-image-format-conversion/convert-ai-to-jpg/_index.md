@@ -66,10 +66,6 @@ url: /hu/java/java-ai-to-image-format-conversion/convert-ai-to-jpg/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk AI-t JPG-re Java-ban
 
 ## Bevezetés
@@ -211,9 +207,3 @@ A: Természetesen – a konverziós logikát egy ciklusba ágyazva, amely egy AI
 - [Java képkonvertálás – AI fájlok konvertálása több formátumba](/psd/java/java-ai-to-image-format-conversion/)
 - [PSD konvertálása raster képfájl formátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [convert psb jpg java – PSB konvertálása JPG-re Aspose.PSD használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,7 @@ weight: 25
 url: /net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image Effects
-
 
 ## Introduction
 
@@ -32,7 +27,6 @@ Master the art of creating captivating drop shadow effects using Aspose.PSD for 
 
 Whether you're a developer seeking to enhance your skills or a designer looking to add that extra flair to your visuals, our Aspose.PSD for .NET tutorials] are your gateway to mastering image effects. Dive in, explore, and transform your projects with the power of dynamic image processing.
 
-
 ## Image Effects Tutorials
 ### [Adding Effects at Runtime in Aspose.PSD for .NET](./add-effect-runtime/)
 Explore dynamic image enhancements using Aspose.PSD for .NET. Add effects at runtime with ease.
@@ -40,9 +34,3 @@ Explore dynamic image enhancements using Aspose.PSD for .NET. Add effects at run
 Explore the magic of Aspose.PSD for .NET with our tutorial on overlaying color effects. Elevate your image processing game effortlessly.
 ### [Rendering Drop Shadow Effect in Aspose.PSD for .NET](./render-drop-shadow/)
 Explore the power of Aspose.PSD for .NET in this tutorial, mastering the art of rendering captivating drop shadow effects.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

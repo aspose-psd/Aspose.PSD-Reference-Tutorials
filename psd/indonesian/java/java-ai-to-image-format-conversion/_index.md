@@ -50,10 +50,6 @@ url: /id/java/java-ai-to-image-format-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD untuk Java – mengonversi AI ke format gambar
 
 ## Pendahuluan
@@ -167,15 +163,8 @@ Mengonversi AI ke TIFF di Java dengan mudah menggunakan Aspose.PSD. Panduan lang
 **Diuji Dengan:** Aspose.PSD for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Mengonversi Illustrator ke PNG di Java – Panduan Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Cara Mengompres File PNG dengan Aspose.PSD untuk Java](/psd/java/optimizing-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

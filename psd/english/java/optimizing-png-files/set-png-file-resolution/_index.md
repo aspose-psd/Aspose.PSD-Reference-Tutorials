@@ -8,10 +8,6 @@ url: /java/optimizing-png-files/set-png-file-resolution/
 date: 2026-03-18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change PNG Resolution in Java with Aspose.PSD API
 
 ## Introduction
@@ -102,40 +98,36 @@ For deeper exploration, check out the official [Aspose.PSD Documentation](https:
 ## FAQ's
 ### What formats can I convert PSD files to using Aspose.PSD for Java?
 You can convert PSD files to formats like PNG, JPEG, BMP, and TIFF.  
+
 ### Do I need a license to use Aspose.PSD for Java?
 Yes, while a free trial is available, a valid license is required for continued use after evaluation.  
+
 ### Can I change the resolution more than once in one program?
 Absolutely! You can create different `PngOptions` instances for various export settings within the same application.  
+
 ### What if my PSD file is corrupted?
 Aspose.PSD handles many common issues, but if a file is severely corrupted, it might not load. Always keep a backup.  
+
 ### Is Aspose.PSD suitable for high‑performance applications?
 Yes, it’s designed to handle large files efficiently and is suitable for performance‑intensive image processing tasks.
 
-## Frequently asked questions
-**Q: How do I programmatically set a different DPI for horizontal and vertical axes?**  
-A: Use `new ResolutionSetting(horizontalDpi, verticalDpi)` as shown in the PNG options example.  
+### How do I programmatically set a different DPI for horizontal and vertical axes?
+Use `new ResolutionSetting(horizontalDpi, verticalDpi)` as shown in the PNG options example.  
 
-**Q: Can I batch‑process multiple PSD files in one run?**  
-A: Yes—wrap the loading, option configuration, and saving steps inside a loop that iterates over your file collection.  
+### Can I batch‑process multiple PSD files in one run?
+Yes—wrap the loading, option configuration, and saving steps inside a loop that iterates over your file collection.  
 
-**Q: Does changing the DPI affect the file size?**  
-A: Typically not; DPI is metadata. File size changes only if you modify compression or pixel dimensions.  
+### Does changing the DPI affect the file size?
+Typically not; DPI is metadata. File size changes only if you modify compression or pixel dimensions.  
 
-**Q: Is there a way to read the current DPI of an existing PNG?**  
-A: Load the PNG with `Image.load()` and inspect `image.getResolutionSettings()` (available for PNG files).  
+### Is there a way to read the current DPI of an existing PNG?
+Load the PNG with `Image.load()` and inspect `image.getResolutionSettings()` (available for PNG files).  
 
-**Q: Which JDK versions are officially supported?**  
-A: Aspose.PSD for Java supports JDK 8 through JDK 21.
+### Which JDK versions are officially supported?
+Aspose.PSD for Java supports JDK 8 through JDK 21.
 
 ---
 
 **Last Updated:** 2026-03-18  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

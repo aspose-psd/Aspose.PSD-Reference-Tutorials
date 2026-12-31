@@ -75,10 +75,6 @@ url: /el/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε στρώση περιγράμματος Java χρησιμοποιώντας το Aspose.PSD
 
 ## Εισαγωγή
@@ -247,11 +243,3 @@ A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) 
 - [Πώς να αλλάξετε το χρώμα του περιγράμματος Java χρησιμοποιώντας το Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Πώς να προσθέσετε σκιά σε PSD χρησιμοποιώντας Java – Προηγμένα εφέ στρώσεων](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Προσθήκη εφέ με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

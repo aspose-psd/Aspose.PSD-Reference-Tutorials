@@ -42,10 +42,6 @@ url: /cs/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení čar v Javě
 
 ## Úvod
@@ -157,11 +153,3 @@ Dočasnou licenci můžete získat na portálu pro nákup Aspose [Aspose tempora
 - [Změna velikosti obrázku pomocí Aspose.PSD pro Java – Kreslení tvarů a základní operace s obrázkem](/psd/java/basic-image-operations/)
 - [Kreslení a uložení obdélníku v PSD pomocí Aspose.PSD pro Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Přidání podpisu k obrázku – Kreslení obrázku na plátno pomocí Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

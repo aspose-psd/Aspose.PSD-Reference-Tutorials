@@ -55,10 +55,6 @@ url: /ko/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 편집 방법: Java에서 텍스트 레이어 경계 상자 조정
 
 ## 소개
@@ -207,20 +203,12 @@ A: 예! [Aspose 웹사이트](https://releases.aspose.com/)에서 무료 체험�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.PSD for Java (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java로 PSD 텍스트 레이어 편집 방법](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Java를 사용해 PSD 파일에 런타임 텍스트 레이어 추가](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Java를 사용해 PSD 파일에서 회전된 텍스트 레이어 렌더링](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

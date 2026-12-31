@@ -74,10 +74,6 @@ url: /ru/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать PSD в PNG с маской обрезки с помощью Aspose.PSD
 
 ## Введение
@@ -197,10 +193,3 @@ A: По любым вопросам или проблемам вы можете 
 - [Конвертировать PSD в PNG с поддержкой маски слоя с помощью Aspose.PSD для Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Экспортировать PSD в PNG с эффектами слоёв с помощью Aspose.PSD для Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Конвертировать PSD в PNG и создать векторную маску Java — ресурс Vmsk в файлах PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

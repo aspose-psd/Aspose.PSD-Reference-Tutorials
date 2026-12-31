@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen op schijf opslaan met Aspose.PSD voor .NET
 
 ## Invoering
@@ -96,9 +92,3 @@ A1: Ja, Aspose.PSD ondersteunt een verscheidenheid aan afbeeldingsformaten, waar
 ### V5: Waar kan ik Aspose.PSD voor .NET kopen?
 
  A5: U kunt Aspose.PSD kopen voor .NET[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Blend Modes in Aspose.PSD for .NET
 
 ## Introduction
@@ -108,10 +104,3 @@ A4: Absolutely! Blend modes can be combined with other Aspose.PSD features for a
 ### Q5: Is there a community forum for Aspose.PSD support?
 
 A5: Yes, you can find support and connect with other users on the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

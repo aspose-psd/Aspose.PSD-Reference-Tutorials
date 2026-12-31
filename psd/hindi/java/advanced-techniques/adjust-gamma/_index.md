@@ -64,10 +64,6 @@ url: /hi/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ जावा इमेज प्रोसेसिंग में गामा कैसे समायोजित करें
 
 ## परिचय
@@ -156,18 +152,11 @@ A: गामा करेक्शन के बाद एक washed‑out इ�
 **परीक्षित संस्करण:** Aspose.PSD 24.11 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.PSD for Java के साथ इमेज की ब्राइटनेस समायोजित करें](/psd/java/advanced-techniques/adjust-brightness/)
 - [कैसे PSD को TIFF में बदलें और Aspose.PSD for Java के साथ कंट्रास्ट समायोजित करें](/psd/java/advanced-techniques/adjust-contrast/)
 - [जावा में PSD को इमेज में बदलें – Aspose.PSD के साथ एडजस्टमेंट लेयर्स लागू करें](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

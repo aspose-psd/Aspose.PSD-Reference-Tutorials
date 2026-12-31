@@ -11,10 +11,6 @@ url: /it/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial di esportazione di immagini multithread – Aspose.PSD per Java  
 
 Stai cercando di **eliminare i file temporanei** migliorando al contempo le capacità di esportazione di immagini della tua applicazione Java in un ambiente multithread? Aspose.PSD per Java rende semplice **convertire PSD in raster**, lavorare con **save pixels java** e mantenere ordinato il tuo file system. In questo tutorial ti guideremo attraverso un esempio completo, pronto per la produzione, che mostra come esportare immagini, gestire i thread in modo sicuro e pulire automaticamente eventuali file residui.
@@ -141,10 +137,3 @@ In questo tutorial abbiamo esplorato come **eliminare i file temporanei** durant
 **Ultimo aggiornamento:** 2026-03-21  
 **Testato con:** Aspose.PSD per Java 24.12 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

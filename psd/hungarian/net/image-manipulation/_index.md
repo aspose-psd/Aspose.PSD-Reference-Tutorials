@@ -7,10 +7,6 @@ weight: 26
 url: /hu/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képmanipuláció
 
 ## Bevezetés
@@ -120,9 +116,3 @@ Fedezze fel az Outer Glow Effect erejét az Aspose.PSD for .NET-ben. Emelje fel 
 Sajátítsa el a Gradient Overlay Effect renderelésének művészetét az Aspose.PSD for .NET-ben. Növelje grafikai tervezési készségeit ezzel a lépésről lépésre bemutató oktatóanyaggal.
 ### [Gradient Overlay Effect támogatása az Aspose.PSD-ben .NET-hez](./supporting-gradient-overlay-effect/)
 Javítsa a grafikát a .NET-ben az Aspose.PSD segítségével. Ez az oktatóanyag végigvezeti Önt a Gradient Overlay Effects támogatásán.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

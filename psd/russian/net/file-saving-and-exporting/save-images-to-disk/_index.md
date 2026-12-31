@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображений на диск с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -96,9 +92,3 @@ Aspose.PSD для .NET упрощает задачи обработки изоб
 ### Вопрос 5: Где я могу приобрести Aspose.PSD для .NET?
 
  A5: Вы можете купить Aspose.PSD для .NET.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

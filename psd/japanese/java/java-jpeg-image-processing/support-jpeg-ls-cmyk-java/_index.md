@@ -8,10 +8,6 @@ url: /ja/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像処理 Java: JPEG-LS と CMYK のサポート
 
 ## はじめに
@@ -124,15 +120,13 @@ JPEG‑LS は連続調画像向けのロスレス／ニアロスレス圧縮標�
 ### Aspose.PSD のドキュメントはどこで見つけられますか？
 完全なドキュメントは [here](https://reference.aspose.com/psd/java/) にあります。
 
-**Additional Q&A**
-
-**Q: JPEG‑LS は大きな写真ファイルに適していますか？**  
+### JPEG‑LS は大きな写真ファイルに適していますか？
 **A:** 絶対に適しています。JPEG‑LS は効率的なロスレス圧縮を提供し、品質を犠牲にできない高解像度写真に最適です。
 
-**Q: 複数の PSD ファイルをバッチ処理できますか？**  
+### 複数の PSD ファイルをバッチ処理できますか？
 **A:** はい。ディレクトリ内の PSD ファイルをループで回し、読み込みと保存のロジックを繰り返すことでバッチ処理が可能です。
 
-**Q: API は Lab や XYZ などの他のカラースペースをサポートしていますか？**  
+### API は Lab や XYZ などの他のカラースペースをサポートしていますか？
 **A:** Aspose.PSD は主に JPEG 出力で RGB と CMYK を扱います。他のカラースペースについては、保存前に画像を変換する必要があります。
 
 ## 結論
@@ -140,13 +134,6 @@ JPEG‑LS は連続調画像向けのロスレス／ニアロスレス圧縮標�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-01-27  
+**テスト環境:** Aspose.PSD for Java (latest release)  
+**作者:** Aspose  

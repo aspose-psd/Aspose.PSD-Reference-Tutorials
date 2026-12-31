@@ -61,10 +61,6 @@ url: /vi/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt Ảnh Java bằng Dịch Chuyển với Aspose.PSD
 
 ## Giới thiệu
@@ -181,8 +177,6 @@ A: Khám phá tài liệu và ví dụ tại [Tài liệu Aspose.PSD Java](https
 **Kiểm thử với:** Aspose.PSD 24.11 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Cắt ảnh bằng hình chữ nhật trong Aspose.PSD cho Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Cắt ảnh Java - Mở rộng và Cắt ảnh với Aspose.PSD cho Java](/psd/java/image-editing/expand-and-crop-images/)
 - [Thay đổi kích thước ảnh Java - Sử dụng Enumeration Resize Type trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

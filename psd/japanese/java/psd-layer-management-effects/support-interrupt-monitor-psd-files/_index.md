@@ -7,10 +7,6 @@ weight: 24
 url: /ja/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD ファイルでの割り込みモニターのサポート - Java
 
 ## 導入
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### 割り込みモニターを使用するとパフォーマンスに影響はありますか?
 
 割り込みモニタの使用によるパフォーマンスのオーバーヘッドは、通常最小限です。ただし、`SaveImageWorker`パフォーマンスに影響を与える可能性があります。応答性と効率性のバランスをとることが重要です。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

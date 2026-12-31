@@ -14,10 +14,6 @@ url: /it/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering del livello di regolazione dell'esposizione nei file PSD - Java
 
 ## Introduzione
@@ -164,26 +160,17 @@ Sì, è disponibile una versione di prova gratuita. Puoi scaricarla [here](https
 
 Per il supporto, puoi visitare il [Aspose support forum](https://forum.aspose.com/c/psd/34) dove puoi porre domande e ricevere aiuto dalla community.
 
-**Domande aggiuntive**
+### Posso elaborare in batch più file PSD?
+### Assolutamente. Avvolgi la logica di caricamento, modifica e salvataggio all'interno di un ciclo che itera su un elenco di percorsi di file.
 
-**Q: Posso elaborare in batch più file PSD?**  
-**A: Assolutamente. Avvolgi la logica di caricamento, modifica e salvataggio all'interno di un ciclo che itera su un elenco di percorsi di file.**
+### La libreria preserva la gerarchia dei livelli quando aggiungo un nuovo livello di esposizione?
+### Sì. Il nuovo livello viene aggiunto sopra i livelli esistenti, mantenendo la gerarchia originale.
 
-**Q: La libreria preserva la gerarchia dei livelli quando aggiungo un nuovo livello di esposizione?**  
-**A: Sì. Il nuovo livello viene aggiunto sopra i livelli esistenti, mantenendo la gerarchia originale.**
-
-**Q: Quali formati immagine posso esportare oltre a PNG?**  
-**A: Aspose.PSD supporta JPEG, BMP, TIFF e diversi altri formati tramite le classi `*Options` corrispondenti.**
+### Quali formati immagine posso esportare oltre a PNG?
+### Aspose.PSD supporta JPEG, BMP, TIFF e diversi altri formati tramite le classi `*Options` corrispondenti.
 
 ---
 
 **Ultimo aggiornamento:** 2026-04-05  
 **Testato con:** Aspose.PSD for Java 24.10  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

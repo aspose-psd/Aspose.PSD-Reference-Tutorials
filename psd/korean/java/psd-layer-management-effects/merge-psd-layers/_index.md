@@ -15,10 +15,6 @@ url: /ko/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD를 PNG로 내보내고 레이어 병합하기
 
 ## 소개
@@ -129,10 +125,3 @@ A: 예 – `TiffOptions`를 인스턴스화하고 `psdImage.save("output.tiff", 
 **마지막 업데이트:** 2026-04-05  
 **테스트 대상:** Aspose.PSD for Java 24.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

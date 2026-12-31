@@ -50,10 +50,6 @@ url: /th/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพไบนารีด้วย Aspose.PSD for Java
 
 การประมวลผลภาพกลายเป็นการเดินทางที่น่าตื่นเต้นด้วย Aspose.PSD for Java ชุดเครื่องมือที่ช่วยให้นักพัฒนาสามารถ **สร้างไฟล์ภาพไบนารี** และเพิ่มคุณภาพของเนื้อหาภาพได้ ไม่ว่าคุณจะต้องการแยกส่วนภาพ เตรียมข้อมูลสำหรับ OCR หรือเพียงแค่ลดขนาดไฟล์ ชุดบทเรียนนี้จะพาคุณผ่านฟิลเตอร์และเทคนิคที่มีประสิทธิภาพสูงสุด พร้อมรักษาประสิทธิภาพให้สูงบนแพลตฟอร์ม Java
@@ -144,20 +140,12 @@ A: ไลบรารีรองรับ Java 8 ถึง Java 21 รว�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-08  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Java Image Processing Tutorial – Gaussian & Wiener Filters](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Step by Step Filter - Apply Motion Wiener Filters using Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Step by Step Filter - Apply Median & Wiener Filters (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

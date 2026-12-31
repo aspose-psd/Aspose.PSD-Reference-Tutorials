@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกรูปภาพ PSD เป็นรูปแบบ GIF ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -74,9 +70,3 @@ File.Delete(outputGif);
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: หากต้องการซื้อห้องสมุด โปรดไปที่[หน้าซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

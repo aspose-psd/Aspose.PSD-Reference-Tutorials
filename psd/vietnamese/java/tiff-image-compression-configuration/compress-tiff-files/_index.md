@@ -7,10 +7,6 @@ weight: 10
 url: /vi/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén tệp TIFF bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -148,9 +144,3 @@ Aspose.PSD cho Java chủ yếu xử lý các tệp PSD, nhưng nó cung cấp h
 ### Nén thang độ xám ảnh hưởng đến chất lượng hình ảnh như thế nào?
 
 Nén thang độ xám làm giảm số lượng màu trong ảnh, điều này có thể dẫn đến giảm chi tiết hình ảnh. Tuy nhiên, đối với một số loại hình ảnh nhất định, sự đánh đổi này là tối thiểu và có thể làm giảm đáng kể kích thước tệp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

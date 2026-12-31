@@ -36,10 +36,6 @@ url: /tr/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yol Ayarlayarak Aspose.PSD ile PSD Görüntüsü Java Oluşturma
 
 ## Giriş
@@ -152,8 +148,6 @@ image.save();
 
 `Source` özelliği, Aspose.PSD’ye çıktının geçici bir çalışma alanı mı yoksa nihai bir ürün mü olduğunu bildirir. `isTemporary` bayrağı için `false` göndererek dosyanın belirttiğiniz konuma kalıcı olarak yazılmasını sağlarsınız; böylece diğer süreçler tarafından hemen kullanılabilir.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Adım 4: Source Özelliğini Ayarla
 
 `PsdOptions` örneği için source özelliğini tanımlayın, çıktı dosyasını ve geçici olup olmadığını belirleyin.
@@ -162,13 +156,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Belirli boyutlarla PSD görüntüsü nasıl oluşturulur?
 
 `Image.create` verilen boyutları kullanarak yeni bir boş tuval oluşturur ve `PsdOptions` içinde yapılandırılan ayarları uygular. Bu yöntem, tuval hazır olduğunda katman eklemek, düzenlemek veya doğrudan diske kaydetmek için kullanılabilecek bir `Image` nesnesi döndürür.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Adım 5: Görüntüyü Oluştur
 
@@ -178,13 +168,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Oluşturulan PSD dosyasını diske nasıl kaydederim?
 
 `Image` örneği üzerindeki `save` metodunu çağırmak, daha önce tanımlanan yola görüntü verilerini yazar. Metod, sıkıştırma ayarlarını dikkate alır ve dosyanın doğru şekilde kapatılmasını sağlar; böylece hemen kullanım veya dağıtım için hazır olur.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Adım 6: Görüntüyü Kaydet
 
@@ -227,15 +213,8 @@ Aspose.PSD ile özel bir çıktı yolu ayarlayarak **create psd image java** iş
 **Test Edilen Versiyon:** Aspose.PSD 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java'da Akış Kullanarak Görüntü Oluşturma](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD ile Basit Yeniden Boyutlandırma – Java Görüntü İşleme Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD ile Java'da Görüntü Şeffaflığını Doğrulama](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

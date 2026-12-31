@@ -76,10 +76,6 @@ url: /hu/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre körvonal réteget Java-ban az Aspose.PSD használatával
 
 ## Bevezetés
@@ -237,19 +233,12 @@ A: Természetesen! Szerezz egy [free trial](https://releases.aspose.com/) verzi�
 **Q: Hol szerezhetek ideiglenes licencet az Aspose.PSD-hez?**  
 A: Szerezd be a [temporary license](https://purchase.aspose.com/temporary-license/)‑t a könyvtár fejlesztői környezetben történő értékeléshez.
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-24  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [How to Change Stroke Color Java Using Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [How to Add Shadow in PSD Using Java – Advanced Layer Effects](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

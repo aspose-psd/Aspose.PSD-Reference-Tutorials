@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhrada písem v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -100,9 +96,3 @@ Odpověď 4: Zatímco se kurz zaměřuje na proces nahrazení, můžete implemen
 ### Q5: Podporuje Aspose.PSD náhradu písem pro textové vrstvy pomocí efektů vrstev?
 
 Odpověď 5: Ano, Aspose.PSD for .NET podporuje nahrazování písem pro textové vrstvy pomocí efektů vrstev, což zajišťuje komplexní manipulaci s písmy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

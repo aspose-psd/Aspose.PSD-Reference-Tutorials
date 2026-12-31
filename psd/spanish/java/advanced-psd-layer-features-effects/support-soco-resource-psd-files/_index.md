@@ -77,10 +77,6 @@ url: /es/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar soco resource java y cambiar color sólido
 
 ## Introducción
@@ -240,20 +236,12 @@ A: Exporta el `PsdImage` a un formato común como PNG (`im.save("preview.png")`)
 **Q: ¿Necesito cerrar la imagen manualmente?**  
 A: El bloque `finally` con `im.dispose()` asegura que todos los recursos nativos se liberen, incluso si ocurre una excepción.
 
-**Last updated:** 2026-08-06  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-08-06  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Agregar recurso IOPA a archivos PSD usando Aspose PSD para Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Soportar recurso Clbl en archivos PSD usando Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Soportar recurso Infx en archivos PSD con Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

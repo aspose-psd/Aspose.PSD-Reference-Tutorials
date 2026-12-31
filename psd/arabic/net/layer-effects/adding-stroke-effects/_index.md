@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تأثيرات السكتة الدماغية إلى الطبقات في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -115,9 +111,3 @@ colorFillSettings.Color = Color.Green;
 ### س5: هل يمكنني استخدام الإصدار التجريبي قبل شراء Aspose.PSD؟
 
  ج5: بالتأكيد! الاستيلاء على[تجربة مجانية](https://releases.aspose.com/) لاستكشاف إمكانيات Aspose.PSD قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

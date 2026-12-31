@@ -75,10 +75,6 @@ url: /cs/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit jas obrázku pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -230,11 +226,3 @@ A: Rozhodně. Po úpravě jasu můžete na stejném `RasterImage` volat `adjustC
 - [Knihovna pro zpracování obrázků v Javě: Inverzní vrstva pomocí Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Převést obrázek na odstíny šedi pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Jak otočit obrázek pod konkrétním úhlem pomocí Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

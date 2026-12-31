@@ -17,10 +17,6 @@ url: /pt/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar Sobreposição de Gradiente Java – Modificar o Efeito de Sobreposição de Gradiente em PSD usando Java
 
 ## Introdução
@@ -177,32 +173,28 @@ Aspose.PSD for Java permite aplicar vários efeitos, como sombras projetadas, br
 
 Se você ainda não salvou o arquivo, pode simplesmente recarregar o arquivo PSD original. Se já o salvou, será necessário restaurar a partir de um backup ou desfazer as alterações programaticamente.
 
-## Perguntas Frequentes
+### Isso funciona com arquivos PSD que contêm objetos inteligentes?
 
-**Q: Isso funciona com arquivos PSD que contêm objetos inteligentes?**  
-R: Sim, mas objetos inteligentes são tratados como camadas regulares; a sobreposição de gradiente afetará a representação rasterizada.
+Sim, mas objetos inteligentes são tratados como camadas regulares; a sobreposição de gradiente afetará a representação rasterizada.
 
-**Q: Posso encadear múltiplas sobreposições de gradiente com diferentes modos de mesclagem?**  
-R: Absolutamente. Cada `GradientOverlayEffect` pode ter seu próprio modo de mesclagem, permitindo composições visuais complexas.
+### Posso encadear múltiplas sobreposições de gradiente com diferentes modos de mesclagem?
 
-**Q: Existe uma maneira de ler as configurações atuais do gradiente antes de modificá-las?**  
-R: Sim. Use `gradientOverlayEffect.getSettings()` para obter o `GradientFillSettings` existente e inspecionar suas propriedades.
+Absolutamente. Cada `GradientOverlayEffect` pode ter seu próprio modo de mesclagem, permitindo composições visuais complexas.
 
-**Q: O PSD modificado manterá compatibilidade com o Photoshop?**  
-R: O arquivo salvo segue a especificação PSD, portanto o Photoshop o abrirá sem problemas, preservando a sobreposição de gradiente recém‑adicionada ou editada.
+### Existe uma maneira de ler as configurações atuais do gradiente antes de modificá-las?
 
-**Q: Preciso de uma licença comercial para builds de desenvolvimento?**  
-R: Uma licença de avaliação gratuita é suficiente para testes, mas uma licença adquirida é necessária para implantações em produção.
+Sim. Use `gradientOverlayEffect.getSettings()` para obter o `GradientFillSettings` existente e inspecionar suas propriedades.
+
+### O PSD modificado manterá compatibilidade com o Photoshop?
+
+O arquivo salvo segue a especificação PSD, portanto o Photoshop o abrirá sem problemas, preservando a sobreposição de gradiente recém‑adicionada ou editada.
+
+### Preciso de uma licença comercial para builds de desenvolvimento?
+
+Uma licença de avaliação gratuita é suficiente para testes, mas uma licença adquirida é necessária para implantações em produção.
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose  

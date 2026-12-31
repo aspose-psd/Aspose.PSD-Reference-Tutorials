@@ -14,10 +14,6 @@ url: /id/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorot Warna Lembar dalam File PSD menggunakan Aspose.PSD Java
 
 ## Pendahuluan
@@ -150,10 +146,3 @@ A: Tentu saja. Loop melalui `im.getLayers()` dan panggil `setSheetColorHighlight
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.PSD 24.11 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /tr/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.PSD Kullanarak Görüntüyü PSD Olarak Kaydetme
 
 ## Java ile Görüntüyü PSD Olarak Kaydetme
@@ -162,13 +158,6 @@ Artık Java ile **görüntüyü PSD olarak kaydetmeyi**, **PSD renk modunu ayarl
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-23  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

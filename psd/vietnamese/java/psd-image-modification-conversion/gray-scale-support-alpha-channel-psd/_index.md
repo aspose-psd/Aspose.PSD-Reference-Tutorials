@@ -9,10 +9,6 @@ url: /vi/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ Độ xám cho Kênh Alpha trong PSD - Java
 
 ## Giới thiệu
@@ -112,40 +108,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 | **Lỗi không tìm thấy tệp** | Đường dẫn `dataDir` không đúng hoặc thiếu dấu gạch chéo cuối. | Kiểm tra chuỗi thư mục trỏ tới một thư mục tồn tại và bao gồm các dấu phân tách đúng. |
 | **Thiếu bộ nhớ khi xử lý PSD lớn** | Tải PSD lớn tiêu tốn nhiều heap. | Tăng kích thước heap JVM (`-Xmx2g`) hoặc sử dụng API streaming nếu có. |
 
-## Câu hỏi thường gặp (Thêm)
-
-**H: Tôi có thể chuyển đổi nhiều tệp PSD sang PNG trong một lần chạy không?**  
-Đ: Có, chỉ cần đặt đoạn mã tải, thiết lập tùy chọn và lưu bên trong một vòng lặp duyệt qua tập hợp tệp của bạn.
-
-**H: Aspose.PSD có hỗ trợ các định dạng đầu ra khác với alpha không?**  
-Đ: Chắc chắn – bạn có thể xuất sang TIFF, BMP và thậm chí PDF trong khi vẫn giữ độ trong suốt bằng cách sử dụng các lớp tùy chọn tương ứng.
-
-**H: Có cách nào thay đổi thuật toán chuyển đổi độ xám không?**  
-Đ: Aspose.PSD tuân theo chuẩn chuyển đổi của Photoshop. Đối với thuật toán tùy chỉnh, bạn sẽ cần thao tác dữ liệu pixel thủ công sau khi tải.
-
-**H: Nếu PSD của tôi không có kênh alpha thì sao?**  
-Đ: PNG sẽ được lưu mà không có độ trong suốt. Bạn có thể thêm kênh alpha bằng chương trình nếu cần.
-
-**H: Tôi có cần giấy phép cho các bản dựng phát triển không?**  
-Đ: Giấy phép tạm thời sẽ loại bỏ các giới hạn đánh giá; nếu không, bản dùng thử miễn phí vẫn hoạt động nhưng sẽ thêm watermark vào một số tính năng.
-
-## Kết luận
-
-Chúc mừng, bạn đã thành công sử dụng Aspose.PSD cho Java để **tạo PNG với độ trong suốt** từ tệp PSD! Quy trình này không chỉ nâng cao khả năng xử lý tệp ảnh trong Java mà còn mang lại lợi thế thêm trong các nhiệm vụ xử lý đồ họa. Bây giờ, dù bạn đang cải thiện tác phẩm nghệ thuật, chuẩn bị tài sản cho ứng dụng, hay chỉ đơn giản là thử nghiệm, bạn đã có công cụ để thực hiện.
-
----
-
-**Cập nhật lần cuối:** 2026-03-26  
-**Đã kiểm tra với:** Aspose.PSD 24.12 cho Java  
-**Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Câu hỏi thường gặp
 
 ### Aspose.PSD là gì?
@@ -162,3 +124,28 @@ Có, Aspose cung cấp tùy chọn dùng thử miễn phí tại [liên kết n�
 
 ### Tôi có thể tìm hỗ trợ cho các vấn đề Aspose.PSD ở đâu?
 Bạn có thể nhận trợ giúp từ diễn đàn hỗ trợ của Aspose: [Aspose PSD support](https://forum.aspose.com/c/psd/34).
+
+### Tôi có thể chuyển đổi nhiều tệp PSD sang PNG trong một lần chạy không?
+Có, chỉ cần đặt đoạn mã tải, thiết lập tùy chọn và lưu bên trong một vòng lặp duyệt qua tập hợp tệp của bạn.
+
+### Aspose.PSD có hỗ trợ các định dạng đầu ra khác với alpha không?
+Chắc chắn – bạn có thể xuất sang TIFF, BMP và thậm chí PDF trong khi vẫn giữ độ trong suốt bằng cách sử dụng các lớp tùy chọn tương ứng.
+
+### Có cách nào thay đổi thuật toán chuyển đổi độ xám không?
+Aspose.PSD tuân theo chuẩn chuyển đổi của Photoshop. Đối với thuật toán tùy chỉnh, bạn sẽ cần thao tác dữ liệu pixel thủ công sau khi tải.
+
+### Nếu PSD của tôi không có kênh alpha thì sao?
+PNG sẽ được lưu mà không có độ trong suốt. Bạn có thể thêm kênh alpha bằng chương trình nếu cần.
+
+### Tôi có cần giấy phép cho các bản dựng phát triển không?
+Giấy phép tạm thời sẽ loại bỏ các giới hạn đánh giá; nếu không, bản dùng thử miễn phí vẫn hoạt động nhưng sẽ thêm watermark vào một số tính năng.
+
+## Kết luận
+
+Chúc mừng, bạn đã thành công sử dụng Aspose.PSD cho Java để **tạo PNG với độ trong suốt** từ tệp PSD! Quy trình này không chỉ nâng cao khả năng xử lý tệp ảnh trong Java mà còn mang lại lợi thế thêm trong các nhiệm vụ xử lý đồ họa. Bây giờ, dù bạn đang cải thiện tác phẩm nghệ thuật, chuẩn bị tài sản cho ứng dụng, hay chỉ đơn giản là thử nghiệm, bạn đã có công cụ để thực hiện.
+
+---
+
+**Cập nhật lần cuối:** 2026-03-26  
+**Đã kiểm tra với:** Aspose.PSD 24.12 cho Java  
+**Tác giả:** Aspose  

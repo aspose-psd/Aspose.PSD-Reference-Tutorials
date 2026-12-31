@@ -10,10 +10,6 @@ url: /hi/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रेडिएंट ओवरले इफ़ेक्ट में लेयर ब्लेंड मोड बदलें
 
 ## परिचय
@@ -135,10 +131,3 @@ try {
 **अंतिम अपडेट:** 2026-03-07  
 **परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

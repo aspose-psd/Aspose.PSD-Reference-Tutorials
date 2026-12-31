@@ -72,10 +72,6 @@ url: /cs/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otáčení obrázku libovolným úhlem v Javě – pokročilá manipulace s obrázky
 
 ## Úvod
@@ -250,10 +246,3 @@ A: Aspose.PSD pro Javu podporuje Java 8, 11, 17 a novější LTS verze.
 - [Jak otočit obrázek o konkrétní úhel s Aspose.PSD pro Javu](./rotate-image-specific-angle/)
 - [Vysoce kvalitní škálování obrázků s bikubickým resamplerem v Aspose.PSD pro Javu](./implement-bicubic-resampler/)
 - [Aspose PSD náhrada fontů v Javě – Nahradit chybějící fonty](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

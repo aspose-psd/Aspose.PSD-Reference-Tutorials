@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá állítási réteget – Csatornamixer PSD-ben (Java)
 
 ## Bevezetés
@@ -193,10 +189,3 @@ V: Igen – kérhetsz egyet [itt](https://purchase.aspose.com/temporary-license/
 **Legutóbb frissítve:** 2026-03-02  
 **Tesztelt verzió:** Aspose.PSD for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

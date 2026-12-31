@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh độ trong suốt của hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Câu trả lời 1: Có, Aspose.PSD tương thích với các khung .NET mới n
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.PSD miễn phí trước khi mua không?
 
 Câu trả lời 5: Có, bạn có thể khám phá bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

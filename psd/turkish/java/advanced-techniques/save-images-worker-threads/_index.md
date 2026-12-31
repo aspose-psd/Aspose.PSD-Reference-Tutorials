@@ -38,10 +38,6 @@ url: /tr/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile İş Parçacıkları Kullanarak PSD'yi PNG Olarak Kaydet
 
 ## Giriş
@@ -184,11 +180,3 @@ A: Aspose.PSD for Java'ı satın almak için [satın alma sayfasını](https://p
 - [Çok İş Parçacıklı Görüntü Dışa Aktarma Öğreticisi - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [PSD'yi Raster Görüntü Formatlarına Dönüştürme - Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Görüntüleri Disk'e Kaydetme - Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

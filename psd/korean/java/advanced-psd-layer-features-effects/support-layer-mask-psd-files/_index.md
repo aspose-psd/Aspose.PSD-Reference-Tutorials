@@ -78,10 +78,6 @@ url: /ko/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 레이어 마스크 지원으로 PSD를 PNG로 내보내기
 
 ## 소개
@@ -216,10 +212,3 @@ A: [support forum](https://forum.aspose.com/c/psd/34)에서 Aspose 전문가와 
 - [Aspose.PSD for Java를 사용하여 레이어 효과와 함께 PSD를 PNG로 내보내기](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD를 PNG로 변환하고 Java에서 벡터 마스크 만들기 – PSD 파일의 Vmsk 리소스](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java를 사용하여 PNG 파일 압축하는 방법](/psd/java/optimizing-png-files/compress-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

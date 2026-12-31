@@ -64,10 +64,6 @@ url: /hu/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI mentése PNG-ként Java-ban
 
 ## Bevezetés
@@ -171,11 +167,3 @@ Részletes API referenciák, kódminták és migrációs útmutatók érhetők e
 - [PSD rétegek konvertálása PNG-re az Aspose.PSD for Java használatával – Kép módosítás és konvertálás](/psd/java/psd-image-modification-conversion/)
 - [PSD mentése PNG-ként az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/save-images-to-disk/)
 - [PSD konvertálása PNG-re színátfedéssel – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

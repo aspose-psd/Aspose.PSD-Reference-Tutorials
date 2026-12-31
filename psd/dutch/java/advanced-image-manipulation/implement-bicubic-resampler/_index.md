@@ -66,10 +66,6 @@ url: /nl/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding formaat wijzigen java – bicubische resampler voor hoogwaardige schaalvergroting
 
 ## Introductie
@@ -178,20 +174,12 @@ Je hebt nu een compleet, productie‑klaar patroon voor **resize image java** me
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-29  
+**Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe eenvoudige schaalvergroting uit te voeren met Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Hoe PSD naar PNG te converteren en proportioneel te schalen met Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Hoe afbeelding te roteren op een specifieke hoek met Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /hu/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendereljen elforgatott szövegréteget PSD-fájlokban Java használatával
 
 ## Bevezetés
@@ -141,9 +137,3 @@ Igen, a nagy PSD-fájlok kezelése erőforrásigényes lehet. Fontolja meg a kó
 ### Hogyan kaphatok támogatást az Aspose.PSD for Java számára?
 
 Az Aspose különféle támogatási csatornákat kínál, beleértve azok dokumentációját ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), online fórumok ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)), és dedikált támogatási lehetőségek a licencelt felhasználók számára.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG felbontás módosítása Java-ban az Aspose.PSD használatával
 
 ## Bevezetés
@@ -115,30 +111,22 @@ Az Aspose.PSD számos gyakori problémát kezel, de ha a fájl súlyosan sérül
 ### Az Aspose.PSD alkalmas nagy teljesítményű alkalmazásokhoz?
 Igen, úgy tervezték, hogy nagy fájlokat hatékonyan kezeljen, és alkalmas a teljesítmény‑igényes képfeldolgozási feladatokra.  
 
-## Gyakran Ismételt Kérdések
-**Q: Hogyan állíthatok programozottan különböző DPI‑t a vízszintes és függőleges tengelyekhez?**  
-A: Használja a `new ResolutionSetting(horizontalDpi, verticalDpi)` kifejezést, ahogyan a PNG beállítási példában látható.  
+### Hogyan állíthatok programozottan különböző DPI‑t a vízszintes és függőleges tengelyekhez?
+Használja a `new ResolutionSetting(horizontalDpi, verticalDpi)` kifejezést, ahogyan a PNG beállítási példában látható.  
 
-**Q: Kötegelt feldolgozhatok több PSD fájlt egy futtatás során?**  
-A: Igen – a betöltési, beállítási és mentési lépéseket egy ciklusba helyezve, amely a fájlkészletén iterál.  
+### Kötegelt feldolgozhatok több PSD fájlt egy futtatás során?
+Igen – a betöltési, beállítási és mentési lépéseket egy ciklusba helyezve, amely a fájlkészletén iterál.  
 
-**Q: Befolyásolja a DPI módosítása a fájlméretet?**  
-A: Általában nem; a DPI metaadat. A fájlméret csak akkor változik, ha a tömörítést vagy a pixelméreteket módosítja.  
+### Befolyásolja a DPI módosítása a fájlméretet?
+Általában nem; a DPI metaadat. A fájlméret csak akkor változik, ha a tömörítést vagy a pixelméreteket módosítja.  
 
-**Q: Van mód arra, hogy kiolvassam egy meglévő PNG aktuális DPI‑jét?**  
-A: Töltse be a PNG‑t a `Image.load()` segítségével, és vizsgálja meg a `image.getResolutionSettings()` értéket (PNG fájlok esetén elérhető).  
+### Van mód arra, hogy kiolvassam egy meglévő PNG aktuális DPI‑jét?
+Töltse be a PNG‑t a `Image.load()` segítségével, és vizsgálja meg a `image.getResolutionSettings()` értéket (PNG fájlok esetén elérhető).  
 
-**Q: Mely JDK verziók támogatottak hivatalosan?**  
-A: Az Aspose.PSD for Java támogatja a JDK 8‑tól a JDK 21‑ig terjedő verziókat.  
+### Mely JDK verziók támogatottak hivatalosan?
+Az Aspose.PSD for Java támogatja a JDK 8‑tól a JDK 21‑ig terjedő verziókat.  
 
 ---
 **Utolsó frissítés:** 2026-03-18  
 **Tesztelve ezzel:** Aspose.PSD for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

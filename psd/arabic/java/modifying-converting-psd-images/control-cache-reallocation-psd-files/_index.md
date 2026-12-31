@@ -9,11 +9,6 @@ url: /ar/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في إعادة تخصيص الذاكرة المؤقتة في ملفات PSD
 
 ## مقدمة
@@ -178,10 +173,3 @@ l2 = Cache.getAllocatedMemoryBytesCount();
 **آخر تحديث:** 2026-03-13  
 **تم الاختبار مع:** Aspose.PSD for Java (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

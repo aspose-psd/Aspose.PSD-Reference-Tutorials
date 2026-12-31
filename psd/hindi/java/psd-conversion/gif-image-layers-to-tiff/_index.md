@@ -10,10 +10,6 @@ url: /hi/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GIF लेयर्स को TIFF में बदलने का ट्यूटोरियल - Aspose.PSD for Java
 
 ## परिचय
@@ -120,24 +116,20 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 
 **अतिरिक्त प्रश्न‑उत्तर**
 
-**प्र: क्या यह विधि सीधे एनिमेटेड GIF फ़ाइलों के साथ काम करती है?**  
-**उ:** कोड उन PSD फ़ाइलों पर काम करता है जिनमें GIF लेयर्स होती हैं। शुद्ध एनिमेटेड GIF के लिए, पहले Aspose.Image का उपयोग करके GIF को PSD में बदलें, फिर वही लेयर‑एक्सट्रैक्शन लॉजिक लागू करें।
+### क्या यह विधि सीधे एनिमेटेड GIF फ़ाइलों के साथ काम करती है?
 
-**प्र: क्या मैं TIFF कॉम्प्रेशन प्रकार बदल सकता हूँ?**  
-**उ:** हाँ, `TiffExpectedFormat.TiffDeflateRgb` को किसी अन्य enum वैल्यू जैसे `TiffExpectedFormat.TiffLzw` या `TiffExpectedFormat.TiffUncompressed` से बदलें।
+कोड उन PSD फ़ाइलों पर काम करता है जिनमें GIF लेयर्स होती हैं। शुद्ध एनिमेटेड GIF के लिए, पहले Aspose.Image का उपयोग करके GIF को PSD में बदलें, फिर वही लेयर‑एक्सट्रैक्शन लॉजिक लागू करें।
 
-**प्र: परिवर्तन के दौरान मैं कलर प्रोफ़ाइल कैसे संभालूँ?**  
-**उ:** आवश्यकतानुसार कलर जानकारी को संरक्षित या संशोधित करने के लिए `TiffOptions.setColorDepth()` और `TiffOptions.setResolution()` का उपयोग करें।
+### क्या मैं TIFF कॉम्प्रेशन प्रकार बदल सकता हूँ?
+
+हाँ, `TiffExpectedFormat.TiffDeflateRgb` को किसी अन्य enum वैल्यू जैसे `TiffExpectedFormat.TiffLzw` या `TiffExpectedFormat.TiffUncompressed` से बदलें।
+
+### परिवर्तन के दौरान मैं कलर प्रोफ़ाइल कैसे संभालूँ?
+
+आवश्यकतानुसार कलर जानकारी को संरक्षित या संशोधित करने के लिए `TiffOptions.setColorDepth()` और `TiffOptions.setResolution()` का उपयोग करें।
 
 ---
 
 **अंतिम अपडेट:** 2026-03-21  
 **टेस्टेड विद:** Aspose.PSD for Java 23.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

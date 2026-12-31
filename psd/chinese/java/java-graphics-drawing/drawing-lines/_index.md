@@ -42,10 +42,6 @@ url: /zh/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中绘制线条
 
 ## 介绍
@@ -157,11 +153,3 @@ Aspose.PSD for Java 是一个强大的 Java 库，可用于以编程方式处理
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD for Java 在 PSD 中绘制并保存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [向图像添加签名 – 使用 Aspose.PSD for Java 在画布上绘制图像](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

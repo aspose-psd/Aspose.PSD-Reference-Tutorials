@@ -7,10 +7,6 @@ weight: 14
 url: /es/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Admite recursos Lspf en archivos PSD usando Java
 
 ## Introducción
@@ -188,9 +184,3 @@ Si no verifica los cambios, existe el riesgo de que la configuración no se apli
 
 ### ¿Puedo deshacer los cambios realizados en LspfResource después de guardar el archivo?  
 Una vez guardado el archivo, no es posible deshacer los cambios directamente. Sin embargo, puede volver a cargar el archivo original y volver a aplicar los cambios según sea necesario.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

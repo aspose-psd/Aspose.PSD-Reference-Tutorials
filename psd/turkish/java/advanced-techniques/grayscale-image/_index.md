@@ -57,10 +57,6 @@ url: /tr/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java Kullanarak Görüntüyü Gri Tonlamaya Çevirme
 
 ## Giriş
@@ -183,13 +179,6 @@ Artık Aspose.PSD for Java kullanarak **görüntüyü gri tonlamaya çevirme** i
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD ile Java Görüntü İşleminde Gamma Ayarlama](/psd/java/advanced-techniques/adjust-gamma/)
 - [Görüntü İşleme Java Kütüphanesi: Aspose.PSD ile Katmanı Ters Çevirme](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

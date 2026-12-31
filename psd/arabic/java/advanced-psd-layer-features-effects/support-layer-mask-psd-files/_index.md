@@ -79,10 +79,6 @@ url: /ar/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير PSD إلى PNG مع دعم قناع الطبقة في Java
 
 ## مقدمة
@@ -208,20 +204,12 @@ im.save(exportPath, saveOptions);
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-23  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [تصدير PSD إلى PNG مع تأثيرات الطبقة باستخدام Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [تحويل PSD إلى PNG وإنشاء قناع متجهي Java – مورد Vmsk في ملفات PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [كيفية ضغط ملفات PNG باستخدام Aspose.PSD for Java](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

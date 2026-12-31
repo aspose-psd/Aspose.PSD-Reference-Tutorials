@@ -55,10 +55,6 @@ url: /zh/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 更改阴影颜色
 
 ## 简介
@@ -201,14 +197,8 @@ A: 加入社区论坛[此处](https://forum.aspose.com/c/psd/34)获取支持。
 **测试环境：** Aspose.PSD for Java 24.10  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Java 图像处理 - 使用 Aspose.PSD for Java 在运行时添加效果](/psd/java/advanced-techniques/add-effects-runtime/)
 - [将 PSD 保存为 PNG 并在 Aspose.PSD for Java 中应用渲染投影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [使用 Aspose.PSD 的 Java 模糊图像 – 添加模糊效果](/psd/java/advanced-techniques/blur-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

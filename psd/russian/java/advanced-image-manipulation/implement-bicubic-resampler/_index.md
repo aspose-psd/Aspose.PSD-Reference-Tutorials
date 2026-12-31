@@ -68,10 +68,6 @@ url: /ru/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Масштабирование изображения java – бикубический ресемплер для высококачественного масштабирования
 
 ## Введение
@@ -185,11 +181,3 @@ A: Вы можете приобрести Aspose.PSD for Java на страни�
 - [Как выполнить простое масштабирование с Aspose.PSD – библиотека Java для работы с изображениями](/psd/java/basic-image-operations/simple-resizing/)
 - [Как конвертировать PSD в PNG и масштабировать пропорционально с Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Как повернуть изображение на определённый угол с Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

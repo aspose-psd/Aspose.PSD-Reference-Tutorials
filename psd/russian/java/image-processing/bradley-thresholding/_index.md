@@ -69,10 +69,6 @@ url: /ru/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как бинаризовать изображение в Java с использованием пороговой обработки Брэдли
 
 ## Введение
@@ -196,15 +192,8 @@ A: Посетите [форум Aspose.PSD](https://forum.aspose.com/c/psd/34) �
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Java Руководство по обработке изображений — Регулировка яркости изображения с Aspose.PSD для Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Как регулировать гамму в Java обработке изображений с Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Библиотека обработки изображений Java: Инвертировать слой с помощью Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

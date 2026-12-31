@@ -69,10 +69,6 @@ url: /zh/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用固定阈值二值化将 PSD 转换为 JPEG
 
 ## 介绍
@@ -176,8 +172,6 @@ A: 您可以在 **[Aspose.PSD purchase page](https://purchase.aspose.com/buy)** 
 **Q: 是否有免费试用版？**  
 A: 有，您可以通过免费试用版 **[Aspose.PSD releases page](https://releases.aspose.com/)** 探索 Aspose.PSD 的功能。
 
-## 附加常见问答（新）
-
 **Q: 二值化过程会影响图像元数据吗？**  
 A: 不会。除非您显式修改，否则 Aspose.PSD 在保存输出 JPEG 时会保留 EXIF 和 XMP 元数据。
 
@@ -207,9 +201,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarization with Otsu Threshold in Aspose.PSD for Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Convert PSD to JPEG and Support RGB Color with Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

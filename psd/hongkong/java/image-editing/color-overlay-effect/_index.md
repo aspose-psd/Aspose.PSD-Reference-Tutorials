@@ -62,10 +62,6 @@ url: /zh-hant/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.PSD 設定覆蓋層不透明度
 
 ## 介紹
@@ -204,11 +200,3 @@ A: 有，請先體驗 [免費試用](https://releases.aspose.com/) 版再作決�
 - [在 Aspose.PSD for Java 中設定圖層不透明度與支援混合模式](/psd/java/basic-image-operations/support-blend-modes/)
 - [使用 Aspose.PSD Java 設定 PSD 圖層填充不透明度](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [在 Aspose.PSD for Java 中加入圖案覆蓋效果](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

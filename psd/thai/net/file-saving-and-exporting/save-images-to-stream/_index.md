@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกรูปภาพเพื่อสตรีมด้วย Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -97,9 +93,3 @@ using (Image image = Image.Load(sourceFile))
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.PSD ได้ที่ไหน
 
  A5: คุณสามารถซื้อ Aspose.PSD ได้[ที่นี่](https://purchase.aspose.com/buy) เพื่อปลดล็อกศักยภาพสูงสุดสำหรับความต้องการในการพัฒนาของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

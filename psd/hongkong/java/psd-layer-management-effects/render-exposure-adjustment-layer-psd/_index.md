@@ -12,10 +12,6 @@ url: /zh-hant/java/psd-layer-management-effects/render-exposure-adjustment-layer
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 檔案中渲染曝光調整圖層 - Java
 
 ## 介紹
@@ -162,26 +158,17 @@ Aspose.PSD for Java 是一套可讓您以 Java 程式語言建立、編輯與轉
 
 您可前往 [Aspose support forum](https://forum.aspose.com/c/psd/34) 提問，社群成員會協助您解決問題。
 
-**其他問題**
+### 我可以批次處理多個 PSD 檔案嗎？
+當然可以。將載入、編輯與儲存的程式碼包在迴圈中，對檔案路徑清單逐一執行。
 
-**Q: 我可以批次處理多個 PSD 檔案嗎？**  
-A: 當然可以。將載入、編輯與儲存的程式碼包在迴圈中，對檔案路徑清單逐一執行。
+### 新增曝光圖層時，函式庫會保留圖層層級結構嗎？
+會的。新圖層會被加入至現有圖層之上，保持原有的層級結構。
 
-**Q: 新增曝光圖層時，函式庫會保留圖層層級結構嗎？**  
-A: 會的。新圖層會被加入至現有圖層之上，保持原有的層級結構。
-
-**Q: 除了 PNG，還能匯出哪些影像格式？**  
-A: Aspose.PSD 支援 JPEG、BMP、TIFF 等多種格式，皆可透過對應的 `*Options` 類別設定。
+### 除了 PNG，還能匯出哪些影像格式？
+Aspose.PSD 支援 JPEG、BMP、TIFF 等多種格式，皆可透過對應的 `*Options` 類別設定。
 
 ---
 
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.PSD for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

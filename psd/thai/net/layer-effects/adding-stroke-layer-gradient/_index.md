@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเลเยอร์ Stroke พร้อมการไล่ระดับสีใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -125,9 +121,3 @@ A1: ใช่ Aspose.PSD สำหรับ .NET เข้ากันได้�
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PSD สำหรับ .NET ได้อย่างไร
 
  A5: คุณสามารถซื้อใบอนุญาตได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

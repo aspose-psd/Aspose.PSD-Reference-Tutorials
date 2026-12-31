@@ -68,10 +68,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 TIFF로 변환 – 그레이스케일 이미지 Java – Aspose.PSD와 함께하는 포괄적인 튜토리얼 및 예제
 
 ## 소개  
@@ -245,10 +241,3 @@ A: 비트 깊이 감소, 적절한 압축 필터 적용, 메타데이터 제거 
 - [Aspose.PSD for Java를 사용한 이미지 그레이스케일 변환](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환하는 방법](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Aspose.PSD for Java를 사용한 PSD 레이어를 PNG로 변환 – 이미지 수정 및 변환](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

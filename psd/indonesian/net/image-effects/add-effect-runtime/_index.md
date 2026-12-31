@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Efek saat Runtime di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -102,9 +98,3 @@ A3: Aspose.PSD menawarkan beragam efek, namun disarankan untuk memeriksa dokumen
 ### Q5: Di mana saya bisa mendapatkan dukungan tambahan dan diskusi komunitas?
 
  A5: Kunjungi[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) untuk dukungan dan diskusi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

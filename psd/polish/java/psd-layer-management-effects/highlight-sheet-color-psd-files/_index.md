@@ -14,10 +14,6 @@ url: /pl/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podświetlanie koloru arkusza w plikach PSD przy użyciu Aspose.PSD Java
 
 ## Wprowadzenie
@@ -148,10 +144,3 @@ A: Oczywiście. Przeiteruj `im.getLayers()` i wywołaj `setSheetColorHighlight()
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowano z:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

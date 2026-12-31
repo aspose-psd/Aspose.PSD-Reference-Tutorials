@@ -82,10 +82,6 @@ url: /de/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Muster zu einer Ebene in Java hinzufügt
 
 ## Einführung
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Wie man ein Muster zu einer Ebene in Java hinzufügt?
 
@@ -139,15 +134,12 @@ Laden Sie das Ziel‑PSD, erstellen Sie eine Musterressource, hängen Sie diese 
 Das Laden des Dokuments gibt Ihnen Zugriff auf die Ebenenhierarchie und die Effekt‑Sammlung.  
 `PsdLoadOptions` konfiguriert, wie das PSD gelesen wird, während `PsdImage` die geladene Datei im Speicher repräsentiert.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Durch das Laden der PSD‑Datei können Sie nun auf deren Ebenen und Effekte zugreifen und sie manipulieren.
@@ -156,8 +148,6 @@ Durch das Laden der PSD‑Datei können Sie nun auf deren Ebenen und Effekte zug
 Erstellen Sie ein `PatternResource`, das das Bitmap enthält, das Sie als Konturmuster kacheln möchten.  
 `PatternResource` ist eine globale PSD‑Ressource, die ein wiederholendes Bitmap‑Muster speichert. `Rectangle` definiert die Grenzen des Musters und `UUID` liefert einen eindeutigen Bezeichner.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +159,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Diese Musterdaten werden verwendet, um den neuen Kontureffekt zu erstellen.
 
@@ -177,8 +166,6 @@ Diese Musterdaten werden verwendet, um den neuen Kontureffekt zu erstellen.
 Identifizieren Sie die Formebene, die bereits eine Kontur hat, und rufen Sie ihr `StrokeEffect`‑Objekt ab.  
 `StrokeEffect` stellt den Kontureffekt dar, der auf eine Formebene angewendet wird.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +174,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Damit wird sichergestellt, dass Sie mit der richtigen Ebene und dem richtigen Effekt arbeiten.
 
@@ -195,19 +181,14 @@ Damit wird sichergestellt, dass Sie mit der richtigen Ebene und dem richtigen Ef
 Aktualisieren Sie nun die Eigenschaften der Kontur, um auf die neue Musterressource zu verweisen.
 
 #### Kontureffekt‑Eigenschaften aktualisieren
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Musterressource aktualisieren
 `PattResource` ist eine globale PSD‑Ebenenressource, die Musterdaten speichert.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +202,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Diese Code‑Snippets ersetzen das vorhandene Muster durch das von Ihnen bereitgestellte.
 
 ### Schritt 5: Neues Muster anwenden
 `PatternFillSettings` enthält die Füllungseinstellungen für einen musterbasierten Kontureffekt. Übernehmen Sie die Änderungen an der Ebene und schreiben Sie das aktualisierte PSD zurück auf die Festplatte.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Damit wird sichergestellt, dass das neue Muster korrekt angewendet wird und die Datei mit den Änderungen gespeichert wird.
@@ -242,8 +219,6 @@ Damit wird sichergestellt, dass das neue Muster korrekt angewendet wird und die 
 ### Schritt 6: Änderungen überprüfen
 Laden Sie die Datei erneut und prüfen Sie die Kontur, um zu bestätigen, dass das Muster wie erwartet erscheint.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +245,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Dieser Schritt verifiziert, dass die Musterdaten korrekt auf den Kontureffekt angewendet wurden.
@@ -311,10 +285,3 @@ Sie haben nun gelernt, wie man mit Aspose.PSD ein Muster zu einer Ebene in Java 
 - [Render Pattern Fill Layer PSD-Dateien](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Effekte mit Aspose.PSD für Java hinzufügen](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Wie man die Konturfarbe in Java mit Aspose.PSD ändert](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

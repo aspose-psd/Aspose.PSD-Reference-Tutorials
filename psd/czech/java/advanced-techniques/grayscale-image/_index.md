@@ -58,10 +58,6 @@ url: /cs/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést obrázek na odstíny šedi pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -184,13 +180,6 @@ Nyní máte kompletní, připravený pracovní postup pro **how to grayscale ima
 - [Převést PSD na rastrové formáty obrázků pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Jak upravit gamma v Java zpracování obrazu pomocí Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Knihovna pro zpracování obrazu v Javě: Inverzní vrstva pomocí Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

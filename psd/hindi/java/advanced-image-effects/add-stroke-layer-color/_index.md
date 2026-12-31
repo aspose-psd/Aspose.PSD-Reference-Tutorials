@@ -75,10 +75,6 @@ url: /hi/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD का उपयोग करके Java में स्ट्रोक लेयर कैसे बनाएं
 
 ## परिचय
@@ -249,10 +245,3 @@ A: अपने विकास वातावरण में लाइब्�
 - [Java में Aspose.PSD का उपयोग करके स्ट्रोक रंग कैसे बदलें](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Java का उपयोग करके PSD में शैडो कैसे जोड़ें – उन्नत लेयर इफ़ेक्ट्स](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट्स जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

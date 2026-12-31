@@ -85,19 +85,11 @@ url: /ja/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for JavaでPSDをPNGとして保存し、レンダリングドロップシャドウを適用する](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Aspose.PSD for Javaを使用してPNGファイルを圧縮する方法](/psd/java/optimizing-png-files/compress-png-files/)
 - [Aspose.PSDを使用したJavaでの画像回転方法](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
 
 # JavaでAspose.PSDを使用してPSDをPNGとして保存し、レイヤーを回転する
 
@@ -238,8 +230,3 @@ Aspose.PSD for Java を活用すれば、**PSDをPNGとして保存** し、**PN
 **最終更新日:** 2026-07-22  
 **テスト環境:** Aspose.PSD for Java 24.11  
 **作者:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

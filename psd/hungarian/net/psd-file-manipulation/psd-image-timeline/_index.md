@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A PSD kép idővonalának kezelése az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -86,9 +82,3 @@ Gratulálok! Sikeresen navigált a PSD-képek idővonalainak kezelésének bonyo
 ### 5. kérdés: Segítségre van szüksége, vagy kérdései vannak?
 
  5. válasz: Látogassa meg az Aspose.PSD közösségi fórumot[itt](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

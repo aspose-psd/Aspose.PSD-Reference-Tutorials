@@ -67,10 +67,6 @@ url: /ru/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение конкретных тегов EXIF в Java с Aspose (asp)
 
 ## Введение
@@ -186,11 +182,3 @@ Aspose.PSD поддерживает различные форматы Adobe Phot
 - [Чтение и изменение тегов JPEG Exif Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Обработка JPEG изображений на Java](/psd/java/java-jpeg-image-processing/)
 - [Как повернуть изображение на определённый угол с помощью Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

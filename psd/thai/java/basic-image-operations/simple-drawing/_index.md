@@ -37,10 +37,6 @@ url: /th/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมผืนผ้าใน PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -190,19 +186,17 @@ A4: คุณสามารถซื้อไลเซนส์ได้จา�
 **Q5: มีไลเซนส์ชั่วคราวสำหรับ Aspose.PSD สำหรับ Java หรือไม่?**  
 A5: ใช่, คุณสามารถรับไลเซนส์ชั่วคราวได้จาก [ที่นี่](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อยเพิ่มเติม
+**Q6: ฉันสามารถวาดรูปร่างอื่นนอกจากสี่เหลี่ยมได้หรือไม่?**  
+A6: ได้, คลาส `Graphics` ยังรองรับการวาดวงรี, เส้น, และเส้นทางกำหนดเองผ่านเมธอด `drawPath`.
 
-**Q: ฉันสามารถวาดรูปร่างอื่นนอกจากสี่เหลี่ยมได้หรือไม่?**  
-A: ได้, คลาส `Graphics` ยังรองรับการวาดวงรี, เส้น, และเส้นทางกำหนดเองผ่านเมธอด `drawPath`.
+**Q7: Aspose.PSD รองรับความโปร่งใสในรูปที่วาดหรือไม่?**  
+A7: แน่นอน; คุณสามารถใช้ `SolidBrush` กับสี ARGB เพื่อรวมความโปร่งใสของอัลฟ่า ทำให้สามารถสร้างโอเวอร์เลย์กึ่งโปร่งใสได้.
 
-**Q: Aspose.PSD รองรับความโปร่งใสในรูปที่วาดหรือไม่?**  
-A: แน่นอน; คุณสามารถใช้ `SolidBrush` กับสี ARGB เพื่อรวมความโปร่งใสของอัลฟ่า ทำให้สามารถสร้างโอเวอร์เลย์กึ่งโปร่งใสได้.
+**Q8: สามารถแก้ไขความทึบของเลเยอร์ได้หรือไม่?**  
+A8: ได้, แต่ละอ็อบเจ็กต์ `Layer` มีเมธอด `setOpacity` ที่รับค่าตั้งแต่ 0 ถึง 255 เพื่อควบคุมความโปร่งใสของเลเยอร์อย่างละเอียด.
 
-**Q: สามารถแก้ไขความทึบของเลเยอร์ได้หรือไม่?**  
-A: ได้, แต่ละอ็อบเจ็กต์ `Layer` มีเมธอด `setOpacity` ที่รับค่าตั้งแต่ 0 ถึง 255 เพื่อควบคุมความโปร่งใสของเลเยอร์อย่างละเอียด.
-
-**Q: ฉันจะโหลดไฟล์ PSD ที่มีอยู่แทนการสร้างใหม่ได้อย่างไร?**  
-A: ใช้ `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` ก่อนทำการจัดการเลเยอร์ ภาพที่โหลดจะคงเลเยอร์และมาสก์เดิมทั้งหมด.
+**Q9: ฉันจะโหลดไฟล์ PSD ที่มีอยู่แทนการสร้างใหม่ได้อย่างไร?**  
+A9: ใช้ `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` ก่อนทำการจัดการเลเยอร์ ภาพที่โหลดจะคงเลเยอร์และมาสก์เดิมทั้งหมด.
 
 ## สรุป
 
@@ -214,18 +208,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดรูปทรง Java – การดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [ตัดภาพด้วยสี่เหลี่ยมใน Aspose.PSD สำหรับ Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

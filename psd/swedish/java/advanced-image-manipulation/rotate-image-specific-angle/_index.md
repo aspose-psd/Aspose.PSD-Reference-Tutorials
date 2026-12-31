@@ -75,10 +75,6 @@ url: /sv/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man roterar en bild på en specifik vinkel med Aspose.PSD för Java
 
 Om du behöver **how to rotate image** programatiskt i en Java‑applikation erbjuder Aspose.PSD för Java ett rent, högpresterande API som tar hand om det tunga arbetet. Oavsett om du bygger en foto‑redigerare, genererar miniatyrbilder eller förbereder resurser för en webbtjänst, är rotation av en bild med exakt gradtal ett vanligt krav. I den här handledningen går vi igenom hela processen – från att ladda en PSD‑fil till att spara det roterade resultatet – samtidigt som vi lyfter fram bästa praxis såsom cachning och bakgrundshantering.
@@ -216,8 +212,6 @@ A: Ja, besök [Aspose.PSD‑forumet](https://forum.aspose.com/c/psd/34) för att
 **Testad med:** Aspose.PSD for Java 24.11 (senaste vid skrivande tidpunkt)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -227,8 +221,3 @@ image.save(destName, new JpegOptions());
 - [Högkvalitativ bildskalning med bikubisk resampler i Aspose.PSD för Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Ändra storlek på bild Java – Använda Resize Type‑enumeration i Aspose.PSD för Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Suddig bild Java med Aspose.PSD – Lägg till suddeffekt](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

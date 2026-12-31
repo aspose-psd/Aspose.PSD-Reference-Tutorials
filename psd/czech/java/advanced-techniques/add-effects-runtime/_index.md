@@ -70,10 +70,6 @@ url: /cs/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obrázky v Javě – Přidání efektů za běhu s Aspose.PSD
 
 ## Úvod
@@ -197,9 +193,3 @@ A: Ano, můžete prozkoumat bezplatnou zkušební verzi [zde](https://releases.a
 - [Jak aplikovat gradientové efekty v Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Přidat efekty vzorového překryvu v Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Jak přidat vnitřní stín v PSD Java – Pokročilé efekty vrstev](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

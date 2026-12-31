@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justering av skuggeffektopacitet i Aspose.PSD för .NET
 
 ## Introduktion
@@ -111,9 +107,3 @@ S4: Ja, Aspose.PSD för .NET är kompatibel med både .NET Framework och .NET Co
 ### F5: Var kan jag hitta communitysupport för Aspose.PSD för .NET?
 
  A5: Besök[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34) för samhällsstöd och diskussioner.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

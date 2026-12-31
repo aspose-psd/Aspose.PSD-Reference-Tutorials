@@ -74,10 +74,6 @@ url: /nl/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Java graphics draw arc in Java
 
 ## Introductie
@@ -189,10 +185,3 @@ A: Ja, hij kan bestanden tot 2 GB verwerken en bogen renderen zonder het volle
 - [Teken en sla een rechthoek op in een PSD met Aspose.PSD voor Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Afbeelding schalen met Aspose.PSD voor Java – Vormen tekenen & basis afbeelding bewerkingen](/psd/java/basic-image-operations/)
 - [Hoe de lijnkleur wijzigen in Java met Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

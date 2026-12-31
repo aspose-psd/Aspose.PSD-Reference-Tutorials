@@ -10,14 +10,6 @@ url: /cs/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řízení přerozdělování mezipaměti v souborech PSD
 
 ## Úvod
@@ -178,13 +170,6 @@ A: Nepouvolnění objektů může vést k únikům paměti, což způsobí, že 
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-03-13  
+**Testováno s:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

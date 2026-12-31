@@ -40,10 +40,6 @@ url: /vi/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách hợp nhất hình ảnh – Chỉnh sửa hình ảnh
 
 ## Giới thiệu
@@ -142,15 +138,8 @@ Tìm hiểu chi tiết về [mở rộng và cắt hình ảnh](./expand-and-cro
 **Kiểm tra với:** Aspose.PSD for Java 24.12  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách áp dụng hiệu ứng phủ màu trong Aspose.PSD cho Java](/psd/java/image-editing/color-overlay-effect/)
 - [Cắt hình ảnh bằng hình chữ nhật trong Aspose.PSD cho Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Tạo siêu dữ liệu XMP với Aspose.PSD cho Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

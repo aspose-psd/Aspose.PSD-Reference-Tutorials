@@ -35,10 +35,6 @@ url: /fr/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flux Java Thread‑Safe – Synchroniser la Racine avec Aspose.PSD
 
 ## Introduction
@@ -165,15 +161,8 @@ A5 : Pour obtenir une licence temporaire, visitez [ici](https://purchase.aspos
 **Testé avec :** Aspose.PSD for Java (latest release)  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Chargement d’images depuis un flux avec Aspose.PSD pour Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Enregistrement d’images vers un flux avec Aspose.PSD pour Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Création d’image à l’aide d’un flux dans Aspose.PSD pour Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

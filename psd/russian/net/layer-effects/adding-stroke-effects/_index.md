@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление эффектов обводки к слоям в Aspose.PSD для .NET
 
 ## Введение
@@ -115,9 +111,3 @@ colorFillSettings.Color = Color.Green;
 ### В5: Могу ли я использовать пробную версию перед покупкой Aspose.PSD?
 
  А5: Конечно! Возьмите[бесплатная пробная версия](https://releases.aspose.com/) чтобы изучить возможности Aspose.PSD перед покупкой.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

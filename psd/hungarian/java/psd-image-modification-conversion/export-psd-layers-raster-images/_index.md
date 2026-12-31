@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD rétegek exportálása PNG-be Java-val
 
 ## Bevezetés
@@ -121,13 +117,6 @@ Segítséget és támogatást kérhetsz az Aspose közösségétől. Látogasd m
 
 ### Hol vásárolhatok licencet az Aspose.PSD-hez?
 Könnyen megvásárolhatod az Aspose.PSD licencét a vásárlási oldalukon [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

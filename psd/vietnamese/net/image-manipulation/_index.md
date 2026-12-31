@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác hình ảnh
 
 ## Giới thiệu
@@ -120,9 +116,3 @@ Khám phá sức mạnh của Hiệu ứng ánh sáng bên ngoài trong Aspose.P
 Nắm vững nghệ thuật kết xuất Hiệu ứng lớp phủ chuyển màu trong Aspose.PSD cho .NET. Nâng cao kỹ năng thiết kế đồ họa của bạn với hướng dẫn từng bước này.
 ### [Hỗ trợ hiệu ứng lớp phủ chuyển màu trong Aspose.PSD cho .NET](./supporting-gradient-overlay-effect/)
 Nâng cao đồ họa trong .NET với Aspose.PSD. Hướng dẫn này hướng dẫn bạn cách hỗ trợ Hiệu ứng lớp phủ chuyển màu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /zh-hant/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線程安全的 Java 串流 – 與 Aspose.PSD 同步根
 
 ## 介紹
@@ -166,15 +162,8 @@ A5：請前往 [here](https://purchase.aspose.com/temporary-license/) 取得臨�
 **測試環境：** Aspose.PSD for Java（最新發行版）  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PSD for Java 從串流載入影像](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [使用 Aspose.PSD for Java 將影像儲存至串流](/psd/java/advanced-techniques/save-images-to-stream/)
 - [使用 Aspose.PSD for Java 透過串流建立影像](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

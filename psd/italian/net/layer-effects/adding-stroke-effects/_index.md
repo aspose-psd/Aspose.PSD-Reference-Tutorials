@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di effetti tratto ai livelli in Aspose.PSD per .NET
 
 ## Introduzione
@@ -115,9 +111,3 @@ R4: Sì, puoi scorrere più file PSD e applicare l'effetto tratto utilizzando un
 ### Q5: Posso utilizzare la versione di prova prima di acquistare Aspose.PSD?
 
  A5: Certamente! Prendi il[prova gratuita](https://releases.aspose.com/) per esplorare le capacità di Aspose.PSD prima di effettuare un acquisto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

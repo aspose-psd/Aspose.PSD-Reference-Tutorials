@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Yazı Tipi Önbelleğini Zorlama
 
 ## giriiş
@@ -101,9 +97,3 @@ C1: Evet, Aspose.PSD for .NET, çeşitli PSD dosya sürümlerini destekleyerek k
 ### S5: Aspose.PSD for .NET'i doğrudan satın alabilir miyim?
 
  Cevap5: Evet, Aspose.PSD for .NET'i şu adresten satın alabilirsiniz:[satın alma sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

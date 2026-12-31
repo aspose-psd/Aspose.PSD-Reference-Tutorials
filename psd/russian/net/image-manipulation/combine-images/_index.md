@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение изображений в Aspose.PSD для .NET
 
 ## Введение
@@ -113,9 +109,3 @@ image.Save();
 ### В5: Могу ли я получить временную лицензию на Aspose.PSD?
 
 О5: Да, вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

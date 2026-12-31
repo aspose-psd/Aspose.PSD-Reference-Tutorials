@@ -35,10 +35,6 @@ url: /nl/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PSD-afbeelding Java door pad in te stellen met Aspose.PSD
 
 ## Introductie
@@ -151,8 +147,6 @@ image.save();
 
 De `Source`‑eigenschap vertelt Aspose.PSD of het uitvoerbestand een tijdelijke werkruimte is of een eindproduct. Door `false` door te geven voor de `isTemporary`‑vlag, zorg je ervoor dat het bestand permanent wordt weggeschreven naar de opgegeven locatie, waardoor het direct beschikbaar is voor andere processen.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Stap 4: Bron‑eigenschap instellen
 
 Definieer de bron‑eigenschap voor de PsdOptions‑instantie, specificeer het uitvoerbestand en of het tijdelijk is.
@@ -161,13 +155,9 @@ Definieer de bron‑eigenschap voor de PsdOptions‑instantie, specificeer het u
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Hoe maak ik de PSD‑afbeelding met specifieke afmetingen?
 
 `Image.create` genereert een nieuw leeg canvas met de door jou opgegeven afmetingen, waarbij de opties die in `PsdOptions` zijn geconfigureerd worden toegepast. Deze methode retourneert een `Image`‑object dat je verder kunt manipuleren, lagen aan kunt toevoegen, of direct kunt opslaan zodra het canvas klaar is.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Stap 5: Afbeelding maken
 
@@ -177,13 +167,9 @@ Maak een instantie van Image en roep de Create‑methode aan door het PsdOptions
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Hoe kan ik het gegenereerde PSD‑bestand opslaan op schijf?
 
 Door de `save`‑methode op de `Image`‑instantie aan te roepen, wordt de afbeeldingsdata weggeschreven naar het eerder gedefinieerde pad. De methode respecteert de compressie‑instellingen en zorgt ervoor dat het bestand correct wordt gesloten, waardoor het direct klaar is voor gebruik of distributie.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Stap 6: Afbeelding opslaan
 
@@ -222,19 +208,12 @@ We hebben elke stap behandeld die nodig is om **create psd image java** te maken
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [Afbeelding maken met Stream in Aspose.PSD voor Java](/psd/java/image-editing/create-image-using-stream/)
 - [Eenvoudig schalen met Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Bevestig afbeeldings‑transparantie Java met Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

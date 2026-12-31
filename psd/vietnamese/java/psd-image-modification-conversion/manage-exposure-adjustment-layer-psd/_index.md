@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý lớp điều chỉnh phơi sáng trong PSD bằng Java
 
 ## Giới thiệu
@@ -138,13 +134,6 @@ A: Có, bạn có thể tìm các dự án mẫu và tài liệu trên [Aspose.P
 
 ---
 
-**Last Updated:** 2026-03-28  
+**Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.PSD for Java 24.12 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keverési módok használata az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -108,9 +104,3 @@ A4: Abszolút! A keverési módok más Aspose.PSD funkciókkal kombinálhatók a
 ### 5. kérdés: Létezik közösségi fórum az Aspose.PSD támogatására?
 
  5. válasz: Igen, támogatást találhat, és kapcsolatba léphet más felhasználókkal a webhelyen[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

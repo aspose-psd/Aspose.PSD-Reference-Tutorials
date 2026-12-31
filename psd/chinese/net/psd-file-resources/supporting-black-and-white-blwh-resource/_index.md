@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中支持黑白资源
 
 ## 介绍
@@ -95,9 +91,3 @@ A2：当然可以！Aspose.PSD 允许您堆叠多个调整层，从而实现复�
 ### 问题 5：是否有任何样本图像可用于测试黑白调整？
 
 A5：是的，您可以在 Aspose.PSD 文档中找到示例图像。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

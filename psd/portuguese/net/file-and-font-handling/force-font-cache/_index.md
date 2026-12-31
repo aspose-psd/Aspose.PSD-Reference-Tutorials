@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forçando cache de fontes em Aspose.PSD para .NET
 
 ## Introdução
@@ -101,9 +97,3 @@ A1: Sim, Aspose.PSD for .NET suporta várias versões de arquivos PSD, fornecend
 ### Q5: Posso comprar Aspose.PSD para .NET diretamente?
 
  A5: Sim, você pode comprar Aspose.PSD para .NET através do[página de compra](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

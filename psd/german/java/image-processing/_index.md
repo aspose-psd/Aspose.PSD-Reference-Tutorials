@@ -52,10 +52,6 @@ url: /de/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle Binärbild mit Aspose.PSD für Java
 
 ## Schnelle Antworten
@@ -143,10 +139,3 @@ A: Die Bibliothek unterstützt Java 8 bis Java 21, einschließlich aller LTS
 - [Java Bildverarbeitungs‑Tutorial – Gaussian‑ & Wiener‑Filter](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Schritt‑für‑Schritt‑Filter – Motion‑Wiener‑Filter mit Aspose.PSD für Java anwenden](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Schritt‑für‑Schritt‑Filter – Median‑ & Wiener‑Filter (Java) anwenden](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

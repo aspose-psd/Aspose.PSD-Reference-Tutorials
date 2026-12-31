@@ -9,10 +9,6 @@ url: /ja/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでChannel Mixer Adjustment Layerを使用してPSDをPNGとして保存する方法
 
 ## はじめに
@@ -181,10 +177,3 @@ A: はい。評価には一時ライセンスで構いませんが、商用展�
 **最終更新日：** 2026-03-31  
 **テスト環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

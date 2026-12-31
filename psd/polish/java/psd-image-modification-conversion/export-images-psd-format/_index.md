@@ -10,10 +10,6 @@ url: /pl/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać obraz jako PSD w Javie przy użyciu Aspose.PSD
 
 ## Jak zapisać obraz jako PSD w Javie
@@ -172,10 +168,3 @@ Teraz wiesz, jak **zapisać obraz jako PSD** w Javie, jak **ustawić tryb kolor�
 **Ostatnia aktualizacja:** 2026-03-23  
 **Testowano z:** Aspose.PSD for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

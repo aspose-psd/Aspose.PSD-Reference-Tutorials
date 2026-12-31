@@ -38,10 +38,6 @@ url: /cs/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit obdélník v PSD pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak kreslit tvary v Java – Základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Jednoduché změny velikosti s Aspose.PSD – Knihovna pro manipulaci s obrázky v Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Oříznout obrázek obdélníkem v Aspose.PSD pro Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

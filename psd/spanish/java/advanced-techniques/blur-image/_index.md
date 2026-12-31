@@ -72,10 +72,6 @@ url: /es/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen Borrosa Java con Aspose.PSD – Añadir Efecto de Desenfoque
 
 ## Introducción
@@ -209,11 +205,3 @@ Aspose.PSD for Java hace que las tareas de **blur image java** sean sencillas. Y
 - [Convertir PSD a GIF - Aplicar filtros Gaussian y Wiener para imágenes en color con Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Filtro Paso a Paso - Aplicar filtros Motion Wiener usando Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Cómo aplicar efectos de degradado en Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

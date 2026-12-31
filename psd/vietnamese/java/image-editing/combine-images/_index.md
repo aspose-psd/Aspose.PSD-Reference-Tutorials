@@ -61,10 +61,6 @@ url: /vi/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp Hình ảnh Java – Tạo tệp PSD bằng cách ghép ảnh với Aspose.PSD
 
 ## Giới thiệu
@@ -190,22 +186,15 @@ A: Tham khảo [diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) đ�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.PSD 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Tạo hình ảnh bằng cách đặt đường dẫn trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [Tạo hình ảnh bằng Stream trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-using-stream/)
 - [Thay đổi kích thước ảnh Java - Sử dụng Enumeration Resize Type trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

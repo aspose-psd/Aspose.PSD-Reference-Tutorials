@@ -40,8 +40,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -68,10 +67,6 @@ title: تطبيق otsu threshold Java باستخدام Aspose.PSD
 url: /ar/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تطبيق عتبة أوتسو في جافا باستخدام Aspose.PSD
 
@@ -156,8 +151,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## المشكلات الشائعة والحلول
 
 - **Memory‑out‑of‑bounds errors** – تأكد من استدعاء `cache()` على الطبقات الكبيرة قبل المعالجة؛ هذا يجبر Aspose.PSD على استخدام نهج البث.  
@@ -196,7 +189,3 @@ Aspose.PSD للغة Java هي مكتبة تجارية، ولكن يمكنك اس
 - [تحويل صورة إلى تدرج رمادي باستخدام Aspose.PSD للغة Java](/psd/java/advanced-techniques/grayscale-image/)
 - [دروس معالجة الصور في Java - تعديل سطوع الصورة باستخدام Aspose.PSD للغة Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [كيفية تعديل جاما في معالجة الصور بـ Java باستخدام Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

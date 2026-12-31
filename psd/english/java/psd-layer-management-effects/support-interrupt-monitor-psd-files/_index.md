@@ -7,10 +7,6 @@ weight: 24
 url: /java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Support for Interrupt Monitor in PSD Files - Java
 
 ## Introduction
@@ -133,10 +129,3 @@ Absolutely! You can adjust the timeout value in the `Thread.sleep()` call to sui
 ### Are there any performance implications of using the Interrupt Monitor?
 
 The performance overhead of using the Interrupt Monitor is generally minimal. However, the frequency of interrupt checks within the `SaveImageWorker` can impact performance. It's essential to strike a balance between responsiveness and efficiency.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

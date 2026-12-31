@@ -10,12 +10,6 @@ url: /vi/java/optimizing-png-files/
 weight: 20
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén Tệp PNG bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -117,10 +111,3 @@ A: Có, cần có giấy phép Aspose.PSD hợp lệ cho các triển khai thư�
 **Cập nhật lần cuối:** 2026-03-15  
 **Được kiểm tra với:** Aspose.PSD 2026.1 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

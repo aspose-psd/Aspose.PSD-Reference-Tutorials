@@ -14,10 +14,6 @@ url: /nl/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markeer bladkleur in PSD‑bestanden met Aspose.PSD Java
 
 ## Inleiding
@@ -145,13 +141,6 @@ A: Koop een licentie via de [Aspose-website](https://purchase.aspose.com/buy). A
 **Q: Kan ik meerdere lagen tegelijk highlighten in een PSD‑bestand?**  
 A: Zeker. Loop door `im.getLayers()` en roep `setSheetColorHighlight()` aan voor elke laag indien nodig.
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-04-03  
+**Getest met:** Aspose.PSD 24.11 for Java  
+**Auteur:** Aspose  

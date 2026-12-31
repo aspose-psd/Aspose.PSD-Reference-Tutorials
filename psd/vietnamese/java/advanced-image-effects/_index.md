@@ -67,10 +67,6 @@ url: /vi/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo gradient fill java với Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -205,11 +201,3 @@ Trả lời: Aspose.PSD hỗ trợ xuất ra PNG, JPEG, BMP, GIF và TIFF, cho p
 - [Tạo Gradient Fill PSD với Java sử dụng Aspose.PSD – Thêm Layer Gradient Fill](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Cách Thêm Fill: Thêm Layer Color Fill vào Tệp PSD bằng Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Cách Thêm Shadow trong PSD bằng Java – Hiệu ứng Layer Nâng cao](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

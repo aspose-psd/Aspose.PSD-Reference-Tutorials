@@ -10,10 +10,6 @@ url: /sv/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till diagonal vattenstämpel – modifiera och konvertera PSD‑bilder
 
 ## Introduction
@@ -147,13 +143,6 @@ A: Alla senaste releaser (2023‑2025) stödjer Java 8+, inklusive Java 11, 
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-03-02  
+**Testad med:** Aspose.PSD 24.11 for Java  
+**Författare:** Aspose

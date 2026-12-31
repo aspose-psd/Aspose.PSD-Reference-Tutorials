@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中添加纯色描边层
 
 ## 介绍
@@ -136,9 +132,3 @@ A2：当然可以！Aspose.PSD for .NET 是一个商业产品，您可以通过�
 ### Q5：如何获得 Aspose.PSD for .NET 的支持？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)寻求帮助并与社区建立联系。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

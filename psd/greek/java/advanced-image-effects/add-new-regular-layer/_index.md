@@ -78,10 +78,6 @@ url: /el/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε PSD σε PNG και να προσθέσετε ένα στρώμα με Aspose.PSD για Java
 
 Σε αυτό το **Aspose.PSD tutorial** θα μάθετε **πώς να μετατρέψετε PSD σε PNG** ενώ ταυτόχρονα **προσθέτετε ένα νέο κανονικό στρώμα** στο ίδιο αρχείο, χρησιμοποιώντας μια **προσωρινή άδεια Aspose**. Είτε δημιουργείτε μικρογραφίες για το web, προετοιμάζετε πόρους για μια γραμμή παραγωγής σχεδίου, είτε πειραματίζεστε με **επεξεργασία εικόνας PSD**, αυτός ο οδηγός σας καθοδηγεί βήμα-βήμα—from τη φόρτωση του αρχικού αρχείου μέχρι την αποθήκευση τόσο του ενημερωμένου PSD όσο και ενός αντιγράφου PNG—ώστε να ξεκινήσετε αμέσως να εργάζεστε με στρώματα PSD.
@@ -224,8 +220,6 @@ im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 **Ε: Υπάρχουν φόρουμ κοινότητας για υποστήριξη του Aspose.PSD;**  
 Α: Ναι, συμμετέχετε στις συζητήσεις στο φόρουμ κοινότητας Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Πρόσθετες συχνές ερωτήσεις
-
 **Ε: Διατηρεί η μετατροπή PSD σε PNG τη διαφάνεια;**  
 Α: Ναι, η εξαγωγή PNG διατηρεί τη διαφάνεια από οποιαδήποτε ορατό στρώμα, παράγοντας μια πλήρως συνδυασμένη εικόνα με κανάλι άλφα όταν είναι απαραίτητο.
 
@@ -250,10 +244,3 @@ im.save(exportPathPng, new PngOptions());       // Export PSD to PNG
 - [Export PSD to PNG with Layer Effects using Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Export PSD to PNG & Merge Layers using Aspose.PSD for Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

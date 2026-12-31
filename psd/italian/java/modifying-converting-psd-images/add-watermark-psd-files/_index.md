@@ -10,10 +10,6 @@ url: /it/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi Watermark ai File PSD con Aspose.PSD per Java
 
 ## Introduzione
@@ -157,10 +153,3 @@ Ora sai come **creare watermark immagine** in un file PSD usando Aspose.PSD per 
 **Ultimo aggiornamento:** 2026-03-07  
 **Testato con:** Aspose.PSD per Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

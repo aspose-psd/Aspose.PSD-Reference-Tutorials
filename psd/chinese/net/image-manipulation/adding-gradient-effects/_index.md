@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中为图像添加渐变效果
 
 ## 介绍
@@ -154,9 +150,3 @@ A3：是的，您可以通过下载免费试用版来探索 Aspose.PSD for .NET 
 ### Q5: 我可以在哪里购买 Aspose.PSD for .NET？
 
 A5：您可以从[Aspose.PSD for .NET 购买页面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

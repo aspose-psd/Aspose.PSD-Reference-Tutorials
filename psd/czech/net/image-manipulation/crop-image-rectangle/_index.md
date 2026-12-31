@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oříznutí obrázků podle obdélníku v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -116,9 +112,3 @@ A3: Aspose.PSD for .NET je navržen pro zpracování obrázků různých velikos
 ### Q5: Kde najdu další podporu nebo pomoc?
 
  A5: Navštivte[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34)spojit se s komunitou a hledat podporu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

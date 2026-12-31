@@ -16,10 +16,6 @@ url: /tr/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dışa Aktarın & Katmanları Aspose.PSD for Java ile Birleştirin
 
 ## Giriş
@@ -128,10 +124,3 @@ psdImage.save(dataDir + "MergePSDlayers_output.png", jpgOptions);
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

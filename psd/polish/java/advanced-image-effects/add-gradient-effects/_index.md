@@ -89,10 +89,6 @@ url: /pl/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć efekty radialnego gradientu w Javie przy użyciu Aspose.PSD
 
 ## Wprowadzenie
@@ -248,21 +244,19 @@ Gradienty radialne dodają głębi i uwagi projektom, sprawiając, że elementy 
 **Q:** Gdzie mogę kupić licencję na Aspose.PSD for Java?  
 **A:** Odwiedź [stronę zakupu](https://purchase.aspose.com/buy) po informacje o licencjonowaniu.
 
-## Dodatkowe FAQ
-
-**Q:** Czy mogę programowo zmienić kierunek gradientu?  
+**Q: Czy mogę programowo zmienić kierunek gradientu?**  
 **A:** Tak. Użyj metody `GradientOverlayEffect.setAngle(float angle)`, aby ustawić kąt gradientu w stopniach. Dla gradientów radialnych kąt jest ignorowany, ale metoda musi być wywołana.
 
-**Q:** Czy Aspose.PSD obsługuje gradienty radialne?  
+**Q: Czy Aspose.PSD obsługuje gradienty radialne?**  
 **A:** Zdecydowanie. Ustaw styl gradientu na `GradientStyle.Radial` poprzez właściwości `GradientOverlayEffect`.
 
-**Q:** Czy nakładki gradientu są zachowywane przy konwersji PSD do innych formatów (np. PNG)?  
+**Q: Czy nakładki gradientu są zachowywane przy konwersji PSD do innych formatów (np. PNG)?**  
 **A:** Gdy rasteryzujesz PSD (np. zapisując jako PNG), wizualny rezultat nakładki gradientu jest zachowany, ale sam efekt staje się częścią danych pikseli.
 
-**Q:** Jak usunąć nakładkę gradientu z warstwy?  
+**Q: Jak usunąć nakładkę gradientu z warstwy?**  
 **A:** Pobierz `BlendingOptions` warstwy, znajdź `GradientOverlayEffect` w kolekcji `Effects` i usuń go przy pomocy `remove(effect)`.
 
-**Q:** Czy można animować zmiany gradientu?  
+**Q: Czy można animować zmiany gradientu?**  
 **A:** Chociaż Aspose.PSD nie obsługuje animacji bezpośrednio, możesz wygenerować sekwencję plików PSD z różnymi parametrami gradientu, a następnie połączyć je w wideo lub GIF przy użyciu innej biblioteki.
 
 ## Podsumowanie
@@ -271,7 +265,7 @@ Gratulacje! Nauczyłeś się **tworzyć efekty radialnego gradientu w Javie** w 
 
 ---
 
-**Last Updated:** 2026-10-18  
+**Ostatnia aktualizacja:** 2026-10-18  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 
@@ -312,9 +306,3 @@ Aspose.PSD obsługuje **50+** formatów wejścia i wyjścia — w tym PSD, PSB, 
 - [Utwórz wypełnienie gradientem PSD w Javie przy użyciu Aspose.PSD – Dodaj warstwę wypełnienia gradientem](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Dodaj efekty z Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Zastosuj nakładkę kolorystyczną i ustaw przezroczystość w Javie z Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

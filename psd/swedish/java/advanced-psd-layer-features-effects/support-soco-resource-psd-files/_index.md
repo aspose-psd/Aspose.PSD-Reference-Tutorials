@@ -76,10 +76,6 @@ url: /sv/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar soco-resurs java och ändrar solid färg
 
 ## Introduktion
@@ -250,11 +246,3 @@ A: `finally`‑blocket med `im.dispose()` säkerställer att alla native‑resur
 - [Lägg till IOPA‑resurs till PSD‑filer med Aspose PSD för Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Stöd Clbl‑resurs i PSD‑filer med Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Stöd Infx‑resurs i PSD‑filer med Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

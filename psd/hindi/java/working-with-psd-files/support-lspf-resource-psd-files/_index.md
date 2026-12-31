@@ -7,10 +7,6 @@ weight: 14
 url: /hi/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PSD फ़ाइलों में Lspf संसाधन का समर्थन करें
 
 ## परिचय
@@ -188,9 +184,3 @@ PSD फ़ाइल में LspfResource, समग्र, स्थिति 
 
 ### क्या मैं फ़ाइल को सहेजने के बाद LspfResource में किए गए परिवर्तनों को पूर्ववत कर सकता हूँ?  
 एक बार फ़ाइल सहेजे जाने के बाद, परिवर्तनों को सीधे पूर्ववत करना संभव नहीं है। हालाँकि, आप मूल फ़ाइल को पुनः लोड कर सकते हैं और आवश्यकतानुसार परिवर्तनों को पुनः लागू कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

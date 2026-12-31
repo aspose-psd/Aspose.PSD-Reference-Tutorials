@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Admite el efecto de superposición de degradado en Aspose.PSD para .NET
 
 ## Introducción
@@ -139,9 +135,3 @@ R2: Sí, puedes aplicar varios efectos, incluida la Superposición de degradado,
 ### P5: ¿Cómo puedo obtener soporte para Aspose.PSD?
 
  A5: Visita el[Foro Aspose.PSD](https://forum.aspose.com/c/psd/34) para el apoyo de la comunidad.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

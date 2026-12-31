@@ -10,10 +10,6 @@ url: /fr/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSB en PSD en Java
 
 ## Introduction
@@ -91,25 +87,17 @@ Oui, Aspose.PSD pour Java peut être intégré de manière transparente tant dan
 ### Où puis‑je trouver un support ou une assistance supplémentaire pour Aspose.PSD pour Java ?
 Pour plus d’assistance, visitez le [forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
 
-## Questions fréquemment posées
-**Q : Qu’est‑ce qui différencie une bibliothèque de conversion d’images java d’une API d’image générique ?**  
-R : Une bibliothèque spécialisée comme Aspose.PSD comprend les structures spécifiques à Photoshop (calques, canaux, masques) et peut les préserver lors de la conversion, ce que les API génériques ne peuvent souvent pas faire.
+### Qu’est‑ce qui différencie une bibliothèque de conversion d’images java d’une API d’image générique ?
+Une bibliothèque spécialisée comme Aspose.PSD comprend les structures spécifiques à Photoshop (calques, canaux, masques) et peut les préserver lors de la conversion, ce que les API génériques ne peuvent souvent pas faire.
 
-**Q : Existe‑t‑il une limite de taille pour les fichiers PSB que je peux convertir ?**  
-R : La bibliothèque prend en charge les gros fichiers PSB (jusqu’à 2 Go). La consommation de mémoire dépend de la taille du tas JVM, il faut donc allouer suffisamment de mémoire pour les fichiers très volumineux.
+### Existe‑t‑il une limite de taille pour les fichiers PSB que je peux convertir ?
+La bibliothèque prend en charge les gros fichiers PSB (jusqu’à 2 Go). La consommation de mémoire dépend de la taille du tas JVM, il faut donc allouer suffisamment de mémoire pour les fichiers très volumineux.
 
-**Q : Comment gérer les fichiers PSB protégés par mot de passe ?**  
-R : Chargez le fichier avec `Image.load(path, new LoadOptions(password))` pour fournir le mot de passe requis avant la conversion.
+### Comment gérer les fichiers PSB protégés par mot de passe ?
+Chargez le fichier avec `Image.load(path, new LoadOptions(password))` pour fournir le mot de passe requis avant la conversion.
 
 ---
 
 **Dernière mise à jour :** 2026-03-02  
 **Testé avec :** Aspose.PSD pour Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

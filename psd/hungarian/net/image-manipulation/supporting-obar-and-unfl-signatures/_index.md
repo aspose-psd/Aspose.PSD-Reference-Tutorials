@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/image-manipulation/supporting-obar-and-unfl-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ObAr és UnFl aláírások támogatása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -125,9 +121,3 @@ Gratulálok! Sikeresen megvalósította az ObAr és UnFl aláírások támogatá
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD-t .NET-hez?
 
  V5: Megvásárolhatja az Aspose.PSD-t[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

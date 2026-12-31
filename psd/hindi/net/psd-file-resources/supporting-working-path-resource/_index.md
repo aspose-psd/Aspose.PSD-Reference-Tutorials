@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में कार्य पथ संसाधन का समर्थन करना
 
 ## परिचय
@@ -94,9 +90,3 @@ using (var psdImage = (PsdImage)Image.Load(outputFile))
 ### प्रश्न 5: क्या आपको अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: अस्थायी लाइसेंस प्राप्त करें[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

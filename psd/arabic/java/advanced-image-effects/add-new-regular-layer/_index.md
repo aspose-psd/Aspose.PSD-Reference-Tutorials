@@ -74,10 +74,6 @@ url: /ar/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PSD إلى PNG وإضافة طبقة باستخدام Aspose.PSD للـ Java
 
 في هذا **دروس Aspose.PSD** ستتعلم **كيفية تحويل PSD إلى PNG** مع **إضافة طبقة عادية جديدة** إلى نفس الملف، كل ذلك باستخدام **رخصة Aspose المؤقتة**. سواءً كنت تبني صورًا مصغرة للويب، أو تُعد أصولًا لسلسلة تصميم، أو تُجرب **معالجة صور PSD**، فإن هذا الدليل يرافقك في كل خطوة—من تحميل الملف المصدر إلى حفظ كل من ملف PSD المحدث ونسخة PNG—حتى تتمكن من البدء في العمل مع طبقات PSD فورًا.
@@ -246,10 +242,3 @@ Aspose.PSD يدعم **أكثر من 30 تنسيق صورة** ويمكنه معا
 - [تصدير PSD إلى PNG مع تأثيرات الطبقة باستخدام Aspose.PSD للـ Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [تصدير PSD إلى PNG ودمج الطبقات باستخدام Aspose.PSD للـ Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [تصدير مجموعة طبقات PSD إلى صورة باستخدام Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

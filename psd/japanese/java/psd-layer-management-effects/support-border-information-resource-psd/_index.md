@@ -7,10 +7,6 @@ weight: 23
 url: /ja/java/psd-layer-management-effects/support-border-information-resource-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD での境界情報リソースのサポート - Java
 
 ## 導入
@@ -142,9 +138,3 @@ Aspose.PSD はパフォーマンスが最適化されていますが、大きな
 ### さらに詳しい情報やサポートはどこで入手できますか?
 
 Aspose.PSD for Java ドキュメントは、API とその機能に関する詳細な情報を提供する優れたリソースです。また、Aspose フォーラムにアクセスしてサポートを受けたり、他の開発者と交流したりすることもできます。 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

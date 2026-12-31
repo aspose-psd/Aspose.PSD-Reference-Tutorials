@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में PSD छवि समयरेखा संपत्ति
 
 ## परिचय
@@ -91,9 +87,3 @@ A1: हां, .NET के लिए Aspose.PSD विभिन्न .NET फ�
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD हेतु विस्तृत दस्तावेज़ कहां पा सकता हूं?
 
  A5: विस्तृत दस्तावेज़ देखें[यहाँ](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

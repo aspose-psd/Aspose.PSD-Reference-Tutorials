@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Điều chỉnh Gamma trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -107,9 +103,3 @@ Chúc mừng! Bạn đã triển khai thành công Điều chỉnh Gamma bằng 
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời không?
 
  A5: Nếu được yêu cầu, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

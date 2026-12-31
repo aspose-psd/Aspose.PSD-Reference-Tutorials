@@ -64,10 +64,6 @@ url: /zh-hant/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 在 Java 中建立漸層描邊
 
 ## 介紹
@@ -95,7 +91,6 @@ Aspose.PSD for Java 提供 **完整的 PSD 支援**，涵蓋超過 100 項功能
 ## 匯入套件
 `import` 陳述式會將必要的類別帶入作用域。  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -112,14 +107,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 現在讓我們把流程拆解成清晰的步驟。
 
 ## 步驟 1：載入 PSD 檔案
 載入來源檔案是第一步；必須啟用效果資源，以便取得可編輯的描邊資訊。**PsdLoadOptions** 可設定 PSD 檔案的載入方式，讓您啟用或停用特定資源。  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -128,21 +121,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## 步驟 2：存取描邊效果
 **StrokeEffect** 代表套用於圖層的輪廓樣式，包括寬度、顏色與漸層填充。  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## 步驟 3：驗證描邊效果屬性
 在修改任何內容之前，先讀取現有屬性是良好做法。這能讓您了解目前的設定，避免不小心覆寫重要設定。**GradientFillSettings** 保存描邊效果的漸層填充配置。  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -158,12 +147,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## 步驟 4：修改漸層填充設定
 `GradientFill` 定義顏色在描邊上的過渡方式。您可以變更其類型（線性、徑向）、角度與混合模式，然後指派新的顏色與透明度點。  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -176,12 +163,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## 步驟 5：新增與修改顏色與透明度點
 漸層由一系列顏色停點與不透明度停點組成。**GradientColorPoint** 定義漸層中的顏色停點，指定其顏色與位置。**GradientTransparencyPoint** 定義漸層中的不透明度停點，指定其不透明度與位置。新增或調整這些點即可塑造描邊的視覺流向。  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -198,21 +183,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## 步驟 6：儲存已修改的 PSD 檔案
 完成所有調整後，將更新後的文件寫回磁碟。Aspose.PSD 會自動保留其他所有圖層與資源。  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## 步驟 7：驗證修改結果
 重新載入已儲存的檔案，並斷言描邊的漸層屬性與您設定的值相符。此驗證步驟對自動化流程至關重要。**Assert** 提供簡易的測試斷言，用於執行期間驗證條件。  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -251,7 +232,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## 常見問題與除錯技巧
 - **Missing license error** – 若看到授權例外，請再次確認在任何 API 呼叫之前已正確載入暫時授權檔案。  
@@ -280,19 +260,12 @@ A: 完整文件可於 [Aspose.PSD Java API reference](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.PSD 於 Java 建立漸層填充 PSD – 新增漸層填充圖層](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [在 Aspose.PSD for Java 中建立徑向漸層效果](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [使用 Aspose.PSD 於 Java 變更描邊顏色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

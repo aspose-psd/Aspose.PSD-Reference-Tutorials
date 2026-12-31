@@ -76,10 +76,6 @@ url: /ko/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 이미지에 사각형 그리기
 
 ## 소개
@@ -211,11 +207,3 @@ A: 예, PNG, JPEG, TIFF, GIF 및 30가지 이상의 추가 형식을 가져오�
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Aspose.PSD for Java로 사각형으로 이미지 자르기](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

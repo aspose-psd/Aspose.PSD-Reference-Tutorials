@@ -88,10 +88,6 @@ url: /hu/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi minta létrehozása PSD-ben az Aspose.PSD for Java-val
 
 Ha **minta‑átfedést** szeretne hozzáadni Photoshop (PSD) fájlokhoz egy Java alkalmazásból, az Aspose.PSD for Java egyszerű megoldást kínál. Ebben az oktatóanyagban megtanulja, hogyan töltsön be egy PSD‑t, módosítsa a minta‑átfedés beállításait, és mentse el az eredményt – mindezt tiszta, termelés‑kész kóddal. A végére megérti, miért hasznosak a minta‑átfedések a márkaépítéshez, textúrakészítéshez és dinamikus képgeneráláshoz. További információért látogasson el az [Aspose.PSD weboldalára](https://releases.aspose.com/psd/java/).
@@ -285,10 +281,3 @@ A: Igen, ideiglenes licenc elérhető a [Aspose ideiglenes licenc oldalán](http
 - [Pattern Overlay PSD: Effektek hozzáadása az Aspose.PSD for Java-val](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Szín‑átfedés alkalmazása és átlátszóság beállítása Java-ban az Aspose.PSD-vel](/psd/java/image-editing/color-overlay-effect/)
 - [Hogyan adjunk hozzá kitöltést: Színkitöltés réteg hozzáadása PSD fájlokhoz Java használatával](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützung verschiedener Signaturtypen in Aspose.PSD für .NET
 
 ## Einführung
@@ -85,10 +81,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich verschiedene Signaturtypen in Asp
 ### F5: Suchen Sie nach einer vorübergehenden Lizenz?
 
  A5: Erhalten Sie eine temporäre Lizenz[Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

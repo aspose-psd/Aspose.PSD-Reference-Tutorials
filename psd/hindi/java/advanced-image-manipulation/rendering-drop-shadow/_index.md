@@ -78,10 +78,6 @@ url: /hi/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java में PSD को PNG के रूप में सहेजें और रेंडरिंग ड्रॉप शैडो लागू करें
 
 ## परिचय
@@ -242,10 +238,3 @@ A: Post your question on the [Aspose.PSD forum](https://forum.aspose.com/c/psd/3
 - [PSD को PNG में रंग ओवरले के साथ बदलें – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Java का उपयोग करके PSD में शैडो कैसे जोड़ें – उन्नत लेयर इफ़ेक्ट्स](/psd/java/advanced-psd-layer-features-effects/)
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट में कैसे बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /th/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเอฟเฟกต์เงาภายในของเลเยอร์ PSD ใน Java
 
 ## บทนำ
@@ -210,19 +206,12 @@ A: คุณสามารถดูเอกสารฉบับเต็ม�
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-06-23  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บันทึก PSD เป็น PNG และใช้ Rendering Drop Shadow ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [เพิ่มเอฟเฟกต์ Pattern Overlay ใน Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [วิธีใช้ Gradient Effects ใน Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

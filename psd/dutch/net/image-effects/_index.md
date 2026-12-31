@@ -7,12 +7,7 @@ weight: 25
 url: /nl/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingseffecten
-
 
 ## Invoering
 
@@ -32,7 +27,6 @@ Ga op een magische reis met Aspose.PSD voor .NET terwijl wij je er doorheen bege
 
 Of u nu een ontwikkelaar bent die uw vaardigheden wil verbeteren of een ontwerper die extra flair aan uw beelden wil toevoegen, onze Aspose.PSD voor .NET-tutorials zijn uw toegangspoort tot het beheersen van beeldeffecten. Duik erin, verken en transformeer uw projecten met de kracht van dynamische beeldverwerking.
 
-
 ## Handleidingen voor beeldeffecten
 ### [Effecten toevoegen tijdens runtime in Aspose.PSD voor .NET](./add-effect-runtime/)
 Ontdek dynamische beeldverbeteringen met Aspose.PSD voor .NET. Voeg eenvoudig effecten toe tijdens runtime.
@@ -40,9 +34,3 @@ Ontdek dynamische beeldverbeteringen met Aspose.PSD voor .NET. Voeg eenvoudig ef
 Ontdek de magie van Aspose.PSD voor .NET met onze tutorial over overlappende kleureffecten. Til uw beeldverwerkingsspel moeiteloos naar een hoger niveau.
 ### [Slagschaduweffect weergeven in Aspose.PSD voor .NET](./render-drop-shadow/)
 Ontdek de kracht van Aspose.PSD voor .NET in deze tutorial en beheers de kunst van het weergeven van boeiende slagschaduweffecten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

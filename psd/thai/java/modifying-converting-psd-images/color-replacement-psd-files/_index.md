@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่สีในไฟล์ PSD ด้วย Aspose.PSD for Java
 
 ## บทนำ
@@ -132,10 +128,3 @@ A: Smart objects จะถูกจัดการเป็นเลเยอร
 **อัปเดตล่าสุด:** 2026-03-13  
 **ทดสอบด้วย:** Aspose.PSD for Java (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με Blend Modes στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -108,9 +104,3 @@ A3: Ενώ το Aspose.PSD είναι βελτιστοποιημένο, λάβε
 ### Ε5: Υπάρχει κάποιο φόρουμ κοινότητας για υποστήριξη Aspose.PSD;
 
  A5: Ναι, μπορείτε να βρείτε υποστήριξη και να συνδεθείτε με άλλους χρήστες στο[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /hu/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lapolt PSD észlelése Aspose.PSD for Java használatával
 
 ## Introduction
@@ -117,10 +113,3 @@ You now know how to **detect flattened PSD** files using Aspose.PSD for Java. Th
 **Legutóbb frissítve:** 2026-03-23  
 **Tesztelve a következővel:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

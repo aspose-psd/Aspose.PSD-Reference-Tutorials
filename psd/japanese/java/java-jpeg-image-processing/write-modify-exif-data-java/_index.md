@@ -7,10 +7,6 @@ weight: 22
 url: /ja/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で EXIF データを書き込み、変更する
 
 ## 導入
@@ -90,9 +86,3 @@ EXIF (Exchangeable Image File Format) データは、画像ファイルに埋め
 臨時免許証を取得できます[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.PSD を使用して画像をバッチ処理できますか?
 はい、Aspose.PSD の強力な機能を使用して、複数の画像を一括処理できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

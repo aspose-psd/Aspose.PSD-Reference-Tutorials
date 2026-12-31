@@ -10,10 +10,6 @@ url: /tr/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Kaplama Efektinde Katman Karışım Modunu Değiştirme
 
 ## Introduction
@@ -132,13 +128,6 @@ Artık Aspose.PSD for Java kullanarak **katman karışım modunu değiştirmeyi*
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-07  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose  

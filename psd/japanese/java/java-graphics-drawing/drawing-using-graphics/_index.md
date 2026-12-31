@@ -51,10 +51,6 @@ url: /ja/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.PSD を使用したグラフィックスで楕円を描く方法
 
 ## はじめに
@@ -177,11 +173,3 @@ A: [support forum](https://forum.aspose.com/c/psd/34) の Aspose.PSD コミュ�
 - [Aspose.PSD for Java を使用した画像リサイズ – 形状描画と基本画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java を使用して PSD に矩形を描画・保存](/psd/java/basic-image-operations/simple-drawing/)
 - [画像に署名を追加 – Aspose.PSD for Java でキャンバスに画像を描画](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

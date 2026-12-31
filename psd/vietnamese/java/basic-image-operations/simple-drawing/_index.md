@@ -38,10 +38,6 @@ url: /vi/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Chữ Nhật trong PSD bằng Aspose.PSD cho Java
 
 ## Giới thiệu
@@ -191,19 +187,17 @@ A4: Bạn có thể mua giấy phép từ [Aspose.PSD Purchase Page](https://pur
 **Q5: Có giấy phép tạm thời cho Aspose.PSD cho Java không?**  
 A5: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp bổ sung
+**Q6: Tôi có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**  
+A6: Có, lớp `Graphics` cũng hỗ trợ vẽ elip, đường thẳng và các đường dẫn tùy chỉnh qua phương thức `drawPath`.
 
-**Q: Tôi có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**  
-A: Có, lớp `Graphics` cũng hỗ trợ vẽ elip, đường thẳng và các đường dẫn tùy chỉnh qua phương thức `drawPath`.
+**Q7: Aspose.PSD có hỗ trợ độ trong suốt cho các hình đã vẽ không?**  
+A7: Hoàn toàn có; bạn có thể dùng `SolidBrush` với màu ARGB để bao gồm độ trong suốt alpha, cho phép tạo lớp phủ bán trong suốt.
 
-**Q: Aspose.PSD có hỗ trợ độ trong suốt cho các hình đã vẽ không?**  
-A: Hoàn toàn có; bạn có thể dùng `SolidBrush` với màu ARGB để bao gồm độ trong suốt alpha, cho phép tạo lớp phủ bán trong suốt.
+**Q8: Có thể chỉnh sửa độ mờ của một lớp không?**  
+A8: Có, mỗi đối tượng `Layer` có phương thức `setOpacity` nhận giá trị từ 0 đến 255, cho phép kiểm soát độ trong suốt của lớp một cách chi tiết.
 
-**Q: Có thể chỉnh sửa độ mờ của một lớp không?**  
-A: Có, mỗi đối tượng `Layer` có phương thức `setOpacity` nhận giá trị từ 0 đến 255, cho phép kiểm soát độ trong suốt của lớp một cách chi tiết.
-
-**Q: Làm sao để tải một tệp PSD hiện có thay vì tạo mới?**  
-A: Dùng `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` trước khi thao tác các lớp. Ảnh đã tải sẽ giữ nguyên tất cả các lớp và mặt nạ gốc.
+**Q9: Làm sao để tải một tệp PSD hiện có thay vì tạo mới?**  
+A9: Dùng `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` trước khi thao tác các lớp. Ảnh đã tải sẽ giữ nguyên tất cả các lớp và mặt nạ gốc.
 
 ## Kết luận
 
@@ -215,21 +209,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-13  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose

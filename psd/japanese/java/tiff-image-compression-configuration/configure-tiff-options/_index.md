@@ -7,10 +7,6 @@ weight: 11
 url: /ja/java/tiff-image-compression-configuration/configure-tiff-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java で TIFF オプションを構成する
 
 ## 導入
@@ -92,9 +88,3 @@ TIFF オプションを使用すると、PSD ファイルを TIFF として保�
 
 ### Aspose.PSD for Java を使用するにはライセンスが必要ですか?
 はい、Aspose.PSD for Java には有効なライセンスが必要です。評価目的の一時ライセンスは Aspose Web サイトから取得できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

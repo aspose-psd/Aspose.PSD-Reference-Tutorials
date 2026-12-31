@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkaútvonal-erőforrás támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -94,9 +90,3 @@ Gratulálok! Sikeresen elsajátította a „WorkingPathResource” használatát
 ### 5. kérdés: Ideiglenes engedélyre van szüksége?
 
  V5: Szerezzen ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

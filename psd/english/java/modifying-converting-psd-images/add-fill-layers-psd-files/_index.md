@@ -8,10 +8,6 @@ url: /java/modifying-converting-psd-images/add-fill-layers-psd-files/
 date: 2026-03-04
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify PSD Layers Programmatically – Add Fill Layers (Java)
 
 If you’re looking to **modify PSD layers programmatically**, adding fill layers is one of the quickest ways to enrich your Photoshop documents without ever opening Photoshop itself. In this tutorial we’ll walk through the exact steps you need to create a new PSD, insert color, gradient, and pattern fill layers, and then save the result—all using Aspose.PSD for Java.
@@ -152,10 +148,3 @@ You’ve now learned how to **modify PSD layers programmatically** by adding var
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /vi/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc tất cả các thẻ EXIF trong Java
 
 ## Giới thiệu
@@ -71,9 +67,3 @@ Aspose.PSD for Java là thư viện Java được sử dụng để xử lý và
  Truy cập diễn đàn Aspose.PSD[đây](https://forum.aspose.com/c/psd/34) cho bất kỳ truy vấn hỗ trợ.
 ### Tôi có cần giấy phép để sử dụng Aspose.PSD cho Java không?
  Có, bạn có thể mua giấy phép[đây](https://purchase.aspose.com/buy) hoặc lấy giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

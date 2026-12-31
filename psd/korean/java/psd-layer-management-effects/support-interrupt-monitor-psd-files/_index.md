@@ -7,10 +7,6 @@ weight: 24
 url: /ko/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일의 인터럽트 모니터 지원 - Java
 
 ## 소개
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### 인터럽트 모니터를 사용하면 성능에 영향이 있습니까?
 
  인터럽트 모니터 사용에 따른 성능 오버헤드는 일반적으로 최소화됩니다. 그러나 인터럽트 검사 빈도는`SaveImageWorker` 성능에 영향을 줄 수 있습니다. 대응성과 효율성 사이의 균형을 유지하는 것이 중요합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

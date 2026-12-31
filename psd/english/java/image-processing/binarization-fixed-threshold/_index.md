@@ -73,10 +73,6 @@ url: /java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PSD to JPEG with fixed‑threshold binarization in Java
 
 ## Introduction
@@ -180,8 +176,6 @@ A: You can purchase the Aspose.PSD library **[Aspose.PSD purchase page](https://
 **Q: Is there a free trial version available?**  
 A: Yes, you can explore the capabilities of Aspose.PSD with a free trial version **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Additional FAQ (new)
-
 **Q: Does the binarization process affect image metadata?**  
 A: No. Aspose.PSD preserves EXIF and XMP metadata when you save the output JPEG, unless you explicitly modify it.
 
@@ -211,9 +205,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarization with Otsu Threshold in Aspose.PSD for Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Convert PSD to JPEG and Support RGB Color with Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

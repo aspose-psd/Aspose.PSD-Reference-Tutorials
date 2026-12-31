@@ -7,10 +7,6 @@ weight: 18
 url: /zh/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PSD 文件中渲染旋转文本层
 
 ## 介绍
@@ -141,9 +137,3 @@ try {
 ### 如何获得 Aspose.PSD for Java 的支持？
 
 Aspose 提供各种支持渠道，包括其文档（[https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/))、在线论坛（[https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) 以及针对授权用户专门的支持选项。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

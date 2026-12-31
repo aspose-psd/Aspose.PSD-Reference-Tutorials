@@ -10,10 +10,6 @@ url: /ar/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية مائلة إلى ملفات PSD باستخدام Java
 
 ## المقدمة
@@ -154,10 +150,3 @@ Aspose.PSD هي مكتبة Java تُستخدم للعمل مع ملفات PSD و
 **آخر تحديث:** 2026-03-04  
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

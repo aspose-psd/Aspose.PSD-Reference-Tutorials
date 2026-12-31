@@ -15,10 +15,6 @@ url: /zh/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改 Gradient Overlay Java – 使用 Java 在 PSD 中修改 Gradient Overlay 效果
 
 ## 介绍
@@ -171,32 +167,23 @@ Aspose.PSD for Java 允许你应用各种效果，如投影、内发光、外发
 ### 如何恢复对 PSD 文件所做的更改？  
 如果尚未保存文件，你可以直接重新加载原始 PSD 文件。若已保存，则需要从备份恢复或通过代码撤销更改。
 
-## 常见问答
+### 这适用于包含智能对象的 PSD 文件吗？
+适用，但智能对象会被视为普通图层；Gradient Overlay 将作用于其栅格化表示。
 
-**Q: 这适用于包含智能对象的 PSD 文件吗？**  
-A: 适用，但智能对象会被视为普通图层；Gradient Overlay 将作用于其栅格化表示。
+### 我可以链式使用多个具有不同混合模式的 Gradient Overlay 吗？
+完全可以。每个 `GradientOverlayEffect` 都可以拥有独立的混合模式，从而实现复杂的视觉组合。
 
-**Q: 我可以链式使用多个具有不同混合模式的 Gradient Overlay 吗？**  
-A: 完全可以。每个 `GradientOverlayEffect` 都可以拥有独立的混合模式，从而实现复杂的视觉组合。
+### 在修改之前，有办法读取当前的 Gradient 设置吗？
+有。使用 `gradientOverlayEffect.getSettings()` 可获取现有的 `GradientFillSettings` 并检查其属性。
 
-**Q: 在修改之前，有办法读取当前的 Gradient 设置吗？**  
-A: 有。使用 `gradientOverlayEffect.getSettings()` 可获取现有的 `GradientFillSettings` 并检查其属性。
+### 修改后的 PSD 能否保持与 Photoshop 的兼容性？
+保存的文件遵循 PSD 规范，Photoshop 能正常打开并保留新添加或编辑的 Gradient Overlay。
 
-**Q: 修改后的 PSD 能否保持与 Photoshop 的兼容性？**  
-A: 保存的文件遵循 PSD 规范，Photoshop 能正常打开并保留新添加或编辑的 Gradient Overlay。
-
-**Q: 开发构建是否需要商业许可证？**  
-A: 测试阶段使用免费评估许可证即可，但生产部署必须购买商业许可证。
+### 开发构建是否需要商业许可证？
+测试阶段使用免费评估许可证即可，但生产部署必须购买商业许可证。
 
 ---
 
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.PSD for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

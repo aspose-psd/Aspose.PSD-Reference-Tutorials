@@ -59,10 +59,6 @@ url: /it/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'opacità del livello e supporta le modalità di fusione in Aspose.PSD per Java
 
 In questo tutorial scoprirai **come impostare l'opacità del livello** mentre lavori con le modalità di fusione usando Aspose.PSD per Java. Che tu debba creare composizioni accattivanti o semplicemente regolare la trasparenza di un livello, padroneggiare la funzionalità `set layer opacity` ti permette di perfezionare ogni elemento visivo nei tuoi file PSD. Cammineremo attraverso il caricamento dei file PSD, l'applicazione dell'opacità e l'esportazione dei risultati in PNG — tutto con codice chiaro e pronto per la produzione.
@@ -185,15 +181,8 @@ Seguendo questa guida ora sai **come impostare l'opacità del livello**, esporta
 **Testato con:** Aspose.PSD per Java 24.12 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Esporta PSD in PNG e aggiungi un nuovo livello regolare usando Aspose.PSD per Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Imposta l'opacità di riempimento per i livelli PSD con Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Applica effetti di livello nei file PSD usando Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 그라데이션 오버레이 효과 지원
 
 ## 소개
@@ -139,9 +135,3 @@ A2: 예, 그라데이션 오버레이를 포함한 다양한 효과를 단일 �
 ### Q5: Aspose.PSD에 대한 지원은 어떻게 받을 수 있나요?
 
  A5: 다음을 방문하세요.[Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34) 지역 사회 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

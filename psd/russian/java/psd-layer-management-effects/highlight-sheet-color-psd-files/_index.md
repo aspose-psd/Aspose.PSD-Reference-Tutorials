@@ -14,10 +14,6 @@ url: /ru/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подсветка цвета листа в PSD‑файлах с помощью Aspose.PSD Java
 
 ## Введение
@@ -150,10 +146,3 @@ A: Конечно. Пройдите в цикле по `im.getLayers()` и вы�
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

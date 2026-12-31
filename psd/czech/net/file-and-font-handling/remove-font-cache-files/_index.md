@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání souborů mezipaměti písem v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -99,9 +95,3 @@ Odpověď 2: Je-li to možné, doporučuje se odstranit soubory mezipaměti pís
 ### Q5: Mohu zakoupit Aspose.PSD pro .NET?
 
  A5: Určitě! Návštěva[zde](https://purchase.aspose.com/buy) prozkoumat možnosti nákupu Aspose.PSD pro .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

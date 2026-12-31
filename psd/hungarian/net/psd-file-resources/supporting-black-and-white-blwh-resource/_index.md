@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fekete-fehér erőforrás támogatása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -95,9 +91,3 @@ A2: Abszolút! Az Aspose.PSD lehetővé teszi több beállítási réteg egymás
 ### 5. kérdés: Vannak mintaképek a fekete-fehér beállítások teszteléséhez?
 
 5. válasz: Igen, mintaképeket találhat az Aspose.PSD dokumentációjában.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

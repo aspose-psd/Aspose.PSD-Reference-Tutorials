@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-bestanden bijsnijden bij conversie naar PNG in Aspose.PSD voor .NET
 
 ## Invoering
@@ -83,9 +79,3 @@ A2: Absoluut! U kunt een gratis proefversie verkennen[hier](https://releases.asp
 ### Vraag 5: Zijn er voorbeelden of tutorials beschikbaar in de documentatie?
 
  A5: Ja, u kunt uitgebreide documentatie en voorbeelden vinden[hier](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

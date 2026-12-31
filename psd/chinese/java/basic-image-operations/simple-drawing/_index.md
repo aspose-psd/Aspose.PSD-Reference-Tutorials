@@ -37,10 +37,6 @@ url: /zh/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PSD 中使用 Aspose.PSD for Java 绘制矩形
 
 ## 介绍
@@ -190,19 +186,17 @@ A4: 您可以从 [Aspose.PSD 购买页面](https://purchase.aspose.com/buy) 购�
 **Q5: 是否提供 Aspose.PSD for Java 的临时许可证？**  
 A5: 是的，您可以在 [此处](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-## 其他常见问题
+**Q6: 我可以绘制除矩形之外的其他形状吗？**  
+A6: 是的，`Graphics` 类还支持通过 `drawPath` 方法绘制椭圆、直线和自定义路径。
 
-**Q: 我可以绘制除矩形之外的其他形状吗？**  
-A: 是的，`Graphics` 类还支持通过 `drawPath` 方法绘制椭圆、直线和自定义路径。
+**Q7: Aspose.PSD 是否支持绘制形状的透明度？**  
+A7: 当然；您可以使用带有 ARGB 颜色的 `SolidBrush` 来包含 alpha 透明度，从而实现半透明叠加。
 
-**Q: Aspose.PSD 是否支持绘制形状的透明度？**  
-A: 当然；您可以使用带有 ARGB 颜色的 `SolidBrush` 来包含 alpha 透明度，从而实现半透明叠加。
+**Q8: 是否可以编辑图层的透明度？**  
+A8: 是的，每个 `Layer` 对象都有 `setOpacity` 方法，接受 0 到 255 的值，以实现对图层透明度的细粒度控制。
 
-**Q: 是否可以编辑图层的透明度？**  
-A: 是的，每个 `Layer` 对象都有 `setOpacity` 方法，接受 0 到 255 的值，以实现对图层透明度的细粒度控制。
-
-**Q: 我如何加载已有的 PSD 文件而不是创建新文件？**  
-A: 在操作图层之前，使用 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` 加载已有的 PSD 文件。加载的图像保留所有原始图层和蒙版。
+**Q9: 我如何加载已有的 PSD 文件而不是创建新文件？**  
+A9: 在操作图层之前，使用 `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` 加载已有的 PSD 文件。加载的图像保留所有原始图层和蒙版。
 
 ## 结论
 
@@ -214,18 +208,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中绘制形状 – 基础图像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD 进行简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Aspose.PSD for Java 中按矩形裁剪图像](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

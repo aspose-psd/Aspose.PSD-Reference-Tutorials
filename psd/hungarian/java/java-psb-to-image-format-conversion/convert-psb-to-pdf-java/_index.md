@@ -10,10 +10,6 @@ url: /hu/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PDF-ként Java-ban – PSB konvertálása PDF-be az Aspose.PSD segítségével
 
 ## Introduction
@@ -102,13 +98,6 @@ Ideiglenes licencet tesztelési célokra kérhet [itt](https://purchase.aspose.c
 ### What are the advantages of using Aspose.PSD for Java over other libraries?
 Az Aspose.PSD for Java átfogó PSD manipulációs funkciókat kínál kiváló teljesítménnyel és megbízható támogatással.
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-02-27  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest)  
+**Szerző:** Aspose  

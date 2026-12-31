@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم الموارد بالأبيض والأسود في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -95,9 +91,3 @@ Console.WriteLine("SupportForBlwhResource executed successfully");
 ### س 5: هل هناك أي نماذج صور متاحة لاختبار تعديلات الأسود والأبيض؟
 
 ج5: نعم، يمكنك العثور على نماذج الصور في وثائق Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

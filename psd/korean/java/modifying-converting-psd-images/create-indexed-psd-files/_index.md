@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/create-indexed-psd-files/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD 파일 만드는 방법
 
 ## 소개
@@ -164,10 +160,3 @@ A: **[여기](https://forum.aspose.com/c/psd/34)**의 Aspose 포럼에서 지원
 **마지막 업데이트:** 2026-03-15  
 **테스트 환경:** Aspose.PSD for Java 24.12 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

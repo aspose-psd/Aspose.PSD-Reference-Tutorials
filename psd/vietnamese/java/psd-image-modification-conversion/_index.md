@@ -10,10 +10,6 @@ url: /vi/java/psd-image-modification-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Lớp PSD sang PNG – Chỉnh sửa & Chuyển đổi Hình ảnh
 
 ## Giới thiệu
@@ -150,10 +146,3 @@ A: Tham khảo tutorial Set Fill Opacity for PSD Layers; bạn có thể điều
 **Cập nhật lần cuối:** 2026-03-23  
 **Kiểm tra với:** Aspose.PSD for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

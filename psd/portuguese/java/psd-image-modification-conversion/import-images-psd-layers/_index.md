@@ -10,10 +10,6 @@ url: /pt/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Importar Imagens PSD para Camadas usando Aspose.PSD Java
 
 ## Introdução
@@ -151,10 +147,3 @@ A: Você pode adquirir uma licença visitando a [página de compra da Aspose](ht
 **Última atualização:** 2026-03-26  
 **Testado com:** Aspose.PSD para Java (última versão)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

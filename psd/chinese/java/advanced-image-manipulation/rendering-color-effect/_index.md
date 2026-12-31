@@ -73,10 +73,6 @@ url: /zh/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中从 PSD 导出带 alpha 通道和叠加的 PNG
 
 如果您需要在添加动态颜色叠加的同时**导出带 alpha 通道的 PNG**，您来对地方了。在本教程中，我们将完整演示整个过程——从加载 PSD 文件、操作其图层，到使用 Aspose.PSD for Java 导出带 alpha 透明度的 PNG。完成后，您将拥有一个稳固、可复用的**Java 图像处理**模式，可直接嵌入任何项目。
@@ -239,11 +235,3 @@ A: 只要启用了 `loadOptions.setLoadEffectsResource(true)`，并导出为支�
 - [使用 Aspose.PSD for Java 将 PSD 导出为带图层效果的 PNG](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [在 Java 中使用 Aspose.PSD 应用颜色叠加并设置不透明度](/psd/java/image-editing/color-overlay-effect/)
 - [将 PSD 保存为 PNG 并在 Aspose.PSD for Java 中应用渲染投影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/java/modifying-converting-psd-images/add-iopa-resource-psd-files/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PSD for Java を使用して PSD ファイルに IOPA リソースを追加する
 
 ## はじめに
@@ -19,7 +15,7 @@ weight: 15
 
 このチュートリアルの最後までに、IOPA リソースをプログラムで追加し、塗りつぶし不透明度を調整し、更新されたファイルを保存できるようになります。Photoshop での手作業クリックを大幅に削減できます。
 
-## よくある質問
+## クイック回答
 - **IOPAとは何ですか？** レイヤーの塗りつぶしの不透明度を制御するImage-Opacity（IOPA）リソースです。
 - **どのライブラリを使用していますか？** AsposePSD for Javaです。
 - **必要なコード行数は？** 約7行の簡潔なコードブロックです。
@@ -143,7 +139,10 @@ im.save(exportPath);
 A: Aspose.PSD for Javaは、JavaアプリケーションでPSDファイルをプログラム的に読み込み、操作し、保存できる強力なライブラリです。
 
 **Q: Aspose.PSD for Javaはどのようにダウンロードできますか？** 
-A: ライブラリは[こちら](https://releases.aspose.com/psd/java/)からダウンロードできます。 **Q: IOPAリソースとは何ですか？** A: IOPAは「Image-Opacity」リソースの略です。PSDファイル内のレイヤーの透明度を変更します。
+A: ライブラリは[こちら](https://releases.aspose.com/psd/java/)からダウンロードできます。
+
+**Q: IOPAリソースとは何ですか？** 
+A: IOPAは「Image-Opacity」リソースの略です。PSDファイル内のレイヤーの透明度を変更します。
 
 **Q: このチュートリアルではどのPSDファイルでも使用できますか？** 
 A: はい、有効なPSDファイルであれば、どのPSDファイルでもこれらの操作を実行できます。
@@ -156,10 +155,3 @@ A: サポートについては、[サポートフォーラム](https://forum.asp
 **最終更新日:** 2026年3月4日
 **テスト環境:** Aspose.PSD for Java 24.12 (執筆時点の最新バージョン)
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

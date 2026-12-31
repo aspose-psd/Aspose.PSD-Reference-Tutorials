@@ -52,10 +52,6 @@ url: /it/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare PSD ed estrarre la risorsa Nvrt da livelli di regolazione invertiti usando Java
 
 Quando hai bisogno di **caricare PSD** programmaticamente e lavorare con un **livello di regolazione invert**, l'ecosistema Java—soprattutto la libreria Aspose.PSD—ti offre il pieno controllo. Che tu stia costruendo un editor grafico, automatizzando una pipeline di design o estraendo risorse da documenti Photoshop, padroneggiare la gestione dei PSD è essenziale per i moderni flussi di lavoro di elaborazione delle immagini.
@@ -197,11 +193,3 @@ A: Puoi fare domande e ottenere supporto sul forum di Aspose: [Aspose Support](h
 - [Libreria di elaborazione immagini Java: Livello invertito usando Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Aggiungi livello di regolazione livello ai file PSD con Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Leggi i livelli PSD con Aspose.PSD for Java – Usa un caricatore di dati grezzi personalizzato](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

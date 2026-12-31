@@ -78,10 +78,6 @@ url: /id/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan psd sebagai png dan terapkan drop shadow rendering di Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -244,11 +240,3 @@ Anda kini tahu cara **menyimpan psd sebagai png**, **mengekspor png dengan alfa*
 - [Convert PSD to PNG with Color Overlay – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [How to Add Shadow in PSD Using Java – Advanced Layer Effects](/psd/java/advanced-psd-layer-features-effects/)
 - [How to Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

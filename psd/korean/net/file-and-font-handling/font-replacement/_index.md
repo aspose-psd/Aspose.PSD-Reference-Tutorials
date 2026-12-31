@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD의 글꼴 교체
 
 ## 소개
@@ -100,9 +96,3 @@ A4: 튜토리얼은 교체 프로세스에 중점을 두고 있지만 Aspose.PSD
 ### Q5: Aspose.PSD는 레이어 효과가 있는 텍스트 레이어의 글꼴 교체를 지원합니까?
 
 A5: 예, .NET용 Aspose.PSD는 레이어 효과가 있는 텍스트 레이어의 글꼴 교체를 지원하여 포괄적인 글꼴 처리를 보장합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

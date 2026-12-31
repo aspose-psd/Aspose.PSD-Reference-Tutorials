@@ -58,10 +58,6 @@ url: /hi/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java का उपयोग करके छवि को ग्रेस्केल कैसे करें
 
 ## परिचय
@@ -175,22 +171,15 @@ rasterCachedImage.grayscale();
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-24  
+**परीक्षित संस्करण:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मेट्स में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD के साथ Java इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
 - [इमेज प्रोसेसिंग Java लाइब्रेरी: Aspose.PSD का उपयोग करके लेयर को उल्टा करें](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

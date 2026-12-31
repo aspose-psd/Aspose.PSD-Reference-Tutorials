@@ -33,10 +33,6 @@ url: /ru/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заменить шрифты в PSD‑файлах с помощью Aspose.PSD для Java
 
 В современном Java‑разработке **как заменить шрифты** в файле Photoshop (PSD) — распространённая задача, которая может нарушить визуальное расположение ваших дизайнов. Aspose.PSD для Java предоставляет мощный API, автоматизирующий замену шрифтов, позволяя сохранять изображения точно такими, как задумано. Это руководство проведёт вас через каждый шаг — от настройки окружения до сохранения окончательного PNG‑файла — чтобы вы могли уверенно работать с отсутствующими шрифтами в PSD‑файлах.
@@ -161,15 +157,8 @@ psdImage.save(destName, options);
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Конвертация PSD в PNG с наложением цвета – Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Как конвертировать PSD в PNG и изменять размер пропорционально с Aspose.PSD для Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Конвертация PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

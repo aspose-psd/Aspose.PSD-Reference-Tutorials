@@ -71,10 +71,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/add-linked-layer-support-
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 建立連結圖層 PSD 檔案  
 
 ## 簡介  
@@ -230,19 +226,12 @@ finally {
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-06-23  
+**測試環境：** Aspose.PSD 24.12 for Java  
+**作者：** Aspose  
 
 ## 相關教學
 
 - [使用 Aspose.PSD Java 提取 PSD 圖層並新增圖層支援](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [在 Aspose.PSD for Java 中為 PSD 檔案新增填色圖層](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [在 Java 中套用調整圖層 - 使用 Aspose.PSD 操作 PSD 檔案](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

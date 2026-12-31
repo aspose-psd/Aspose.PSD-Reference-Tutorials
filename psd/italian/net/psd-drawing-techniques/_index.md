@@ -7,12 +7,7 @@ weight: 28
 url: /it/net/psd-drawing-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche di disegno PSD
-
 
 ## Introduzione
 
@@ -67,9 +62,3 @@ Esplora l'arte di disegnare rettangoli in .NET con Aspose.PSD. Segui la nostra g
 Sblocca il tuo potenziale artistico con Aspose.PSD per .NET! Segui il nostro tutorial per il disegno creativo utilizzando la grafica.
 ### [Implementazione del disegno con GraphicsPath in Aspose.PSD per .NET](./implementing-drawing-with-graphicspath/)
 Esplora la potenza di Aspose.PSD per .NET in questo tutorial passo passo sul disegno con GraphicsPath. Migliora le tue applicazioni .NET con la manipolazione avanzata dei file Photoshop.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

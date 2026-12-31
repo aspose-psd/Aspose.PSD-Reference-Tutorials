@@ -10,10 +10,6 @@ url: /pl/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj znak wodny do plików PSD przy użyciu Aspose.PSD for Java
 
 ## Wprowadzenie
@@ -155,10 +151,3 @@ Nauczyłeś się teraz, jak **create image watermark** w pliku PSD przy użyciu 
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowano z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

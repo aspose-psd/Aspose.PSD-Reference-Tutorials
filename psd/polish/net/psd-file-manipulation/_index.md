@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja plikami PSD
 
 ## Wstęp
@@ -83,9 +79,3 @@ Dowiedz się, jak bez wysiłku przycinać pliki PSD za pomocą Aspose.PSD dla .N
 Poznaj sztukę przycinania plików PSD w .NET dzięki Aspose.PSD, wszechstronnemu zestawowi narzędzi. Bez wysiłku podnieś poziom swojej gry w manipulację obrazem.
 ### [Eksportowanie obrazów w środowisku wielowątkowym za pomocą Aspose.PSD dla .NET](./export-images-multi-thread/)
 Ulepsz przetwarzanie obrazów .NET za pomocą Aspose.PSD: Eksportuj obrazy w środowisku wielowątkowym. Zwiększ wydajność i wydajność bez wysiłku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

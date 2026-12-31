@@ -70,10 +70,6 @@ url: /ru/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование изображениями Java – Добавление эффектов во время выполнения с Aspose.PSD
 
 ## Введение
@@ -197,9 +193,3 @@ im.save(exportPath);
 - [Как применить градиентные эффекты в Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Добавить эффекты узорного наложения в Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Как добавить внутреннюю тень PSD Java – Расширенные эффекты слоёв](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

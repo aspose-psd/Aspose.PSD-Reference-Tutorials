@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement d'images à diffuser avec Aspose.PSD pour .NET
 
 ## Introduction
@@ -97,9 +93,3 @@ Félicitations! Vous avez appris avec succès comment enregistrer des images dan
 ### Q5 : Où puis-je acheter Aspose.PSD ?
 
  A5 : Vous pouvez acheter Aspose.PSD[ici](https://purchase.aspose.com/buy) pour libérer tout son potentiel pour vos besoins de développement.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

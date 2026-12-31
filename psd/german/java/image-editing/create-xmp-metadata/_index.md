@@ -7,10 +7,6 @@ weight: 12
 url: /de/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie XMP-Metadaten mit Aspose.PSD für Java
 
 ## Einführung
@@ -161,9 +157,3 @@ A3: Aspose.PSD ist für die Verarbeitung von Bildern unterschiedlicher Größe k
 ### F5: Wo kann ich Unterstützung bei Fragen zu Aspose.PSD erhalten?
 
  A5: Für Hilfe oder Fragen besuchen Sie die[Aspose.PSD-Forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

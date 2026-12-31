@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te MLST Kaynak İşleme konusunda uzmanlaşmak
 
 ## giriiş
@@ -92,9 +88,3 @@ A3: Belgeler mevcut[Burada](https://reference.aspose.com/psd/net/).
 ### S5: Aspose.PSD for .NET lisansını nasıl satın alabilirim?
 
  A5: Bir lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /zh-hant/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 替換 PSD 檔案中的字型
 
 在現代 Java 開發中，**如何替換字型**於 Photoshop (PSD) 檔案是一項常見挑戰，若處理不當會破壞設計的視覺版面。Aspose.PSD for Java 提供強大的 API 來自動化字型替換，讓您的圖像保持原本的外觀。本指南將逐步說明從環境設定到最終 PNG 儲存的每個步驟，讓您自信地處理 PSD 檔案中的缺失字型。
@@ -160,15 +156,8 @@ A5：可於[此處](https://purchase.aspose.com/temporary-license/)取得免費�
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將 PSD 轉換為帶顏色疊加的 PNG – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 PNG 並等比例調整大小](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [將 PSD 轉換為點陣圖像格式 – Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /th/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านชั้น PSD ด้วย Java – ใช้ Custom Raw Data Loader
 
 การทำงานกับไฟล์ Photoshop (PSD) ใน Java อาจรู้สึกท้าทาย โดยเฉพาะเมื่อคุณต้องการควบคุมข้อมูลพิกเซลอย่างละเอียด **Read PSD layers Java** จะง่ายขึ้นเมื่อคุณใช้จุดขยายของ Aspose.PSD นี้เป็นบทแนะนำที่จะแสดงวิธี **implement the `IPartialRawDataLoader` interface**, ให้คุณสามารถดักจับสตรีมพิกเซลดิบ, ประมวลผลเฉพาะส่วนที่ต้องการ, และลดการใช้หน่วยความจำเมื่อจัดการไฟล์ PSD ขนาดใหญ่ เมื่อจบคู่มือคุณจะมี loader ที่นำกลับมาใช้ใหม่, การตั้งค่าโครงการที่ชัดเจน, และขั้นตอนทำความสะอาดตามแนวปฏิบัติที่ดีที่สุด — ทั้งหมดอธิบายในสไตล์การสนทนาแบบขั้นตอนต่อขั้นตอน
@@ -193,19 +189,12 @@ try {
 **ถาม: ฉันจะขอรับไลเซนส์ชั่วคราวสำหรับ Aspose.PSD อย่างไร?**  
 ตอบ: คุณสามารถขอรับไลเซนส์ชั่วคราวเพื่อประเมินคุณสมบัติทั้งหมดได้โดยไปที่ [temporary license page](https://purchase.aspose.com/temporary-license/)
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java (latest version at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-05-24  
+**ทดสอบด้วย:** Aspose.PSD for Java (latest version at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สกัดชั้น PSD และเพิ่มการสนับสนุนชั้นสำหรับไฟล์ PSD ด้วย Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [ใช้ Adjustment Layers Java - ปรับแต่งไฟล์ PSD ด้วย Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Flatten Layers ในไฟล์ PSD ด้วย Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

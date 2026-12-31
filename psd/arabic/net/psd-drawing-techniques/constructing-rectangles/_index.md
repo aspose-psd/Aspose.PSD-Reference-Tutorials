@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستطيلات في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -100,9 +96,3 @@ A4: يتيح استخدام 32 بت في الثانية عرضًا أكثر ثر
 ### س5: هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.PSD؟
 
  ج5: نعم، يمكنك استكشاف Aspose.PSD من خلال النسخة التجريبية المجانية. قم بتنزيله[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

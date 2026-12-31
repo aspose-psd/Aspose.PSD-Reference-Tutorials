@@ -7,10 +7,6 @@ weight: 25
 url: /ko/java/tiff-image-compression-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF 이미지 압축 및 구성
 
 ## 소개
@@ -42,9 +38,3 @@ TIFF 이미지를 관리하는 것은 까다로울 수 있지만 Java용 Aspose.
 Java용 Aspose.PSD를 사용하여 TIFF 이미지에 Adobe Deflate 압축을 적용하는 방법을 알아보세요. 효율적인 이미지 처리를 위한 단계별 가이드입니다.
 ### [Java를 사용하여 TIFF 파일에 Deflate 압축 적용](./apply-deflate-compression-tiff-files/)
 Java용 Aspose.PSD를 사용하여 TIFF 파일에 수축 압축을 적용하는 방법을 알아보세요. 품질 저하 없이 파일 크기를 효율적으로 줄이려면 단계별 가이드를 따르세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

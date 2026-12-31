@@ -51,10 +51,6 @@ url: /el/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε τόξα
 
 ## Εισαγωγή
@@ -185,11 +181,3 @@ A: Ενεργοποιήστε τη λειτουργία καταγραφής τ�
 - [Σχεδίαση και αποθήκευση ορθογωνίου σε PSD χρησιμοποιώντας Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Πώς να αλλάξετε το χρώμα Stroke Java χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Πώς να δημιουργήσετε εφέ Radial Gradient σε Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

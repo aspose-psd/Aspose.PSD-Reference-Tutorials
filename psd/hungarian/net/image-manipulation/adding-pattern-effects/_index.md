@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mintaeffektusok hozzáadása a képekhez az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -114,9 +110,3 @@ A4: A minta méretei rugalmasak, lehetővé téve különböző méretű minták
 ### 5. kérdés: Használhatom az Aspose.PSD-t .NET-hez kereskedelmi projektekben?
 
 5. válasz: Igen, az Aspose.PSD for .NET használható kereskedelmi projektekben. Az engedélyezés részleteiért látogasson el a webhelyre[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /hu/java/psd-layer-management-effects/support-border-information-resource-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Támogassa a határinformációs erőforrást PSD-ben - Java
 
 ## Bevezetés
@@ -142,9 +138,3 @@ Az Aspose.PSD a teljesítményre van optimalizálva, de a nagy PSD-fájlok kezel
 ### Hol találhatok további információt és támogatást?
 
 Az Aspose.PSD for Java dokumentáció kiváló forrás az API-val és képességeivel kapcsolatos részletes információkhoz. Felkeresheti az Aspose fórumait is, ha segítségre van szüksége, és kapcsolatba léphet más fejlesztőkkel. 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان عرض النص في ملفات PSD باستخدام Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -82,9 +78,3 @@ psdImage.Save(destName, pngOptions);
 ### س5: هل التراخيص المؤقتة متاحة لـ Aspose.PSD لـ .NET؟
 
  ج5: نعم، إذا كنت بحاجة إلى ترخيص مؤقت، يمكنك الحصول عليه[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

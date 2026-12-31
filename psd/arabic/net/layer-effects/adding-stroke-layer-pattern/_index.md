@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقة السكتة الدماغية مع النمط في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -150,9 +146,3 @@ A1: نعم، Aspose.PSD لـ .NET متوافق مع إصدارات مختلفة 
 ### س5: أين يمكنني طلب المساعدة أو المشاركة في المناقشات المجتمعية؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) للدعم والتفاعلات المجتمعية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

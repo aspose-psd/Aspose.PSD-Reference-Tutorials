@@ -45,7 +45,7 @@ schemas:
       You can also **save psd as image** in PNG, JPEG, or BMP formats directly. The
       new file `ChannelMixerAdjustmentLayerChanged.psd` now contains the
   - name: Process a Levels Adjustment Layer (Additional Example)
-    text: '#### Load the Levels Adjustment Layer PSD'
+    text: Load the Levels Adjustment Layer PSD
   type: HowTo
 - questions:
   - answer: Aspose.PSD is a Java API that lets developers load, manipulate, and save
@@ -75,10 +75,6 @@ title: PSD naar image converteren in Java – Aanpassingslagen toepassen met Asp
 url: /nl/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PSD naar afbeelding converteren in Java – Aanpassingslagen toepassen met Aspose.PSD
 
@@ -219,19 +215,12 @@ Gefeliciteerd! Je weet nu hoe je **convert PSD to image** en **apply adjustment 
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD Java API (latest version)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.PSD Java API (latest version)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [PSD naar rasterafbeeldingsformaten converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Exposure‑aanpassingslaag renderen in PSD‑bestanden - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [Laageffecten toepassen in PSD‑bestanden met Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

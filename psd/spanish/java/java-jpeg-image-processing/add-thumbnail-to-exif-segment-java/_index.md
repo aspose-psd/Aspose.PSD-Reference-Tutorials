@@ -50,10 +50,6 @@ url: /es/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir miniatura de metadatos de imagen java al segmento EXIF
 
 ## Introducción
@@ -153,11 +149,3 @@ A: Para soporte, visite el [foro de Aspose.PSD](https://forum.aspose.com/c/psd/3
 - [Crear metadatos XMP en archivos PSD usando Aspose.PSD para Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Redimensionar imagen con Aspose.PSD para Java – Dibujar formas y operaciones básicas de imagen](/psd/java/basic-image-operations/)
 - [Cómo convertir PSD a formatos de imagen rasterizados con Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

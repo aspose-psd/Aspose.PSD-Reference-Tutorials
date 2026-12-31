@@ -73,10 +73,6 @@ url: /ru/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PSD‑файлы со связанными слоями с помощью Java  
 
 ## Введение  
@@ -235,19 +231,12 @@ finally {
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-06-23  
+**Тестировано с:** Aspose.PSD 24.12 for Java  
+**Автор:** Aspose  
 
 ## Связанные руководства
 
 - [Извлечение слоёв PSD и добавление поддержки слоёв для файлов PSD с помощью Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Добавление слоёв заполнения в PSD‑файлы в Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Применение корректирующих слоёв Java — работа с PSD‑файлами с помощью Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

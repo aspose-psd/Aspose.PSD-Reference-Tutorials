@@ -73,10 +73,6 @@ url: /hu/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet kinyerni a bélyegképet JFIF-ből Java-ban
 
 ## Bevezetés
@@ -202,10 +198,3 @@ A: A könyvtár tisztán Java, és Windows, macOS és Linux rendszereken fut nat
 - [Java JPEG képfeldolgozás](/psd/java/java-jpeg-image-processing/)
 - [Kép átméretezése Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
 - [Egyszerű átméretezés végrehajtása Aspose.PSD-vel – Java képmódosító könyvtár](/psd/java/basic-image-operations/simple-resizing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

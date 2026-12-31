@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Sumber Informasi Perbatasan di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -95,9 +91,3 @@ A1: Ya, Aspose.PSD untuk .NET kompatibel dengan berbagai kerangka .NET.
 ### Q5: Apakah lisensi sementara tersedia?
 
  A5: Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

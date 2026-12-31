@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/file-and-font-handling/create-images-using-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में स्ट्रीम का उपयोग करके छवियाँ बनाना
 
 ## परिचय
@@ -117,9 +113,3 @@ A2: आयाम अनुकूलन योग्य हैं; Image.Create �
 ### प्रश्न 5: क्या अस्थायी लाइसेंस उपलब्ध हैं?
 
  A5: हां, आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

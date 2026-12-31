@@ -17,10 +17,6 @@ url: /hu/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Overlay módosítása Java – Gradient Overlay effektus módosítása PSD-ben Java használatával
 
 ## Bevezetés
@@ -173,32 +169,23 @@ Az Aspose.PSD for Java lehetővé teszi különféle effektusok alkalmazását, 
 ### Hogyan állíthatom vissza a PSD fájlra végzett módosításokat?
 Ha még nem mentetted a fájlt, egyszerűen újratöltheted az eredeti PSD fájlt. Ha már mentetted, vissza kell állítanod egy biztonsági másolatból vagy programozottan visszavonni a változtatásokat.
 
-## Gyakran Ismételt Kérdések
+### Működik ez a smart object-eket tartalmazó PSD fájlokkal?
+Igen, de a smart object-eket normál rétegekként kezelik; a gradient overlay a rasterizált ábrázolásra lesz hatással.
 
-**K: Működik ez a smart object-eket tartalmazó PSD fájlokkal?**  
-V: Igen, de a smart object-eket normál rétegekként kezelik; a gradient overlay a rasterizált ábrázolásra lesz hatással.
+### Láncolhatok több gradient overlay-t különböző keverési módokkal?
+Teljesen. Minden `GradientOverlayEffect` saját keverési móddal rendelkezhet, ami összetett vizuális kompozíciókat tesz lehetővé.
 
-**K: Láncolhatok több gradient overlay-t különböző keverési módokkal?**  
-V: Teljesen. Minden `GradientOverlayEffect` saját keverési móddal rendelkezhet, ami összetett vizuális kompozíciókat tesz lehetővé.
+### Van mód a jelenlegi gradient beállítások olvasására a módosítás előtt?
+Igen. Használd a `gradientOverlayEffect.getSettings()`-t a meglévő `GradientFillSettings` lekéréséhez és a tulajdonságok megtekintéséhez.
 
-**K: Van mód a jelenlegi gradient beállítások olvasására a módosítás előtt?**  
-V: Igen. Használd a `gradientOverlayEffect.getSettings()`-t a meglévő `GradientFillSettings` lekéréséhez és a tulajdonságok megtekintéséhez.
+### A módosított PSD megőrzi a Photoshop kompatibilitását?
+A mentett fájl megfelel a PSD specifikációnak, így a Photoshop problémamentesen megnyitja, megőrizve az újonnan hozzáadott vagy szerkesztett gradient overlay-t.
 
-**K: A módosított PSD megőrzi a Photoshop kompatibilitását?**  
-V: A mentett fájl megfelel a PSD specifikációnak, így a Photoshop problémamentesen megnyitja, megőrizve az újonnan hozzáadott vagy szerkesztett gradient overlay-t.
-
-**K: Szükségem van kereskedelmi licencre a fejlesztői verziókhoz?**  
-V: Egy ingyenes értékelő licenc elegendő a teszteléshez, de a termelési környezethez megvásárolt licenc szükséges.
+### Szükségem van kereskedelmi licencre a fejlesztői verziókhoz?
+Egy ingyenes értékelő licenc elegendő a teszteléshez, de a termelési környezethez megvásárolt licenc szükséges.
 
 ---
 
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.PSD for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

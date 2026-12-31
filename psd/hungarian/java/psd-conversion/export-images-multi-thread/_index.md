@@ -11,10 +11,6 @@ url: /hu/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többszálú képexportálási útmutató – Aspose.PSD for Java  
 
 Szeretne **ideiglenes fájlok törlését** megvalósítani, miközben javítja Java‑alkalmazása képexportálási képességeit egy több‑szálú környezetben? Az Aspose.PSD for Java megkönnyíti a **convert PSD to raster** műveletet, a **save pixels java** használatát, és a fájlrendszer rendezett tartását. Ebben az útmutatóban egy komplett, termelés‑kész példán keresztül mutatjuk be, hogyan exportálhat képeket, kezelheti biztonságosan a szálakat, és automatikusan tisztíthatja meg a megmaradt fájlokat.
@@ -141,10 +137,3 @@ Ebben az útmutatóban azt vizsgáltuk, hogyan **ideiglenes fájlok törlése** 
 **Utolsó frissítés:** 2026-03-21  
 **Tesztelve:** Aspose.PSD for Java 24.12 (a legújabb a kiadás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

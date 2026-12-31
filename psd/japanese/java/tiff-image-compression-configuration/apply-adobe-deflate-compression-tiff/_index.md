@@ -7,10 +7,6 @@ weight: 12
 url: /ja/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adobe Deflate 圧縮を TIFF に適用する - Java
 
 ## 導入
@@ -131,9 +127,3 @@ Adobe Deflate は、品質を損なうことなく TIFF 画像のサイズを縮
 
 ### Aspose.PSD for Java で他の画像形式を操作できますか?
 もちろんです! Aspose.PSD は、PSD、PNG、JPEG など、さまざまな形式をサポートしています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

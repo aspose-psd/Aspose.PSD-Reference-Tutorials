@@ -12,10 +12,6 @@ url: /zh-hant/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 檔案中使用 Aspose.PSD Java 突顯工作表顏色
 
 ## 簡介
@@ -146,10 +142,3 @@ A: 當然可以。遍歷 `im.getLayers()`，並根據需求呼叫 `setSheetColor
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /ar/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم مراقبة المقاطعة في ملفات PSD - Java
 
 ## مقدمة
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### هل هناك أي آثار على الأداء لاستخدام مراقب المقاطعة؟
 
  يكون عبء الأداء الناتج عن استخدام "مراقبة المقاطعة" ضئيلًا بشكل عام. ومع ذلك، فإن تكرار عمليات التحقق من المقاطعة داخل`SaveImageWorker` يمكن أن تؤثر على الأداء. من الضروري تحقيق التوازن بين الاستجابة والكفاءة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

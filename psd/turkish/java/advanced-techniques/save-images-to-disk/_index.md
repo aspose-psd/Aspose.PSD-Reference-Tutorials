@@ -54,10 +54,6 @@ url: /tr/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG Olarak Kaydet Aspose.PSD for Java ile
 
 ## Giriş
@@ -174,20 +170,12 @@ Aspose.PSD for Java ile PSD'yi PNG olarak kaydetmek basit ama güçlü bir işle
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.PSD 24.10 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştür](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java ile Görüntüleri Akıma Kaydet](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java ile PSD'yi PNG Olarak Kaydet ve Rendering Drop Shadow Uygula](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

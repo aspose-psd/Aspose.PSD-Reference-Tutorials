@@ -10,10 +10,6 @@ url: /es/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PSD como PNG con una capa de ajuste Channel Mixer en Java
 
 ## Introducción
@@ -182,10 +178,3 @@ Aunque la fuente es CMYK, la exportación a PNG la convierte automáticamente a 
 **Última actualización:** 2026-03-31  
 **Probado con:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

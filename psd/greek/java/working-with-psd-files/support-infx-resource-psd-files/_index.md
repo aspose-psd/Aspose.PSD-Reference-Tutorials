@@ -7,10 +7,6 @@ weight: 13
 url: /el/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη πόρων Infx σε αρχεία PSD με Java
 
 ## Εισαγωγή
@@ -161,9 +157,3 @@ try {
 ### Μπορώ να αυτοματοποιήσω την τροποποίηση πολλών αρχείων PSD χρησιμοποιώντας το Aspose.PSD για Java;
 
 Ναι, μπορείτε να δημιουργήσετε σενάρια για ομαδική επεξεργασία πολλών αρχείων PSD, εφαρμόζοντας τις ίδιες τροποποιήσεις σε κάθε αρχείο.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

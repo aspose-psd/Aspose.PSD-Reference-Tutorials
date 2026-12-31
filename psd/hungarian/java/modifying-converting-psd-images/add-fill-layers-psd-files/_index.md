@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD rétegek programozott módon módosítása – Kitöltő rétegek hozzáadása (Java)
 
 Ha **programozott módon szeretnél PSD rétegeket módosítani**, a kitöltő rétegek hozzáadása az egyik leggyorsabb módja a Photoshop dokumentumok gazdagításának anélkül, hogy egyáltalán megnyitnád a Photoshopot. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan hozhatsz létre egy új PSD-t, hogyan illeszthetsz be szín, gradient és minta kitöltő rétegeket, majd hogyan mentheted az eredményt – mindezt az Aspose.PSD for Java segítségével.
@@ -149,13 +145,6 @@ Most már megtanultad, hogyan **módosítsd programozott módon a PSD rétegeket
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-04  
+**Tesztelve:** Aspose.PSD for Java (latest release)  
+**Szerző:** Aspose  

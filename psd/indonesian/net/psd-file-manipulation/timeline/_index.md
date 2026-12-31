@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Timeline di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -114,9 +110,3 @@ A2: Kelas Timeline dirancang khusus untuk gambar PSD. Untuk manipulasi GIF, liha
 ### Q5: Apa manfaat utama menggunakan Aspose.PSD untuk .NET?
 
 A5: Aspose.PSD untuk .NET menawarkan kemampuan pemrosesan gambar tingkat lanjut, manipulasi file PSD, dan rendering performa tinggi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

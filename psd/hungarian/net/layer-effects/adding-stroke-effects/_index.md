@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stroke Effects hozzáadása a rétegekhez az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -115,9 +111,3 @@ A2: Abszolút! Az Aspose.PSD-t úgy tervezték, hogy zökkenőmentesen integrál
 ### 5. kérdés: Használhatom a próbaverziót az Aspose.PSD megvásárlása előtt?
 
  A5: Természetesen! Fogd meg a[ingyenes próbaverzió](https://releases.aspose.com/) hogy vásárlás előtt fedezze fel az Aspose.PSD képességeit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

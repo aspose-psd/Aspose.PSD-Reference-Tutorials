@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie warstwy obrysu z jednolitym kolorem w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -136,9 +132,3 @@ A2: Absolutnie! Aspose.PSD dla .NET jest produktem komercyjnym i możesz go uży
 ### P5: Jak mogę uzyskać wsparcie dla Aspose.PSD dla .NET?
 
  A5: Odwiedź[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) szukać pomocy i nawiązywać kontakt ze społecznością.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /th/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไลบรารีการแก้ไขรูปภาพ Java: การครอบรูปภาพ Java ด้วย Aspose.PSD
 
 ## บทนำ
@@ -180,8 +176,6 @@ A5: มี, คุณสามารถสำรวจ Aspose.PSD ด้วย�
 **ทดสอบกับ:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -191,8 +185,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [How to Rotate Image 270 Degrees with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [How to Adjust Gamma in Java Image Processing with Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

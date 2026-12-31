@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des ressources d'informations sur les frontières dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -95,9 +91,3 @@ A1 : Oui, Aspose.PSD pour .NET est compatible avec divers frameworks .NET.
 ### Q5 : Des licences temporaires sont-elles disponibles ?
 
  A5 : Oui, vous pouvez obtenir des licences temporaires[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

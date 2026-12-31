@@ -7,10 +7,6 @@ weight: 17
 url: /pt/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionamento simples de imagens em Aspose.PSD para .NET
 
 ## Introdução
@@ -95,9 +91,3 @@ A3: Sim, você pode obter uma licença temporária do Aspose.PSD for .NET para a
 ### P5: Como posso obter suporte ou conectar-me à comunidade do Aspose.PSD for .NET?
 
  A5: Visite o[Fórum Aspose.PSD para .NET](https://forum.aspose.com/c/psd/34) para apoio e discussões da comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

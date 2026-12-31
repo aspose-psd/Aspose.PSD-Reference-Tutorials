@@ -68,10 +68,6 @@ url: /th/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขเลเยอร์ข้อความ PSD โดยไม่ใช้ Photoshop ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -216,11 +212,3 @@ psdImage.save(dataDir + "UpdateTextLayerInPSDFile_out.psd");
 - [aspose psd java: ปรับขอบกล่องเลเยอร์ข้อความใน PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [เรนเดอร์ข้อความด้วยสีต่าง ๆ ในเลเยอร์ข้อความโดยใช้ Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [เพิ่มเลเยอร์ข้อความในขณะทำงานในไฟล์ PSD ด้วย Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

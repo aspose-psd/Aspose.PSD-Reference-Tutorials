@@ -30,10 +30,6 @@ schemas:
       and then save the file.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verify Image Transparency Java with Aspose.PSD
 
 ## Introduction
@@ -144,16 +140,17 @@ A4: Join the Aspose.PSD community on the [support forum](https://forum.aspose.co
 
 A5: If you're testing the library, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Can I check transparency for a specific layer instead of the whole image?
 
-**Q: Can I check transparency for a specific layer instead of the whole image?**  
-A: Yes. Use `PsdImage.getLayers()` to iterate layers and call `layer.getOpacity()` on each `Layer` object.
+A6: Yes. Use `PsdImage.getLayers()` to iterate layers and call `layer.getOpacity()` on each `Layer` object.
 
-**Q: Does the opacity value consider layer masks?**  
-A: The `getImageOpacity()` method returns the overall image opacity, which includes the effect of masks applied to the composite image.
+### Q7: Does the opacity value consider layer masks?
 
-**Q: Is there a way to modify the opacity after checking it?**  
-A: Absolutely. You can set a new opacity with `image.setImageOpacity(newOpacity)` and then save the file.
+A7: The `getImageOpacity()` method returns the overall image opacity, which includes the effect of masks applied to the composite image.
+
+### Q8: Is there a way to modify the opacity after checking it?
+
+A8: Absolutely. You can set a new opacity with `image.setImageOpacity(newOpacity)` and then save the file.
 
 ---
 
@@ -161,15 +158,8 @@ A: Absolutely. You can set a new opacity with `image.setImageOpacity(newOpacity)
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

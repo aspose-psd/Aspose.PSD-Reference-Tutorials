@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Garis Secara Efektif di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -121,9 +117,3 @@ Selamat! Anda telah berhasil mempelajari cara menggambar garis secara efektif me
 ### Q5: Apakah saya memerlukan lisensi sementara untuk Aspose.PSD untuk .NET?
 
  A5: Jika diperlukan, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

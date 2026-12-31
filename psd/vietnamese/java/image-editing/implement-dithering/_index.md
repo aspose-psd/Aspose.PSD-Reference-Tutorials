@@ -45,10 +45,6 @@ url: /vi/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Loại Bỏ Hiện Tượng Dải Màu Bằng Phương Pháp Dithering trong Aspose.PSD cho Java
 
 Nếu bạn là một nhà phát triển Java đang muốn **cải thiện chất lượng hình ảnh**, Aspose.PSD cung cấp một cách đơn giản nhưng mạnh mẽ để loại bỏ hiện tượng dải màu. Trong hướng dẫn này, chúng ta sẽ đi qua việc áp dụng dithering Floyd‑Steinberg cho các ảnh raster, không chỉ loại bỏ dải màu không mong muốn mà còn **cải thiện chất lượng hình ảnh** cho các ứng dụng Java. Khi kết thúc, bạn sẽ có một mẫu mã sẵn sàng chạy, tạo ra các gradient mượt mà hơn và kết quả hình ảnh phong phú hơn.
@@ -160,15 +156,8 @@ Bằng cách tận dụng dithering Floyd‑Steinberg tích hợp trong Aspose.P
 **Được kiểm tra với:** Aspose.PSD cho Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [How to Adjust Contrast of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

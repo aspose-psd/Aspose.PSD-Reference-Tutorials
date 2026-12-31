@@ -7,10 +7,6 @@ weight: 13
 url: /nl/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning van Infx-bronnen in PSD-bestanden met Java
 
 ## Invoering
@@ -161,9 +157,3 @@ Zodra de wijzigingen zijn opgeslagen, zijn ze permanent, tenzij u een back-up va
 ### Kan ik de wijziging van meerdere PSD-bestanden automatiseren met Aspose.PSD voor Java?
 
 Ja, u kunt scripts maken om meerdere PSD-bestanden batchgewijs te verwerken, waarbij op elk bestand dezelfde wijzigingen worden toegepast.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

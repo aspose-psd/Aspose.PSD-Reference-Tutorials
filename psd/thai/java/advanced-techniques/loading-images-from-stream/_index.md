@@ -41,10 +41,6 @@ url: /th/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PSD เป็น PNG – โหลดภาพจากสตรีม (Java)
 
 ## บทนำ
@@ -166,9 +162,3 @@ A: Visit the [purchase page](https://purchase.aspose.com/buy) to acquire Aspose.
 - [บันทึกภาพไปยังสตรีมด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [บันทึกภาพไปยังดิสก์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [แปลง PSD เป็นรูปแบบภาพเรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/file-saving-and-exporting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok mentése és exportálása
 
 ## Bevezetés
@@ -38,9 +34,3 @@ Ismerje meg, hogyan lehet képeket lemezre menteni az Aspose.PSD for .NET haszn�
 Fedezze fel az Aspose.PSD for .NET erejét, és tanulja meg, hogyan mentheti a képeket könnyedén adatfolyamba. Kövesse lépésenkénti útmutatónkat a zökkenőmentes integráció érdekében.
 ### [A Save Image Worker használata az Aspose.PSD for .NET-ben](./save-image-worker/)
 Tanulja meg az Aspose.PSD használatát a .NET Save Image Worker-hez a zökkenőmentes képformátum-konverzióhoz megszakításkezeléssel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

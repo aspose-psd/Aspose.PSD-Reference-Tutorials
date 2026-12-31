@@ -95,10 +95,6 @@ url: /java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to resize image Java using Resize Type Enumeration
 
 ## Introduction
@@ -206,16 +202,17 @@ A4: Yes, you can access a **free trial version** [free trial version](https://re
 
 A5: To obtain a temporary license, visit the **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: How do I programmatically convert a PSD file to JPEG without resizing?
 
-**Q: How do I programmatically convert a PSD file to JPEG without resizing?**  
-A: Load the PSD with `Image.load`, then call `image.save("output.jpg", new JpegOptions());`.
+A6: Load the PSD with `Image.load`, then call `image.save("output.jpg", new JpegOptions());`.
 
-**Q: Is it possible to maintain the original DPI when resizing?**  
-A: Yes, you can set the `Resolution` property on the `Image` object before saving.
+### Q7: Is it possible to maintain the original DPI when resizing?
 
-**Q: Can I chain multiple resize operations?**  
-A: While you can call `resize` multiple times, it’s more efficient to calculate the final dimensions and resize once.
+A7: Yes, you can set the `Resolution` property on the `Image` object before saving.
+
+### Q8: Can I chain multiple resize operations?
+
+A8: While you can call `resize` multiple times, it’s more efficient to calculate the final dimensions and resize once.
 
 ---
 
@@ -223,17 +220,8 @@ A: While you can call `resize` multiple times, it’s more efficient to calculat
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

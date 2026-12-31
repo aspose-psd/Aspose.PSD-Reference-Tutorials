@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omgaan met PSD-beeldtijdlijn in Aspose.PSD voor .NET
 
 ## Invoering
@@ -86,9 +82,3 @@ A1: Nee, Aspose.PSD is specifiek ontworpen voor .NET-toepassingen.
 ### Vraag 5: Heeft u hulp nodig of heeft u vragen?
 
  A5: Bezoek het Aspose.PSD-communityforum[hier](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

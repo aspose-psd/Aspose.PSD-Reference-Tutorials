@@ -10,10 +10,6 @@ url: /ru/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PSD в PNG с помощью слоя коррекции Channel Mixer в Java
 
 ## Введение
@@ -177,13 +173,6 @@ A: Используйте `PngOptions` с `TruecolorWithAlpha` и избегай
 **Q: Нужна ли платная лицензия для использования в продакшене?**  
 A: Да. Временная лицензия подходит для оценки, но для коммерческого развертывания требуется полная лицензия.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-31  
+**Тестировано с:** Aspose.PSD for Java 24.12  
+**Автор:** Aspose  

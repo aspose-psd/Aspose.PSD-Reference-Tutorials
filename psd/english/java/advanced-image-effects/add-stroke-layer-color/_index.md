@@ -77,10 +77,6 @@ url: /java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create stroke layer Java using Aspose.PSD
 
 ## Introduction
@@ -249,11 +245,3 @@ A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) 
 - [How to Change Stroke Color Java Using Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [How to Add Shadow in PSD Using Java – Advanced Layer Effects](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

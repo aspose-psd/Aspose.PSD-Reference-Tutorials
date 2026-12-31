@@ -57,10 +57,6 @@ url: /th/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PSD เป็น PNG ด้วย Interrupt Monitor ใน Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -201,18 +197,12 @@ A: ได้, สร้างเธรดแยกสำหรับแต่ล
 **Q7: ไลบรารีนี้จัดการโปรไฟล์สีระหว่างการแปลง PSD‑to‑PNG หรือไม่?**  
 A: แน่นอน; Aspose.PSD จะรักษา ICC profile ที่ฝังอยู่และนำไปใช้กับ PNG เอาต์พุตโดยอัตโนมัติ.
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-06-08  
+**ทดสอบด้วย:** Aspose.PSD 23.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บันทึก PSD เป็น PNG และใช้ Rendering Drop Shadow ใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [ส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD สำหรับ Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [การสนับสนุน Interrupt Monitor ในไฟล์ PSD - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/file-saving-and-exporting/save-image-worker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con Save Image Worker in Aspose.PSD per .NET
 
 ## Introduzione
@@ -111,9 +107,3 @@ A2: La documentazione è disponibile[Qui](https://reference.aspose.com/psd/net/)
 ### Q5: posso acquistare una licenza temporanea per Aspose.PSD per .NET?
 
  R5: Sì, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

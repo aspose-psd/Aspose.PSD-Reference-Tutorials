@@ -74,10 +74,6 @@ url: /ar/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PSD كـ PNG وتطبيق ظل إسقاط عند العرض في Aspose.PSD للـ Java
 
 ## مقدمة
@@ -238,11 +234,3 @@ im.save(pngExportPath, saveOptions);
 - [تحويل PSD إلى PNG مع تراكب اللون – Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [كيفية إضافة ظل في PSD باستخدام Java – تأثيرات الطبقة المتقدمة](/psd/java/advanced-psd-layer-features-effects/)
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

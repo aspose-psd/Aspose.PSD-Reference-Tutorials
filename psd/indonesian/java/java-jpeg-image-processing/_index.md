@@ -50,10 +50,6 @@ url: /id/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan thumbnail EXIF di Java dengan Aspose.PSD
 
 ## Pendahuluan
@@ -166,19 +162,12 @@ A: Aspose.PSD merekomendasikan thumbnail hingga 160 × 120 piksel; ukuran 
 **Q: Apakah ada cara untuk memproses batch beberapa gambar?**  
 A: Ya, Anda dapat melakukan loop pada file dalam sebuah direktori, menerapkan logika penyematan thumbnail yang sama ke setiap gambar secara programatis.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-28  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Auto Koreksi Orientasi Gambar Jpeg Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Buat Metadata XMP dalam File PSD Menggunakan Aspose.PSD untuk Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Ubah Ukuran Gambar dengan Aspose.PSD untuk Java – Menggambar Bentuk & Operasi Gambar Dasar](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

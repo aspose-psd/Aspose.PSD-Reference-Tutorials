@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/export-images-psd-format/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Image to PSD Format with Java using Aspose.PSD
 
 ## How to Save Image as PSD with Java
@@ -163,10 +159,3 @@ You now know how to **save image as PSD** with Java, how to **set PSD color mode
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에 패턴이 있는 획 레이어 추가
 
 ## 소개
@@ -150,9 +146,3 @@ A4: 물론 .NET용 Aspose.PSD는 일괄 처리에 대한 강력한 지원을 제
 ### Q5: 어디에서 도움을 구하거나 커뮤니티 토론에 참여할 수 있습니까?
 
  A5: 다음을 방문하세요.[Aspose.PSD 포럼](https://forum.aspose.com/c/psd/34) 지원 및 지역 사회 상호 작용을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

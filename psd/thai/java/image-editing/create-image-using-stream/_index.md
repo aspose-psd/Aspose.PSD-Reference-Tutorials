@@ -43,10 +43,6 @@ url: /th/java/image-editing/create-image-using-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง BMP ด้วย Stream ใน Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -191,21 +187,12 @@ A5: ดูที่ [documentation](https://reference.aspose.com/psd/java/) เ�
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-17  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [โหลดภาพจากสตรีมด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [บันทึกภาพไปยังสตรีมด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [สร้างภาพโดยกำหนดเส้นทางใน Aspose.PSD สำหรับ Java](/psd/java/image-editing/create-image-by-setting-path/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

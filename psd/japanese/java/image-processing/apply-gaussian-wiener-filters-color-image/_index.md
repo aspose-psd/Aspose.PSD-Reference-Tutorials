@@ -50,10 +50,6 @@ url: /ja/java/image-processing/apply-gaussian-wiener-filters-color-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD を GIF に変換: Aspose.PSD for Java を使用したカラー画像へのガウスおよびウィーナーフィルタの適用
 
 ## はじめに
@@ -157,56 +153,52 @@ image.save(destName, new GifOptions());
 
 ### Q1: これらのフィルタを白黒画像に使用できますか？
 
-A: はい、ガウスおよびウィーナーフィルタはグレースケール画像でも同様に機能し、コントラストを損なうことなく粒子を抑制します。
+A1: はい、ガウスおよびウィーナーフィルタはグレースケール画像でも同様に機能し、コントラストを損なうことなく粒子を抑制します。
 
 ### Q2: Aspose.PSD で利用できる他のフィルタオプションはありますか？
 
-A: Aspose.PSD は Median、Sharpen、Sobel エッジ検出器などのフィルタ群を提供しており、さまざまな画像処理シナリオに柔軟に対応できます。
+A2: Aspose.PSD は Median、Sharpen、Sobel エッジ検出器などのフィルタ群を提供しており、さまざまな画像処理シナリオに柔軟に対応できます。
 
 ### Q3: 画像処理中の例外はどのように扱えばよいですか？
 
-A: `IOException`、`UnsupportedFormatException`、`RuntimeException` を捕捉するために try‑catch ブロックでコードを囲んでください。例外メッセージに詳細なエラー情報が含まれており、[Aspose.PSD ドキュメント](https://reference.aspose.com/psd/java/) でエラーコードを確認できます。
+A3: `IOException`、`UnsupportedFormatException`、`RuntimeException` を捕捉するために try‑catch ブロックでコードを囲んでください。例外メッセージに詳細なエラー情報が含まれており、[Aspose.PSD ドキュメント](https://reference.aspose.com/psd/java/) でエラーコードを確認できます。
 
 ### Q4: 複数のフィルタを順次適用できますか？
 
-A: もちろんです。同じ `RasterImage` インスタンス上で連続してフィルタメソッドを呼び出すことで、ノイズ低減とシャープ化を組み合わせたカスタム効果を実現できます。
+A4: もちろんです。同じ `RasterImage` インスタンス上で連続してフィルタメソッドを呼び出すことで、ノイズ低減とシャープ化を組み合わせたカスタム効果を実現できます。
 
 ### Q5: Aspose.PSD に関する質問はどこでサポートを受けられますか？
 
-A: コミュニティ支援は [Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34) で、直接のサポートは Aspose ポータルからサポートチケットを作成して製品チームに問い合わせることができます。
+A5: コミュニティ支援は [Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34) で、直接のサポートは Aspose ポータルからサポートチケットを作成して製品チームに問い合わせることができます。
 
-## よくある質問 (追加)
+### Q6: PSD を GIF に変換するとレイヤーの透明性は保持されますか？
 
-**Q: PSD を GIF に変換するとレイヤーの透明性は保持されますか？**  
-A: GIF 形式は二値透明度をサポートします。透明ピクセルを含むレイヤーは出力 GIF の単一の透明レイヤーに統合され、視覚的意図が保持されます。
+A6: GIF 形式は二値透明度をサポートします。透明ピクセルを含むレイヤーは出力 GIF の単一の透明レイヤーに統合され、視覚的意図が保持されます。
 
-**Q: 結果の GIF のカラーパレットを制御できますか？**  
-A: はい、`GifOptions` を使用して希望の色深度（例: 8 ビット）を指定したり、保存前にカスタムパレットを提供したりできます。
+### Q7: 結果の GIF のカラーパレットを制御できますか？
 
-**Q: 複数の PSD ファイルをバッチ処理できますか？**  
-A: 可能です。ディレクトリ内の PSD ファイルを走査するループでコードをラップし、同一のフィルタ設定を各ファイルにプログラム的に適用してください。
+A7: はい、`GifOptions` を使用して希望の色深度（例: 8 ビット）を指定したり、保存前にカスタムパレットを提供したりできます。
 
-**Q: パフォーマンス上の考慮点はありますか？**  
-A: 大容量の PSD ファイルはメモリを多く消費します。多数のファイルを処理する際は `Image` オブジェクトを速やかに `image.dispose()` で破棄し、200 MB 超のファイルではストリーミング API の使用を検討して OutOfMemory エラーを回避してください。
+### Q8: 複数の PSD ファイルをバッチ処理できますか？
 
-**Q: Aspose.PSD は高解像度画像をサポートしていますか？**  
-A: はい、Aspose.PSD は最大 10,000 × 10,000 ピクセルの画像を効率的に処理でき、全体をメモリに読み込まずに操作できます。
+A8: 可能です。ディレクトリ内の PSD ファイルを走査するループでコードをラップし、同一のフィルタ設定を各ファイルにプログラム的に適用してください。
+
+### Q9: パフォーマンス上の考慮点はありますか？
+
+A9: 大容量の PSD ファイルはメモリを多く消費します。多数のファイルを処理する際は `Image` オブジェクトを速やかに `image.dispose()` で破棄し、200 MB 超のファイルではストリーミング API の使用を検討して OutOfMemory エラーを回避してください。
+
+### Q10: Aspose.PSD は高解像度画像をサポートしていますか？
+
+A10: はい、Aspose.PSD は最大 10,000 × 10,000 ピクセルの画像を効率的に処理でき、全体をメモリに読み込まずに操作できます。
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最終更新日:** 2026-07-08  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Java 画像処理チュートリアル – ガウス & ウィーナーフィルタ](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Aspose.PSD for Java で PSD をラスタ画像形式に変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java で画像をディスクに保存](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

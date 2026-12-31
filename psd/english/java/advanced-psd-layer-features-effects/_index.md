@@ -12,10 +12,6 @@ keywords:
 - apply psd layer effects
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Advanced PSD Layer Features and Effects
 
 ## Introduction
@@ -164,10 +160,3 @@ Learn how to use a custom raw data loader in PSD files with Java! This step-by-s
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.PSD for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

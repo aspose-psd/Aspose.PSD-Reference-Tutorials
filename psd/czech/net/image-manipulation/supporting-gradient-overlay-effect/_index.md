@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora efektu překrytí přechodem v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -139,9 +135,3 @@ Odpověď 2: Ano, na jednu vrstvu můžete použít různé efekty, včetně Př
 ### Q5: Jak mohu získat podporu pro Aspose.PSD?
 
  A5: Navštivte[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) za podporu komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

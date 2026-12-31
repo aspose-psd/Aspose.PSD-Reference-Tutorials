@@ -73,10 +73,6 @@ url: /el/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση και τροποποίηση ετικετών JPEG EXIF σε Java
 
 ## Εισαγωγή
@@ -211,20 +207,12 @@ A: Μπορείτε να λάβετε υποστήριξη από το [Aspose P
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.5  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-03  
+**Δοκιμή με:** Aspose.PSD for Java 24.5  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Ανάγνωση συγκεκριμένων πληροφοριών ετικετών EXIF σε Java με Aspose (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [Δημιουργία μεταδεδομένων XMP σε αρχεία PSD χρησιμοποιώντας Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

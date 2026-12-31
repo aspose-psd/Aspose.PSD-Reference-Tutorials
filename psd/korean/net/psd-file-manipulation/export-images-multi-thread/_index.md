@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 멀티스레드 환경에서 이미지 내보내기
 
 .NET 개발 영역에서는 이미지를 효율적으로 관리하고 조작하는 것이 중요합니다. .NET용 Aspose.PSD는 개발자에게 PSD 파일을 원활하게 처리할 수 있는 강력한 도구를 제공합니다. 이 단계별 가이드에서는 .NET용 Aspose.PSD를 사용하여 멀티스레드 환경에서 이미지를 내보내는 과정을 살펴보겠습니다.
@@ -83,9 +79,3 @@ A1: 예, .NET용 Aspose.PSD는 다양한 버전의 Photoshop 파일을 지원하
 ### Q5: .NET용 Aspose.PSD의 임시 라이선스를 어떻게 얻나요?
 
  A5: 방문[이 링크](https://purchase.aspose.com/temporary-license/) 테스트 목적으로 임시 라이센스를 취득합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

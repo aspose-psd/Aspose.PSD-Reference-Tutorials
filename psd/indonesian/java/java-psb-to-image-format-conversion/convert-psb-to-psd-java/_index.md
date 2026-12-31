@@ -9,10 +9,6 @@ url: /id/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PSB ke PSD dalam Java
 
 ## Pendahuluan
@@ -90,25 +86,17 @@ Ya, Aspose.PSD untuk Java dapat diintegrasikan secara mulus ke dalam aplikasi Ja
 ### Di mana saya dapat menemukan dukungan atau bantuan lebih lanjut untuk Aspose.PSD untuk Java?
 Untuk bantuan lebih lanjut, kunjungi [forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apa yang membuat java image conversion library berbeda dari API gambar generik?**  
-A: Library khusus seperti Aspose.PSD memahami struktur spesifik Photoshop (lapisan, saluran, masker) dan dapat mempertahankannya selama konversi, yang biasanya tidak dapat dilakukan oleh API gambar generik.
+### Apa yang membuat java image conversion library berbeda dari API gambar generik?
+Library khusus seperti Aspose.PSD memahami struktur spesifik Photoshop (lapisan, saluran, masker) dan dapat mempertahankannya selama konversi, yang biasanya tidak dapat dilakukan oleh API gambar generik.
 
-**Q: Apakah ada batasan ukuran file PSB yang dapat saya konversi?**  
-A: Library ini mendukung file PSB berukuran besar (hingga 2 GB). Konsumsi memori tergantung pada ukuran heap JVM, jadi alokasikan memori yang cukup untuk file yang sangat besar.
+### Apakah ada batasan ukuran file PSB yang dapat saya konversi?
+Library ini mendukung file PSB berukuran besar (hingga 2 GB). Konsumsi memori tergantung pada ukuran heap JVM, jadi alokasikan memori yang cukup untuk file yang sangat besar.
 
-**Q: Bagaimana cara menangani file PSB yang dilindungi kata sandi?**  
-A: Muat file dengan `Image.load(path, new LoadOptions(password))` untuk memberikan kata sandi yang diperlukan sebelum konversi.
+### Bagaimana cara menangani file PSB yang dilindungi kata sandi?
+Muat file dengan `Image.load(path, new LoadOptions(password))` untuk memberikan kata sandi yang diperlukan sebelum konversi.
 
 ---
 
 **Terakhir Diperbarui:** 2026-03-02  
 **Diuji Dengan:** Aspose.PSD untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

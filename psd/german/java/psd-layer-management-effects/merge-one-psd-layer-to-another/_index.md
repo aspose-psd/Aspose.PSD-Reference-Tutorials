@@ -13,10 +13,6 @@ url: /de/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Eine PSD‑Ebene in eine andere zusammenführen
 
 ## Einführung
@@ -145,10 +141,3 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **PSD‑Ebenen mit
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.PSD for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

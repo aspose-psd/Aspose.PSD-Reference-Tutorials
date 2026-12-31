@@ -76,10 +76,6 @@ url: /cs/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak v Java grafice kreslit oblouk
 
 ## Úvod
@@ -191,11 +187,3 @@ A: Ano, dokáže zpracovat soubory až do 2 GB a vykreslovat oblouky bez nač�
 - [Nakreslit a uložit obdélník v PSD pomocí Aspose.PSD pro Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Změna velikosti obrázku pomocí Aspose.PSD pro Java – Kreslení tvarů a základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Jak změnit barvu tahu v Javě pomocí Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

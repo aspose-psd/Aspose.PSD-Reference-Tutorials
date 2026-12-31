@@ -7,12 +7,7 @@ weight: 25
 url: /sv/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildeffekter
-
 
 ## Introduktion
 
@@ -32,7 +27,6 @@ Ge dig ut på en magisk resa med Aspose.PSD för .NET när vi guidar dig igenom[
 
 Oavsett om du är en utvecklare som vill förbättra dina färdigheter eller en designer som vill lägga till den där extra känslan till dina bilder, är våra Aspose.PSD för .NET tutorials] din inkörsport till att bemästra bildeffekter. Dyk in, utforska och förvandla dina projekt med kraften i dynamisk bildbehandling.
 
-
 ## Självstudier för bildeffekter
 ### [Lägga till effekter vid körning i Aspose.PSD för .NET](./add-effect-runtime/)
 Utforska dynamiska bildförbättringar med Aspose.PSD för .NET. Lägg till effekter vid körning med lätthet.
@@ -40,9 +34,3 @@ Utforska dynamiska bildförbättringar med Aspose.PSD för .NET. Lägg till effe
 Utforska magin med Aspose.PSD för .NET med vår handledning om överlagring av färgeffekter. Lyft ditt bildbehandlingsspel utan ansträngning.
 ### [Rendering av skuggaeffekt i Aspose.PSD för .NET](./render-drop-shadow/)
 Utforska kraften i Aspose.PSD för .NET i den här handledningen och bemästra konsten att återge fängslande skuggeffekter.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

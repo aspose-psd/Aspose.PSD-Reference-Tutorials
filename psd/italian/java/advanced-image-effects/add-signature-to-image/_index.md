@@ -50,10 +50,6 @@ url: /it/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial di elaborazione immagini Java: disegnare una tela e aggiungere una firma in Java
 
 ## Introduzione
@@ -150,9 +146,9 @@ Seguendo questi passaggi hai imparato **come disegnare una tela immagine e aggiu
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-29  
+**Testato con:** Aspose.PSD for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
@@ -199,10 +195,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

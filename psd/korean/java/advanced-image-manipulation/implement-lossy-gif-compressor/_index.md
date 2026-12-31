@@ -71,10 +71,6 @@ url: /ko/java/advanced-image-manipulation/implement-lossy-gif-compressor/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 PSD에서 애니메이션 GIF 만들기
 
 ## 소개
@@ -200,11 +196,3 @@ A: 라이브러리는 [Aspose.PSD 구매 페이지](https://purchase.aspose.com/
 - [Aspose.PSD for Java를 사용하여 PSD를 래스터 이미지 포맷으로 변환하는 방법](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD를 사용한 간단한 리사이징 수행 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java를 사용하여 특정 각도로 이미지 회전하기](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

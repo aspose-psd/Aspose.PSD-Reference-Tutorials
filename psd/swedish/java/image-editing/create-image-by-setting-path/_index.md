@@ -35,10 +35,6 @@ url: /sv/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PSD-bild Java genom att ange sökväg med Aspose.PSD
 
 ## Introduktion
@@ -151,8 +147,6 @@ image.save();
 
 `Source`‑egenskapen talar om för Aspose.PSD om utdatafilen är ett temporärt arbetsutrymme eller en slutprodukt. Genom att skicka `false` för flaggan `isTemporary` säkerställer du att filen skrivs permanent till den plats du angivit, vilket gör den omedelbart tillgänglig för andra processer.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Steg 4: Ställ in source‑egenskapen
 
 Definiera source‑egenskapen för PsdOptions‑instansen, ange utdatafilen och om den är temporär.
@@ -161,13 +155,9 @@ Definiera source‑egenskapen för PsdOptions‑instansen, ange utdatafilen och 
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Hur skapar jag PSD‑bilden med specifika dimensioner?
 
 `Image.create` genererar en ny tom arbetsyta med de dimensioner du anger, och tillämpar de alternativ som konfigurerats i `PsdOptions`. Metoden returnerar ett `Image`‑objekt som du kan manipulera vidare, lägga till lager i, eller spara direkt till disk när arbetsytan är klar.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Steg 5: Skapa bild
 
@@ -177,13 +167,9 @@ Skapa en instans av Image och anropa Create‑metoden genom att skicka in PsdOpt
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Hur kan jag spara den genererade PSD‑filen till disk?
 
 Genom att anropa `save`‑metoden på `Image`‑instansen skrivs bilddata till den tidigare definierade sökvägen. Metoden respekterar komprimeringsinställningarna och säkerställer att filen stängs korrekt, vilket gör den redo för omedelbar användning eller distribution.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Steg 6: Spara bilden
 
@@ -226,15 +212,8 @@ Vi har gått igenom varje steg som krävs för att **skapa psd image java** geno
 **Testad med:** Aspose.PSD 24.12 för Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Verify Image Transparency Java with Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

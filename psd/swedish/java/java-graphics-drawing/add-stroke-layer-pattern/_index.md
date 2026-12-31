@@ -82,10 +82,6 @@ url: /sv/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till mönster på lager i Java
 
 ## Introduktion
@@ -130,7 +126,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Hur lägger man till mönster på lager i Java?
 
@@ -140,15 +135,12 @@ Läs in mål‑PSD‑filen, skapa en mönsterresurs, bifoga den till linjeeffekt
 Att läsa in dokumentet ger dig åtkomst till dess lager‑hierarki och effekt‑samling.  
 `PsdLoadOptions` konfigurerar hur PSD‑filen läses, medan `PsdImage` representerar den inlästa filen i minnet.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Genom att läsa in PSD‑filen kan du nu komma åt och manipulera dess lager och effekter.
@@ -157,8 +149,6 @@ Genom att läsa in PSD‑filen kan du nu komma åt och manipulera dess lager och
 Skapa en `PatternResource` som innehåller den bitmap du vill upprepa som ett linjemönster.  
 `PatternResource` är en global PSD‑resurs som lagrar ett upprepande bitmap‑mönster. `Rectangle` definierar mönstrets gränser och `UUID` ger en unik identifierare.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +160,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Denna mönsterdata kommer att användas för att skapa den nya linjeeffekten.
 
@@ -178,8 +167,6 @@ Denna mönsterdata kommer att användas för att skapa den nya linjeeffekten.
 Identifiera form‑lagret som redan har en linje, och hämta sedan dess `StrokeEffect`‑objekt.  
 `StrokeEffect` representerar linje‑lagereffekten som applicerats på ett form‑lager.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +175,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Detta säkerställer att du arbetar med rätt lager och effekt.
 
@@ -196,19 +182,14 @@ Detta säkerställer att du arbetar med rätt lager och effekt.
 Uppdatera nu linjens egenskaper så att de refererar till den nya mönsterresursen.
 
 #### Uppdatera linjeeffektens egenskaper
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Uppdatera mönsterresursen
 `PattResource` är en global PSD‑lagerresurs som lagrar mönsterdata.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +203,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Dessa kodsnuttar ersätter det befintliga mönstret med det du angav.
 
 ### Steg 5: tillämpa det nya mönstret
 `PatternFillSettings` innehåller fyllningsinställningarna för en mönsterbaserad linjeeffekt. Bekräfta ändringarna på lagret och skriv den uppdaterade PSD‑filen tillbaka till disk.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Detta säkerställer att det nya mönstret tillämpas korrekt och att filen sparas med ändringarna.
@@ -243,8 +220,6 @@ Detta säkerställer att det nya mönstret tillämpas korrekt och att filen spar
 ### Steg 6: verifiera ändringarna
 Läs in filen igen och inspektera linjen för att bekräfta att mönstret visas som förväntat.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +246,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Detta steg verifierar att mönsterdata har tillämpats korrekt på linjeeffekten.
@@ -312,10 +286,3 @@ Du har nu lärt dig hur du lägger till ett mönster på ett lager i Java med hj
 - [Rendera mönsterfyllningslager i PSD‑filer](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Mönsteröverlägg PSD: Lägg till effekter med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hur man ändrar linjefärg i Java med Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

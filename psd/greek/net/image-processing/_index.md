@@ -7,12 +7,7 @@ weight: 20
 url: /el/net/image-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εικόνας
-
 
 ## Εισαγωγή
 
@@ -52,9 +47,3 @@ url: /el/net/image-processing/
 Μάθετε πώς να εφαρμόζετε εύκολα εφέ κλίμακας του γκρι σε εικόνες χρησιμοποιώντας το Aspose.PSD για .NET.
 ### [Εφαρμογή Bradley Threshold στο Aspose.PSD για .NET](./apply-bradley-threshold/)
 Βελτιώστε την τμηματοποίηση εικόνας χρησιμοποιώντας το Bradley Threshold στο Aspose.PSD για .NET. Ένας βήμα προς βήμα οδηγός για αποτελεσματική δυαδοποίηση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

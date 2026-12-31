@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/psd-drawing-techniques/creative-drawing-using-graphics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET のグラフィックスを使用したクリエイティブな描画
 
 ## 導入
@@ -124,10 +120,3 @@ A1: はい、Aspose.PSD for .NETは商用利用可能です。[購入ページ](
 ### Q5: Aspose.PSD for .NET には一時ライセンスが必要ですか?
 
  A5: 臨時免許証が必要な場合は取得できます[ここ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

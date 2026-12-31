@@ -9,10 +9,6 @@ url: /cs/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vodoznaku do souborů PSD pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -156,10 +152,3 @@ Nyní jste se naučili, jak **create image watermark** v souboru PSD pomocí Asp
 **Poslední aktualizace:** 2026-03-07  
 **Testováno s:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

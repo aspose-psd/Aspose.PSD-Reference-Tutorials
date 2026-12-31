@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ग्रेडिएंट ओवरले प्रभाव का समर्थन करना
 
 ## परिचय
@@ -139,9 +135,3 @@ A2: हां, आप ग्रेडिएंट ओवरले सहित �
 ### प्रश्न 5: मैं Aspose.PSD के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 
  A5: पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34) सामुदायिक समर्थन के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

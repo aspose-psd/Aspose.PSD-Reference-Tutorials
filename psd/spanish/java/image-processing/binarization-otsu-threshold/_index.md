@@ -40,8 +40,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -68,10 +67,6 @@ title: Aplicar umbral Otsu en Java con Aspose.PSD
 url: /es/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aplicar umbral Otsu en Java con Aspose.PSD
 
@@ -156,8 +151,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Problemas comunes y soluciones
 
 - **Errores de memoria fuera de límites** – Asegúrate de llamar a `cache()` en capas grandes antes de procesarlas; esto obliga a Aspose.PSD a usar un enfoque de transmisión.  
@@ -196,7 +189,3 @@ Sí, puedes obtener una licencia temporal en la página de licencia temporal de 
 - [Escalar a gris una imagen usando Aspose.PSD para Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Tutorial de procesamiento de imágenes Java - Ajustar brillo de una imagen con Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cómo ajustar gamma en el procesamiento de imágenes Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

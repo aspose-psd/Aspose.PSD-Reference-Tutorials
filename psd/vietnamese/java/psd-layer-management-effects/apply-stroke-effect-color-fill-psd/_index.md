@@ -16,10 +16,6 @@ url: /vi/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD dưới dạng PNG với Hiệu ứng Đường viền và Đổ màu – Java
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ PNG sẽ giữ lại đường viền màu hồng đậm bạn đã đặt trư�
 **Cập nhật lần cuối:** 2026-04-03  
 **Kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

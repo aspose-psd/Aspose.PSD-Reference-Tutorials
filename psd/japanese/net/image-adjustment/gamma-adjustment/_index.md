@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でガンマ調整を実装する
 
 ## 導入
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### Q5: 一時ライセンスは必要ですか?
 
  A5: 必要に応じて臨時免許を取得できます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

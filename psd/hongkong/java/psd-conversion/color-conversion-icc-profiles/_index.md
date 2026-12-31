@@ -9,10 +9,6 @@ url: /zh-hant/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.PSD 中使用 ICC 配置檔進行色彩轉換
 
 ## 介紹
@@ -136,13 +132,6 @@ A: 可參考 ICC 官方網站、Adobe 的色彩資源頁面，或供應商提供
 A: 它們確保不同裝置間的色彩一致，簡化工作流程自動化，並減少手動配色的工作量。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **最後更新：** 2026-03-21  
 **測試環境：** Aspose.PSD for Java (latest)  

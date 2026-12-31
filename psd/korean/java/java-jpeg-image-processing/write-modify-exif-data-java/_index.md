@@ -7,10 +7,6 @@ weight: 22
 url: /ko/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 EXIF 데이터 쓰기 및 수정
 
 ## 소개
@@ -90,9 +86,3 @@ EXIF(Exchangeable Image File Format) 데이터는 이미지 파일에 포함된 
  임시면허를 취득할 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
 ### 이미지 일괄 처리에 Aspose.PSD를 사용할 수 있나요?
 예, Aspose.PSD의 강력한 기능을 사용하여 여러 이미지를 일괄 처리할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

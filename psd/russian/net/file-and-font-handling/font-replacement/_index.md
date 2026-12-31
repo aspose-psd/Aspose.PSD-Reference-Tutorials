@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена шрифта в Aspose.PSD для .NET
 
 ## Введение
@@ -100,9 +96,3 @@ A4: Хотя в руководстве основное внимание уде�
 ### Вопрос 5: Поддерживает ли Aspose.PSD замену шрифта для текстовых слоев с помощью эффектов слоя?
 
 О5: Да, Aspose.PSD для .NET поддерживает замену шрифтов для текстовых слоев с помощью эффектов слоя, обеспечивая комплексную обработку шрифтов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

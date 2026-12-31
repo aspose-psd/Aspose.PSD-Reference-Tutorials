@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で明るさ調整を実装する
 
 ## 導入
@@ -103,9 +99,3 @@ Aspose.PSD for .NET は、PSD ファイルで明るさ調整を実装するプ�
 ### Q5: Aspose.PSD for .NET の一時ライセンスを取得するにはどうすればよいですか?
 
  A5: 臨時免許証を取得することができます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

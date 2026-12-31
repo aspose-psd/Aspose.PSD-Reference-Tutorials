@@ -10,10 +10,6 @@ url: /nl/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ICC-profielen te gebruiken voor kleurconversie in Aspose.PSD
 
 ## Introduction
@@ -138,13 +134,6 @@ A: Ze garanderen consistente kleur over verschillende apparaten, vereenvoudigen 
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-21  
+**Getest met:** Aspose.PSD for Java (latest)  
+**Auteur:** Aspose

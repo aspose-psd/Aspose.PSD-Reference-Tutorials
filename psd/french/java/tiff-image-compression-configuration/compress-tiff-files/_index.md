@@ -7,10 +7,6 @@ weight: 10
 url: /fr/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compresser les fichiers TIFF à l'aide d'Aspose.PSD pour Java
 
 ## Introduction
@@ -148,9 +144,3 @@ Aspose.PSD pour Java gère principalement les fichiers PSD, mais il offre une pr
 ### Comment la compression des niveaux de gris affecte-t-elle la qualité de l’image ?
 
 La compression des niveaux de gris réduit le nombre de couleurs dans l'image, ce qui peut entraîner une réduction des détails visuels. Toutefois, pour certains types d’images, ce compromis est minime et peut entraîner une réduction significative de la taille du fichier.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

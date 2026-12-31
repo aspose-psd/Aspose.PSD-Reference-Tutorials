@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中透過移位裁剪影像
 
 ## 介紹
@@ -111,10 +107,3 @@ A1：是的，Aspose.PSD 支援各種圖片格式，讓您可以裁切 JPEG、PN
 ### Q5：可以直接從網站購買Aspose.PSD for .NET嗎？
 
  A5：是的，您可以從[購買頁面](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

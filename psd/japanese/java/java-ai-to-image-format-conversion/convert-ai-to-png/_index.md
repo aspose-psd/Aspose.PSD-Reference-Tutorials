@@ -62,10 +62,6 @@ url: /ja/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAIをPNGとして保存
 
 ## はじめに
@@ -170,11 +166,3 @@ Aspose.PSD は **12 以上のラスタおよびベクタ形式**（PSD、PSB、A
 - [Aspose.PSD for Java を使用して PSD レイヤーを PNG に変換 – 画像の変更と変換](/psd/java/psd-image-modification-conversion/)
 - [Aspose.PSD for Java で PSD を PNG として保存](/psd/java/advanced-techniques/save-images-to-disk/)
 - [カラーオーバーレイで PSD を PNG に変換 – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

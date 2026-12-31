@@ -75,10 +75,6 @@ url: /pl/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regulacja jasności obrazu przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -223,20 +219,12 @@ O: Oczywiście. Po regulacji jasności możesz wywołać `adjustContrast`, `adju
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-28  
+**Testowano z:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 
 - [Biblioteka przetwarzania obrazów Java: Odwrócenie warstwy przy użyciu Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Konwersja obrazu do odcieni szarości przy użyciu Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Jak obrócić obraz pod określonym kątem przy użyciu Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات الثنائية في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -110,9 +106,3 @@ A3: يعمل التخزين المؤقت على تحسين الأداء عن ط�
 ### س5: هل هناك نسخة تجريبية متاحة لـ Aspose.PSD؟
 
  ج5: نعم، يمكنك الوصول إلى[تجربة مجانية](https://releases.aspose.com/)لاستكشاف ميزات Aspose.PSD قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

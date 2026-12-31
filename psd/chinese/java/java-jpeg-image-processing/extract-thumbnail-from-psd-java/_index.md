@@ -49,10 +49,6 @@ url: /zh/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中提取 PSD 缩略图
 
 ## 介绍
@@ -82,7 +78,6 @@ Aspose.PSD 支持 **30+ 图像格式**，并且能够处理高达 **500 MB** �
 ## 导入包
 `Image` 是用于加载图像的基类。`PsdImage` 表示 PSD 文档。`ThumbnailResource` 和 `Thumbnail4Resource` 表示缩略图资源。`JpegOptions` 指定 JPEG 保存选项。
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -90,16 +85,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## 步骤 1：加载 PSD 文件
 首先，创建指向 PSD 文件的 `PsdImage` 实例。构造函数仅读取标题和必需的资源，从而将内存使用保持在最低水平。
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 将 `"Your_Document_Directory/"` 替换为 PSD 文件所在的目录路径，将 `"your_file.psd"` 替换为 PSD 文件的名称。
@@ -107,7 +99,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## 步骤 2：遍历图像资源
 Aspose.PSD 将缩略图存储为图像资源集合中的 `ThumbnailResource` 对象。遍历该集合，检查资源类型，并捕获遇到的第一个缩略图。
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -129,7 +120,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## 步骤 3：保存提取的缩略图
@@ -171,10 +161,3 @@ A: 是的，Aspose.PSD 可根据其许可条款用于个人和商业项目。
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD Java 将 PSD 保存为 JPEG 并支持 RGB 颜色](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

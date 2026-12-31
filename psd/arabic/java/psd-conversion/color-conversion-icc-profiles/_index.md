@@ -10,10 +10,6 @@ url: /ar/java/psd-conversion/color-conversion-icc-profiles/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام ملفات تعريف ICC لتحويل الألوان في Aspose.PSD
 
 ## مقدمة
@@ -135,13 +131,6 @@ image.save(dataDir + "Ycck_profiles.jpg", options);
 
 **س: ما هي فوائد استخدام ملفات تعريف ICC في تحويل اللون؟**  
 **ج:** تضمن لونًا ثابتًا عبر الأجهزة المختلفة، تبسط أتمتة سير العمل، وتقلل من الجهد اليدوي لمطابقة الألوان.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.PSD for Java (latest)  

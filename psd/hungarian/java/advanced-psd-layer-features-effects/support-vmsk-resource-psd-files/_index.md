@@ -42,10 +42,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása PNG-re és vektoros maszk létrehozása Java – Vmsk erőforrás PSD fájlokban
 
 ## Bevezetés
@@ -208,8 +204,6 @@ im.dispose();
 ## Erőforrások felszabadítása
 Végül biztosítanunk kell, hogy megfelelően elengedjük a képet, hogy felszabadítsuk az erőforrásokat.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Mindig jó gyakorlat minden erőforrást elengedni, miután befejezted a használatukat. Ez segít elkerülni a memória‑szivárgásokat az alkalmazásaidban.
 
 ## Gyakori problémák és megoldások
@@ -239,20 +233,12 @@ A: Egy ingyenes értékelő licenc működik fejlesztéshez és teszteléshez. T
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [PSD exportálása PNG‑re rétegmaszk támogatással Java‑ban](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Hogyan konvertáljunk PSD‑t PNG‑re és méretezzünk arányosan az Aspose.PSD for Java‑val](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [PSD konvertálása PNG‑re színátfedéssel – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

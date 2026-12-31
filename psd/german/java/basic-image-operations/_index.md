@@ -57,10 +57,6 @@ url: /de/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildgröße ändern in Java – Formen zeichnen & grundlegende Bildoperationen
 
 ## Einleitung
@@ -141,17 +137,8 @@ A: Die offizielle Aspose.PSD‑Dokumentation und API‑Referenz enthalten fortge
 **Getestet mit:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Verwandte Tutorials
 
 - [Wie man Formen in Java zeichnet – Grundlegende Bildoperationen](/psd/java/basic-image-operations/)
 - [Setze Ebenen‑Deckkraft und unterstütze Mischmodi in Aspose.PSD für Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Bildtransparenz in Java mit Aspose.PSD überprüfen](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

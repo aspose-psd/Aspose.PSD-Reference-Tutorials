@@ -49,10 +49,6 @@ url: /ar/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم الأقواس
 
 ## مقدمة
@@ -183,11 +179,3 @@ weight: 20
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [كيفية تغيير لون الحد في Java باستخدام Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [كيفية إنشاء تأثيرات تدرج شعاعي في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

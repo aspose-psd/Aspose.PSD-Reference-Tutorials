@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で PSD イメージ タイムラインを処理する
 
 ## 導入
@@ -86,9 +82,3 @@ A1: いいえ、Aspose.PSD は .NET アプリケーション専用に設計さ�
 ### Q5: サポートが必要ですか、または質問がありますか?
 
  A5: Aspose.PSDコミュニティフォーラムにアクセスしてください[ここ](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

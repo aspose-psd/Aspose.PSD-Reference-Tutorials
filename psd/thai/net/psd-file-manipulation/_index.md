@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฟล์ PSD
 
 ## การแนะนำ
@@ -83,9 +79,3 @@ url: /th/net/psd-file-manipulation/
 สำรวจศิลปะของการครอบตัดไฟล์ PSD ใน .NET ด้วย Aspose.PSD ซึ่งเป็นชุดเครื่องมืออเนกประสงค์ ยกระดับเกมการจัดการภาพของคุณอย่างง่ายดาย
 ### [การส่งออกรูปภาพในสภาพแวดล้อมแบบมัลติเธรดด้วย Aspose.PSD สำหรับ .NET](./export-images-multi-thread/)
 ปรับปรุงการประมวลผลภาพ .NET ด้วย Aspose.PSD: ส่งออกรูปภาพในสภาพแวดล้อมแบบมัลติเธรด เพิ่มประสิทธิภาพและประสิทธิผลได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

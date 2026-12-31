@@ -68,10 +68,6 @@ url: /java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Gaussian Blur to an Image in Java with Aspose.PSD – Add Blur Effect
 
 ## Introduction
@@ -204,13 +200,6 @@ Aspose.PSD for Java makes **blur image java** tasks effortless. Whether you need
 
 ## Related Tutorials
 
-- [Convert PSD to GIF - Apply Gaussian and Wiener Filters for Color Images with Aspose.PSD for Java]({{< relref "/java/image-processing/apply-gaussian-wiener-filters-color-image/" >}})
-- [Step by Step Filter - Apply Motion Wiener Filters using Aspose.PSD for Java]({{< relref "/java/image-processing/apply-motion-wiener-filters/" >}})
-- [How to Apply Gradient Effects in Aspose.PSD for Java]({{< relref "/java/advanced-image-effects/add-gradient-effects/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Convert PSD to GIF - Apply Gaussian and Wiener Filters for Color Images with Aspose.PSD for Java](../../image-processing/apply-gaussian-wiener-filters-color-image/)
+- [Step by Step Filter - Apply Motion Wiener Filters using Aspose.PSD for Java](../../image-processing/apply-motion-wiener-filters/)
+- [How to Apply Gradient Effects in Aspose.PSD for Java](../../advanced-image-effects/add-gradient-effects/)

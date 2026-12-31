@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезка PSD-файлов с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -78,9 +74,3 @@ image.Save(exportPathPng, new PngOptions() { ColorType = PngColorType.TruecolorW
 ### Вопрос 5: Нужна ли мне временная лицензия для целей тестирования?
 
  О5: Да, если вам нужна временная лицензия, вы можете ее получить.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

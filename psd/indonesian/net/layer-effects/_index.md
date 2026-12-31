@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Lapisan
 
 ## Perkenalan
@@ -23,7 +19,7 @@ Berikan sentuhan profesional pada gambar Anda dengan menguasai efek guratan meng
 
 ## [Menambahkan Layer Stroke dengan Warna Solid](./adding-stroke-layer-solid-color/)
 
-Selami lebih dalam manipulasi gambar .NET saat Anda belajar menambahkan lapisan guratan dengan warna solid menggunakan Aspose.PSD](./aspose-psd/). Tingkatkan permainan desain Anda dengan panduan langkah demi langkah ini, perkaya keahlian Anda dengan setiap pukulan. Bebaskan kemungkinan kreatif di ujung jari Anda.
+Selami lebih dalam manipulasi gambar .NET saat Anda belajar menambahkan lapisan guratan dengan warna solid menggunakan Aspose.PSD. Tingkatkan permainan desain Anda dengan panduan langkah demi langkah ini, perkaya keahlian Anda dengan setiap pukulan. Bebaskan kemungkinan kreatif di ujung jari Anda.
 
 ## [Menambahkan Layer Stroke dengan Gradien](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Sempurnakan gambar Anda dengan Aspose.PSD untuk .NET! Belajarlah untuk mendukung
 Pelajari cara menyesuaikan opacity efek bayangan di Aspose.PSD untuk .NET dengan tutorial komprehensif ini.
 ### [Bekerja dengan Blend Mode di Aspose.PSD untuk .NET](./working-with-blend-modes/)
 Jelajahi kekuatan mode campuran di Aspose.PSD untuk .NET. Tutorial ini memandu Anda dalam menerapkan berbagai mode campuran dengan contoh langkah demi langkah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

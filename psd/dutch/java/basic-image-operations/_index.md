@@ -58,10 +58,6 @@ url: /nl/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding Formaat Wijzigen Java – Vormen Tekenen & Basis Afbeeldingsbewerkingen
 
 ## Inleiding
@@ -142,17 +138,8 @@ A: De officiële Aspose.PSD‑documentatie en API‑referentie bevatten geavance
 **Getest Met:** Aspose.PSD for Java 24.11  
 **Auteur:** Aspose
 
-
-
 ## Gerelateerde Tutorials
 
 - [Hoe Vormen Tekenen Java – Basis Afbeeldingsbewerkingen](/psd/java/basic-image-operations/)
 - [Laag Opaciteit Instellen en Blend‑modi Ondersteunen in Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Beeldtransparantie Verifiëren Java met Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

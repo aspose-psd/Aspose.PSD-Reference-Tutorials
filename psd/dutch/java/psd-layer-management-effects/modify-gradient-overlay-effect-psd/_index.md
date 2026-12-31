@@ -17,10 +17,6 @@ url: /nl/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Overlay Java aanpassen – Gradient Overlay-effect in PSD met Java aanpassen
 
 ## Inleiding
@@ -173,32 +169,23 @@ Aspose.PSD for Java stelt je in staat verschillende effecten toe te passen, zoal
 ### Hoe kan ik de aangebrachte wijzigingen in een PSD‑bestand terugdraaien?
 Als je het bestand nog niet hebt opgeslagen, kun je eenvoudig het originele PSD‑bestand opnieuw laden. Als je het al hebt opgeslagen, moet je het herstellen vanuit een back‑up of de wijzigingen programmatisch ongedaan maken.
 
-## Veelgestelde vragen
+### Werkt dit met PSD‑bestanden die slimme objecten bevatten?
+Ja, maar slimme objecten worden behandeld als gewone lagen; de gradient overlay zal de gerasterde weergave beïnvloeden.
 
-**Q: Werkt dit met PSD‑bestanden die slimme objecten bevatten?**  
-A: Ja, maar slimme objecten worden behandeld als gewone lagen; de gradient overlay zal de gerasterde weergave beïnvloeden.
+### Kan ik meerdere gradient overlays combineren met verschillende mengmodi?
+Absoluut. Elke `GradientOverlayEffect` kan een eigen mengmodus hebben, waardoor complexe visuele composities mogelijk zijn.
 
-**Q: Kan ik meerdere gradient overlays combineren met verschillende mengmodi?**  
-A: Absoluut. Elke `GradientOverlayEffect` kan een eigen mengmodus hebben, waardoor complexe visuele composities mogelijk zijn.
+### Is er een manier om de huidige gradientinstellingen te lezen voordat je ze wijzigt?
+Ja. Gebruik `gradientOverlayEffect.getSettings()` om de bestaande `GradientFillSettings` op te halen en de eigenschappen te inspecteren.
 
-**Q: Is er een manier om de huidige gradientinstellingen te lezen voordat je ze wijzigt?**  
-A: Ja. Gebruik `gradientOverlayEffect.getSettings()` om de bestaande `GradientFillSettings` op te halen en de eigenschappen te inspecteren.
+### Zal de gewijzigde PSD compatibel blijven met Photoshop?
+Het opgeslagen bestand voldoet aan de PSD-specificatie, zodat Photoshop het zonder problemen kan openen en de nieuw toegevoegde of bewerkte gradient overlay behoudt.
 
-**Q: Zal de gewijzigde PSD compatibel blijven met Photoshop?**  
-A: Het opgeslagen bestand voldoet aan de PSD-specificatie, zodat Photoshop het zonder problemen kan openen en de nieuw toegevoegde of bewerkte gradient overlay behoudt.
-
-**Q: Heb ik een commerciële licentie nodig voor ontwikkel‑builds?**  
-A: Een gratis evaluatielicentie is voldoende voor testen, maar een aangeschafte licentie is vereist voor productie‑implementaties.
+### Heb ik een commerciële licentie nodig voor ontwikkel‑builds?
+Een gratis evaluatielicentie is voldoende voor testen, maar een aangeschafte licentie is vereist voor productie‑implementaties.
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-04-05  
+**Getest met:** Aspose.PSD for Java 24.11  
+**Auteur:** Aspose  

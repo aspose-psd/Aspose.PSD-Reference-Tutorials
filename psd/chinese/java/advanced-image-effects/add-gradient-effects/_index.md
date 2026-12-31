@@ -85,10 +85,6 @@ url: /zh/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 创建径向渐变 Java 效果
 
 ## 介绍
@@ -244,8 +240,6 @@ A: 有，您可以在 [here](https://releases.aspose.com/) 获取免费试用。
 **Q: 我在哪里可以购买 Aspose.PSD for Java 的许可证？**  
 A: 请访问 [purchase page](https://purchase.aspose.com/buy) 获取许可信息。
 
-## 其他常见问答
-
 **Q: 我可以通过代码改变渐变方向吗？**  
 A: 可以。使用 `GradientOverlayEffect.setAngle(float angle)` 方法以度数设置渐变角度。对于径向渐变，角度会被忽略，但仍需调用该方法。
 
@@ -310,9 +304,3 @@ Aspose.PSD 支持 **50+** 种输入和输出格式——包括 PSD、PSB、TIFF�
 - [使用 Aspose.PSD 的 Java 创建渐变填充 PSD – 添加渐变填充图层](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD：使用 Aspose.PSD for Java 添加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [在 Java 中使用 Aspose.PSD 应用颜色叠加并设置透明度](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

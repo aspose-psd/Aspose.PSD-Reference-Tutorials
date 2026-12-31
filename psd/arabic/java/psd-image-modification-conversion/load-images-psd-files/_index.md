@@ -10,10 +10,6 @@ url: /ar/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل JPEG إلى PSD باستخدام Aspose.PSD للـ Java
 
 ## المقدمة
@@ -175,26 +171,17 @@ Aspose.PSD للـ Java هي مكتبة قوية تُستخدم لمعالجة م
 
 يمكنك العثور على وثائق شاملة [من هنا](https://reference.aspose.com/psd/java/).
 
-**أسئلة وإجابات إضافية**
+### هل يمكنني إضافة أكثر من JPEG كطبقات منفصلة؟
+بالتأكيد. ما عليك سوى تكرار خطوات التحميل والإضافة لكل صورة.
 
-**س: هل يمكنني إضافة أكثر من JPEG كطبقات منفصلة؟**  
-ج: بالتأكيد. ما عليك سوى تكرار خطوات التحميل والإضافة لكل صورة.
+### هل تحتفظ المكتبة ببيانات التعريف (metadata) الخاصة بـ JPEG عند التحويل؟
+يتم الاحتفاظ ببيانات EXIF الأساسية، لكن قد تحتاج إلى معالجة بيانات التعريف الخاصة بـ Photoshop يدويًا.
 
-**س: هل تحتفظ المكتبة ببيانات التعريف (metadata) الخاصة بـ JPEG عند التحويل؟**  
-ج: يتم الاحتفاظ ببيانات EXIF الأساسية، لكن قد تحتاج إلى معالجة بيانات التعريف الخاصة بـ Photoshop يدويًا.
-
-**س: هل هناك طريقة لضبط شفافية الطبقة برمجيًا؟**  
-ج: نعم، بعد إنشاء `Layer` يمكنك تعديل `layer.setOpacity(float opacity)` حيث تكون القيمة بين 0‑1.
+### هل هناك طريقة لضبط شفافية الطبقة برمجيًا؟
+نعم، بعد إنشاء `Layer` يمكنك تعديل `layer.setOpacity(float opacity)` حيث تكون القيمة بين 0‑1.
 
 ---
 
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.PSD 24.11 للـ Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

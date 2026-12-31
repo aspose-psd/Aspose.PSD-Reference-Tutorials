@@ -10,10 +10,6 @@ url: /fr/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une miniature PSD Java – Générer des miniatures à partir de PSD
 
 ## Introduction
@@ -179,29 +175,20 @@ Non, Aspose.PSD fonctionne indépendamment de Photoshop.
 ### Où puis‑je trouver plus d'informations sur Aspose.PSD ?
 Vous pouvez consulter la [documentation Aspose.PSD](https://reference.aspose.com/psd/java/) pour plus de détails, tutoriels et ressources.
 
-## Questions fréquemment posées
+### Comment extraire les miniatures d'un PSD protégé par mot de passe ?
+Chargez le PSD avec la surcharge appropriée de `Image.load` qui accepte un paramètre de mot de passe.
 
-**Q : Comment extraire les miniatures d'un PSD protégé par mot de passe ?**  
-R : Chargez le PSD avec la surcharge appropriée de `Image.load` qui accepte un paramètre de mot de passe.
+### Puis‑je générer des miniatures en PNG au lieu de BMP ?
+Absolument. Modifiez l'extension du fichier dans la méthode `save` et Aspose.PSD gérera la conversion.
 
-**Q : Puis‑je générer des miniatures en PNG au lieu de BMP ?**  
-R : Absolument. Modifiez l'extension du fichier dans la méthode `save` et Aspose.PSD gérera la conversion.
+### Existe‑t‑il un moyen de traiter plusieurs fichiers PSD par lots ?
+Enveloppez le code dans une boucle qui parcourt un répertoire de fichiers PSD, en réutilisant la même logique d'extraction pour chaque fichier.
 
-**Q : Existe‑t‑il un moyen de traiter plusieurs fichiers PSD par lots ?**  
-R : Enveloppez le code dans une boucle qui parcourt un répertoire de fichiers PSD, en réutilisant la même logique d'extraction pour chaque fichier.
+### Quelle version de Java est requise ?
+Aspose.PSD prend en charge Java 8 et ultérieur. Utiliser le JDK le plus récent est recommandé pour les performances et la sécurité.
 
-**Q : Quelle version de Java est requise ?**  
-R : Aspose.PSD prend en charge Java 8 et ultérieur. Utiliser le JDK le plus récent est recommandé pour les performances et la sécurité.
-
-**Q : La bibliothèque gère‑t‑elle efficacement les gros fichiers PSD ?**  
-R : Oui, Aspose.PSD utilise le chargement paresseux et une gestion optimisée de la mémoire pour travailler avec de gros fichiers sans épuiser l'espace du tas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### La bibliothèque gère‑t‑elle efficacement les gros fichiers PSD ?
+Oui, Aspose.PSD utilise le chargement paresseux et une gestion optimisée de la mémoire pour travailler avec de gros fichiers sans épuiser l'espace du tas.
 
 ---
 

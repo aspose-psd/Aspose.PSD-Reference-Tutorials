@@ -71,10 +71,6 @@ url: /pl/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-color
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj PSD jako PNG w trybie 16‑bitowej skali szarości w Javie
 
 ## Wprowadzenie
@@ -267,11 +263,3 @@ A: Licencję możesz kupić, odwiedzając [stronę zakupu Aspose](https://purcha
 - [Konwertuj PSD na PNG z określoną głębią bitową przy użyciu Aspose.PSD dla Java](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [Eksportuj PSD do PNG z efektami warstw przy użyciu Aspose.PSD dla Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Zapisz PSD jako JPEG i obsłuż kolor RGB przy użyciu Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

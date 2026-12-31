@@ -47,10 +47,6 @@ url: /ar/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PSD إلى TIFF وضبط التباين باستخدام Aspose.PSD للغة Java
 
 ## مقدمة
@@ -180,10 +176,3 @@ rasterImage.save(destName, tiffOptions);
 - [دليل معالجة الصور في Java - ضبط سطوع الصورة باستخدام Aspose.PSD للغة Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [كيفية ضبط Gamma في معالجة الصور في Java باستخدام Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [تحويل PSD إلى صيغ صور الراستر باستخدام Aspose.PSD للغة Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

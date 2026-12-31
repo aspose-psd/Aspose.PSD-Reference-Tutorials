@@ -24,23 +24,22 @@ schemas:
   name: Convert AI to GIF in Java using Aspose PSD Java conversion
   steps:
   - name: set up your project
-    text: '#### 1.1 create a new Java project Open your IDE and start a fresh project
-      named something like “AItoGIFConverter”.'
+    text: 1.1 create a new Java project Open your IDE and start a fresh project named
+      something like “AItoGIFConverter”.
   - name: load the AI file
-    text: '#### 2.1 define the file paths Create string variables for the source AI
-      file and the destination GIF file. Keeping paths configurable makes the code
-      reusable.'
+    text: 2.1 define the file paths Create string variables for the source AI file
+      and the destination GIF file. Keeping paths configurable makes the code reusable.
   - name: set GIF options
-    text: '#### 3.1 create GifOptions object Instantiate `GifOptions` to control output
-      characteristics such as color depth and looping behavior.'
+    text: 3.1 create GifOptions object Instantiate `GifOptions` to control output
+      characteristics such as color depth and looping behavior.
   - name: save the AI as GIF
-    text: '#### 4.1 save the image Invoke `save` on the `AiImage` object, passing
-      the output path and the configured `GifOptions`. The library writes the GIF
-      file to disk in a single call.'
+    text: 4.1 save the image Invoke `save` on the `AiImage` object, passing the output
+      path and the configured `GifOptions`. The library writes the GIF file to disk
+      in a single call.
   - name: handle exceptions
     text: Wrap the entire flow in a try‑catch block to gracefully handle `FileNotFoundException`,
       `IOException`, or format‑specific errors. Proper error handling ensures your
-      application remains stable even when processing malformed AI files. CODE_BLOCK_PLACEHOLDER_7_END
+      application remains stable even when processing malformed AI files.
   type: HowTo
 - questions:
   - answer: Aspose.PSD for Java
@@ -63,10 +62,6 @@ title: Aspose PSD Java 변환을 사용하여 Java에서 AI를 GIF로 변환
 url: /ko/java/java-ai-to-image-format-conversion/convert-ai-to-gif/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # AI를 GIF로 변환하기 - Java에서 Aspose PSD Java 변환 사용
 
@@ -171,8 +166,6 @@ try {
 ### 단계 5: 예외 처리
 전체 흐름을 try‑catch 블록으로 감싸 `FileNotFoundException`, `IOException` 또는 포맷별 오류를 우아하게 처리합니다. 적절한 오류 처리는 손상된 AI 파일을 처리할 때도 애플리케이션이 안정적으로 유지되도록 보장합니다.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 일반적인 문제와 해결책
 - **File not found** – `dataDir`가 올바른 폴더를 가리키는지, AI 파일 이름이 대소문자를 포함해 정확히 일치하는지 확인하세요.  
 - **Unsupported AI features** – 복잡한 벡터 효과가 완벽히 렌더링되지 않을 수 있습니다; 변환 전에 AI 파일을 단순화하거나 레이어를 래스터화하세요.  
@@ -214,8 +207,3 @@ Aspose.PSD for Java는 **java image conversion library**로, 개발자가 Adobe 
 - [Java에서 Illustrator를 PNG로 변환 – Aspose.PSD 가이드](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Aspose.PSD for Java를 사용하여 PSD를 GIF로 변환하는 방법 – 손실 압축기](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

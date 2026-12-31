@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compatibilidad con recursos en blanco y negro en Aspose.PSD para .NET
 
 ## Introducción
@@ -95,9 +91,3 @@ R2: ¡Absolutamente! Aspose.PSD le permite apilar múltiples capas de ajuste, lo
 ### P5: ¿Hay imágenes de muestra disponibles para probar los ajustes en blanco y negro?
 
 R5: Sí, puede encontrar imágenes de muestra en la documentación de Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

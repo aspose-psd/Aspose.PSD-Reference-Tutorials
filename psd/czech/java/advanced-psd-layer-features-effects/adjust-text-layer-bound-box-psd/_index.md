@@ -56,10 +56,6 @@ url: /cs/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit PSD: Nastavit ohraničující rámeček textové vrstvy v Javě
 
 ## Úvod
@@ -215,10 +211,3 @@ A: Ano! Stáhněte si bezplatnou zkušební verzi z [Aspose website](https://rel
 - [Jak upravit textové vrstvy PSD pomocí Aspose.PSD pro Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Přidat textovou vrstvu za běhu v PSD souborech pomocí Javy](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Vykreslit otočenou textovou vrstvu v PSD souborech pomocí Javy](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

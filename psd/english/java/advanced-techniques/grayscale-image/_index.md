@@ -46,10 +46,6 @@ schemas:
     answer: Visit the Aspose.PSD forum [Aspose.PSD community forum](https://forum.aspose.com/c/psd/34).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Grayscale Using Aspose.PSD for Java
 
 ## Introduction
@@ -178,10 +174,3 @@ You now have a complete, production‑ready workflow for **how to grayscale imag
 ```java
 rasterCachedImage.save(destName, new JpegOptions());
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

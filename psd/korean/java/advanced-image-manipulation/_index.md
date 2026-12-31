@@ -71,10 +71,6 @@ url: /ko/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지를 任의 각도로 회전 – 고급 이미지 조작
 
 ## 소개
@@ -247,10 +243,3 @@ A: Aspose.PSD for Java supports Java 8, 11, 17, and newer LTS releases.
 - [Aspose.PSD for Java에서 특정 각도 이미지 회전](./rotate-image-specific-angle/)
 - [Aspose.PSD for Java에서 바이큐빅 리샘플러를 사용한 고품질 이미지 스케일링](./implement-bicubic-resampler/)
 - [Aspose.PSD for Java에서 글꼴 대체 – 누락된 글꼴 교체](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

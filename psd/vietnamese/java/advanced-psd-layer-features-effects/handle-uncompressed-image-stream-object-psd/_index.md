@@ -50,10 +50,6 @@ url: /vi/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất PSD sang PNG – Tạo Đối tượng Đồ họa PSD – Luồng Không Nén trong Java
 
 ## Giới thiệu
@@ -199,36 +195,27 @@ Chắc chắn! Diễn đàn hỗ trợ của Aspose cung cấp câu trả lời 
 ### Làm sao để nhận giấy phép tạm thời cho Aspose.PSD?
 Bạn có thể yêu cầu giấy phép tạm thời trực tiếp từ cổng giấy phép của Aspose, nơi cung cấp khóa thời gian có hiệu lực trong 30 ngày. Điều này cho phép bạn đánh giá đầy đủ tính năng của Aspose.PSD mà không cần mua giấy phép thương mại. Sau thời gian dùng thử, bạn phải thay thế khóa tạm thời bằng giấy phép vĩnh viễn để tiếp tục sử dụng thư viện trong môi trường sản xuất. Truy cập cổng giấy phép tạm thời để tạo khóa thời gian giới hạn: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Câu hỏi thường gặp
+### Tôi có thể dùng đối tượng graphics để chỉnh sửa chỉ một lớp cụ thể không?
+Có. Sau khi tải PSD, lấy lớp mong muốn bằng `psdImage.getLayers().get_Item(index)` và truyền lớp đó vào hàm khởi tạo `Graphics`.
 
-**Q: Tôi có thể dùng đối tượng graphics để chỉnh sửa chỉ một lớp cụ thể không?**  
-A: Có. Sau khi tải PSD, lấy lớp mong muốn bằng `psdImage.getLayers().get_Item(index)` và truyền lớp đó vào hàm khởi tạo `Graphics`.
+### Phương pháp nén Raw có ảnh hưởng đến kích thước tệp không?
+Raw lưu dữ liệu pixel mà không có bất kỳ nén nào, vì vậy tệp tạo ra sẽ lớn hơn so với PSD đã nén, nhưng nó đảm bảo độ trung thực pixel 100 %.
 
-**Q: Phương pháp nén Raw có ảnh hưởng đến kích thước tệp không?**  
-A: Raw lưu dữ liệu pixel mà không có bất kỳ nén nào, vì vậy tệp tạo ra sẽ lớn hơn so với PSD đã nén, nhưng nó đảm bảo độ trung thực pixel 100 %.
+### Có thể xuất PSD đã chỉnh sửa sang định dạng khác (ví dụ: PNG) không?
+Hoàn toàn có thể. Sau khi chỉnh sửa, gọi `psdImage.save("output.png", new PngOptions())` — đây là cách tiêu chuẩn để **xuất PSD sang PNG** với chất lượng không mất dữ liệu.
 
-**Q: Có thể xuất PSD đã chỉnh sửa sang định dạng khác (ví dụ: PNG) không?**  
-A: Hoàn toàn có thể. Sau khi chỉnh sửa, gọi `psdImage.save("output.png", new PngOptions())` — đây là cách tiêu chuẩn để **xuất PSD sang PNG** với chất lượng không mất dữ liệu.
+### Yêu cầu phiên bản Java nào?
+Aspose.PSD cho Java hỗ trợ JDK 8 trở lên, bao gồm tất cả các phiên bản LTS cho tới JDK 21.
 
-**Q: Yêu cầu phiên bản Java nào?**  
-A: Aspose.PSD cho Java hỗ trợ JDK 8 trở lên, bao gồm tất cả các phiên bản LTS cho tới JDK 21.
-
-**Q: Làm sao giải phóng tài nguyên sau khi xử lý?**  
-A: Gọi `psdImage.dispose()` và đóng mọi luồng (ví dụ `ms.close()`) để giải phóng bộ nhớ native và tránh rò rỉ.
+### Làm sao giải phóng tài nguyên sau khi xử lý?
+Gọi `psdImage.dispose()` và đóng mọi luồng (ví dụ `ms.close()`) để giải phóng bộ nhớ native và tránh rò rỉ.
 
 **Cập nhật lần cuối:** 2026-08-01  
 **Kiểm tra với:** Aspose.PSD for Java (latest release)  
 **Tác giả:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Hướng dẫn liên quan
 
 - [Lưu ảnh vào Stream với Aspose.PSD cho Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Xuất Nhóm Lớp PSD sang Ảnh bằng Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Tạo Ảnh bằng Stream trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

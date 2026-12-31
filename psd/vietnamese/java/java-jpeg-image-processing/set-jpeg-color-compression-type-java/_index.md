@@ -9,10 +9,6 @@ url: /vi/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Chế Độ Nén JPEG và Kiểu Màu trong Java
 
 ## Giới thiệu
@@ -106,10 +102,3 @@ Việc thao tác các thuộc tính ảnh một cách lập trình có thể ti�
 **Cập nhật lần cuối:** 2026-01-27  
 **Kiểm tra với:** Aspose.PSD for Java 24.11  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

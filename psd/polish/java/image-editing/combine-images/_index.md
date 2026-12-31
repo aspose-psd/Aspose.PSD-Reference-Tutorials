@@ -61,10 +61,6 @@ url: /pl/java/image-editing/combine-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połącz obrazy Java – Utwórz plik PSD przez scalanie obrazów z Aspose.PSD
 
 ## Wprowadzenie
@@ -193,18 +189,11 @@ A: Odwiedź [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) w celu uzyskan
 **Testowano z:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz obraz ustawiając ścieżkę w Aspose.PSD dla Java](/psd/java/image-editing/create-image-by-setting-path/)
 - [Utwórz obraz przy użyciu strumienia w Aspose.PSD dla Java](/psd/java/image-editing/create-image-using-stream/)
 - [Zmien rozmiar obrazu Java - używając wyliczenia Resize Type w Aspose.PSD dla Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Color;

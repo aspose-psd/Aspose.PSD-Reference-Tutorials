@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка ресурса рабочего пути в Aspose.PSD для .NET
 
 ## Введение
@@ -94,9 +90,3 @@ using (var psdImage = (PsdImage)Image.Load(outputFile))
 ### В5: Нужна временная лицензия?
 
  A5: Получите временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

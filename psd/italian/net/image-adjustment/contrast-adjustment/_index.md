@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementazione della regolazione del contrasto in Aspose.PSD per .NET
 
 ## Introduzione
@@ -107,9 +103,3 @@ A1: Aspose.PSD per .NET è progettato per essere facile da usare per gli svilupp
 ### Q5: Come posso ottenere una licenza temporanea?
 
  R5: Se necessario, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

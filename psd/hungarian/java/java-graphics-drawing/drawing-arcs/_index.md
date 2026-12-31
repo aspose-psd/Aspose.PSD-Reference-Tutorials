@@ -77,10 +77,6 @@ url: /hu/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk ívet Java grafika használatával
 
 ## Bevezetés
@@ -192,10 +188,3 @@ A: Igen, képes akár 2 GB méretű fájlok feldolgozására és ívek rendere
 - [Téglalap rajzolása és mentése PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Kép átméretezése az Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető kép műveletek](/psd/java/basic-image-operations/)
 - [Hogyan változtassuk meg a körvonal színét Java-ban az Aspose.PSD használatával](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

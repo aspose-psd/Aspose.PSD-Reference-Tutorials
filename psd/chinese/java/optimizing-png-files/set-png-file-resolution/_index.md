@@ -8,10 +8,6 @@ url: /zh/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 更改 PNG 分辨率（Java）
 
 ## 介绍
@@ -102,40 +98,36 @@ psdImage.save(dataDir + "SettingResolution_output.png", options);
 ## 常见问题
 ### 我可以使用 Aspose.PSD for Java 将 PSD 文件转换为什么格式？
 您可以将 PSD 文件转换为 PNG、JPEG、BMP 和 TIFF 等格式。  
+
 ### 使用 Aspose.PSD for Java 是否需要许可证？
 是的，虽然提供免费试用版，但评估结束后需要有效许可证才能继续使用。  
+
 ### 我可以在同一个程序中多次更改分辨率吗？
 当然可以！您可以在同一应用中为不同的导出设置创建多个 `PngOptions` 实例。  
+
 ### 如果我的 PSD 文件损坏怎么办？
 Aspose.PSD 能处理许多常见问题，但如果文件严重损坏，可能无法加载。请始终保留备份。  
+
 ### Aspose.PSD 适合高性能应用吗？
 适合。它专为高效处理大文件而设计，能够满足性能密集型的图像处理任务。
 
-## 常见问答
-**问：如何为水平和垂直轴分别设置不同的 DPI？**  
-答：如 PNG 选项示例所示，使用 `new ResolutionSetting(horizontalDpi, verticalDpi)`。
+### 如何为水平和垂直轴分别设置不同的 DPI？
+如 PNG 选项示例所示，使用 `new ResolutionSetting(horizontalDpi, verticalDpi)`。
 
-**问：能否一次性批处理多个 PSD 文件？**  
-答：可以——将加载、选项配置和保存步骤放入遍历文件集合的循环中即可。
+### 能否一次性批处理多个 PSD 文件？
+可以——将加载、选项配置和保存步骤放入遍历文件集合的循环中即可。
 
-**问：更改 DPI 会影响文件大小吗？**  
-答：通常不会；DPI 只是元数据。只有在修改压缩方式或像素尺寸时文件大小才会变化。
+### 更改 DPI 会影响文件大小吗？
+通常不会；DPI 只是元数据。只有在修改压缩方式或像素尺寸时文件大小才会变化。
 
-**问：有没有办法读取已有 PNG 的当前 DPI？**  
-答：使用 `Image.load()` 加载 PNG，然后检查 `image.getResolutionSettings()`（PNG 文件支持此方法）。
+### 有没有办法读取已有 PNG 的当前 DPI？
+使用 `Image.load()` 加载 PNG，然后检查 `image.getResolutionSettings()`（PNG 文件支持此方法）。
 
-**问：官方支持哪些 JDK 版本？**  
-答：Aspose.PSD for Java 支持 JDK 8 至 JDK 21。
+### 官方支持哪些 JDK 版本？
+Aspose.PSD for Java 支持 JDK 8 至 JDK 21。
 
 ---
 
 **最后更新：** 2026-03-18  
 **测试环境：** Aspose.PSD for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

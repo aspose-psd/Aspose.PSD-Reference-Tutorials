@@ -63,10 +63,6 @@ url: /ko/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 오버레이 불투명도 설정
 
 ## 소개
@@ -198,19 +194,12 @@ im.save(psdPathAfterChange);
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java에서 레이어 불투명도 설정 및 블렌드 모드 지원](/psd/java/basic-image-operations/support-blend-modes/)
 - [Aspose.PSD Java를 사용한 PSD 레이어 채우기 불투명도 설정](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Aspose.PSD for Java에서 패턴 오버레이 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

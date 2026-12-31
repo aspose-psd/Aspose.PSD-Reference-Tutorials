@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ hiệu ứng Outer Glow trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -120,9 +116,3 @@ Câu trả lời 1: Có, Aspose.PSD hỗ trợ nhiều loại khung .NET, đảm
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho .NET không?
 
  Câu trả lời 5: Có, hãy khám phá các tùy chọn cấp phép và thực hiện giao dịch mua của bạn[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

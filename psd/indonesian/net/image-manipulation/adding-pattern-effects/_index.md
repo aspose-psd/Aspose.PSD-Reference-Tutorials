@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/image-manipulation/adding-pattern-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Efek Pola ke Gambar di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -114,9 +110,3 @@ A4: Dimensi pola fleksibel, memungkinkan Anda membuat pola dengan berbagai ukura
 ### Q5: Dapatkah saya menggunakan Aspose.PSD untuk .NET dalam proyek komersial?
 
 A5: Ya, Anda dapat menggunakan Aspose.PSD untuk .NET dalam proyek komersial. Untuk detail lisensi, kunjungi[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

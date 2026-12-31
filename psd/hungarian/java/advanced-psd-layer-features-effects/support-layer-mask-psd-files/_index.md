@@ -80,10 +80,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD exportálása PNG-be rétegmaszk támogatással Java-ban
 
 ## Bevezetés
@@ -209,20 +205,12 @@ Most már megtanulta, **hogyan exportáljunk PSD-t PNG-be** a rétegmaszkok meg�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-23  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Exportálja a PSD-t PNG-be réteghatásokkal az Aspose.PSD for Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD konvertálása PNG-be és vektor maszk létrehozása Java – Vmsk erőforrás a PSD fájlokban](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Hogyan tömörítsük a PNG fájlokat az Aspose.PSD for Java használatával](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

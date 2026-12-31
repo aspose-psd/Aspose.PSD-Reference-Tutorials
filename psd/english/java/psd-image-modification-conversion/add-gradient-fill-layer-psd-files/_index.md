@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Gradient Fill Layer in PSD Files with Java
 
 ## Introduction
@@ -201,20 +197,6 @@ A: A valid Aspose.PSD license is required for production deployments. A free tri
 
 ---
 
-
-
-
-
-
-
-
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.PSD for Java 24.11 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

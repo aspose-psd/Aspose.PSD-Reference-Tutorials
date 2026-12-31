@@ -7,12 +7,7 @@ weight: 22
 url: /ru/net/text-and-font-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с текстом и шрифтами
-
 
 ## Введение
 
@@ -51,9 +46,3 @@ Aspose.PSD для .NET позволяет вам легко решать про�
 Улучшите свои приложения .NET, освоив рендеринг текста с различными цветами в файлах PSD с помощью Aspose.PSD. Расширьте свои дизайнерские возможности без особых усилий.
 ### [Настройка замены отсутствующих шрифтов в Aspose.PSD для .NET](./replace-missing-fonts/)
 Раскройте потенциал Aspose.PSD для .NET! Научитесь легко заменять отсутствующие шрифты с помощью нашего пошагового руководства. Улучшите свою дизайнерскую игру уже сегодня.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

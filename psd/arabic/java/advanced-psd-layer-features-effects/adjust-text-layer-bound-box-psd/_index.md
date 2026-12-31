@@ -55,10 +55,6 @@ url: /ar/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل PSD: ضبط صندوق حدود طبقة النص في Java
 
 ## المقدمة
@@ -214,11 +210,3 @@ Assert.areEqual(correctBoundBox, boundBox);
 - [كيفية تحرير طبقات نص PSD باستخدام Aspose.PSD للـ Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [إضافة طبقة نص في وقت التشغيل في ملفات PSD باستخدام Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [عرض طبقة نص مدورة في ملفات PSD باستخدام Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

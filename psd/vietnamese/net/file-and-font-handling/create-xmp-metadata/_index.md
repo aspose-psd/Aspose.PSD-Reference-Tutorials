@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo siêu dữ liệu XMP trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -176,9 +172,3 @@ Câu trả lời 4: Các bản cập nhật được phát hành thường xuyê
 ### Câu hỏi 5: Có diễn đàn cộng đồng nào hỗ trợ Aspose.PSD không?
 
  Đáp: Có, bạn có thể tìm thấy sự hỗ trợ và thảo luận trên[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

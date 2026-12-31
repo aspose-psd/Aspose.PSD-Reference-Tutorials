@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การจัดการทรัพยากร MLST ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -92,9 +88,3 @@ A3: มีเอกสารประกอบให้[ที่นี่](http
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PSD สำหรับ .NET ได้อย่างไร
 
  A5: คุณสามารถซื้อใบอนุญาตได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

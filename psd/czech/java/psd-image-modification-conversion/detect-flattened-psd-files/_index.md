@@ -9,10 +9,6 @@ url: /cs/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce zploštělého PSD pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -114,13 +110,6 @@ Nyní víte, jak **detekovat zploštělé PSD** soubory pomocí Aspose.PSD pro J
 
 ---
 
-**Last Updated:** 2026-03-23  
+**Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.PSD for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

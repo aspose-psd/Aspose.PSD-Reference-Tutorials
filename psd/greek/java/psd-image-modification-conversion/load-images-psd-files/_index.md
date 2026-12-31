@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή JPEG σε PSD με το Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -175,26 +171,17 @@ try {
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/psd/java/).
 
-**Πρόσθετες Ερωτήσεις & Απαντήσεις**
+### Μπορώ να προσθέσω περισσότερα από ένα JPEG ως ξεχωριστά layers;
+Απόλυτα. Απλώς επαναλάβετε τα βήματα φόρτωσης‑και‑προσθήκης‑layer για κάθε εικόνα.
 
-**Q: Μπορώ να προσθέσω περισσότερα από ένα JPEG ως ξεχωριστά layers;**  
-A: Απόλυτα. Απλώς επαναλάβετε τα βήματα φόρτωσης‑και‑προσθήκης‑layer για κάθε εικόνα.
+### Διατηρεί η βιβλιοθήκη τα μεταδεδομένα JPEG κατά τη μετατροπή;
+Τα βασικά δεδομένα EXIF διατηρούνται, αλλά τα προχωρημένα μεταδεδομένα ειδικά για Photoshop μπορεί να απαιτούν χειροκίνητη διαχείριση.
 
-**Q: Διατηρεί η βιβλιοθήκη τα μεταδεδομένα JPEG κατά τη μετατροπή;**  
-A: Τα βασικά δεδομένα EXIF διατηρούνται, αλλά τα προχωρημένα μεταδεδομένα ειδικά για Photoshop μπορεί να απαιτούν χειροκίνητη διαχείριση.
-
-**Q: Υπάρχει τρόπος να ορίσετε την αδιαφάνεια του layer προγραμματιστικά;**  
-A: Ναι, μετά τη δημιουργία του `Layer` μπορείτε να ρυθμίσετε `layer.setOpacity(float opacity)` όπου η `opacity` είναι μεταξύ 0‑1.
+### Υπάρχει τρόπος να ορίσετε την αδιαφάνεια του layer προγραμματιστικά;
+Ναι, μετά τη δημιουργία του `Layer` μπορείτε να ρυθμίσετε `layer.setOpacity(float opacity)` όπου η `opacity` είναι μεταξύ 0‑1.
 
 ---
 
 **Τελευταία Ενημέρωση:** 2026-03-26  
 **Δοκιμή Με:** Aspose.PSD 24.11 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /tr/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'de (Java) Ayar Katmanı – Kanal Mikseri Nasıl Eklenir
 
 ## Giriiş
@@ -192,10 +188,3 @@ C: Evet – geçici lisansı [buradan talep edebilirsiniz](https://purchase.aspo
 **Son Güncelleme:** 2026-03-02
 **Test Edilenler:** Java 24.12 için Aspose.PSD (en yeni)
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /it/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Miniatura PSD Java – Genera Miniature da PSD
 
 ## Introduzione
@@ -180,29 +174,20 @@ No, Aspose.PSD funziona in modo indipendente da Photoshop.
 ### Dove posso trovare più informazioni su Aspose.PSD?
 Puoi consultare la [documentazione di Aspose.PSD](https://reference.aspose.com/psd/java/) per ulteriori dettagli, tutorial e risorse.
 
-## Domande Frequenti
+### Come estraggo le miniature da un PSD protetto da password?
+Carica il PSD con la sovraccarico appropriato di `Image.load` che accetta un parametro password.
 
-**Q: Come estraggo le miniature da un PSD protetto da password?**  
-A: Carica il PSD con la sovraccarico appropriato di `Image.load` che accetta un parametro password.
+### Posso generare le miniature in PNG invece di BMP?
+Assolutamente. Cambia l'estensione del file nel metodo `save` e Aspose.PSD gestirà la conversione.
 
-**Q: Posso generare le miniature in PNG invece di BMP?**  
-A: Assolutamente. Cambia l'estensione del file nel metodo `save` e Aspose.PSD gestirà la conversione.
+### Esiste un modo per elaborare più file PSD in batch?
+Avvolgi il codice in un ciclo che itera su una directory di file PSD, riutilizzando la stessa logica di estrazione per ciascuno.
 
-**Q: Esiste un modo per elaborare più file PSD in batch?**  
-A: Avvolgi il codice in un ciclo che itera su una directory di file PSD, riutilizzando la stessa logica di estrazione per ciascuno.
+### Quale versione di Java è richiesta?
+Aspose.PSD supporta Java 8 e successive. Si consiglia di utilizzare l'ultima JDK per prestazioni e sicurezza.
 
-**Q: Quale versione di Java è richiesta?**  
-A: Aspose.PSD supporta Java 8 e successive. Si consiglia di utilizzare l'ultima JDK per prestazioni e sicurezza.
-
-**Q: La libreria gestisce efficientemente file PSD di grandi dimensioni?**  
-A: Sì, Aspose.PSD utilizza il caricamento lazy e una gestione della memoria ottimizzata per lavorare con file di grandi dimensioni senza esaurire lo heap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### La libreria gestisce efficientemente file PSD di grandi dimensioni?
+Sì, Aspose.PSD utilizza il caricamento lazy e una gestione della memoria ottimizzata per lavorare con file di grandi dimensioni senza esaurire lo heap.
 
 ---
 

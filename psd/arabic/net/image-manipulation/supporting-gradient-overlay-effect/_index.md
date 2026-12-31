@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم تأثير تراكب التدرج في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -139,9 +135,3 @@ A1: Aspose.PSD for .NET متوافق مع .NET Framework و.NET Core.
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.PSD؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) لدعم المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

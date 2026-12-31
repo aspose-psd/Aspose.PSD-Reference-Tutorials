@@ -87,10 +87,6 @@ url: /zh-hant/java/advanced-image-manipulation/resizing-with-resize-type-enumera
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Resize Type Enumeration 調整圖像大小
 
 ## 簡介
@@ -180,36 +176,37 @@ image.save(destName, new JpegOptions());
 
 ## 常見問答
 
-### Q1：Aspose.PSD for Java 是否適用於小型與大型專案？
+### Q1: Aspose.PSD for Java 是否適用於小型與大型專案？
 
-A1：絕對可以！Aspose.PSD for Java 專為各種規模的專案設計，提供可擴充性與效率。
+A1: 絕對可以！Aspose.PSD for Java 專為各種規模的專案設計，提供可擴充性與效率。
 
-### Q2：我可以使用除 Lanczos Resample 之外的其他 resize type 嗎？
+### Q2: 我可以使用除 Lanczos Resample 之外的其他 resize type 嗎？
 
-A2：可以，Aspose.PSD for Java 提供多種 resize type，例如 **NearestNeighbour**、**Bicubic** 等。請參閱 API 文件取得完整清單。
+A2: 可以，Aspose.PSD for Java 提供多種 resize type，例如 **NearestNeighbour**、**Bicubic** 等。請參閱 API 文件取得完整清單。
 
-### Q3：我可以在哪裡找到 Aspose.PSD for Java 的其他支援？
+### Q3: 我可以在哪裡找到 Aspose.PSD for Java 的其他支援？
 
-A3：如有任何問題或需要協助，請前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34)。
+A3: 如有任何問題或需要協助，請前往 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34)。
 
-### Q4：是否提供 Aspose.PSD for Java 的免費試用？
+### Q4: 是否提供 Aspose.PSD for Java 的免費試用？
 
-A4：是的，您可以取得 **free trial version** [free trial version](https://releases.aspose.com/)。
+A4: 是的，您可以取得 **free trial version** [free trial version](https://releases.aspose.com/)。
 
-### Q5：我該如何取得 Aspose.PSD for Java 的臨時授權？
+### Q5: 我該如何取得 Aspose.PSD for Java 的臨時授權？
 
-A5：若要取得臨時授權，請前往 **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/)。
+A5: 若要取得臨時授權，請前往 **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## 常見問題
+### Q6: 如何在程式中將 PSD 檔案轉換為 JPEG 而不調整大小？
 
-**Q: 如何在程式中將 PSD 檔案轉換為 JPEG 而不調整大小？**  
-A: 使用 `Image.load` 載入 PSD，然後呼叫 `image.save("output.jpg", new JpegOptions());`。
+A6: 使用 `Image.load` 載入 PSD，然後呼叫 `image.save("output.jpg", new JpegOptions());`。
 
-**Q: 在調整大小時是否能保留原始 DPI？**  
-A: 可以，在儲存之前於 `Image` 物件設定 `Resolution` 屬性。
+### Q7: 在調整大小時是否能保留原始 DPI？
 
-**Q: 我可以串接多次 resize 操作嗎？**  
-A: 雖然可以多次呼叫 `resize`，但計算最終尺寸後一次性調整會更有效率。
+A7: 可以，在儲存之前於 `Image` 物件設定 `Resolution` 屬性。
+
+### Q8: 我可以串接多次 resize 操作嗎？
+
+A8: 雖然可以多次呼叫 `resize`，但計算最終尺寸後一次性調整會更有效率。
 
 ---
 
@@ -222,10 +219,3 @@ A: 雖然可以多次呼叫 `resize`，但計算最終尺寸後一次性調整�
 - [使用 Aspose.PSD 進行簡易調整 – Java 圖像操作函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Aspose.PSD for Java 中使用 Bicubic Resampler 進行高品質圖像縮放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 PNG 並等比例調整大小](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /pl/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie obrazu w Javie przesunięciami z Aspose.PSD
 
 ## Wprowadzenie
@@ -181,8 +177,6 @@ O: Zapoznaj się z dokumentacją i przykładami na [Aspose.PSD Java Documentatio
 **Testowano z:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Przycinanie obrazu prostokątem w Aspose.PSD dla Javy](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Przycinanie obrazu w Javie – Rozszerzanie i przycinanie obrazów z Aspose.PSD dla Javy](/psd/java/image-editing/expand-and-crop-images/)
 - [Zmiana rozmiaru obrazu w Javie – Użycie wyliczenia Resize Type w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

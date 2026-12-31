@@ -58,10 +58,6 @@ url: /ru/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать изображение в градации серого с помощью Aspose.PSD for Java
 
 ## Введение
@@ -177,23 +173,15 @@ rasterCachedImage.grayscale();
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-24  
+**Тестировано с:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Конвертация PSD в растровые форматы изображений с помощью Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Как настроить гамму в обработке изображений Java с Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Библиотека обработки изображений Java: инверсия слоя с использованием Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

@@ -52,10 +52,6 @@ url: /el/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή PSD σε PNG – Δημιουργία αντικειμένου γραφικών PSD – Ασυμπίεστη ροή σε Java
 
 ## Εισαγωγή
@@ -201,22 +197,20 @@ Graphics graphics = new Graphics(psdImage);
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.PSD;
 Μπορείτε να ζητήσετε προσωρινή άδεια απευθείας από το portal αδειοδότησης του Aspose, το οποίο παρέχει κλειδί περιορισμένου χρόνου έγκυρο για 30 ημέρες. Αυτό σας επιτρέπει να αξιολογήσετε τη πλήρη λειτουργικότητα του Aspose.PSD χωρίς αγορά εμπορικής άδειας. Μετά την περίοδο δοκιμής, πρέπει να αντικαταστήσετε το προσωρινό κλειδί με μόνιμη άδεια για να συνεχίσετε τη χρήση της βιβλιοθήκης σε παραγωγή. Επισκεφθείτε τη σελίδα προσωρινής άδειας για να δημιουργήσετε κλειδί περιορισμένου χρόνου: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Συχνές Ερωτήσεις
+### Μπορώ να χρησιμοποιήσω το αντικείμενο graphics για επεξεργασία μόνο ενός συγκεκριμένου επιπέδου;
+Ναι. Μετά τη φόρτωση του PSD, ανακτήστε το επιθυμητό επίπεδο μέσω `psdImage.getLayers().get_Item(index)` και περάστε αυτό το επίπεδο στον κατασκευαστή του `Graphics`.
 
-**Ε: Μπορώ να χρησιμοποιήσω το αντικείμενο graphics για επεξεργασία μόνο ενός συγκεκριμένου επιπέδου;**  
-Α: Ναι. Μετά τη φόρτωση του PSD, ανακτήστε το επιθυμητό επίπεδο μέσω `psdImage.getLayers().get_Item(index)` και περάστε αυτό το επίπεδο στον κατασκευαστή του `Graphics`.
+### Η μέθοδος συμπίεσης Raw επηρεάζει το μέγεθος του αρχείου;
+Η Raw αποθηκεύει τα δεδομένα pixel χωρίς καμία συμπίεση, έτσι το τελικό αρχείο είναι μεγαλύτερο από ένα συμπιεσμένο PSD, αλλά εγγυάται 100 % πιστότητα pixel.
 
-**Ε: Η μέθοδος συμπίεσης Raw επηρεάζει το μέγεθος του αρχείου;**  
-Α: Η Raw αποθηκεύει τα δεδομένα pixel χωρίς καμία συμπίεση, έτσι το τελικό αρχείο είναι μεγαλύτερο από ένα συμπιεσμένο PSD, αλλά εγγυάται 100 % πιστότητα pixel.
+### Είναι δυνατόν να εξάγω το επεξεργασμένο PSD σε άλλη μορφή (π.χ., PNG);
+Απόλυτα. Μετά την επεξεργασία, καλέστε `psdImage.save("output.png", new PngOptions())`—αυτή είναι η τυπική μέθοδος για **εξαγωγή PSD σε PNG** με ποιότητα χωρίς απώλειες.
 
-**Ε: Είναι δυνατόν να εξάγω το επεξεργασμένο PSD σε άλλη μορφή (π.χ., PNG);**  
-Α: Απόλυτα. Μετά την επεξεργασία, καλέστε `psdImage.save("output.png", new PngOptions())`—αυτή είναι η τυπική μέθοδος για **εξαγωγή PSD σε PNG** με ποιότητα χωρίς απώλειες.
+### Ποια έκδοση Java απαιτείται;
+Το Aspose.PSD for Java υποστηρίζει JDK 8 και νεότερες, συμπεριλαμβανομένων όλων των LTS εκδόσεων έως JDK 21.
 
-**Ε: Ποια έκδοση Java απαιτείται;**  
-Α: Το Aspose.PSD for Java υποστηρίζει JDK 8 και νεότερες, συμπεριλαμβανομένων όλων των LTS εκδόσεων έως JDK 21.
-
-**Ε: Πώς απελευθερώνω πόρους μετά την επεξεργασία;**  
-Α: Καλείτε `psdImage.dispose()` και κλείνετε τυχόν ροές (π.χ., `ms.close()`) για να ελευθερώσετε τη φυσική μνήμη και να αποφύγετε διαρροές.
+### Πώς απελευθερώνω πόρους μετά την επεξεργασία;
+Καλείτε `psdImage.dispose()` και κλείνετε τυχόν ροές (π.χ., `ms.close()`) για να ελευθερώσετε τη φυσική μνήμη και να αποφύγετε διαρροές.
 
 ---
 
@@ -224,15 +218,8 @@ Graphics graphics = new Graphics(psdImage);
 **Δοκιμασμένο με:** Aspose.PSD for Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

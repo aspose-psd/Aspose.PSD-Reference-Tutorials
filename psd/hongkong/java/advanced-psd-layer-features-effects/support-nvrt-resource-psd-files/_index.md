@@ -50,10 +50,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 載入 PSD 並從反相調整圖層提取 Nvrt 資源
 
 當您需要以程式方式 **how to load PSD** 檔案並使用 **invert adjustment layer** 時，Java 生態系統——尤其是 Aspose.PSD 函式庫——提供完整的控制。無論您是在構建圖形編輯器、 自動化設計流程，或是從 Photoshop 文件中提取資產，精通 PSD 處理對於現代影像處理工作流程都是必不可少的。
@@ -197,11 +193,3 @@ A: 您可以在 Aspose 論壇上提問並取得支援：[Aspose Support](https:/
 - [Java 圖像處理函式庫：使用 Aspose.PSD 反相圖層](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [使用 Aspose.PSD for Java 為 PSD 檔案新增等級調整圖層](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [使用 Aspose.PSD for Java 讀取 PSD 圖層 – 使用自訂原始資料載入器](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

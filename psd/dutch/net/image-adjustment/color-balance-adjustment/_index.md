@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kleurbalansaanpassing toepassen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -103,10 +99,3 @@ A2: Absoluut! Aspose.PSD biedt efficiënte batchverwerkingsmogelijkheden voor PS
 ### V5: Welke ondersteuningsopties zijn beschikbaar voor Aspose.PSD voor .NET?
 
  A5: Bezoek de[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34) voor gemeenschapsondersteuning en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ja/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グレースケール画像 Java – 高度なテクニック
 
 ## はじめに
@@ -182,8 +178,3 @@ Aspose.PSD を使用して Java で画像をぼかす方法を学びます。ス
 - [Java 画像処理チュートリアル - Aspose.PSD for Java で画像の明るさを調整](/psd/java/advanced-techniques/adjust-brightness/)
 - [PSD を TIFF に変換し、Aspose.PSD for Java でコントラストを調整する方法](/psd/java/advanced-techniques/adjust-contrast/)
 - [Aspose.PSD を使用した Java 画像処理でガンマを調整する方法](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PSD 轉換為 TIFF – 灰階圖像 Java – Aspose.PSD 完整教學與範例
 
 ## 簡介  
@@ -245,10 +241,3 @@ A: 降低位元深度、套用適當的壓縮過濾器，並移除中繼資料�
 - [使用 Aspose.PSD for Java 將影像轉為灰階](/psd/java/advanced-techniques/grayscale-image/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為光柵圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Aspose.PSD for Java 將 PSD 圖層轉換為 PNG – 影像修改與轉換](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

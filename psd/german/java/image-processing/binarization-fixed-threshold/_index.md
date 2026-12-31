@@ -72,10 +72,6 @@ url: /de/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD in JPEG mit fester Schwellenwert‑Binarisierung in Java konvertieren
 
 ## Einleitung
@@ -179,8 +175,6 @@ A: Sie können die Aspose.PSD‑Bibliothek auf der **[Aspose.PSD Kaufseite](http
 **Q: Gibt es eine kostenlose Testversion?**  
 A: Ja, Sie können die Funktionen von Aspose.PSD mit einer kostenlosen Testversion auf der **[Aspose.PSD Releases‑Seite](https://releases.aspose.com/)** erkunden.
 
-## Zusätzliche FAQ (neu)
-
 **Q: Wirkt sich der Binarisierungsprozess auf Bild‑Metadaten aus?**  
 A: Nein. Aspose.PSD bewahrt EXIF‑ und XMP‑Metadaten beim Speichern des JPEG‑Ausgangs, sofern Sie sie nicht explizit ändern.
 
@@ -210,9 +204,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binarisierung mit Otsu‑Schwelle in Aspose.PSD für Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [PSD in Rasterbildformate konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD in JPEG konvertieren und RGB‑Farbe unterstützen mit Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

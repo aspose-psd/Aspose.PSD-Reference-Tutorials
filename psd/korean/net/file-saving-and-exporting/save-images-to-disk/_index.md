@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD를 사용하여 디스크에 이미지 저장
 
 ## 소개
@@ -96,9 +92,3 @@ A1: 예, Aspose.PSD는 다양한 이미지 형식을 지원하여 개발 프로�
 ### Q5: .NET용 Aspose.PSD를 어디서 구입할 수 있나요?
 
  A5: .NET용 Aspose.PSD를 구입할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

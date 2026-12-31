@@ -71,10 +71,6 @@ url: /ru/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить эффект внутренней тени слоя PSD в Java
 
 ## Введение
@@ -213,15 +209,8 @@ A: Подробную документацию по Aspose.PSD можно най
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Сохранить PSD как PNG и применить отбрасывающую тень рендеринга в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Добавить эффекты наложения узора в Aspose.PSD для Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Как применить градиентные эффекты в Aspose.PSD для Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

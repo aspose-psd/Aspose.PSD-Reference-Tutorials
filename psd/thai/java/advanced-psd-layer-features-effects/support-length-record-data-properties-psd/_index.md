@@ -74,10 +74,6 @@ url: /th/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขรูปเวกเตอร์ PSD ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -216,10 +212,3 @@ psdImage.dispose();
 - [แปลง PSD เป็น PNG และสร้าง Vector Mask ด้วย Java – แหล่งข้อมูล Vmsk ในไฟล์ PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [แปลง PSD เป็น PNG พร้อมการสนับสนุน Layer Mask ด้วย Aspose.PSD for Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [เพิ่มการสนับสนุน Layer ในไฟล์ PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /fr/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un motif à un calque en Java
 
 ## Introduction
@@ -130,7 +126,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Comment ajouter un motif à un calque en Java ?
 
@@ -140,15 +135,12 @@ Chargez le PSD cible, créez une ressource de motif, attachez‑la à l'effet de
 Le chargement du document vous donne accès à sa hiérarchie de calques et à sa collection d'effets.  
 `PsdLoadOptions` configure la façon dont le PSD est lu, tandis que `PsdImage` représente le fichier chargé en mémoire.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 En chargeant le fichier PSD, vous pouvez désormais accéder à ses calques et effets et les manipuler.
@@ -157,8 +149,6 @@ En chargeant le fichier PSD, vous pouvez désormais accéder à ses calques et e
 Créez un `PatternResource` qui contient le bitmap que vous souhaitez répéter comme motif de contour.  
 `PatternResource` est une ressource globale PSD qui stocke un motif bitmap répétitif. `Rectangle` définit les limites du motif, et `UUID` fournit un identifiant unique.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +160,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Ces données de motif seront utilisées pour créer le nouvel effet de contour.
 
@@ -178,8 +167,6 @@ Ces données de motif seront utilisées pour créer le nouvel effet de contour.
 Identifiez le calque de forme qui possède déjà un contour, puis récupérez son objet `StrokeEffect`.  
 `StrokeEffect` représente l'effet de contour appliqué à un calque de forme.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +175,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 Cela garantit que vous travaillez sur le bon calque et le bon effet.
 
@@ -196,19 +182,14 @@ Cela garantit que vous travaillez sur le bon calque et le bon effet.
 Mettez maintenant à jour les propriétés du contour pour qu’il référence la nouvelle ressource de motif.
 
 #### Mettre à jour les propriétés de l'effet de contour
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Mettre à jour la ressource du motif
 `PattResource` est une ressource globale de calque PSD qui stocke les données du motif.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +203,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Ces extraits remplacent le motif existant par celui que vous avez fourni.
 
 ### Étape 5 : appliquer le nouveau motif
 `PatternFillSettings` contient les paramètres de remplissage pour un effet de contour basé sur un motif. Validez les modifications sur le calque et écrivez le PSD mis à jour sur le disque.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 Cela garantit que le nouveau motif est appliqué correctement et que le fichier est enregistré avec les changements.
@@ -243,8 +220,6 @@ Cela garantit que le nouveau motif est appliqué correctement et que le fichier 
 ### Étape 6 : vérifier les modifications
 Rechargez le fichier et inspectez le contour pour confirmer que le motif apparaît comme prévu.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +246,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Cette étape vérifie que les données du motif ont bien été appliquées à l'effet de contour.
@@ -303,19 +277,12 @@ Vous avez maintenant appris comment ajouter un motif à un calque en Java avec A
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.PSD 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Rendu du calque de remplissage de motif PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Superposition de motif PSD : ajouter des effets avec Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Comment changer la couleur du contour en Java avec Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

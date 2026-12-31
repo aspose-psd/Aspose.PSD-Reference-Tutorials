@@ -87,10 +87,6 @@ url: /vi/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mẫu tùy chỉnh trong PSD với Aspose.PSD cho Java
 
 Nếu bạn cần **thêm lớp phủ mẫu** vào các tệp Photoshop (PSD) từ một ứng dụng Java, Aspose.PSD cho Java làm cho nhiệm vụ trở nên đơn giản. Trong hướng dẫn này, bạn sẽ học cách tải một PSD, chỉnh sửa cài đặt lớp phủ mẫu của nó và lưu kết quả — tất cả với mã rõ ràng, sẵn sàng cho môi trường sản xuất. Khi kết thúc, bạn sẽ hiểu tại sao lớp phủ mẫu hữu ích cho việc xây dựng thương hiệu, tạo kết cấu và tạo ảnh động. Để biết thêm thông tin, hãy truy cập [Aspose.PSD website](https://releases.aspose.com/psd/java/).
@@ -282,10 +278,3 @@ Trả lời: Có, giấy phép tạm thời có sẵn qua [trang giấy phép t�
 - [PSD lớp phủ mẫu: Thêm hiệu ứng với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Áp dụng lớp phủ màu và đặt độ mờ trong Java với Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Cách thêm Fill: Thêm lớp màu Fill vào tệp PSD bằng Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

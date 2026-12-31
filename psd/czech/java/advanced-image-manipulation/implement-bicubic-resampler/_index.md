@@ -66,10 +66,6 @@ url: /cs/java/advanced-image-manipulation/implement-bicubic-resampler/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti obrázku java – bikubický resampler pro vysoce kvalitní škálování
 
 ## Úvod
@@ -181,11 +177,3 @@ Nyní máte kompletní, připravený vzor pro **resize image java** pomocí bicu
 - [Jak provést jednoduché změny velikosti pomocí Aspose.PSD – knihovna pro manipulaci s obrázky v Javě](/psd/java/basic-image-operations/simple-resizing/)
 - [Jak převést PSD na PNG a změnit velikost proporcionálně pomocí Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Jak otočit obrázek o konkrétní úhel pomocí Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

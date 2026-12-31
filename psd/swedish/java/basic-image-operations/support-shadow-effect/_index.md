@@ -56,10 +56,6 @@ url: /sv/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra skuggfärg i Java med Aspose.PSD för Java
 
 ## Introduktion
@@ -202,15 +198,8 @@ A: Gå med i community‑forumet [here](https://forum.aspose.com/c/psd/34) för 
 **Testad med:** Aspose.PSD för Java 24.10  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Java Bildmanipulation - Lägg till effekter vid körning med Aspose.PSD för Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Spara PSD som PNG och tillämpa renderings-drop shadow i Aspose.PSD för Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Blur Image Java med Aspose.PSD – Lägg till oskärpeeffekt](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

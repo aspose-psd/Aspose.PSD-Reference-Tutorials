@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/file-and-font-handling/font-replacement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET 中的字型替換
 
 ## 介紹
@@ -100,9 +96,3 @@ A4：雖然本教學重點介紹替換過程，但您可以在儲存之前透過
 ### Q5：Aspose.PSD支援帶有圖層效果的文字圖層的字體替換嗎？
 
 A5：是的，Aspose.PSD for .NET 支援具有圖層效果的文字圖層的字體替換，確保全面的字體處理。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

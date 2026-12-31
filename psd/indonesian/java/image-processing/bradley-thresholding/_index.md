@@ -69,10 +69,6 @@ url: /id/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan binarisasi gambar di Java menggunakan Bradley thresholding
 
 ## Pendahuluan
@@ -196,15 +192,8 @@ A: Kunjungi [forum Aspose.PSD](https://forum.aspose.com/c/psd/34) untuk bantuan 
 **Diuji dengan:** Aspose.PSD 24.12 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tutorial Pemrosesan Gambar Java - Mengatur Kecerahan Gambar dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cara Mengatur Gamma dalam Pemrosesan Gambar Java dengan Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Perpustakaan Pemrosesan Gambar Java: Membalik Lapisan menggunakan Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

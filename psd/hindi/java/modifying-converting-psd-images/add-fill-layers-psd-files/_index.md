@@ -10,10 +10,6 @@ url: /hi/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD लेयर्स को प्रोग्रामेटिकली संशोधित करें – फ़िल लेयर जोड़ें (Java)
 
 यदि आप **PSD लेयर्स को प्रोग्रामेटिकली संशोधित** करना चाहते हैं, तो फ़िल लेयर जोड़ना आपके Photoshop दस्तावेज़ों को बिना Photoshop खोले समृद्ध करने का सबसे तेज़ तरीका है। इस ट्यूटोरियल में हम उन सटीक चरणों को दिखाएंगे जिनकी आपको नई PSD बनाने, रंग, ग्रेडिएंट और पैटर्न फ़िल लेयर डालने, और फिर परिणाम को सहेजने के लिए आवश्यकता होगी—सभी Aspose.PSD for Java का उपयोग करके।
@@ -154,10 +150,3 @@ A: हाँ, आप Aspose फ़ोरम पर कम्युनिटी �
 **अंतिम अपडेट:** 2026-03-04  
 **परीक्षित संस्करण:** Aspose.PSD for Java (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning van verschillende handtekeningtypen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -85,10 +81,3 @@ Gefeliciteerd! U hebt met succes verschillende handtekeningtypen ondersteund in 
 ### Q5: Op zoek naar een tijdelijke licentie?
 
  A5: Verkrijg een tijdelijke licentie[hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,20 +88,11 @@ url: /hu/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PSD mentése PNG-ként és renderelt árnyék alkalmazása Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Hogyan tömörítsünk PNG fájlokat az Aspose.PSD for Java használatával](/psd/java/optimizing-png-files/compress-png-files/)
 - [Hogyan forgassunk képet Java-ban az Aspose.PSD-vel](/psd/java/advanced-image-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
 
 # PSD mentése PNG-ként és rétegek forgatása Java-ban az Aspose.PSD használatával
 
@@ -241,11 +232,6 @@ Az Aspose.PSD for Java segítségével **PSD‑t PNG‑ként menthet**, **megőr
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-07-22  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose  

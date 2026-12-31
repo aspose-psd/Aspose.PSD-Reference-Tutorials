@@ -7,10 +7,6 @@ weight: 13
 url: /pt/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desfocando uma imagem em Aspose.PSD para .NET
 
 ## Introdução
@@ -103,9 +99,3 @@ A4: Com certeza! Aspose.PSD oferece um conjunto abrangente de recursos, incluind
 ### Q5: Onde posso procurar ajuda ou me conectar com a comunidade Aspose.PSD?
 
  A5: Para qualquer dúvida ou discussão, vá para o[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

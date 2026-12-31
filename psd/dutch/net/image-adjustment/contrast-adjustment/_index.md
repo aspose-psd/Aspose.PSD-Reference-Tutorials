@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrastaanpassing implementeren in Aspose.PSD voor .NET
 
 ## Invoering
@@ -107,9 +103,3 @@ A1: Aspose.PSD voor .NET is ontworpen om ontwikkelaarsvriendelijk te zijn, waard
 ### Vraag 5: Hoe kan ik een tijdelijke licentie verkrijgen?
 
  A5: Indien nodig kunt u een tijdelijke licentie verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

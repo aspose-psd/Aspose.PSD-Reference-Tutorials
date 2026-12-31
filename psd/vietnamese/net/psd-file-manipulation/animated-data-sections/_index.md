@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/psd-file-manipulation/animated-data-sections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bậc thầy xử lý PSD hoạt hình trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -113,9 +109,3 @@ Câu trả lời 4: Aspose.PSD cho .NET có thể xử lý các tệp PSD có k�
 ### Câu hỏi 5: Tôi có thể tìm kiếm sự hỗ trợ hoặc hỗ trợ bổ sung bằng cách nào?
 
  A5: Ghé thăm của chúng tôi[diễn đàn](https://forum.aspose.com/c/psd/34) để được cộng đồng hỗ trợ hoặc tham khảo[tài liệu](https://reference.aspose.com/psd/net/) để biết thông tin chi tiết.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

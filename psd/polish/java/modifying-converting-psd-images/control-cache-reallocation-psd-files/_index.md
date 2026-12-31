@@ -10,11 +10,6 @@ url: /pl/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola ponownego przydzielania pamięci podręcznej w plikach PSD
 
 ## Wstęp
@@ -179,10 +174,3 @@ Kontrola ponownego przydzielania pamięci podręcznej podczas tworzenia aplikacj
 **Ostatnia aktualizacja:** 2026-03-13  
 **Testowano z:** Aspose.PSD for Java (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

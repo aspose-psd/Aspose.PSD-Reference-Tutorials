@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление подписи к изображениям с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -109,9 +105,3 @@ A3: Вы можете реализовать блоки try-catch для кор�
 ### В5: Могу ли я попробовать Aspose.PSD перед покупкой?
 
  A5: Конечно, доступна бесплатная пробная версия.[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

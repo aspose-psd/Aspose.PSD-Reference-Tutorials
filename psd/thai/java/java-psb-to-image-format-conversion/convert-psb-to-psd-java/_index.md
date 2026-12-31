@@ -9,10 +9,6 @@ url: /th/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PSB เป็น PSD ใน Java
 
 ## บทนำ
@@ -89,23 +85,15 @@ Yes, Aspose.PSD for Java can be seamlessly integrated into both desktop and web-
 ### ฉันจะหาแหล่งสนับสนุนหรือความช่วยเหลือเพิ่มเติมสำหรับ Aspose.PSD for Java ได้จากที่ไหน?
 For further assistance, visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-## คำถามที่พบบ่อย
-**ถาม: อะไรทำให้ไลบรารีแปลงรูปภาพ Java แตกต่างจาก API รูปภาพทั่วไป?**
-ตอบ: ไลบรารีเฉพาะทางอย่าง Aspose.PSD เข้าใจโครงสร้างเฉพาะของ Photoshop (เลเยอร์ ช่องสัญญาณ มาสก์) และสามารถรักษาโครงสร้างเหล่านั้นไว้ได้ในระหว่างการแปลง ซึ่ง API ทั่วไปมักทำไม่ได้
+### อะไรทำให้ไลบรารีแปลงรูปภาพ Java แตกต่างจาก API รูปภาพทั่วไป?
+ไลบรารีเฉพาะทางอย่าง Aspose.PSD เข้าใจโครงสร้างเฉพาะของ Photoshop (เลเยอร์ ช่องสัญญาณ มาสก์) และสามารถรักษาโครงสร้างเหล่านั้นไว้ได้ในระหว่างการแปลง ซึ่ง API ทั่วไปมักทำไม่ได้
 
-**ถาม: มีข้อจำกัดเกี่ยวกับขนาดของไฟล์ PSB ที่ฉันสามารถแปลงได้หรือไม่?**
-ตอบ: ไลบรารีรองรับไฟล์ PSB ขนาดใหญ่ (สูงสุด 2GB) การใช้หน่วยความจำขึ้นอยู่กับขนาดฮีปของ JVM ดังนั้นควรจัดสรรหน่วยความจำให้เพียงพอสำหรับไฟล์ขนาดใหญ่มาก
+### มีข้อจำกัดเกี่ยวกับขนาดของไฟล์ PSB ที่ฉันสามารถแปลงได้หรือไม่?
+ไลบรารีรองรับไฟล์ PSB ขนาดใหญ่ (สูงสุด 2GB) การใช้หน่วยความจำขึ้นอยู่กับขนาดฮีปของ JVM ดังนั้นควรจัดสรรหน่วยความจำให้เพียงพอสำหรับไฟล์ขนาดใหญ่มาก
 
-**ถาม: ฉันจะจัดการกับไฟล์ PSB ที่ป้องกันด้วยรหัสผ่านได้อย่างไร?**
-ตอบ: โหลดไฟล์ด้วย `Image.load(path, new LoadOptions(password))` เพื่อใส่รหัสผ่านที่จำเป็นก่อนการแปลง
+### ฉันจะจัดการกับไฟล์ PSB ที่ป้องกันด้วยรหัสผ่านได้อย่างไร?
+โหลดไฟล์ด้วย `Image.load(path, new LoadOptions(password))` เพื่อใส่รหัสผ่านที่จำเป็นก่อนการแปลง
 
 **อัปเดตล่าสุด:** 2026-03-02  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

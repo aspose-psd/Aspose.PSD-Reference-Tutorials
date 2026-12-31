@@ -89,10 +89,6 @@ url: /ru/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать радиальные градиентные эффекты java с Aspose.PSD
 
 ## Введение
@@ -248,8 +244,6 @@ A: Да, бесплатную пробную версию можно получ�
 **Q: Где можно приобрести лицензию на Aspose.PSD for Java?**  
 A: Посетите [purchase page](https://purchase.aspose.com/buy) для получения информации о лицензировании.
 
-## Дополнительные часто задаваемые вопросы
-
 **Q: Можно ли программно изменить направление градиента?**  
 A: Да. Используйте метод `GradientOverlayEffect.setAngle(float angle)`, чтобы задать угол градиента в градусах. Для радиальных градиентов угол игнорируется, но метод всё равно необходимо вызвать.
 
@@ -314,9 +308,3 @@ Aspose.PSD поддерживает **50+** форматов ввода и вы�
 - [Создать градиентную заливку PSD на Java с помощью Aspose.PSD – Добавить слой градиентной заливки](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Наложение узора PSD: Добавить эффекты с Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Применить цветовое наложение и установить непрозрачность в Java с Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

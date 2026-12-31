@@ -7,12 +7,7 @@ weight: 25
 url: /ko/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 효과
-
 
 ## 소개
 
@@ -32,7 +27,6 @@ url: /ko/net/image-effects/
 
 기술을 향상시키려는 개발자이거나 비주얼에 추가적인 감각을 추가하려는 디자이너라면 .NET용 Aspose.PSD 튜토리얼]은 이미지 효과를 마스터하기 위한 관문입니다. 역동적인 이미지 처리 기능으로 프로젝트를 자세히 살펴보고 변화시켜 보세요.
 
-
 ## 이미지 효과 튜토리얼
 ### [.NET용 Aspose.PSD에서 런타임에 효과 추가](./add-effect-runtime/)
 .NET용 Aspose.PSD를 사용하여 동적 이미지 향상을 살펴보세요. 런타임에 효과를 쉽게 추가하세요.
@@ -40,9 +34,3 @@ url: /ko/net/image-effects/
 색상 효과 오버레이에 대한 튜토리얼을 통해 .NET용 Aspose.PSD의 마법을 탐험해보세요. 귀하의 이미지 처리 게임을 손쉽게 향상시켜 보세요.
 ### [.NET용 Aspose.PSD에서 그림자 효과 렌더링](./render-drop-shadow/)
 이 튜토리얼에서 .NET용 Aspose.PSD의 강력한 기능을 살펴보고 매혹적인 그림자 효과 렌더링 기술을 마스터하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

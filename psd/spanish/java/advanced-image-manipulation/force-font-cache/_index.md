@@ -72,10 +72,6 @@ url: /es/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PSD con fuentes y forzar la caché de fuentes – Aspose.PSD Java
 
 ## Introducción
@@ -194,11 +190,9 @@ Ahora ha aprendido cómo **guardar PSD con fuentes** después de forzar la cach�
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD para Java 24.12 (última disponible al momento de escribir)  
-**Author:** Aspose  
-
-
+**Última actualización:** 2026-10-29  
+**Probado con:** Aspose.PSD para Java 24.12 (última disponible al momento de escribir)  
+**Autor:** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";
@@ -223,11 +217,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Reemplazar fuentes faltantes en archivos PSD usando Aspose.PSD para Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Cómo guardar PSD como PNG y reemplazar fuentes faltantes en Java con Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Crear imagen PSD con Aspose.PSD para Java – Controlar la reasignación de caché](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 25
 url: /hu/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képeffektusok
-
 
 ## Bevezetés
 
@@ -32,7 +27,6 @@ Induljon el egy varázslatos utazásra az Aspose.PSD for .NET segítségével, m
 
 Függetlenül attól, hogy Ön fejlesztő, aki készségeit szeretné fejleszteni, vagy tervező, aki ezt a látványvilágot kívánja extra hangulatba hozni, az Aspose.PSD for .NET oktatóanyag] az Ön átjárója a képeffektusok elsajátítására. Merüljön el, fedezze fel és alakítsa át projektjeit a dinamikus képfeldolgozás erejével.
 
-
 ## Képeffektusok oktatóanyagok
 ### [Hatások hozzáadása futás közben az Aspose.PSD for .NET-hez](./add-effect-runtime/)
 Fedezze fel a dinamikus képjavításokat az Aspose.PSD for .NET használatával. Könnyen hozzáadhat effektusokat futás közben.
@@ -40,9 +34,3 @@ Fedezze fel a dinamikus képjavításokat az Aspose.PSD for .NET használatával
 Fedezze fel az Aspose.PSD for .NET varázslatát a színhatások átfedéséről szóló oktatóanyagunk segítségével. Emelje fel a képfeldolgozó játékot könnyedén.
 ### [Árnyékhatás megjelenítése az Aspose.PSD-ben .NET-hez](./render-drop-shadow/)
 Fedezze fel az Aspose.PSD for .NET erejét ebben az oktatóanyagban, és sajátítsa el a magával ragadó árnyékhatások előállításának művészetét.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /de/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in Graustufen umwandelt mit Aspose.PSD für Java
 
 ## Einführung
@@ -176,14 +172,6 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow für **wie man 
 - [PSD in Rasterbildformate konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Wie man Gamma in der Java-Bildverarbeitung mit Aspose.PSD anpasst](/psd/java/advanced-techniques/adjust-gamma/)
 - [Java-Bildverarbeitungsbibliothek: Ebene invertieren mit Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

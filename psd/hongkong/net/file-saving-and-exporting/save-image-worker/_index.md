@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/file-saving-and-exporting/save-image-worker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用 Save Image Worker
 
 ## 介紹
@@ -111,9 +107,3 @@ A2：文檔可用[這裡](https://reference.aspose.com/psd/net/).
 ### Q5：我可以購買 Aspose.PSD for .NET 的臨時授權嗎？
 
  A5：是的，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

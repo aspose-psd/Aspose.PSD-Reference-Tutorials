@@ -40,10 +40,6 @@ url: /el/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συγχωνεύσετε Εικόνες – Επεξεργασία Εικόνας
 
 ## Εισαγωγή
@@ -144,15 +140,8 @@ weight: 23
 **Δοκιμή με:** Aspose.PSD for Java 24.12  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Εφαρμόσετε Εφέ Επικάλυψης στο Aspose.PSD για Java](/psd/java/image-editing/color-overlay-effect/)
 - [Περικοπή Εικόνας με Ορθογώνιο στο Aspose.PSD για Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Δημιουργία Μεταδεδομένων XMP με το Aspose.PSD για Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

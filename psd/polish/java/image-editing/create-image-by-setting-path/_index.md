@@ -36,10 +36,6 @@ url: /pl/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz PSD w Javie, ustawiając ścieżkę z Aspose.PSD
 
 ## Wprowadzenie
@@ -150,8 +146,6 @@ image.save();
 
 Właściwość `Source` informuje Aspose.PSD, czy plik wyjściowy jest tymczasowym obszarem roboczym, czy produktem końcowym. Przekazując `false` dla flagi `isTemporary`, zapewniasz, że plik zostanie zapisany trwale w określonej lokalizacji, co czyni go od razu dostępnym dla innych procesów.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Krok 4: Ustaw właściwość Source
 
 Zdefiniuj właściwość source dla instancji PsdOptions, określając plik wyjściowy i czy jest tymczasowy.
@@ -160,13 +154,9 @@ Zdefiniuj właściwość source dla instancji PsdOptions, określając plik wyj�
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Jak utworzyć obraz PSD o określonych wymiarach?
 
 `Image.create` generuje nowe puste płótno przy użyciu podanych wymiarów, stosując opcje skonfigurowane w `PsdOptions`. Ta metoda zwraca obiekt `Image`, który możesz dalej modyfikować, dodawać warstwy lub bezpośrednio zapisać na dysku, gdy płótno jest gotowe.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Krok 5: Utwórz obraz
 
@@ -176,13 +166,9 @@ Utwórz instancję Image i wywołaj metodę Create, przekazując obiekt PsdOptio
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Jak mogę zapisać wygenerowany plik PSD na dysku?
 
 Wywołanie metody `save` na instancji `Image` zapisuje dane obrazu do wcześniej zdefiniowanej ścieżki. Metoda respektuje ustawienia kompresji i zapewnia prawidłowe zamknięcie pliku, co czyni go gotowym do natychmiastowego użycia lub dystrybucji.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Krok 6: Zapisz obraz
 
@@ -225,15 +211,8 @@ Omówiliśmy każdy krok niezbędny do **create psd image java** poprzez ustawie
 **Testowano z:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz obraz przy użyciu strumienia w Aspose.PSD dla Javy](/psd/java/image-editing/create-image-using-stream/)
 - [Proste skalowanie z Aspose.PSD – biblioteka manipulacji obrazami w Javie](/psd/java/basic-image-operations/simple-resizing/)
 - [Sprawdź przezroczystość obrazu w Javie z Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

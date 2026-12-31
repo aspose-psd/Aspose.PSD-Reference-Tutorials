@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/image-manipulation/resize-images-proportionally/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ridimensionamento delle immagini proporzionalmente in Aspose.PSD per .NET
 
 Nel regno della manipolazione delle immagini, Aspose.PSD per .NET si distingue come un potente toolkit, fornendo agli sviluppatori la capacità di ridimensionare proporzionalmente le immagini con facilità. In questa guida passo passo ti guideremo attraverso il processo di ridimensionamento delle immagini utilizzando Aspose.PSD per .NET, assicurandoti che le tue immagini mantengano le loro proporzioni in modo impeccabile.
@@ -106,9 +102,3 @@ A3: Sì, Aspose.PSD per .NET offre un'ampia gamma di funzionalità, tra cui rita
 ### Q5: Dove posso trovare supporto per Aspose.PSD per .NET?
 
  A5: Visita il[Aspose.PSD per il forum .NET](https://forum.aspose.com/c/psd/34) per il supporto e le discussioni della comunità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

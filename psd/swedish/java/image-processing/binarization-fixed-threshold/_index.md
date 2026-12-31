@@ -72,10 +72,6 @@ url: /sv/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PSD till JPEG med fast tröskelbinärisering i Java
 
 ## Introduktion
@@ -179,8 +175,6 @@ A: Du kan köpa Aspose.PSD‑biblioteket **[Aspose.PSD purchase page](https://pu
 **Q: Finns en gratis provversion tillgänglig?**  
 A: Ja, du kan utforska funktionerna i Aspose.PSD med en gratis provversion **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Ytterligare FAQ (ny)
-
 **Q: Påverkar binäriseringsprocessen bildmetadata?**  
 A: Nej. Aspose.PSD bevarar EXIF‑ och XMP‑metadata när du sparar JPEG‑utdata, såvida du inte explicit ändrar dem.
 
@@ -210,9 +204,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Binärisering med Otsu‑tröskel i Aspose.PSD för Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Konvertera PSD till rasterbildformat med Aspose.PSD för Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Konvertera PSD till JPEG och stöd RGB‑färg med Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

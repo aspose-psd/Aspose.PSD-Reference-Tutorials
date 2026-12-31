@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация регулировки яркости в Aspose.PSD для .NET
 
 ## Введение
@@ -103,9 +99,3 @@ Aspose.PSD для .NET упрощает процесс настройки ярк
 ### Вопрос 5: Как получить временную лицензию на Aspose.PSD для .NET?
 
  О5: Вы можете приобрести временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /es/java/psd-image-modification-conversion/export-images-psd-format/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar una imagen como PSD con Java usando Aspose.PSD
 
 ## Cómo guardar una imagen como PSD con Java
@@ -165,10 +161,3 @@ Ahora sabes cómo **guardar una imagen como PSD** con Java, cómo **establecer e
 **Última actualización:** 2026-03-23  
 **Probado con:** Aspose.PSD para Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

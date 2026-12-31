@@ -10,10 +10,6 @@ url: /hu/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képfeldolgozás Java: JPEG-LS támogatás CMYK-val
 
 ## Bevezetés
@@ -128,15 +124,13 @@ Igen, licenc szükséges. Kérhet egy [ideiglenes licencet](https://purchase.asp
 ### Hol találok további dokumentációt az Aspose.PSD-hez?
 A teljes dokumentációt megtalálja [itt](https://reference.aspose.com/psd/java/).
 
-**További Q&A**
-
-**Q:** **Alkalmas-e a JPEG‑LS nagy felbontású fényképfájlokhoz?**  
+### ** **Alkalmas-e a JPEG‑LS nagy felbontású fényképfájlokhoz?
 **A:** **Abszolút.** A JPEG‑LS hatékony veszteségmentes tömörítést biztosít, így ideális magas felbontású fényképekhez, ahol a minőség nem sérülhet.
 
-**Q:** **Tudok-e kötegelt feldolgozást végezni több PSD fájlon?**  
+### ** **Tudok-e kötegelt feldolgozást végezni több PSD fájlon?
 **A:** **Igen.** A betöltési és mentési logikát egy ciklusba helyezve iterálhat egy PSD fájlokból álló könyvtáron.
 
-**Q:** **Támogatja-e az API más színtereket, például Lab vagy XYZ?**  
+### ** **Támogatja-e az API más színtereket, például Lab vagy XYZ?
 **A:** **Az Aspose.PSD elsősorban RGB és CMYK színterekkel dolgozik JPEG kimenet esetén.** Más színterekhez a képet a mentés előtt konvertálni kell.
 
 ## Összegzés
@@ -147,10 +141,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan támogatja a JPEG‑LS-t CMYK színm�
 **Utolsó frissítés:** 2026-01-27  
 **Tesztelve a következővel:** Aspose.PSD for Java (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

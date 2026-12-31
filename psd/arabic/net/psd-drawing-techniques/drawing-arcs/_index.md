@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم الأقواس باستخدام Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### س5: هل يمكنني تجربة Aspose.PSD لـ .NET مجانًا قبل الشراء؟
 
  ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية[هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

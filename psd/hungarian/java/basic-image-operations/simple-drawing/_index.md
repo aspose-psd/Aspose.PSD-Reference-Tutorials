@@ -38,10 +38,6 @@ url: /hu/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot PSD-ben az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -191,19 +187,17 @@ A4: Licencet a [Aspose.PSD vásárlási oldalról](https://purchase.aspose.com/b
 **Q5: Elérhetők ideiglenes licencek az Aspose.PSD for Java-hoz?**  
 A5: Igen, ideiglenes licencet szerezhet [innen](https://purchase.aspose.com/temporary-license/).
 
-## További gyakran feltett kérdések
+**Q6: Rajzolhatok más alakzatokat is a téglalapok mellett?**  
+A6: Igen, a `Graphics` osztály támogatja az ellipszisek, vonalak és egyedi útvonalak (`drawPath` metódus) rajzolását is.
 
-**K: Rajzolhatok más alakzatokat is a téglalapok mellett?**  
-A: Igen, a `Graphics` osztály támogatja az ellipszisek, vonalak és egyedi útvonalak (`drawPath` metódus) rajzolását is.
+**Q7: Támogatja az Aspose.PSD a rajzolt alakzatok átlátszóságát?**  
+A7: Természetesen; a `SolidBrush`-t ARGB színnel használva alfa átlátszóságot adhat hozzá, lehetővé téve a félig átlátszó átfedéseket.
 
-**K: Támogatja az Aspose.PSD a rajzolt alakzatok átlátszóságát?**  
-A: Természetesen; a `SolidBrush`-t ARGB színnel használva alfa átlátszóságot adhat hozzá, lehetővé téve a félig átlátszó átfedéseket.
+**Q8: Lehetséges a réteg átlátszóságának szerkesztése?**  
+A8: Igen, minden `Layer` objektumnak van egy `setOpacity` metódusa, amely 0‑255 közötti értéket fogad, így finomhangolt vezérlést biztosít a réteg átlátszósága felett.
 
-**K: Lehetséges a réteg átlátszóságának szerkesztése?**  
-A: Igen, minden `Layer` objektumnak van egy `setOpacity` metódusa, amely 0‑255 közötti értéket fogad, így finomhangolt vezérlést biztosít a réteg átlátszósága felett.
-
-**K: Hogyan tölthetek be egy meglévő PSD fájlt az új létrehozása helyett?**  
-A: Használja a `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kifejezést a rétegek manipulálása előtt. A betöltött kép megtartja az összes eredeti réteget és maszkot.
+**Q9: Hogyan tölthetek be egy meglévő PSD fájlt az új létrehozása helyett?**  
+A9: Használja a `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` kifejezést a rétegek manipulálása előtt. A betöltött kép megtartja az összes eredeti réteget és maszkot.
 
 ## Összegzés
 
@@ -215,21 +209,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-13  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose

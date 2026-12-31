@@ -53,10 +53,6 @@ url: /hu/java/java-psb-to-image-format-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képkonvertálás: PSB JPG, PDF vagy PSD formátumba
 
 ## Bevezetés
@@ -117,20 +113,12 @@ A: A Java 8, 11, 17 és 21 teljes mértékben támogatott, visszafelé kompati
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-13  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [convert psb jpg java – PSB konvertálása JPG-re az Aspose.PSD használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-jpg-java/)
 - [Save PSD as PDF in Java – PSB konvertálása PDF-re az Aspose.PSD használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
 - [PSB konvertálása PSD-re Java-ban egy java képkonvertáló könyvtár használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

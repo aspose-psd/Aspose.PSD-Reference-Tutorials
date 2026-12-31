@@ -72,10 +72,6 @@ url: /fr/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le PSD avec les polices et forcer le cache des polices – Aspose.PSD Java
 
 ## Introduction
@@ -222,11 +218,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Remplacer les polices manquantes dans les fichiers PSD avec Aspose.PSD pour Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Comment enregistrer le PSD en PNG et remplacer les polices manquantes en Java avec Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Créer une image PSD avec Aspose.PSD pour Java – Contrôler la réallocation du cache](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中构建矩形
 
 ## 介绍
@@ -100,9 +96,3 @@ A4：使用 32 Bpp 可以实现更丰富的色彩呈现，从而实现更细致�
 ### Q5：Aspose.PSD 有免费试用版吗？
 
  A5：是的，您可以免费试用 Aspose.PSD。下载[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

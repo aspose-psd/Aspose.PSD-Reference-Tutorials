@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binariseringstekniker i Aspose.PSD för .NET
 
 ## Introduktion
@@ -110,9 +106,3 @@ S3: Caching förbättrar prestandan genom att lagra bilddata i minnet, vilket mi
 ### F5: Finns det en testversion tillgänglig för Aspose.PSD?
 
  A5: Ja, du kan komma åt[gratis provperiod](https://releases.aspose.com/)att utforska Aspose.PSD:s funktioner innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

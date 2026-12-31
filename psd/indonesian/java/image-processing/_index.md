@@ -52,10 +52,6 @@ url: /id/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar Biner dengan Aspose.PSD untuk Java
 
 Pemrosesan gambar menjadi perjalanan yang menarik dengan Aspose.PSD untuk Java, sebuah toolkit yang memberdayakan pengembang untuk **membuat file gambar biner** dan meningkatkan konten visual. Baik Anda perlu memsegmentasi foto, menyiapkan data untuk OCR, atau sekadar mengurangi ukuran file, seri tutorial ini membimbing Anda melalui filter dan teknik paling efektif, sambil menjaga kinerja tetap tinggi di platform Java.
@@ -147,10 +143,3 @@ A: Perpustakaan ini mendukung Java 8 hingga Java 21, termasuk semua rilis LT
 - [Tutorial Pemrosesan Gambar Java – Filter Gaussian & Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Filter Langkah demi Langkah - Terapkan Filter Motion Wiener menggunakan Aspose.PSD untuk Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Filter Langkah demi Langkah - Terapkan Filter Median & Wiener (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

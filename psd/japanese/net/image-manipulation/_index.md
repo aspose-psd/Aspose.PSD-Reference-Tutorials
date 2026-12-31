@@ -7,10 +7,6 @@ weight: 26
 url: /ja/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像操作
 
 ## 導入
@@ -120,9 +116,3 @@ Aspose.PSD for .NET の外側グロー効果の威力を探ります。このス
 Aspose.PSD for .NET でグラデーション オーバーレイ効果をレンダリングする技術を習得します。このステップバイステップのチュートリアルでグラフィック デザイン スキルを向上させましょう。
 ### [Aspose.PSD for .NET でのグラデーション オーバーレイ効果のサポート](./supporting-gradient-overlay-effect/)
 Aspose.PSD を使用して .NET のグラフィックを強化します。このチュートリアルでは、グラデーション オーバーレイ効果のサポートについて説明します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

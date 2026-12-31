@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การครอบตัดรูปภาพตามสี่เหลี่ยมผืนผ้าใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -116,9 +112,3 @@ A3: Aspose.PSD สำหรับ .NET ได้รับการออกแ�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมได้จากที่ไหน
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34)เพื่อเชื่อมต่อกับชุมชนและขอการสนับสนุน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

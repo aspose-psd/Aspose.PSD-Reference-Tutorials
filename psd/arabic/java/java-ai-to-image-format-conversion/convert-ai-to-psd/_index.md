@@ -78,10 +78,6 @@ url: /ar/java/java-ai-to-image-format-conversion/convert-ai-to-psd/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل AI إلى PSD في Java
 
 ## مقدمة
@@ -203,11 +199,3 @@ A: الوثائق الشاملة وعينات الكود متاحة على [صف
 - [تحويل طبقات PSD إلى PNG باستخدام Aspose.PSD for Java – تعديل الصور والتحويل](/psd/java/psd-image-modification-conversion/)
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [تصدير صورة إلى صيغة PSD باستخدام Java و Aspose.PSD](/psd/java/psd-image-modification-conversion/export-images-psd-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

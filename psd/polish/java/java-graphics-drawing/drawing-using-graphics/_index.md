@@ -53,10 +53,6 @@ url: /pl/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować elipsę przy użyciu grafiki w Javie z Aspose.PSD
 
 ## Wprowadzenie
@@ -179,11 +175,3 @@ A: Skontaktuj się ze społecznością Aspose.PSD na [forum wsparcia](https://fo
 - [Zmienianie rozmiaru obrazu przy użyciu Aspose.PSD dla Javy – Rysowanie kształtów i podstawowe operacje na obrazie](/psd/java/basic-image-operations/)
 - [Rysowanie i zapisywanie prostokąta w PSD przy użyciu Aspose.PSD dla Javy](/psd/java/basic-image-operations/simple-drawing/)
 - [Dodaj podpis do obrazu – Rysuj obraz na płótnie z Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

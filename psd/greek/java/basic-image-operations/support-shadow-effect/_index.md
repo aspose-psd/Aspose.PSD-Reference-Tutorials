@@ -57,10 +57,6 @@ url: /el/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Χρώματος Σκιάς Java με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -203,15 +199,8 @@ A: Συμμετέχετε στο φόρουμ της κοινότητας [εδ�
 **Δοκιμάστηκε Με:** Aspose.PSD for Java 24.10  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Διαχείριση Εικόνας Java - Προσθήκη Εφέ σε Χρόνο Εκτέλεσης με Aspose.PSD for Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Rendering Drop Shadow στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Θόλωση Εικόνας Java με Aspose.PSD – Προσθήκη Εφέ Θόλωσης](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

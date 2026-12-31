@@ -10,10 +10,6 @@ url: /sv/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera JPEG till PSD med Aspose.PSD för Java
 
 ## Introduktion
@@ -175,26 +171,17 @@ Du kan läsa in olika rasterbilder (som JPEG, PNG) i PSD‑lager med hjälp av A
 
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/psd/java/).
 
-**Ytterligare Q&A**
+### Kan jag lägga till mer än en JPEG som separata lager?
+Absolut. Upprepa bara steg‑för‑steg‑processen för att läsa in och lägga till lager för varje bild.
 
-**Q: Kan jag lägga till mer än en JPEG som separata lager?**  
-A: Absolut. Upprepa bara steg‑för‑steg‑processen för att läsa in och lägga till lager för varje bild.
+### Bevarar biblioteket JPEG‑metadata vid konvertering?
+Grundläggande EXIF‑data behålls, men avancerad Photoshop‑specifik metadata kan behöva hanteras manuellt.
 
-**Q: Bevarar biblioteket JPEG‑metadata vid konvertering?**  
-A: Grundläggande EXIF‑data behålls, men avancerad Photoshop‑specifik metadata kan behöva hanteras manuellt.
-
-**Q: Finns det ett sätt att programatiskt sätta lager‑opaciteten?**  
-A: Ja, efter att du skapat `Layer` kan du justera `layer.setOpacity(float opacity)` där `opacity` är ett värde mellan 0‑1.
+### Finns det ett sätt att programatiskt sätta lager‑opaciteten?
+Ja, efter att du skapat `Layer` kan du justera `layer.setOpacity(float opacity)` där `opacity` är ett värde mellan 0‑1.
 
 ---
 
 **Senast uppdaterad:** 2026-03-26  
 **Testat med:** Aspose.PSD 24.11 för Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /vi/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thumbnail từ PSD trong Java
 
 ## Giới thiệu
@@ -85,7 +81,6 @@ Tải tệp PSD bằng `PsdImage`, xác định `ThumbnailResource`, và lưu d�
 ## Nhập các gói
 `Image` là lớp cơ sở để tải ảnh. `PsdImage` đại diện cho tài liệu PSD. `ThumbnailResource` và `Thumbnail4Resource` đại diện cho các tài nguyên thumbnail. `JpegOptions` chỉ định các tùy chọn lưu JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +88,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Bước 1: tải tệp PSD
 Đầu tiên, tạo một thể hiện `PsdImage` trỏ tới tệp PSD của bạn. Hàm khởi tạo chỉ đọc phần đầu và các tài nguyên cần thiết, giữ mức tiêu thụ bộ nhớ tối thiểu.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Thay thế `"Your_Document_Directory/"` bằng đường dẫn thư mục chứa tệp PSD của bạn, và `"your_file.psd"` bằng tên tệp PSD của bạn.
@@ -110,7 +102,6 @@ Thay thế `"Your_Document_Directory/"` bằng đường dẫn thư mục chứa
 ## Bước 2: lặp qua các tài nguyên ảnh
 Aspose.PSD lưu thumbnail dưới dạng đối tượng `ThumbnailResource` trong bộ sưu tập tài nguyên của ảnh. Duyệt qua bộ sưu tập, kiểm tra kiểu tài nguyên, và lấy thumbnail đầu tiên bạn gặp.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +123,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Thoát vòng lặp sau khi tìm và xử lý thumbnail
     }
 }
-```
 ```
 
 ## Bước 3: lưu thumbnail đã trích xuất
@@ -174,11 +164,3 @@ A: Có, Aspose.PSD có thể được sử dụng trong cả dự án cá nhân 
 - [Cách chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Lưu PSD dưới dạng JPEG và hỗ trợ màu RGB với Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình và các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

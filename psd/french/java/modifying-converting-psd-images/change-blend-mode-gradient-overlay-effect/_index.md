@@ -10,10 +10,6 @@ url: /fr/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le mode de fusion du calque dans l'effet de superposition de dégradé
 
 ## Introduction
@@ -132,13 +128,6 @@ Vous avez maintenant appris comment **modifier le mode de fusion du calque** et 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-03-07  
+**Testé avec :** Aspose.PSD for Java 24.12  
+**Auteur :** Aspose  

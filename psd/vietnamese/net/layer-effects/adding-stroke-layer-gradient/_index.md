@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp nét với gradient trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -125,9 +121,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET tương thích với nhiều khung 
 ### Câu hỏi 5: Làm cách nào để mua giấy phép Aspose.PSD cho .NET?
 
  A5: Bạn có thể mua giấy phép[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

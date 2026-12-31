@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijneffecten toevoegen aan lagen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -115,9 +111,3 @@ A4: Ja, u kunt meerdere PSD-bestanden doorlopen en het lijneffect op een vergeli
 ### V5: Kan ik de proefversie gebruiken voordat ik Aspose.PSD aanschaf?
 
  A5: Zeker! Grijp de[gratis proefperiode](https://releases.aspose.com/) om de mogelijkheden van Aspose.PSD te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

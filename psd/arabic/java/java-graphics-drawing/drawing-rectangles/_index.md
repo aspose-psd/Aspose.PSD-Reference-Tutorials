@@ -76,10 +76,6 @@ url: /ar/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل على صورة باستخدام Aspose.PSD for Java
 
 ## المقدمة
@@ -211,11 +207,3 @@ image.save(outpath, saveOptions);
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم الأشكال والعمليات الأساسية على الصورة](/psd/java/basic-image-operations/)
 - [إضافة توقيع إلى الصورة – رسم الصورة على القماش باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [قص الصورة بواسطة مستطيل باستخدام Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

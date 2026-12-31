@@ -49,10 +49,6 @@ url: /hi/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.PSD लाइब्रेरी का उपयोग करके दीर्घवृत्त कैसे बनाएं
 
 ## परिचय
@@ -166,11 +162,3 @@ image.save(outputPath, saveOptions);
 - [Aspose.PSD for Java का उपयोग करके PSD में आयत बनाएं और सहेजें](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java के साथ इमेज का आकार बदलें – आकृतियों को ड्रॉ करें और बुनियादी इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [इमेज में सिग्नेचर जोड़ें – Aspose.PSD for Java के साथ कैनवास पर इमेज ड्रॉ करें](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

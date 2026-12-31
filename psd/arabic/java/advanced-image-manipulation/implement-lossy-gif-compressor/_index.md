@@ -71,10 +71,6 @@ url: /ar/java/advanced-image-manipulation/implement-lossy-gif-compressor/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء GIF متحرك من PSD باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -200,10 +196,3 @@ A: يمكنك شراء المكتبة من [صفحة شراء Aspose.PSD](https:
 - [كيفية تحويل PSD إلى تنسيقات الصور النقطية باستخدام Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [كيفية تنفيذ تغيير حجم بسيط باستخدام Aspose.PSD – مكتبة معالجة الصور للـ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [كيفية تدوير الصورة بزاوية محددة باستخدام Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

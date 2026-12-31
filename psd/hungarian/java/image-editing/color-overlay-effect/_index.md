@@ -64,10 +64,6 @@ url: /hu/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az átfedés átlátszóságát Java-ban az Aspose.PSD segítségével
 
 ## Bevezetés
@@ -199,20 +195,12 @@ A: Yes, explore the [free trial](https://releases.aspose.com/) version before de
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-28  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Réteg átlátszóságának beállítása és keverési módok támogatása az Aspose.PSD for Java-ban](/psd/java/basic-image-operations/support-blend-modes/)
 - [Kitöltési átlátszóság beállítása PSD rétegekhez az Aspose.PSD Java-val](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Mintaátfedés hatások hozzáadása az Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

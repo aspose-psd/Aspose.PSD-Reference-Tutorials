@@ -72,10 +72,6 @@ url: /ru/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение слоёв PSD и добавление поддержки слоёв для файлов PSD с использованием Aspose.PSD Java
 
 ## Введение
@@ -217,9 +213,3 @@ A: Пройдитесь по `image.getLayers()`, создайте новый `B
 - [Экспорт PSD в PNG и добавление нового обычного слоя с помощью Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Экспорт PSD в PNG с поддержкой маски слоя в Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Конвертация PSD в изображение в Java — применение корректирующих слоёв с Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับประเภทลายเซ็นที่แตกต่างกันใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -85,10 +81,3 @@ using (PsdImage psdImage = (PsdImage)Image.Load(srcFile))
 ### คำถามที่ 5: กำลังมองหาใบอนุญาตชั่วคราวอยู่ใช่ไหม?
 
  A5: รับใบอนุญาตชั่วคราว[ที่นี่](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

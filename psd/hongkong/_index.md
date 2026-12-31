@@ -50,10 +50,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何執行 Aspose.PSD 進階影像操作
 
 在本完整指南中，您將了解如何使用 **Aspose.PSD advanced image manipulation** 以程式方式轉換、編輯和匯出 Photoshop 檔案。無論您是針對 .NET 還是 Java，API 都能讓您自動執行 PSD 轉 PNG、JPEG 匯出、亮度微調、圖層效果添加以及 PDF 產生，且無需啟動 Photoshop。
@@ -85,9 +81,8 @@ Aspose.PSD 在保留 100 % 原始 PSD 真實度的同時，提供單一 API �
 - **批次轉換** – 在夜間處理大量 PSD 資料夾，用於歸檔或遷移專案。  
 
 ## Aspose.PSD for .NET 教學
-{{% alert color="primary" %}}
-探索 Aspose.PSD for .NET 的動態世界，透過我們簡潔且資訊豐富的教學。這些教學針對各層次開發者設計，提供實作指引，協助您在 .NET 應用程式中發揮 Aspose.PSD 的功能。從基礎概念到進階技巧，您將深入了解高效的影像處理、操作與轉換。無論您是資深專業人士或新手，這些教學都能為您提供精簡的學習路徑，讓您掌握 Aspose.PSD，並將強大的影像編輯功能無縫整合至 .NET 專案。立即開始，提升您的 .NET 開發實力！  
-{{% /alert %}}
+> [!NOTE]
+> 探索 Aspose.PSD for .NET 的動態世界，透過我們簡潔且資訊豐富的教學。這些教學針對各層次開發者設計，提供實作指引，協助您在 .NET 應用程式中發揮 Aspose.PSD 的功能。從基礎概念到進階技巧，您將深入了解高效的影像處理、操作與轉換。無論您是資深專業人士或新手，這些教學都能為您提供精簡的學習路徑，讓您掌握 Aspose.PSD，並將強大的影像編輯功能無縫整合至 .NET 專案。立即開始，提升您的 .NET 開發實力！  
 
 以下是一些有用資源的連結：
 
@@ -127,9 +122,8 @@ Aspose.PSD 在保留 100 % 原始 PSD 真實度的同時，提供單一 API �
 呼叫 `psdImage.Save("output.pdf", new PdfOptions())`。此轉換會保留向量文字圖層、嵌入 ICC 描述檔，產生可直接列印的 PDF，版面與原始檔案相同。
 
 ## Aspose.PSD for Java 教學
-{{% alert color="primary" %}}
-踏上 Aspose.PSD for Java 的創意之旅！我們的完整教學涵蓋從精通進階影像處理濾鏡到解鎖 PSD 轉換祕訣，以及探索圖形設計的細節。一步步提升您的技能，無論是深入影像編輯魔法、進階操作或基礎圖形設計，都能在 Java 中獲得精彩體驗。Aspose.PSD 讓您將創意願景化為現實，使 Java 影像處理變得既刺激又有成就感。立即探索教學，發掘無限可能，釋放您在圖形設計與影像操作領域的全部潛能！  
-{{% /alert %}}
+> [!NOTE]
+> 踏上 Aspose.PSD for Java 的創意之旅！我們的完整教學涵蓋從精通進階影像處理濾鏡到解鎖 PSD 轉換祕訣，以及探索圖形設計的細節。一步步提升您的技能，無論是深入影像編輯魔法、進階操作或基礎圖形設計，都能在 Java 中獲得精彩體驗。Aspose.PSD 讓您將創意願景化為現實，使 Java 影像處理變得既刺激又有成就感。立即探索教學，發掘無限可能，釋放您在圖形設計與影像操作領域的全部潛能！  
 
 以下是一些有用資源的連結：
 
@@ -178,10 +172,3 @@ A: API 亦支援 TIFF、BMP、GIF 與 WebP，提供多種下游情境的彈性�
 **最後更新:** 2026-12-23  
 **測試環境:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

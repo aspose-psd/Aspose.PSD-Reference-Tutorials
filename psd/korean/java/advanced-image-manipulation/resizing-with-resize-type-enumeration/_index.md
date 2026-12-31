@@ -87,10 +87,6 @@ url: /ko/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Resize Type 열거형을 사용한 이미지 크기 조정 방법
 
 ## 소개
@@ -198,16 +194,17 @@ A4: 네, **free trial version**을 이용할 수 있습니다. [free trial versi
 
 A5: 임시 라이선스를 받으려면 **temporary license page**를 방문하십시오. [temporary license page](https://purchase.aspose.com/temporary-license/)
 
-## 자주 묻는 질문
+### Q6: 크기 조정 없이 PSD 파일을 프로그래밍 방식으로 JPEG로 변환하려면 어떻게 해야 하나요?
 
-**Q: 크기 조정 없이 PSD 파일을 프로그래밍 방식으로 JPEG로 변환하려면 어떻게 해야 하나요?**  
-A: `Image.load`로 PSD를 로드한 뒤 `image.save("output.jpg", new JpegOptions());`를 호출합니다.
+A6: `Image.load`로 PSD를 로드한 뒤 `image.save("output.jpg", new JpegOptions());`를 호출합니다.
 
-**Q: 크기 조정 시 원본 DPI를 유지할 수 있나요?**  
-A: 예, 저장하기 전에 `Image` 객체의 `Resolution` 속성을 설정하면 됩니다.
+### Q7: 크기 조정 시 원본 DPI를 유지할 수 있나요?
 
-**Q: 여러 번의 resize 작업을 연속으로 수행할 수 있나요?**  
-A: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 계산하고 한 번만 크기 조정하는 것이 더 효율적입니다.
+A7: 예, 저장하기 전에 `Image` 객체의 `Resolution` 속성을 설정하면 됩니다.
+
+### Q8: 여러 번의 resize 작업을 연속으로 수행할 수 있나요?
+
+A8: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 계산하고 한 번만 크기 조정하는 것이 더 효율적입니다.
 
 **마지막 업데이트:** 2026-12-18  
 **테스트 환경:** Aspose.PSD for Java 24.12  
@@ -218,10 +215,3 @@ A: `resize`를 여러 번 호출할 수는 있지만, 최종 차원을 미리 �
 - [Aspose.PSD를 사용한 간단한 리사이징 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java로 PSD를 PNG로 변환하고 비례적으로 리사이즈하는 방법](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

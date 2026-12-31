@@ -7,10 +7,6 @@ weight: 15
 url: /ru/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезать изображение по прямоугольнику в Aspose.PSD для Java
 
 ## Введение
@@ -111,9 +107,3 @@ rasterImage.save(destName, new JpegOptions());
 ### Вопрос 5. Какие форматы изображений поддерживаются для обрезки в Aspose.PSD для Java?
 
 A5: Aspose.PSD для Java поддерживает различные форматы изображений, включая PSD, PNG, JPEG и другие.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

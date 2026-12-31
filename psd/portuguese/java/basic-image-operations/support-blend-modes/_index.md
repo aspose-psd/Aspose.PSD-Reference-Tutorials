@@ -59,10 +59,6 @@ url: /pt/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Opacidade da Camada e Suportar Modos de Mesclagem no Aspose.PSD para Java
 
 Neste tutorial você descobrirá **como definir a opacidade da camada** ao trabalhar com modos de mesclagem usando Aspose.PSD para Java. Seja para criar composições chamativas ou simplesmente ajustar a transparência de uma camada, dominar o recurso `set layer opacity` permite afinar cada elemento visual nos seus arquivos PSD. Vamos percorrer o carregamento de arquivos PSD, a aplicação da opacidade e a exportação dos resultados para PNG — tudo com código claro e pronto para produção.
@@ -185,15 +181,8 @@ Seguindo este guia, você agora sabe como **definir a opacidade da camada**, exp
 **Testado com:** Aspose.PSD para Java 24.12 (mais recente na data de escrita)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

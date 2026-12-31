@@ -54,10 +54,6 @@ url: /java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Adjust Gamma in Java Image Processing with Aspose.PSD
 
 ## Introduction
@@ -146,13 +142,11 @@ Congratulations! You’ve successfully learned **how to adjust gamma** in a **ja
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [Java Image Processing Tutorial – Adjust Brightness of an Image with Aspose.PSD for Java]({{< relref "/java/advanced-techniques/adjust-brightness/" >}})
-- [How to Convert PSD to TIFF and Adjust Contrast with Aspose.PSD for Java]({{< relref "/java/advanced-techniques/adjust-contrast/" >}})
-- [Convert PSD to Image in Java – Apply Adjustment Layers with Aspose.PSD]({{< relref "/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/" >}})
+- [Java Image Processing Tutorial – Adjust Brightness of an Image with Aspose.PSD for Java](../adjust-brightness/)
+- [How to Convert PSD to TIFF and Adjust Contrast with Aspose.PSD for Java](../adjust-contrast/)
+- [Convert PSD to Image in Java – Apply Adjustment Layers with Aspose.PSD](../../advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 
 ```java
 import com.aspose.psd.Image;
@@ -197,10 +191,3 @@ tiffOptions.setPhotometric(TiffPhotometrics.Rgb);
 String destName = dataDir + "AdjustGamma_out.tiff";
 rasterImage.save(destName, tiffOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

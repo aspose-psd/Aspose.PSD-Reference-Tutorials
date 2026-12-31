@@ -69,10 +69,6 @@ url: /hi/java/image-processing/bradley-thresholding/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ब्रैडली थ्रेशोल्डिंग का उपयोग करके इमेज को बाइनराइज़ कैसे करें
 
 ## परिचय
@@ -194,15 +190,8 @@ A: समुदाय सहायता के लिए [Aspose.PSD forum](htt
 **परीक्षण किया गया:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.PSD for Java के साथ इमेज की ब्राइटनेस समायोजित करें](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD के साथ जावा इमेज प्रोसेसिंग में गामा कैसे समायोजित करें](/psd/java/advanced-techniques/adjust-gamma/)
 - [इमेज प्रोसेसिंग जावा लाइब्रेरी: Aspose.PSD का उपयोग करके लेयर को इनवर्ट करें](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

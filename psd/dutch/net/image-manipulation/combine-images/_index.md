@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen combineren in Aspose.PSD voor .NET
 
 ## Invoering
@@ -113,9 +109,3 @@ A2: Ja, Aspose.PSD kan voor zowel persoonlijke als commerciële doeleinden worde
 ### V5: Kan ik een tijdelijke licentie verkrijgen voor Aspose.PSD?
 
 A5: Ja, u kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

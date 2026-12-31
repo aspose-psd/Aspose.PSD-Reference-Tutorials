@@ -12,10 +12,6 @@ keywords:
   - flatten visible layers psd
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reduce PSD File Size by Flattening Layers – Aspose.PSD Java
 
 ## Introduction
@@ -158,9 +154,3 @@ A: Aspose.PSD allows merging any layers regardless of their order in the stack; 
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.PSD 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

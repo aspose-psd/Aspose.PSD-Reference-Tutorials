@@ -50,10 +50,6 @@ url: /el/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε PSD σε BMP και να σχεδιάσετε με Java
 
 ## Εισαγωγή
@@ -155,10 +151,3 @@ image.save(outpath, new BmpOptions());
 - [Πώς να δημιουργήσετε κυκλικές εφέ διαβάθμισης στο Aspose.PSD για Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Σχεδίαση και αποθήκευση ορθογωνίου σε PSD χρησιμοποιώντας το Aspose.PSD για Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με το Aspose.PSD για Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

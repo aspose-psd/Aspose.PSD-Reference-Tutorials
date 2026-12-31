@@ -75,10 +75,6 @@ url: /ru/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать дугу в Java с помощью java graphics
 
 ## Введение
@@ -190,11 +186,3 @@ image.save(outputPath, saveOptions);
 - [Рисование и сохранение прямоугольника в PSD с помощью Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Изменение размера изображения с Aspose.PSD for Java – Рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Как изменить цвет обводки в Java с использованием Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 將 PSD 轉換為 TIFF
 
 ## 介紹
@@ -67,13 +63,6 @@ weight: 21
 
 ### [使用 Aspose.PSD for Java 將 GIF 圖層轉換為 TIFF](./gif-image-layers-to-tiff/)
 使用 Aspose.PSD 在 Java 中輕鬆將 GIF 圖層轉換為 TIFF 格式。遵循我們的逐步指南，實現無縫整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

@@ -9,10 +9,6 @@ url: /nl/java/psd-image-modification-conversion/detect-flattened-psd-files/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detecteer Geplatste PSD met Aspose.PSD voor Java
 
 ## Inleiding
@@ -117,10 +113,3 @@ Je weet nu hoe je **geplatste PSD**‑bestanden kunt detecteren met Aspose.PSD v
 **Laatst bijgewerkt:** 2026-03-23  
 **Getest met:** Aspose.PSD voor Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /fr/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir l'opacité de superposition Java avec Aspose.PSD
 
 ## Introduction
@@ -208,11 +204,3 @@ R : Oui, explorez la version [free trial](https://releases.aspose.com/) avant 
 - [Définir l'opacité du calque et prendre en charge les modes de fusion dans Aspose.PSD pour Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Définir l'opacité de remplissage pour les calques PSD avec Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Ajouter des effets de superposition de motif dans Aspose.PSD pour Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.PSD for .NET 的核心繪圖功能
 
 ## 介紹
@@ -116,9 +112,3 @@ A2：下載最新版本[這裡](https://releases.aspose.com/psd/net/).
 ### 問題 5：在哪裡可以獲得 Aspose.PSD for .NET 的支援？
 
  A5：造訪支援論壇[這裡](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

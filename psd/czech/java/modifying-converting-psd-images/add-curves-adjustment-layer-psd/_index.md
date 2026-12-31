@@ -7,10 +7,6 @@ weight: 11
 url: /cs/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte vrstvu úprav křivek v PSD pomocí Java
 
 ## Zavedení
@@ -100,9 +96,3 @@ Ne, pro práci s Aspose.PSD nepotřebujete na svém počítači nainstalovaný P
 Absolutně! Aspose.PSD umožňuje manipulaci s různými typy vrstev v souborech PSD.
 ### Kde najdu další dokumentaci?
  Pro podrobnou dokumentaci navštivte[Aspose.PSD pro dokumenty Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

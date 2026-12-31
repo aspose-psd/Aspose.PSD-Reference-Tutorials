@@ -74,10 +74,6 @@ url: /th/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีหมุนรูปภาพด้วยมุมเฉพาะด้วย Aspose.PSD for Java
 
 หากคุณต้องการ **วิธีหมุนรูปภาพ** อย่างโปรแกรมในแอปพลิเคชัน Java, Aspose.PSD for Java มี API ที่สะอาดและมีประสิทธิภาพสูงซึ่งดูแลการทำงานหนักให้คุณ ไม่ว่าคุณจะกำลังสร้างโปรแกรมแก้ไขรูปภาพ, สร้างภาพย่อ, หรือเตรียมทรัพยากรสำหรับเว็บเซอร์วิส, การหมุนรูปภาพด้วยมุมที่แน่นอนเป็นความต้องการทั่วไป ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—ตั้งแต่การโหลดไฟล์ PSD จนถึงการบันทึกผลลัพธ์ที่หมุนแล้ว—พร้อมเน้นแนวปฏิบัติที่ดีที่สุด เช่น การแคชและการจัดการพื้นหลัง
@@ -217,8 +213,6 @@ image.rotate(20f, true, Color.getRed());
 **ทดสอบกับ:** Aspose.PSD for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -228,8 +222,3 @@ image.save(destName, new JpegOptions());
 - [การปรับขนาดภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Resize Image Java - การใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Blur Image Java ด้วย Aspose.PSD – เพิ่มเอฟเฟกต์เบลอร์](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

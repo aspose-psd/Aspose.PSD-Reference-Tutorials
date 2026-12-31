@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τεχνικές Binarization στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -110,9 +106,3 @@ A3: Η προσωρινή αποθήκευση βελτιώνει την από�
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.PSD;
 
  A5: Ναι, μπορείτε να έχετε πρόσβαση στο[δωρεάν δοκιμή](https://releases.aspose.com/)για να εξερευνήσετε τις δυνατότητες του Aspose.PSD πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

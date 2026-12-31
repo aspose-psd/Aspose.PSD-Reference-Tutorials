@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Điều chỉnh độ sáng trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -103,9 +99,3 @@ Aspose.PSD for .NET đơn giản hóa quá trình thực hiện điều chỉnh 
 ### Câu hỏi 5: Làm cách nào để có được giấy phép tạm thời cho Aspose.PSD cho .NET?
 
  Câu trả lời 5: Bạn có thể có được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-16-bit-grayscale-
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中以 16 位元灰階色彩模式匯出 PSD 為 PNG
 
 ## 簡介
@@ -265,10 +261,3 @@ A: 您可前往 [Aspose 購買頁面](https://purchase.aspose.com/buy) 取得授
 - [使用 Aspose.PSD for Java 轉換 PSD 為 PNG 並指定位元深度](/psd/java/optimizing-png-files/specify-png-bit-depth/)
 - [使用 Aspose.PSD for Java 匯出 PSD 為 PNG 並套用圖層效果](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [使用 Aspose.PSD for Java 儲存 PSD 為 JPEG 並支援 RGB 色彩](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

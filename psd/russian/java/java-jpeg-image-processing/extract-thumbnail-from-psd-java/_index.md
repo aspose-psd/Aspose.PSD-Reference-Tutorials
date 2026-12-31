@@ -51,10 +51,6 @@ url: /ru/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение миниатюры из PSD в Java
 
 ## Введение
@@ -84,7 +80,6 @@ Aspose.PSD поддерживает **более 30 форматов изобр�
 ## Импорт пакетов
 `Image` — базовый класс для загрузки изображений. `PsdImage` представляет документ PSD. `ThumbnailResource` и `Thumbnail4Resource` представляют ресурсы миниатюр. `JpegOptions` задаёт параметры сохранения JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Шаг 1: загрузка файла PSD
 Сначала создайте экземпляр `PsdImage`, указывая путь к вашему файлу PSD. Конструктор читает только заголовок и необходимые ресурсы, минимизируя использование памяти.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Замените `"Your_Document_Directory/"` на путь к каталогу, где находится ваш файл PSD, а `"your_file.psd"` — на имя вашего файла PSD.
@@ -109,7 +101,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## Шаг 2: перебор ресурсов изображения
 Aspose.PSD хранит миниатюры как объекты `ThumbnailResource` внутри коллекции ресурсов изображения. Пройдите по коллекции, проверьте тип ресурса и извлеките первую найденную миниатюру.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Шаг 3: сохранение извлечённой миниатюры
@@ -173,11 +163,3 @@ A: Да, Aspose.PSD может использоваться как в личны
 - [Как конвертировать PSD в растровые форматы изображений с помощью Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Сохранить PSD как JPEG и поддержка RGB‑цвета с Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Изменение размера изображения с Aspose.PSD for Java – рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

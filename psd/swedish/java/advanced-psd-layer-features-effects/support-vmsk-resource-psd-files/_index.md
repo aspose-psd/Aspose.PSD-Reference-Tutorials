@@ -39,10 +39,6 @@ url: /sv/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PSD till PNG och skapa vektormask Java – Vmsk-resurs i PSD-filer
 
 ## Introduktion
@@ -191,8 +187,6 @@ im.dispose();
 ## Rensa resurser
 Slutligen måste vi säkerställa att vi korrekt frigör bilden för att frigöra resurser.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - Det är alltid en god praxis att frigöra alla resurser när du är klar. Detta hjälper till att undvika minnesläckor i dina applikationer.
 
 ## Vanliga problem och lösningar
@@ -231,11 +225,3 @@ A: En gratis utvärderingslicens fungerar för utveckling och testning. För pro
 - [Exportera PSD till PNG med lagermaskstöd i Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Hur man konverterar PSD till PNG och ändrar storlek proportionellt med Aspose.PSD för Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Konvertera PSD till PNG med färgöverlägg – Aspose.PSD för Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

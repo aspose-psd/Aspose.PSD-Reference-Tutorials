@@ -7,10 +7,6 @@ weight: 15
 url: /cs/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crop Image by Rectangle v Aspose.PSD pro Javu
 
 ## Zavedení
@@ -111,9 +107,3 @@ Odpověď 1: Ano, Aspose.PSD for Java lze integrovat s různými frameworky Java
 ### Q5: Jaké jsou podporované formáty obrázků pro oříznutí v Aspose.PSD pro Java?
 
 Odpověď 5: Aspose.PSD for Java podporuje různé formáty obrázků, včetně PSD, PNG, JPEG a dalších.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

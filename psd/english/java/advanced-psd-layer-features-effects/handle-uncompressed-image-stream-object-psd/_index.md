@@ -51,10 +51,6 @@ url: /java/advanced-psd-layer-features-effects/handle-uncompressed-image-stream-
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD to PNG – Create PSD Graphics Object – Uncompressed Stream in Java
 
 ## Introduction
@@ -199,22 +195,20 @@ Absolutely! The Aspose support forum provides answers from the product team and 
 ### How can I obtain a temporary license for Aspose.PSD?
 You can request a temporary license directly from Aspose’s licensing portal, which provides a time‑limited key valid for 30 days. This allows you to evaluate the full functionality of Aspose.PSD without purchasing a commercial license. After the trial period, you must replace the temporary key with a permanent license to continue using the library in production. Visit the temporary license portal to generate a time‑limited key: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Can I use the graphics object to edit only one specific layer?
+Yes. After loading the PSD, retrieve the desired layer via `psdImage.getLayers().get_Item(index)` and pass that layer to the `Graphics` constructor.
 
-**Q: Can I use the graphics object to edit only one specific layer?**  
-A: Yes. After loading the PSD, retrieve the desired layer via `psdImage.getLayers().get_Item(index)` and pass that layer to the `Graphics` constructor.
+### Does the Raw compression method affect file size?
+Raw stores pixel data without any compression, so the resulting file is larger than a compressed PSD, but it guarantees 100 % pixel fidelity.
 
-**Q: Does the Raw compression method affect file size?**  
-A: Raw stores pixel data without any compression, so the resulting file is larger than a compressed PSD, but it guarantees 100 % pixel fidelity.
+### Is it possible to export the edited PSD to another format (e.g., PNG)?
+Absolutely. After editing, call `psdImage.save("output.png", new PngOptions())`—this is the standard way to **export PSD to PNG** with lossless quality.
 
-**Q: Is it possible to export the edited PSD to another format (e.g., PNG)?**  
-A: Absolutely. After editing, call `psdImage.save("output.png", new PngOptions())`—this is the standard way to **export PSD to PNG** with lossless quality.
+### What Java version is required?
+Aspose.PSD for Java supports JDK 8 and later, including all LTS releases up to JDK 21.
 
-**Q: What Java version is required?**  
-A: Aspose.PSD for Java supports JDK 8 and later, including all LTS releases up to JDK 21.
-
-**Q: How do I release resources after processing?**  
-A: Invoke `psdImage.dispose()` and close any streams (e.g., `ms.close()`) to free native memory and avoid leaks.
+### How do I release resources after processing?
+Invoke `psdImage.dispose()` and close any streams (e.g., `ms.close()`) to free native memory and avoid leaks.
 
 ---
 
@@ -222,17 +216,8 @@ A: Invoke `psdImage.dispose()` and close any streams (e.g., `ms.close()`) to fre
 **Tested With:** Aspose.PSD for Java (latest release)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

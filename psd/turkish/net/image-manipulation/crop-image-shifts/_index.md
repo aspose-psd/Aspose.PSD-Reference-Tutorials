@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntüleri Kaydırarak Kırpma
 
 ## giriiş
@@ -111,10 +107,3 @@ Cevap1: Evet, Aspose.PSD çeşitli görüntü formatlarını destekleyerek JPEG,
 ### S5: Aspose.PSD for .NET'i doğrudan web sitesinden satın alabilir miyim?
 
  Cevap5: Evet, kütüphaneyi güvenli bir şekilde satın alabilirsiniz.[satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /zh-hant/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 的中斷監視器將 PSD 儲存為 PNG
 
 ## 介紹
@@ -206,15 +202,8 @@ A：當然會；Aspose.PSD 會保留內嵌的 ICC 描述檔，並自動套用至
 **測試環境：** Aspose.PSD 23.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.PSD for Java 中將 PSD 儲存為 PNG 並套用渲染陰影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [使用 Aspose.PSD for Java 匯出 PSD 為 PNG 並新增一般圖層](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [在 PSD 檔案中支援中斷監視器 - Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

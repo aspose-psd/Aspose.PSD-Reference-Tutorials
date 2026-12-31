@@ -66,10 +66,6 @@ url: /pt/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler informações de tags EXIF específicas em Java com Aspose (asp)
 
 ## Introdução
@@ -185,11 +181,3 @@ Usando o objeto `JpegExifData`, você pode extrair programaticamente qualquer ta
 - [Ler e Modificar Tags Exif JPEG Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Processamento de Imagem JPEG Java](/psd/java/java-jpeg-image-processing/)
 - [Como Rotacionar Imagem em um Ângulo Específico com Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

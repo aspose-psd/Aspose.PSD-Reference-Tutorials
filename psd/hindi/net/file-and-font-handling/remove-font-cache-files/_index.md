@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में फ़ॉन्ट कैश फ़ाइलें हटाना
 
 ## परिचय
@@ -99,9 +95,3 @@ A1: फ़ॉन्ट कैश फ़ाइलें लोड किए ग�
 ### प्रश्न 5: क्या मैं .NET के लिए Aspose.PSD खरीद सकता हूँ?
 
  A5: ज़रूर![यहाँ](https://purchase.aspose.com/buy) .NET के लिए Aspose.PSD हेतु खरीद विकल्प तलाशने के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /ru/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование изображениями
 
 ## Введение
@@ -120,9 +116,3 @@ url: /ru/net/image-manipulation/
 Освойте искусство рендеринга эффекта наложения градиента в Aspose.PSD для .NET. Совершенствуйте свои навыки графического дизайна с помощью этого пошагового руководства.
 ### [Поддержка эффекта наложения градиента в Aspose.PSD для .NET](./supporting-gradient-overlay-effect/)
 Улучшите графику в .NET с помощью Aspose.PSD. Из этого туториала вы узнаете, как поддерживать эффекты наложения градиента.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

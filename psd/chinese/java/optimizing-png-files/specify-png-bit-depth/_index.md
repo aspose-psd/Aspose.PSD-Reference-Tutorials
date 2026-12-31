@@ -8,10 +8,6 @@ url: /zh/java/optimizing-png-files/specify-png-bit-depth/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 将 PSD 转换为指定位深度的 PNG
 
 ## Introduction
@@ -132,13 +128,6 @@ A: Aspose.PSD 主要处理 PSD 文件，但也支持转换为 PNG、JPEG、TIFF 
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-18  
+**测试环境：** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

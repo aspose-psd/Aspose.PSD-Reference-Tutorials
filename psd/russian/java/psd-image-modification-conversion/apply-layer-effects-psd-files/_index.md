@@ -10,10 +10,6 @@ url: /ru/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PNG с эффектами слоёв с помощью Java
 
 ## Введение
@@ -130,10 +126,3 @@ A: Официальная документация — отличный стар
 **Последнее обновление:** 2026-03-23  
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

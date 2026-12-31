@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/format-text-portions-psd-files/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขไฟล์ PSD ชั้นข้อความโดยใช้ Java
 
 ## บทนำ
@@ -210,10 +206,3 @@ Aspose.PSD for Java เป็นไลบรารีที่ช่วยให
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

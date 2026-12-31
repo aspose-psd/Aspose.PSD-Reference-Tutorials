@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/image-manipulation/rotate-image-specific-angle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में एक विशिष्ट कोण पर एक छवि को घुमाना
 
 यदि आप .NET के साथ छवि हेरफेर की दुनिया में प्रवेश कर रहे हैं, तो Aspose.PSD एक शक्तिशाली समाधान प्रदान करता है। इस ट्यूटोरियल में, हम आपको Aspose.PSD का उपयोग करके एक विशिष्ट कोण पर एक छवि को घुमाने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। इससे पहले कि हम चरणों में गोता लगाएँ, आइए एक परिचय के साथ मंच तैयार करें।
@@ -110,9 +106,3 @@ A2: बिल्कुल! Aspose.PSD PNG, GIF, BMP, और TIFF सहित �
 ### प्रश्न 5: क्या मैं खरीदने से पहले Aspose.PSD आज़मा सकता हूँ?
 
  A5: ज़रूर! अपना[मुफ्त परीक्षण](https://releases.aspose.com/)पुस्तकालय की क्षमताओं का पता लगाने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

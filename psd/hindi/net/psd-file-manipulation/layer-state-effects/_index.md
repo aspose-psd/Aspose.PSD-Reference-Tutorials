@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में लेयर स्टेट इफ़ेक्ट्स में महारत हासिल करना
 
 ## परिचय
@@ -88,9 +84,3 @@ psdImage.Save(outputFile);
 ### प्रश्न 5: क्या आपको सहायता की आवश्यकता है या आपके पास प्रश्न हैं?
 
  A5: शामिल हों[Aspose.PSD समुदाय मंच](https://forum.aspose.com/c/psd/34) सहायता के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

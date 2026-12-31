@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับภาพให้เป็นสีเทาด้วย Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -114,9 +110,3 @@ A1: ใช่ Aspose.PSD รองรับรูปแบบภาพที่�
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PSD สำหรับ .NET ได้อย่างไร
 
  A5: คุณสามารถซื้อใบอนุญาตได้จาก[หน้าซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

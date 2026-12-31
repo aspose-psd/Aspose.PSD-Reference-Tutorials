@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te XMP Meta Verisi Oluşturma
 
 ## giriiş
@@ -176,9 +172,3 @@ Cevap4: En son .NET framework sürümleri ve endüstri standartlarıyla uyumlulu
 ### S5: Aspose.PSD desteği için bir topluluk forumu var mı?
 
  C: Evet, şu konuda destek ve tartışmalar bulabilirsiniz:[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

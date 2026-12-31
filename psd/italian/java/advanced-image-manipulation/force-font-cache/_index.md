@@ -71,10 +71,6 @@ url: /it/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PSD con i caratteri e forza la cache dei caratteri – Aspose.PSD Java
 
 ## Introduzione
@@ -197,8 +193,6 @@ Ora hai imparato come **salvare PSD con i caratteri** dopo aver forzato la cache
 **Testato con:** Aspose.PSD per Java 24.12 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -222,11 +216,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Sostituisci i caratteri mancanti nei file PSD usando Aspose.PSD per Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Come salvare PSD come PNG e sostituire i caratteri mancanti in Java con Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Crea immagine PSD con Aspose.PSD per Java – Controlla la riallocazione della cache](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

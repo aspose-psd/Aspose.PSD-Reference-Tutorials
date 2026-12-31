@@ -70,10 +70,6 @@ url: /cs/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PSD s fonty a vynucení mezipaměti fontů – Aspose.PSD Java
 
 ## Úvod
@@ -194,8 +190,6 @@ Nyní jste se naučili, jak **save PSD with fonts** po vynucení mezipaměti fon
 **Testováno s:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -219,11 +213,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Nahrazení chybějících fontů v PSD souborech pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Jak uložit PSD jako PNG a nahradit chybějící fonty v Javě s Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Vytvoření PSD obrázku s Aspose.PSD pro Java – Řízení přerozdělení mezipaměti](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

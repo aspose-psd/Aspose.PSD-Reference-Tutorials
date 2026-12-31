@@ -51,10 +51,6 @@ url: /zh/java/java-graphics-drawing/drawing-using-graphics/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD 在 Java 中绘制椭圆的图形
 
 ## 介绍
@@ -177,11 +173,3 @@ A: 可在 [support forum](https://forum.aspose.com/c/psd/34) 与 Aspose.PSD 社�
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状和基本图像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD for Java 在 PSD 中绘制并保存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [为图像添加签名 – 使用 Aspose.PSD for Java 在画布上绘制图像](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

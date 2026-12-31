@@ -36,10 +36,6 @@ url: /el/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας PSD Java ορίζοντας τη διαδρομή με Aspose.PSD
 
 ## Εισαγωγή
@@ -150,8 +146,6 @@ image.save();
 
 Η ιδιότητα `Source` ενημερώνει το Aspose.PSD αν το αρχείο εξόδου είναι προσωρινός χώρος εργασίας ή τελικό προϊόν. Με το να περάσετε `false` για τη σημαία `isTemporary`, εξασφαλίζετε ότι το αρχείο γράφεται μόνιμα στην τοποθεσία που καθορίσατε, καθιστώντας το άμεσα διαθέσιμο για άλλες διεργασίες.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Βήμα 4: Ορισμός ιδιότητας Source
 
 Ορίστε την ιδιότητα source για την παρουσία PsdOptions, καθορίζοντας το αρχείο εξόδου και αν είναι προσωρινό.
@@ -160,13 +154,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Πώς δημιουργώ την εικόνα PSD με συγκεκριμένες διαστάσεις;
 
 `Image.create` δημιουργεί έναν νέο κενό καμβά χρησιμοποιώντας τις διαστάσεις που παρέχετε, εφαρμόζοντας τις επιλογές που διαμορφώθηκαν στο `PsdOptions`. Αυτή η μέθοδος επιστρέφει ένα αντικείμενο `Image` που μπορείτε να επεξεργαστείτε περαιτέρω, να προσθέσετε στρώματα ή να αποθηκεύσετε απευθείας στο δίσκο μόλις ο καμβάς είναι έτοιμος.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Βήμα 5: Δημιουργία εικόνας
 
@@ -176,13 +166,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Πώς αποθηκεύω το παραγόμενο αρχείο PSD στο δίσκο;
 
 Καλώντας τη μέθοδο `save` στην παρουσία `Image` γράφει τα δεδομένα της εικόνας στη διαδρομή που ορίστηκε προηγουμένως. Η μέθοδος σέβεται τις ρυθμίσεις συμπίεσης και διασφαλίζει ότι το αρχείο κλείνει σωστά, καθιστώντας το έτοιμο για άμεση χρήση ή διανομή.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Βήμα 6: Αποθήκευση της εικόνας
 
@@ -225,15 +211,8 @@ A: Μπορείτε να αποκτήσετε προσωρινή άδεια γι
 **Δοκιμή με:** Aspose.PSD 24.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Δημιουργία εικόνας χρησιμοποιώντας ροή στο Aspose.PSD για Java](/psd/java/image-editing/create-image-using-stream/)
 - [Απλή αλλαγή μεγέθους με Aspose.PSD – Βιβλιοθήκη επεξεργασίας εικόνας Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Επαλήθευση διαφάνειας εικόνας Java με Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

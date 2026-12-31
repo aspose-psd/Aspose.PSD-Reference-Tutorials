@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός αρχείων PSD
 
 ## Εισαγωγή
@@ -83,9 +79,3 @@ url: /el/net/psd-file-manipulation/
 Εξερευνήστε την τέχνη της περικοπής αρχείων PSD στο .NET με το Aspose.PSD, ένα ευέλικτο κιτ εργαλείων. Ανεβάστε το παιχνίδι χειρισμού εικόνας σας χωρίς κόπο.
 ### [Εξαγωγή εικόνων σε περιβάλλον πολλαπλών νημάτων με Aspose.PSD για .NET](./export-images-multi-thread/)
 Βελτιώστε την επεξεργασία εικόνας .NET με το Aspose.PSD: Εξαγωγή εικόνων σε περιβάλλον πολλαπλών νημάτων. Αυξήστε την απόδοση και την αποδοτικότητα χωρίς κόπο.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

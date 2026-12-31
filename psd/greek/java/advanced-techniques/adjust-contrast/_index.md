@@ -48,10 +48,6 @@ url: /el/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε PSD σε TIFF και να προσαρμόσετε την αντίθεση με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -183,10 +179,3 @@ A5: Ναι, μπορείτε να αγοράσετε το Aspose.PSD [here](http
 - [Μάθημα Επεξεργασίας Εικόνας Java - Ρύθμιση Φωτεινότητας μιας Εικόνας με Aspose.PSD για Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Πώς να Ρυθμίσετε το Gamma στην Επεξεργασία Εικόνας Java με Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Μετατροπή PSD σε Μορφές Raster Εικόνας με Aspose.PSD για Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

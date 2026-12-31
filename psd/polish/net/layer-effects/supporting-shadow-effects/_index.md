@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa efektów cienia w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -115,9 +111,3 @@ O2: Tak, Aspose.PSD dla .NET obsługuje szeroką gamę formatów plików PSD, za
 ### P5: Czy przed zakupem mogę bezpłatnie wypróbować Aspose.PSD dla .NET?
 
  Odpowiedź 5: Tak, możesz pobrać bezpłatną wersję próbną ze strony[strona z wydaniami](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

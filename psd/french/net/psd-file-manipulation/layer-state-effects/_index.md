@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les effets d'état de couche dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -88,9 +84,3 @@ Félicitations! Vous avez travaillé avec succès avec les effets d'état de cou
 ### Q5 : Besoin d'aide ou avez-vous des questions ?
 
  A5 : Rejoignez le[Forum communautaire Aspose.PSD](https://forum.aspose.com/c/psd/34) pour obtenir de l'aide.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

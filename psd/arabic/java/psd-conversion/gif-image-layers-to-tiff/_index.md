@@ -9,10 +9,6 @@ url: /ar/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل طبقات GIF إلى TIFF - Aspose.PSD for Java
 
 ## المقدمة
@@ -117,26 +113,17 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### كيف يمكنني متابعة تحديثات توثيق Aspose.PSD؟
 راجع التوثيق [هنا](https://reference.aspose.com/psd/java/) للحصول على أحدث التحديثات والأدلة.
 
-**أسئلة وإجابات إضافية**
+### هل تعمل هذه الطريقة مع ملفات GIF المتحركة مباشرةً؟
+الشيفرة تعمل على ملفات PSD التي تحتوي على طبقات GIF. بالنسبة لملفات GIF المتحركة النقية، يجب أولاً تحويل GIF إلى PSD باستخدام Aspose.Image، ثم تطبيق منطق استخراج الطبقات نفسه.
 
-**س: هل تعمل هذه الطريقة مع ملفات GIF المتحركة مباشرةً؟**  
-ج: الشيفرة تعمل على ملفات PSD التي تحتوي على طبقات GIF. بالنسبة لملفات GIF المتحركة النقية، يجب أولاً تحويل GIF إلى PSD باستخدام Aspose.Image، ثم تطبيق منطق استخراج الطبقات نفسه.
+### هل يمكنني تغيير نوع ضغط TIFF؟
+نعم، استبدل `TiffExpectedFormat.TiffDeflateRgb` بأي قيمة أخرى من الـ enum مثل `TiffExpectedFormat.TiffLzw` أو `TiffExpectedFormat.TiffUncompressed`.
 
-**س: هل يمكنني تغيير نوع ضغط TIFF؟**  
-ج: نعم، استبدل `TiffExpectedFormat.TiffDeflateRgb` بأي قيمة أخرى من الـ enum مثل `TiffExpectedFormat.TiffLzw` أو `TiffExpectedFormat.TiffUncompressed`.
-
-**س: كيف أتعامل مع ملفات تعريف الألوان أثناء التحويل؟**  
-ج: استخدم `TiffOptions.setColorDepth()` و `TiffOptions.setResolution()` للحفاظ على معلومات اللون أو تعديلها حسب الحاجة.
+### كيف أتعامل مع ملفات تعريف الألوان أثناء التحويل؟
+استخدم `TiffOptions.setColorDepth()` و `TiffOptions.setResolution()` للحفاظ على معلومات اللون أو تعديلها حسب الحاجة.
 
 ---
 
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.PSD for Java 23.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

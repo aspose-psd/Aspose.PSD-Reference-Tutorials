@@ -42,10 +42,6 @@ url: /hu/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD konvertálása PNG-re – Képek betöltése adatfolyamból (Java)
 
 ## Bevezetés
@@ -165,8 +161,3 @@ A: Látogasd meg a [purchase page](https://purchase.aspose.com/buy) oldalt az As
 - [Képek mentése adatfolyamba az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Képek mentése lemezre az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-disk/)
 - [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /pt/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair miniatura de PSD em Java
 
 ## Introdução
@@ -85,7 +81,6 @@ Carregue o arquivo PSD com `PsdImage`, localize o `ThumbnailResource` e salve se
 ## Importar pacotes
 `Image` é a classe base para carregamento de imagens. `PsdImage` representa um documento PSD. `ThumbnailResource` e `Thumbnail4Resource` representam recursos de miniatura. `JpegOptions` especifica opções de salvamento JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +88,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Etapa 1: carregar o arquivo PSD
 Primeiro, crie uma instância de `PsdImage` apontando para o seu arquivo PSD. O construtor lê apenas o cabeçalho e os recursos necessários, mantendo o uso de memória mínimo.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Substitua `"Your_Document_Directory/"` pelo caminho do diretório onde seu arquivo PSD está localizado e `"your_file.psd"` pelo nome do seu arquivo PSD.
@@ -110,7 +102,6 @@ Substitua `"Your_Document_Directory/"` pelo caminho do diretório onde seu arqui
 ## Etapa 2: iterar sobre os recursos da imagem
 Aspose.PSD armazena miniaturas como objetos `ThumbnailResource` dentro da coleção de recursos da imagem. Percorra a coleção, verifique o tipo de recurso e capture a primeira miniatura encontrada.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +123,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Etapa 3: salvar a miniatura extraída
@@ -174,11 +164,3 @@ A: Sim, o Aspose.PSD pode ser usado em projetos pessoais e comerciais de acordo 
 - [Como converter PSD para formatos de imagem raster com Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Salvar PSD como JPEG e suportar cor RGB com Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Redimensionar imagem com Aspose.PSD para Java – desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

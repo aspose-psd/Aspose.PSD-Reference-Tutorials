@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizációs technikák az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -110,9 +106,3 @@ A binarizálási technikák elsajátítása az Aspose.PSD for .NET segítségév
 ### 5. kérdés: Elérhető az Aspose.PSD próbaverziója?
 
  V5: Igen, hozzáférhet a[ingyenes próbaverzió](https://releases.aspose.com/)hogy vásárlás előtt fedezze fel az Aspose.PSD funkcióit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

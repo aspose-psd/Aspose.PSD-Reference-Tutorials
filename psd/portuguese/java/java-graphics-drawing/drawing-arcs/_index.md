@@ -75,10 +75,6 @@ url: /pt/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar arco com gráficos Java
 
 ## Introdução
@@ -181,20 +177,12 @@ A: Sim, ela pode processar arquivos de até 2 GB e renderizar arcos sem carreg
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-09-03  
+**Testado com:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Desenhar e salvar um retângulo em um PSD usando Aspose.PSD para Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionar imagem com Aspose.PSD para Java – Desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
 - [Como mudar a cor do traço em Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

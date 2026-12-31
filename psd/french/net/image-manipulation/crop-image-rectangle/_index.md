@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recadrage d'images par rectangle dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -116,9 +112,3 @@ A3 : Aspose.PSD pour .NET est conçu pour gérer des images de différentes tail
 ### Q5 : Où puis-je trouver une assistance ou une assistance supplémentaire ?
 
  A5 : Visitez le[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34)pour se connecter avec la communauté et chercher du soutien.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

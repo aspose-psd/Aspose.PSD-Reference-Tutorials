@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET 中的 PSD 图像时间线属性
 
 ## 介绍
@@ -91,9 +87,3 @@ A3：如有任何疑问或需要帮助，请访问 Aspose.PSD 社区论坛[这�
 ### Q5: 在哪里可以找到 Aspose.PSD for .NET 的详细文档？
 
  A5：探索全面的文档[这里](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

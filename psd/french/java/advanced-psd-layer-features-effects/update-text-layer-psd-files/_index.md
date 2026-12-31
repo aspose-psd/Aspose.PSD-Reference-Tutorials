@@ -72,10 +72,6 @@ url: /fr/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier les calques de texte PSD sans Photoshop en utilisant Aspose.PSD pour Java
 
 ## Introduction
@@ -220,11 +216,3 @@ R : Vous pouvez poser vos questions et obtenir du support sur le **[forum Aspo
 - [aspose psd java : ajuster la boîte englobante du calque de texte dans PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Rendre le texte avec différentes couleurs dans le calque de texte en utilisant Aspose.PSD pour Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Ajouter un calque de texte à l’exécution dans les fichiers PSD en utilisant Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

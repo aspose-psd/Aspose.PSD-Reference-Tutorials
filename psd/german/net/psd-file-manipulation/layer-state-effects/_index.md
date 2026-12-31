@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen von Layer-State-Effekten in Aspose.PSD für .NET
 
 ## Einführung
@@ -88,9 +84,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich mit Layer State Effects in Aspose
 ### F5: Benötigen Sie Unterstützung oder haben Sie Fragen?
 
  A5: Werde Mitglied bei[Aspose.PSD-Community-Forum](https://forum.aspose.com/c/psd/34) um Hilfe.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

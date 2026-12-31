@@ -72,10 +72,6 @@ url: /zh/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD 将 PSD 导出为带剪切蒙版的 PNG
 
 ## 介绍
@@ -195,10 +191,3 @@ A: 如有任何疑问或问题，您可以通过 [Aspose PSD forum](https://foru
 - [使用 Aspose.PSD for Java 将 PSD 转换为带图层蒙版支持的 PNG](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [使用 Aspose.PSD for Java 将 PSD 导出为带图层效果的 PNG](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [将 PSD 转换为 PNG 并创建矢量蒙版（Java）– PSD 文件中的 Vmsk 资源](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ar/java/advanced-techniques/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ الصور للبث باستخدام Aspose.PSD لـ Java
 
 ## مقدمة
@@ -103,9 +99,3 @@ psdImage.save(outputStream, new PngOptions());
 ### س5: أين يمكنني شراء الإصدار الكامل من Aspose.PSD لـ Java؟
 
  ج5: قم بشراء النسخة الكاملة[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

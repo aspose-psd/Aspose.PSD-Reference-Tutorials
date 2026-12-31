@@ -10,10 +10,6 @@ url: /tr/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diyagonal Filigran Ekle – PSD Görüntülerini Değiştirme ve Dönüştürme
 
 ## Giriş
@@ -151,10 +147,3 @@ C: 2023‑2025 arasındaki tüm son sürümler Java 8+ (Java 11, 17 ve sonra
 **Son Güncelleme:** 2026-03-02  
 **Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

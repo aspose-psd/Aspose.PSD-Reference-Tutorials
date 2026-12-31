@@ -62,10 +62,6 @@ url: /es/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen usando Graphics Path en Java
 
 ## Introducción
@@ -193,20 +189,12 @@ Al seguir esta guía ahora sabes **cómo crear una imagen** con formas vectorial
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-08  
+**Probado con:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Generar una imagen PSD en Java estableciendo la ruta con Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Redimensionar imagen con Aspose.PSD para Java – Dibujar formas y operaciones básicas de imagen](/psd/java/basic-image-operations/)
 - [Agregar firma a la imagen – Dibujar imagen en lienzo con Aspose.PSD para Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

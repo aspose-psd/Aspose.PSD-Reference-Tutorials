@@ -38,10 +38,6 @@ url: /ja/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の結合方法 – 画像編集
 
 ## はじめに
@@ -142,15 +138,8 @@ A: ストリーミング API を使用し、中間オブジェクトを速やか
 **テスト環境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Java でオーバーレイ効果を適用する方法](/psd/java/image-editing/color-overlay-effect/)
 - [Aspose.PSD for Java で矩形による画像のトリミング](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java で XMP メタデータを作成](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tệp bộ đệm phông chữ trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -99,9 +95,3 @@ Câu trả lời 2: Mặc dù có thể nhưng bạn nên xóa các tệp bộ n
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho .NET không?
 
  A5: Chắc chắn rồi! Thăm nom[đây](https://purchase.aspose.com/buy) để khám phá các tùy chọn mua Aspose.PSD cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

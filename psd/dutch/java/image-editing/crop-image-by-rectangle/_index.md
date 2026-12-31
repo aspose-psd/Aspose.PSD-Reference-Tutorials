@@ -7,10 +7,6 @@ weight: 15
 url: /nl/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding bijsnijden per rechthoek in Aspose.PSD voor Java
 
 ## Invoering
@@ -111,9 +107,3 @@ A1: Ja, Aspose.PSD voor Java kan worden geïntegreerd met verschillende Java-fra
 ### Vraag 5: Wat zijn de ondersteunde afbeeldingsindelingen voor bijsnijden in Aspose.PSD voor Java?
 
 A5: Aspose.PSD voor Java ondersteunt verschillende afbeeldingsformaten, waaronder PSD, PNG, JPEG en meer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

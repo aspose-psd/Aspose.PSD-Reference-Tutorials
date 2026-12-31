@@ -53,10 +53,6 @@ url: /pt/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como executar a manipulação avançada de imagens com Aspose.PSD
 
 Neste guia abrangente, você descobrirá como usar **Aspose.PSD advanced image manipulation** para converter, editar e exportar arquivos Photoshop programaticamente. Seja qual for o seu alvo, .NET ou Java, a API permite automatizar a conversão de PSD‑para‑PNG, exportação JPEG, ajustes de brilho, adição de efeitos de camada e geração de PDF sem nunca abrir o Photoshop.
@@ -88,9 +84,8 @@ Aspose.PSD preserva 100 % da fidelidade original do PSD enquanto fornece uma �
 - **Conversão em lote** – processar grandes pastas de PSDs durante a noite para projetos de arquivamento ou migração.
 
 ## Tutoriais Aspose.PSD para .NET
-{{% alert color="primary" %}}
-Explore o mundo dinâmico do Aspose.PSD para .NET através de nossos tutoriais concisos e informativos. Projetados para desenvolvedores de todos os níveis, esses tutoriais oferecem orientação prática para aproveitar as capacidades do Aspose.PSD em suas aplicações .NET. Desde conceitos fundamentais até técnicas avançadas, você obterá insights sobre processamento de imagens eficiente, manipulação e conversão. Seja você um profissional experiente ou um recém‑chegado, esses tutoriais fornecem um caminho simplificado para dominar o Aspose.PSD, capacitando-o a integrar perfeitamente funcionalidades poderosas de edição de imagens em seus projetos .NET. Comece sua jornada para elevar seu desenvolvimento .NET com Aspose.PSD hoje!
-{{% /alert %}}
+> [!NOTE]
+> Explore o mundo dinâmico do Aspose.PSD para .NET através de nossos tutoriais concisos e informativos. Projetados para desenvolvedores de todos os níveis, esses tutoriais oferecem orientação prática para aproveitar as capacidades do Aspose.PSD em suas aplicações .NET. Desde conceitos fundamentais até técnicas avançadas, você obterá insights sobre processamento de imagens eficiente, manipulação e conversão. Seja você um profissional experiente ou um recém‑chegado, esses tutoriais fornecem um caminho simplificado para dominar o Aspose.PSD, capacitando-o a integrar perfeitamente funcionalidades poderosas de edição de imagens em seus projetos .NET. Comece sua jornada para elevar seu desenvolvimento .NET com Aspose.PSD hoje!
 
 Estes são links para alguns recursos úteis:
  
@@ -130,9 +125,8 @@ Crie um efeito concreto como `new DropShadowEffect()` ou `new OuterGlowEffect()`
 Chame `psdImage.Save("output.pdf", new PdfOptions())`. A conversão mantém camadas de texto vetorial, incorpora perfis ICC e produz um PDF pronto para impressão que espelha o layout original.
 
 ## Tutoriais Aspose.PSD para Java
-{{% alert color="primary" %}}
-Embarque em uma jornada criativa com Aspose.PSD para Java! Nossos tutoriais abrangentes cobrem tudo, desde dominar filtros avançados de processamento de imagem até desvendar os segredos da conversão de PSD e explorar as complexidades do design gráfico. Eleve suas habilidades passo a passo, seja mergulhando na magia da edição de imagens, manipulação avançada ou operações fundamentais de design gráfico. Aspose.PSD capacita você a transformar suas visões criativas em realidade, tornando o processamento de imagens Java uma experiência empolgante e gratificante. Mergulhe em nossos tutoriais, explore as possibilidades e libere todo o seu potencial no mundo do design gráfico e manipulação de imagens!
-{{% /alert %}}
+> [!NOTE]
+> Embarque em uma jornada criativa com Aspose.PSD para Java! Nossos tutoriais abrangentes cobrem tudo, desde dominar filtros avançados de processamento de imagem até desvendar os segredos da conversão de PSD e explorar as complexidades do design gráfico. Eleve suas habilidades passo a passo, seja mergulhando na magia da edição de imagens, manipulação avançada ou operações fundamentais de design gráfico. Aspose.PSD capacita você a transformar suas visões criativas em realidade, tornando o processamento de imagens Java uma experiência empolgante e gratificante. Mergulhe em nossos tutoriais, explore as possibilidades e libere todo o seu potencial no mundo do design gráfico e manipulação de imagens!
 
 Estes são links para alguns recursos úteis:
 
@@ -181,10 +175,3 @@ A: A API também suporta TIFF, BMP, GIF e WebP, oferecendo flexibilidade para um
 **Última atualização:** 2026-12-23  
 **Testado com:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

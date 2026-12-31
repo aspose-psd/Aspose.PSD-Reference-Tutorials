@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie obrazów według prostokąta w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -116,9 +112,3 @@ O3: Aspose.PSD dla .NET jest przeznaczony do obsługi obrazów o różnych rozmi
 ### P5: Gdzie mogę znaleźć dodatkowe wsparcie lub pomoc?
 
  A5: Odwiedź[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34)nawiązać kontakt ze społecznością i szukać wsparcia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

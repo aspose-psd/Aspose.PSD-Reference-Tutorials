@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でさまざまな署名タイプをサポート
 
 ## 導入
@@ -85,10 +81,3 @@ using (PsdImage psdImage = (PsdImage)Image.Load(srcFile))
 ### Q5: 一時ライセンスをお探しですか?
 
  A5: 臨時免許証を取得する[ここ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

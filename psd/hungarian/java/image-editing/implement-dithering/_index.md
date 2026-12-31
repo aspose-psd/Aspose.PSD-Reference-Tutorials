@@ -46,10 +46,6 @@ url: /hu/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szüntessük meg a színcsíkosodást ditheringgel az Aspose.PSD for Java-ban
 
 Ha Java fejlesztő vagy, aki **a képek minőségének javítására** törekszik, az Aspose.PSD egyszerű, de hatékony módot kínál a színcsíkosodás megszüntetésére. Ebben az útmutatóban végigvezetünk a Floyd‑Steinberg dithering alkalmazásán raszteres képeken, amely nem csak a nem kívánt csíkosodást távolítja el, hanem **javítja a képek minőségét** Java alkalmazások számára is. A végére egy kész, futtatható kódrészletet kapsz, amely simább átmeneteket és gazdagabb vizuális eredményeket produkál.
@@ -156,19 +152,12 @@ Az Aspose.PSD beépített Floyd‑Steinberg ditheringjének kihasználásával *
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 
 - [Magas minőségű képméretezés Bicubic Resamplerrel az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Hogyan állítsuk be egy kép kontrasztját az Aspose.PSD for Java-val](/psd/java/advanced-techniques/adjust-contrast/)
 - [Kép átméretezése Java - Resize Type felsorolás használata az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

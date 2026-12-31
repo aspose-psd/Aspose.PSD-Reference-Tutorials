@@ -42,10 +42,6 @@ url: /zh-hant/java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PSD for Java 的抖動技術消除顏色條帶
 
 如果您是希望 **提升影像品質** 的 Java 開發人員，Aspose.PSD 提供了一種簡單卻強大的方式來消除顏色條帶。在本教學中，我們將示範如何對點陣圖套用 Floyd‑Steinberg 抖動，不僅能去除不想要的條帶，還能 **提升影像品質**，適用於 Java 應用程式。完成後，您將擁有一段可直接執行的程式碼範例，產生更平滑的漸層與更豐富的視覺效果。
@@ -157,15 +153,8 @@ image.save(destName, new BmpOptions());
 **測試環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.PSD for Java 中使用雙三次重採樣器的高品質影像縮放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 調整影像對比度](/psd/java/advanced-techniques/adjust-contrast/)
 - [Java 影像縮放 - 在 Aspose.PSD for Java 中使用 Resize Type 列舉](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

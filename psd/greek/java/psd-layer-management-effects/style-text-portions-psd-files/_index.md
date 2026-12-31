@@ -7,10 +7,6 @@ weight: 22
 url: /el/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση τμημάτων κειμένου σε αρχεία PSD χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -183,9 +179,3 @@ psdImage.save(outPsdFilePath);
 
 ### Υπάρχουν περιορισμοί στον αριθμό των τμημάτων κειμένου ή των χαρακτήρων που μπορούν να χειριστούν;
 Οι πρακτικοί περιορισμοί εξαρτώνται από τους πόρους του συστήματος και την πολυπλοκότητα του αρχείου PSD. Ωστόσο, το Aspose.PSD για Java έχει σχεδιαστεί για να χειρίζεται μεγάλα αρχεία PSD αποτελεσματικά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

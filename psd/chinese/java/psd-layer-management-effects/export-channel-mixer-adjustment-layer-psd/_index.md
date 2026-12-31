@@ -9,10 +9,6 @@ url: /zh/java/psd-layer-management-effects/export-channel-mixer-adjustment-layer
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用通道混合器调整图层将 PSD 保存为 PNG
 
 ## 简介
@@ -180,10 +176,3 @@ A: 是的。临时许可证可用于评估，但商业部署需要完整许可�
 **最后更新:** 2026-03-31  
 **测试环境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

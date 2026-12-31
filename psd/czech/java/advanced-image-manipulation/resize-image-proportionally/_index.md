@@ -66,10 +66,6 @@ url: /cs/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit velikost obrázku a převést PSD na PNG pomocí Aspose.PSD
 
 ## Úvod
@@ -210,17 +206,8 @@ Nyní víte, jak **převést PSD na PNG**, **měnit velikost obrázku proporcion
 **Testováno s:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose
 
-
-
 ## Související tutoriály
 
 - [Jednoduché změny velikosti s Aspose.PSD – knihovna pro manipulaci s obrázky v Javě](/psd/java/basic-image-operations/simple-resizing/)
 - [Změna velikosti obrázku v Javě – použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Vysoce kvalitní škálování obrázku s Bicubic Resampler v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

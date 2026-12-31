@@ -87,10 +87,6 @@ url: /tr/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile PSD'de özel desen oluşturma
 
 Java uygulamasından Photoshop (PSD) dosyalarına **add pattern overlay** eklemeniz gerekiyorsa, Aspose.PSD for Java bu görevi basitleştirir. Bu öğreticide bir PSD'yi nasıl yükleyeceğinizi, desen kaplama ayarlarını nasıl düzenleyeceğinizi ve sonucu nasıl kaydedeceğinizi öğreneceksiniz — tümü net, üretim‑hazır kodla. Sonunda desen kaplamalarının marka oluşturma, doku yaratma ve dinamik görüntü üretimi için neden faydalı olduğunu anlayacaksınız. Daha fazla bilgi için [Aspose.PSD web sitesi](https://releases.aspose.com/psd/java/) adresini ziyaret edin.
@@ -286,10 +282,3 @@ C: Evet, geçici lisans [Aspose geçici lisans sayfası](https://purchase.aspose
 - [Pattern Overlay PSD: Aspose.PSD for Java ile Efekt Ekleme](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java'da Renk Kaplaması Uygula ve Opaklığı Ayarla (Aspose.PSD ile)](/psd/java/image-editing/color-overlay-effect/)
 - [Doldurma Ekleme: Java ile PSD Dosyalarına Renk Doldurma Katmanı Ekleme](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

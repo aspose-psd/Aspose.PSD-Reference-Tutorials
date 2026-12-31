@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementering av gammajustering i Aspose.PSD för .NET
 
 ## Introduktion
@@ -107,9 +103,3 @@ Grattis! Du har framgångsrikt implementerat Gamma Adjustment med Aspose.PSD fö
 ### F5: Behöver jag en tillfällig licens?
 
  S5: Vid behov kan du få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

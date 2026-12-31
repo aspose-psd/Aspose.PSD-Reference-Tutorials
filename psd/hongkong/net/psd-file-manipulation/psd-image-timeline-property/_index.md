@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET 中的 PSD 影像時間軸屬性
 
 ## 介紹
@@ -91,9 +87,3 @@ A3：如有任何疑問或協助，請造訪 Aspose.PSD 社群論壇[這裡](htt
 ### Q5：在哪裡可以找到 Aspose.PSD for .NET 的詳細文件？
 
  A5：探索全面的文檔[這裡](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

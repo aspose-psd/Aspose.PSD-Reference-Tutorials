@@ -7,10 +7,6 @@ weight: 10
 url: /ja/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用して TIFF ファイルを圧縮する
 
 ## 導入
@@ -148,9 +144,3 @@ Aspose.PSD for Java は主に PSD ファイルを処理しますが、これら�
 ### グレースケール圧縮は画像の品質にどのような影響を与えますか?
 
 グレースケール圧縮により、画像内の色の数が減り、視覚的な詳細が減少する可能性があります。ただし、特定の種類の画像では、このトレードオフは最小限であり、ファイル サイズが大幅に削減される可能性があります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

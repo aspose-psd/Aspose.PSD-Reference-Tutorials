@@ -9,10 +9,6 @@ url: /it/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta i livelli PSD in PNG usando Java
 
 ## Introduzione
@@ -122,13 +118,6 @@ Puoi cercare aiuto e supporto nella community di Aspose. Visita i loro forum di 
 
 ### Dove posso acquistare una licenza per Aspose.PSD?
 Puoi acquistare facilmente una licenza per Aspose.PSD dalla loro pagina di acquisto [qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

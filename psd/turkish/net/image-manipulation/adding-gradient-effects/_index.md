@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Görüntülere Degrade Efektleri Ekleme
 
 ## giriiş
@@ -154,9 +150,3 @@ C3: Evet, Aspose.PSD for .NET'in yeteneklerini aşağıdaki ücretsiz deneme sü
 ### S5: Aspose.PSD for .NET'i nereden satın alabilirim?
 
  Cevap5: Kütüphaneyi şu adresten satın alabilirsiniz:[Aspose.PSD for .NET Satın Alma Sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

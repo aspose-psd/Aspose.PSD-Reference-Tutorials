@@ -10,10 +10,6 @@ url: /ru/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить водяной знак в файлы PSD с помощью Aspose.PSD для Java
 
 ## Введение
@@ -154,13 +150,6 @@ A: Для подробных вопросов посетите [Aspose forums](h
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.PSD for Java 24.11  
+**Автор:** Aspose  

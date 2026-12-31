@@ -67,10 +67,6 @@ url: /vi/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc thông tin thẻ EXIF cụ thể trong Java với Aspose (asp)
 
 ## Giới thiệu
@@ -177,7 +173,7 @@ Bằng cách sử dụng đối tượng `JpegExifData`, bạn có thể lập t
 
 ---
 
-**Last Updated:** 2026-10-08  
+**Cập nhật lần cuối:** 2026-10-08  
 **Được kiểm tra với:** Aspose.PSD for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose
 
@@ -186,11 +182,3 @@ Bằng cách sử dụng đối tượng `JpegExifData`, bạn có thể lập t
 - [Đọc và chỉnh sửa thẻ Jpeg Exif Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Xử lý ảnh Jpeg Java](/psd/java/java-jpeg-image-processing/)
 - [Cách xoay ảnh theo góc cụ thể với Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

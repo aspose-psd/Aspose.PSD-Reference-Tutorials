@@ -42,10 +42,6 @@ url: /zh/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像编辑库：使用 Aspose.PSD 在 Java 中裁剪图像
 
 ## 介绍
@@ -86,7 +82,6 @@ Aspose.PSD 提供了 **java image editing library**，能够原生处理 PSD 文
 
 指定包含源 PSD 文件的文件夹。将占位符替换为您机器上的实际路径。
 
-```
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.RasterImage;
@@ -94,16 +89,13 @@ import com.aspose.psd.Rectangle;
 
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## 步骤 2：指定源路径和目标路径
 
 定义读取 PSD 的位置以及写入裁剪后 JPEG 的位置。
 
-```
 ```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## 步骤 3：加载并缓存图像
@@ -111,11 +103,9 @@ String dataDir = "Your Document Directory";
 `RasterImage` 表示内存中的 PSD 光栅化版本。  
 将 PSD 加载到 `RasterImage` 对象中。缓存可提升后续操作（如裁剪）的性能。
 
-```
 ```java
 String sourceFile = dataDir + "example1.psd";
 String destName = dataDir + "jpeg_out.jpg";
-```
 ```
 
 ## 步骤 4：创建裁剪矩形
@@ -123,11 +113,9 @@ String destName = dataDir + "jpeg_out.jpg";
 `Rectangle` 定义裁剪区域的 X、Y 坐标以及宽度/高度。  
 创建一个描述您想保留区域的 `Rectangle`。坐标可以为负，以 **扩展** 画布后再裁剪，这在为原始图像添加边框时非常有用。
 
-```
 ```java
 RasterImage rasterImage = (RasterImage)Image.load(sourceFile);
 rasterImage.cacheData();
-```
 ```
 
 > **为什么使用负坐标？**  
@@ -138,10 +126,8 @@ rasterImage.cacheData();
 `JpegOptions` 指定 JPEG 输出的设置，如质量和压缩。  
 最后，使用 `JpegOptions` 保存生成的图像。此步骤还演示了在应用裁剪矩形的同时 **convert psd jpeg**。
 
-```
 ```java
 Rectangle destRect = new Rectangle(-200, -200, 300, 300);
-```
 ```
 
 > **结果：** `jpeg_out.jpg` 现在包含一个 300 × 300 像素的图像，该图像在每侧扩展了 200 像素后再裁剪到定义的矩形。
@@ -190,12 +176,8 @@ A5: 是的，您可以通过免费试用探索 Aspose.PSD。下载地址在 [her
 **测试环境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
-```
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
-```
 ```
 
 ## 相关教程
@@ -203,8 +185,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [How to Rotate Image 270 Degrees with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [How to Adjust Gamma in Java Image Processing with Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

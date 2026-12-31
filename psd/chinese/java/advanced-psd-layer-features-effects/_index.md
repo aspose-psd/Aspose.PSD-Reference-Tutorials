@@ -12,10 +12,6 @@ url: /zh/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高级 PSD 图层功能和效果
 
 ## 介绍
@@ -146,10 +142,3 @@ Aspose.PSD for Java 旨在提供处理 PSD 文件的广泛功能，包括对各�
 ****最后更新:** 2026-05-04**  
 **已测试于:** Aspose.PSD for Java 24.12 (latest)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

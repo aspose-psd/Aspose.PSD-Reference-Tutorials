@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöder olika signaturtyper i Aspose.PSD för .NET
 
 ## Introduktion
@@ -85,10 +81,3 @@ Grattis! Du har framgångsrikt stödjat olika signaturtyper i Aspose.PSD för .N
 ### F5: Letar du efter en tillfällig licens?
 
  A5: Skaffa en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

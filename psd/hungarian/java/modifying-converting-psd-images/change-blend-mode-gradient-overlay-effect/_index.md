@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réteg keverési mód módosítása a színátmenet átfedés effektusban
 
 ## Bevezetés
@@ -132,13 +128,6 @@ Most már megtanultad, hogyan **change layer blend mode** és **add gradient ove
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose  

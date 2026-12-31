@@ -52,10 +52,6 @@ url: /fr/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un PSD et extraire la ressource Nvrt des calques de réglage d'inversion à l'aide de Java
 
 Lorsque vous devez **how to load PSD** des fichiers de manière programmatique et travailler avec un **calque de réglage d'inversion**, l'écosystème Java—en particulier la bibliothèque Aspose.PSD—vous offre un contrôle total. Que vous construisiez un éditeur graphique, automatisiez un pipeline de conception ou extrayiez des ressources de documents Photoshop, maîtriser la manipulation des PSD est essentiel pour les flux de travail modernes de traitement d'images.
@@ -190,19 +186,12 @@ R : Vous pouvez poser des questions et obtenir du support sur le forum Aspose�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-23  
+**Testé avec :** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Bibliothèque de traitement d'images Java : calque d'inversion avec Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Ajouter un calque de réglage de niveau aux fichiers PSD avec Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Lire les calques PSD avec Aspose.PSD for Java – Utiliser un chargeur de données brutes personnalisé](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

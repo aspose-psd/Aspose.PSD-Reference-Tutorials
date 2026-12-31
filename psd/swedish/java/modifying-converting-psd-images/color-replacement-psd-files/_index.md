@@ -9,12 +9,6 @@ url: /sv/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Byt färger i PSD-filer med Aspose.PSD för Java
 
 ## Introduktion
@@ -133,10 +127,3 @@ A: Smarta objekt behandlas som separata lager; du kan fortfarande ändra deras b
 **Senast uppdaterad:** 2026-03-13  
 **Testat med:** Aspose.PSD för Java (latest release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

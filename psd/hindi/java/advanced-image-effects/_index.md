@@ -68,10 +68,6 @@ url: /hi/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ग्रेडिएंट फ़िल कैसे बनाएं Aspose.PSD for Java के साथ
 
 ## परिचय
@@ -204,11 +200,3 @@ For detailed instructions, see [Aspose.PSD for Java में स्ट्रो
 - [Aspose.PSD का उपयोग करके जावा में ग्रेडिएंट फ़िल PSD बनाएं – ग्रेडिएंट फ़िल लेयर जोड़ें](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [जावा का उपयोग करके PSD फ़ाइलों में कलर फ़िल लेयर कैसे जोड़ें](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [जावा का उपयोग करके PSD में शैडो कैसे जोड़ें – उन्नत लेयर इफ़ेक्ट्स](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

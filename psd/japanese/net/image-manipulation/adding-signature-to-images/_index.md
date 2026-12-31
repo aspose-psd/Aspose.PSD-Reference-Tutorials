@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET を使用して画像に署名を追加する
 
 ## 導入
@@ -109,9 +105,3 @@ A3: try-catch ブロックを実装して例外を適切に処理できます。
 ### Q5: 購入前に Aspose.PSD を試すことはできますか?
 
  A5: もちろん、無料トライアルはご利用いただけます[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

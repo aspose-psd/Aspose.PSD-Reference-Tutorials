@@ -7,10 +7,6 @@ weight: 12
 url: /vi/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng tính năng nén Adobe Deflate cho TIFF - Java
 
 ## Giới thiệu
@@ -131,9 +127,3 @@ Có, Aspose.PSD hỗ trợ nhiều phương pháp nén khác nhau như LZW, CCIT
 
 ### Tôi có thể xử lý các định dạng hình ảnh khác bằng Aspose.PSD cho Java không?
 Tuyệt đối! Aspose.PSD hỗ trợ nhiều định dạng khác nhau như PSD, PNG, JPEG, v.v.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

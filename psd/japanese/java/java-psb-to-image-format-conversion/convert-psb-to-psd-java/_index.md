@@ -8,10 +8,6 @@ url: /ja/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPSBをPSDに変換する
 
 ## はじめに
@@ -88,25 +84,17 @@ image.save(dataDir + "ConvertFromPsb_out.psd", options);
 ### Aspose.PSD for Java に関するさらなるサポートや支援はどこで得られますか？
 さらに支援が必要な場合は、[Aspose.PSD forum](https://forum.aspose.com/c/psd/34) をご覧ください。
 
-## よくある質問
-**Q: java image conversion library が汎用画像 API と異なる点は何ですか？**  
-A: Aspose.PSD のような専門的なライブラリは、Photoshop 固有の構造（レイヤー、チャンネル、マスク）を理解し、変換中にそれらを保持できるため、汎用 API ではしばしばできないことです。
+### java image conversion library が汎用画像 API と異なる点は何ですか？
+Aspose.PSD のような専門的なライブラリは、Photoshop 固有の構造（レイヤー、チャンネル、マスク）を理解し、変換中にそれらを保持できるため、汎用 API ではしばしばできないことです。
 
-**Q: 変換できる PSB ファイルのサイズに制限はありますか？**  
-A: このライブラリは大きな PSB ファイル（最大 2 GB）をサポートしています。メモリ使用量は JVM ヒープサイズに依存するため、非常に大きなファイルの場合は十分なメモリを割り当ててください。
+### 変換できる PSB ファイルのサイズに制限はありますか？
+このライブラリは大きな PSB ファイル（最大 2 GB）をサポートしています。メモリ使用量は JVM ヒープサイズに依存するため、非常に大きなファイルの場合は十分なメモリを割り当ててください。
 
-**Q: パスワードで保護された PSB ファイルはどう扱いますか？**  
-A: 変換前に必要なパスワードを提供するため、`Image.load(path, new LoadOptions(password))` でファイルをロードします。
+### パスワードで保護された PSB ファイルはどう扱いますか？
+変換前に必要なパスワードを提供するため、`Image.load(path, new LoadOptions(password))` でファイルをロードします。
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.12  
+**作者:** Aspose  

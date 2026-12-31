@@ -56,10 +56,6 @@ url: /id/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengedit PSD: Menyesuaikan Kotak Pembatas Lapisan Teks di Java
 
 ## Pendahuluan
@@ -217,11 +213,3 @@ J: Ya! Unduh percobaan gratis dari [situs Aspose](https://releases.aspose.com/).
 - [Cara Mengedit Lapisan Teks PSD dengan Aspose.PSD untuk Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Menambahkan Lapisan Teks pada Runtime di File PSD menggunakan Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Merender Lapisan Teks Diputar di File PSD menggunakan Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

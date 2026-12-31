@@ -11,10 +11,6 @@ url: /ru/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление диагонального водяного знака – модификация и конвертация PSD‑изображений
 
 ## Введение
@@ -150,10 +146,3 @@ A: Все последние выпуски (2023‑2025) поддерживаю
 **Последнее обновление:** 2026-03-02  
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

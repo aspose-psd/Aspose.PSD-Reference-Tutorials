@@ -93,10 +93,6 @@ url: /ar/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملفات PSD بملء النمط باستخدام Java
 
 ## مقدمة
@@ -308,20 +304,12 @@ finally {
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-22  
+**تم الاختبار مع:** Aspose.PSD for Java 24.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [إضافة طبقات ملء إلى ملفات PSD في Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [إضافة تأثيرات نمط التراكب في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [إضافة طبقة ملء لوني إلى ملفات PSD باستخدام Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

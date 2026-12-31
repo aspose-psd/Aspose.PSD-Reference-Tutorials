@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstvy tahu se vzorem v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -150,9 +146,3 @@ A4: Aspose.PSD pro .NET samozřejmě poskytuje robustní podporu pro dávkové z
 ### Q5: Kde mohu vyhledat pomoc nebo se zúčastnit diskusí komunity?
 
  A5: Navštivte[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) za podporu a komunikaci s komunitou.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

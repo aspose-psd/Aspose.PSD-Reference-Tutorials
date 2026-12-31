@@ -7,10 +7,6 @@ weight: 22
 url: /vi/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Viết và sửa đổi dữ liệu EXIF trong Java
 
 ## Giới thiệu
@@ -90,9 +86,3 @@ Bạn có thể sử dụng bản dùng thử miễn phí, nhưng để có đ�
  Bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể sử dụng Aspose.PSD để xử lý hàng loạt hình ảnh không?
 Có, bạn có thể xử lý nhiều hình ảnh cùng lúc bằng các tính năng mạnh mẽ của Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

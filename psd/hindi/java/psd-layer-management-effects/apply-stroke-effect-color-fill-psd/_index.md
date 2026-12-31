@@ -16,10 +16,6 @@ url: /hi/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को PNG के रूप में सहेजें स्ट्रोक इफ़ेक्ट और रंग भराव के साथ – Java
 
 ## परिचय
@@ -159,10 +155,3 @@ A: मूल्यांकन के लिए एक मुफ्त ट्र
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

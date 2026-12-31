@@ -38,10 +38,6 @@ url: /zh-hant/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何合併圖像 – 圖像編輯
 
 ## 簡介
@@ -142,15 +138,8 @@ A: 使用串流 API，及時釋放中間物件，並限制畫布大小，以確�
 **測試環境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Aspose.PSD for Java 中套用覆蓋效果](/psd/java/image-editing/color-overlay-effect/)
 - [以矩形裁切圖像於 Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [使用 Aspose.PSD for Java 建立 XMP 中介資料](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

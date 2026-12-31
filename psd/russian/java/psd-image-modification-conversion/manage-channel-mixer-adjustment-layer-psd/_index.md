@@ -9,10 +9,6 @@ url: /ru/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать корректирующий слой микшера каналов CMYK в PSD – Java
 
 Photoshop’s Channel Mixer — мощный инструмент для точной настройки цветового баланса, но работа с ним программно может показаться сложной. С **Aspose.PSD for Java** вы можете **create cmyk channel mixer** корректирующие слои напрямую в PSD‑файлах — лицензия Photoshop не требуется. В этом руководстве мы пройдем всё, что вам нужно знать, от настройки окружения до сохранения изменённого файла, чтобы вы могли автоматизировать задачи по смешиванию цветов в ваших Java‑приложениях.
@@ -164,10 +160,3 @@ You can seek help and support on their [forum](https://forum.aspose.com/c/psd/34
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** последняя версия Aspose.PSD for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

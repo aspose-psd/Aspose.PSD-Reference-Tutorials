@@ -14,10 +14,6 @@ url: /pl/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie warstwy korekcji ekspozycji w plikach PSD - Java
 
 ## Wprowadzenie
@@ -164,26 +160,17 @@ Tak, dostępna jest darmowa wersja próbna. Możesz ją pobrać [tutaj](https://
 
 Aby uzyskać wsparcie, możesz odwiedzić [forum wsparcia Aspose](https://forum.aspose.com/c/psd/34), gdzie możesz zadawać pytania i uzyskać pomoc od społeczności.
 
-**Dodatkowe pytania**
+### Czy mogę przetwarzać wsadowo wiele plików PSD?
+Oczywiście. Umieść logikę ładowania, edycji i zapisywania w pętli, która iteruje po liście ścieżek plików.
 
-**P: Czy mogę przetwarzać wsadowo wiele plików PSD?**  
-A: Oczywiście. Umieść logikę ładowania, edycji i zapisywania w pętli, która iteruje po liście ścieżek plików.
+### Czy biblioteka zachowuje hierarchię warstw, gdy dodaję nową warstwę ekspozycji?
+Tak. Nowa warstwa jest dodawana na wierzchu istniejących warstw, zachowując pierwotną hierarchię.
 
-**P: Czy biblioteka zachowuje hierarchię warstw, gdy dodaję nową warstwę ekspozycji?**  
-A: Tak. Nowa warstwa jest dodawana na wierzchu istniejących warstw, zachowując pierwotną hierarchię.
-
-**P: Do jakich formatów obrazów mogę eksportować oprócz PNG?**  
-A: Aspose.PSD obsługuje JPEG, BMP, TIFF i kilka innych formatów za pomocą odpowiednich klas `*Options`.
+### Do jakich formatów obrazów mogę eksportować oprócz PNG?
+Aspose.PSD obsługuje JPEG, BMP, TIFF i kilka innych formatów za pomocą odpowiednich klas `*Options`.
 
 ---
 
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.PSD for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

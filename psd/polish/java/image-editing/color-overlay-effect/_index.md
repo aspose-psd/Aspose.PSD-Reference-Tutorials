@@ -64,10 +64,6 @@ url: /pl/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić przezroczystość nakładki w Javie z Aspose.PSD
 
 ## Wprowadzenie
@@ -208,11 +204,3 @@ A: Tak, wypróbuj wersję [darmowego okresu próbnego](https://releases.aspose.c
 - [Ustaw przezroczystość warstwy i obsługuj tryby mieszania w Aspose.PSD dla Javy](/psd/java/basic-image-operations/support-blend-modes/)
 - [Ustaw przezroczystość wypełnienia dla warstw PSD przy użyciu Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Dodaj efekty nakładki wzoru w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

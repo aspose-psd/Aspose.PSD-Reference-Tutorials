@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/psd-drawing-techniques/drawing-lines-effectively/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní kreslení čar v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -121,9 +117,3 @@ Gratuluji! Úspěšně jste se naučili, jak efektivně kreslit čáry pomocí A
 ### Q5: Potřebuji dočasnou licenci pro Aspose.PSD pro .NET?
 
  A5: V případě potřeby můžete získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

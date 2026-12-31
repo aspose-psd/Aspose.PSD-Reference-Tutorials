@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλιμάκωση του γκρι εικόνων με Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -114,9 +110,3 @@ A1: Ναι, το Aspose.PSD υποστηρίζει διάφορες μορφές
 ### Ε5: Πώς μπορώ να αγοράσω άδεια χρήσης για το Aspose.PSD για .NET;
 
  A5: Μπορείτε να αγοράσετε μια άδεια από το[σελίδα αγοράς](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

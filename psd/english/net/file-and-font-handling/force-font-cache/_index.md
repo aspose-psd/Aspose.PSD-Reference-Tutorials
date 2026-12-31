@@ -7,10 +7,6 @@ weight: 14
 url: /net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forcing Font Cache in Aspose.PSD for .NET
 
 ## Introduction
@@ -101,10 +97,3 @@ A4: Join the [Aspose.PSD for .NET forum](https://forum.aspose.com/c/psd/34) to s
 ### Q5: Can I purchase Aspose.PSD for .NET directly?
 
 A5: Yes, you can purchase Aspose.PSD for .NET through the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /th/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมบนภาพด้วย Aspose.PSD for Java
 
 ## บทนำ
@@ -211,10 +207,3 @@ A: ได้, รองรับ PNG, JPEG, TIFF, GIF, และรูปแบ�
 - [ปรับขนาดภาพด้วย Aspose.PSD for Java – วาดรูปทรงและการดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [เพิ่มลายเซ็นลงในภาพ – วาดภาพบนแคนวาสด้วย Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [ครอบภาพด้วยสี่เหลี่ยมด้วย Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

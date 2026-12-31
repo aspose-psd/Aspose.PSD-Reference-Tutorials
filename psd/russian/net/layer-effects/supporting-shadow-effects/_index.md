@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка эффектов тени в Aspose.PSD для .NET
 
 ## Введение
@@ -115,9 +111,3 @@ image.Save(psdPathAfterChange);
 ### Вопрос 5: Могу ли я бесплатно попробовать Aspose.PSD для .NET перед покупкой?
 
  О5: Да, вы можете загрузить бесплатную пробную версию с сайта[страница релизов](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

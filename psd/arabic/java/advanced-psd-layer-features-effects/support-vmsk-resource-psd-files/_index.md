@@ -39,10 +39,6 @@ url: /ar/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى PNG وإنشاء قناع متجه Java – مورد Vmsk في ملفات PSD
 
 ## المقدمة
@@ -205,8 +201,6 @@ im.dispose();
 ## تنظيف الموارد
 أخيرًا، نحتاج إلى التأكد من أننا نتخلص من الصورة بشكل صحيح لتحرير الموارد.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - من الأفضل دائمًا التخلص من أي موارد بمجرد الانتهاء. هذا يساعد على تجنّب تسرب الذاكرة في تطبيقاتك.
 
 ## المشكلات الشائعة والحلول
@@ -243,11 +237,3 @@ CODE_BLOCK_PLACEHOLDER_9_END
 - [تصدير PSD إلى PNG مع دعم قناع الطبقة في Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [كيفية تحويل PSD إلى PNG وإعادة التحجيم بشكل متناسب باستخدام Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [تحويل PSD إلى PNG مع تراكب اللون – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

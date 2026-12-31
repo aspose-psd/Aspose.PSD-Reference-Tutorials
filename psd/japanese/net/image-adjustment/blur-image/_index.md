@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で画像をぼかす
 
 ## 導入
@@ -103,9 +99,3 @@ A4: もちろんです! Aspose.PSD は、サイズ変更、切り取り、色調
 ### Q5: Aspose.PSD コミュニティでサポートを受けたり、コミュニティとつながったりするには、どこで連絡すればよいですか?
 
  A5: ご質問やご相談は、[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

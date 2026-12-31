@@ -39,10 +39,6 @@ url: /hu/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként munkaszálakkal az Aspose.PSD for Java használatával
 
 ## Bevezetés
@@ -185,10 +181,3 @@ A: Az Aspose.PSD for Java megvásárlásához látogassa meg a [vásárlási old
 - [Többszálas képexportálás oktatóanyag - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [PSD konvertálása raszteres képformátumokra az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Képek mentése lemezre az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

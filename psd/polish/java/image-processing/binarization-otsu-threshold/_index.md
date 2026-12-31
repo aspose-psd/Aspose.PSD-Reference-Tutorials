@@ -40,8 +40,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -68,10 +67,6 @@ title: Zastosuj otsu threshold Java z Aspose.PSD
 url: /pl/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Zastosowanie progu Otsu w Javie z Aspose.PSD
 
@@ -156,8 +151,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Typowe problemy i rozwiązania
 
 - **Błędy pamięci poza zakresem** – Upewnij się, że wywołujesz `cache()` na dużych warstwach przed przetwarzaniem; wymusza to użycie podejścia strumieniowego przez Aspose.PSD.  
@@ -187,17 +180,12 @@ Tak, tymczasową licencję możesz uzyskać na stronie tymczasowych licencji Asp
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-11  
+**Testowano z:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Konwersja obrazu do odcieni szarości przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/grayscale-image/)
 - [Samouczek przetwarzania obrazu w Javie – Regulacja jasności obrazu przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/adjust-brightness/)
 - [Jak regulować gamma w przetwarzaniu obrazu w Javie z Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

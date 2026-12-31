@@ -10,10 +10,6 @@ url: /id/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Lapisan PSD dan Efek
 
 ## Pendahuluan
@@ -113,13 +109,6 @@ A: Tentu—Aspose.PSD dapat mengekspor hasil flatten ke BMP, TIFF, GIF, dan bany
 **Q: Apakah saya memerlukan lisensi untuk menggunakan fitur flattening dalam pengembangan?**  
 A: Lisensi percobaan dapat digunakan untuk evaluasi, tetapi lisensi komersial penuh diperlukan untuk penerapan produksi.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-03-31  
+**Diuji Dengan:** Aspose.PSD for Java 24.12  
+**Penulis:** Aspose  

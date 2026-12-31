@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên màu nền trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Câu trả lời 2: Có, bạn có thể sử dụng Aspose.PSD trong cả dự 
 ### Câu 5: Làm thế nào để có được giấy phép tạm thời?
 
  Câu trả lời 5: Thực hiện theo các bước trên[trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hu/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD vektor alakzatok módosítása az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -209,20 +205,12 @@ A: A `LengthRecord` és `PathOperations` osztályok már az Aspose.PSD 20.10�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-23  
+**Tesztelve:** Aspose.PSD for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [PSD konvertálása PNG-re és vektor maszk létrehozása Java – Vmsk erőforrás PSD fájlokban](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [PSD konvertálása PNG-re rétegmaszk támogatással az Aspose.PSD for Java használatával](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Réteg támogatás hozzáadása PSD fájlokhoz](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

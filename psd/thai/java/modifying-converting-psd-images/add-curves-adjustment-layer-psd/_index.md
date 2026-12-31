@@ -7,10 +7,6 @@ weight: 11
 url: /th/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Curves Adjustment Layer ใน PSD โดยใช้ Java
 
 ## การแนะนำ
@@ -100,9 +96,3 @@ Aspose.PSD เป็นไลบรารีสำหรับประมวล
 อย่างแน่นอน! Aspose.PSD ช่วยให้สามารถจัดการเลเยอร์ประเภทต่างๆ ในไฟล์ PSD ได้
 ### ฉันจะหาเอกสารเพิ่มเติมได้จากที่ไหน?
  สำหรับเอกสารโดยละเอียด โปรดไปที่[Aspose.PSD สำหรับเอกสาร Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

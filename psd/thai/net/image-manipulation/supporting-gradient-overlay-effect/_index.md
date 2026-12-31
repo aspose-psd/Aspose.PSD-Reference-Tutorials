@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับเอฟเฟกต์การซ้อนทับแบบไล่ระดับสีใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -139,9 +135,3 @@ A2: ได้ คุณสามารถใช้เอฟเฟ็กต์ต
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับ Aspose.PSD ได้อย่างไร
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) เพื่อสนับสนุนชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /pl/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie obrazów w środowisku wielowątkowym za pomocą Aspose.PSD dla .NET
 
 dziedzinie programowania .NET efektywne zarządzanie obrazami i manipulowanie nimi ma kluczowe znaczenie. Aspose.PSD dla .NET zapewnia programistom solidne narzędzia do bezproblemowej obsługi plików PSD. W tym przewodniku krok po kroku omówimy proces eksportowania obrazów w środowisku wielowątkowym przy użyciu Aspose.PSD dla .NET.
@@ -83,9 +79,3 @@ Odpowiedź 1: Tak, Aspose.PSD dla .NET obsługuje różne wersje plików Photosh
 ### P5: Jak uzyskać tymczasową licencję na Aspose.PSD dla .NET?
 
  A5: Odwiedź[ten link](https://purchase.aspose.com/temporary-license/) w celu uzyskania tymczasowej licencji do celów testowych.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

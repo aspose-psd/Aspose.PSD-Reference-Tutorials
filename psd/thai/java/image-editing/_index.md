@@ -40,10 +40,6 @@ url: /th/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรวมรูปภาพ – การแก้ไขรูปภาพ
 
 ## บทนำ
@@ -138,19 +134,12 @@ Aspose.PSD สามารถประมวลผล **ไฟล์ PSD ขน�
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-06-18  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [How to Apply Overlay Effect in Aspose.PSD for Java](/psd/java/image-editing/color-overlay-effect/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Create XMP Metadata with Aspose.PSD for Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

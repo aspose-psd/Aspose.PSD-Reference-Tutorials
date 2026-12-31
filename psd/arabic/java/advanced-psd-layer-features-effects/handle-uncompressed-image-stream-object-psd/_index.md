@@ -50,10 +50,6 @@ url: /ar/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير PSD إلى PNG – إنشاء كائن رسومات PSD – تدفق غير مضغوط في Java
 
 ## المقدمة
@@ -198,36 +194,27 @@ Aspose.PSD هي مكتبة Java تمكّن المطورين من إنشاء، ت
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PSD؟
 يمكنك طلب ترخيص مؤقت مباشرةً من بوابة الترخيص الخاصة بـ Aspose، والتي توفر مفتاحًا محدودًا زمنيًا صالحًا لمدة 30 يومًا. يتيح لك ذلك تقييم جميع وظائف Aspose.PSD دون شراء ترخيص تجاري. بعد انتهاء الفترة التجريبية، يجب استبدال المفتاح المؤقت بترخيص دائم للاستمرار في استخدام المكتبة في بيئات الإنتاج. زر صفحة الترخيص المؤقت لتوليد المفتاح: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## الأسئلة المتكررة
+### هل يمكنني استخدام كائن الرسومات لتعديل طبقة محددة واحدة فقط؟
+نعم. بعد تحميل الـ PSD، احصل على الطبقة المطلوبة عبر `psdImage.getLayers().get_Item(index)` ومرّر تلك الطبقة إلى مُنشئ `Graphics`.
 
-**س: هل يمكنني استخدام كائن الرسومات لتعديل طبقة محددة واحدة فقط؟**  
-ج: نعم. بعد تحميل الـ PSD، احصل على الطبقة المطلوبة عبر `psdImage.getLayers().get_Item(index)` ومرّر تلك الطبقة إلى مُنشئ `Graphics`.
+### هل يؤثر أسلوب الضغط Raw على حجم الملف؟
+يخزن Raw بيانات البكسل دون أي ضغط، لذا يكون حجم الملف الناتج أكبر من PSD المضغوط، لكنه يضمن دقة 100 % للبكسل.
 
-**س: هل يؤثر أسلوب الضغط Raw على حجم الملف؟**  
-ج: يخزن Raw بيانات البكسل دون أي ضغط، لذا يكون حجم الملف الناتج أكبر من PSD المضغوط، لكنه يضمن دقة 100 % للبكسل.
+### هل من الممكن تصدير PSD المعدل إلى تنسيق آخر (مثل PNG)؟
+بالتأكيد. بعد التعديل، استدعِ `psdImage.save("output.png", new PngOptions())`—هذه هي الطريقة القياسية **لتصدير PSD إلى PNG** بجودة غير مضغوطة.
 
-**س: هل من الممكن تصدير PSD المعدل إلى تنسيق آخر (مثل PNG)؟**  
-ج: بالتأكيد. بعد التعديل، استدعِ `psdImage.save("output.png", new PngOptions())`—هذه هي الطريقة القياسية **لتصدير PSD إلى PNG** بجودة غير مضغوطة.
+### ما إصدار Java المطلوب؟
+يدعم Aspose.PSD for Java JDK 8 وما بعده، بما في ذلك جميع إصدارات LTS حتى JDK 21.
 
-**س: ما إصدار Java المطلوب؟**  
-ج: يدعم Aspose.PSD for Java JDK 8 وما بعده، بما في ذلك جميع إصدارات LTS حتى JDK 21.
-
-**س: كيف يمكنني تحرير الموارد بعد المعالجة؟**  
-ج: استدعِ `psdImage.dispose()` وأغلق أي تدفقات (مثل `ms.close()`) لتحرير الذاكرة الأصلية وتجنب التسريبات.
+### كيف يمكنني تحرير الموارد بعد المعالجة؟
+استدعِ `psdImage.dispose()` وأغلق أي تدفقات (مثل `ms.close()`) لتحرير الذاكرة الأصلية وتجنب التسريبات.
 
 **آخر تحديث:** 2026-08-01  
 **تم الاختبار مع:** Aspose.PSD for Java (latest release)  
 **المؤلف:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الدروس ذات الصلة
 
 - [حفظ الصور إلى تدفق باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [تصدير مجموعة طبقات PSD إلى صورة باستخدام Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [إنشاء صورة باستخدام تدفق في Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

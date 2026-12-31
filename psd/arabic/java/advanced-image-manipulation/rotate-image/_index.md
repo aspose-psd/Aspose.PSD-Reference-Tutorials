@@ -68,10 +68,6 @@ url: /ar/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عكس الصورة وتحويل PSD إلى JPEG باستخدام Aspose.PSD
 
 ## مقدمة
@@ -193,10 +189,3 @@ image.save(destName, new JpegOptions());
 - [تحويل PSD إلى صيغ الصور النقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [تحويل PSD إلى PNG وتدوير الطبقات في ملفات PSD باستخدام Java](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [كيفية تدوير الصورة في Java باستخدام Aspose.PSD](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

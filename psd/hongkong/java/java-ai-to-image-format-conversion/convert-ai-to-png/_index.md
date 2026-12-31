@@ -62,10 +62,6 @@ url: /zh-hant/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 AI 儲存為 PNG
 
 ## 介紹
@@ -170,11 +166,3 @@ Aspose.PSD 支援 **12+ 點陣與向量格式**，如 PSD、PSB、AI、PDF、JPE
 - [使用 Aspose.PSD for Java 轉換 PSD 圖層為 PNG – 影像修改與轉換](/psd/java/psd-image-modification-conversion/)
 - [使用 Aspose.PSD for Java 將 PSD 儲存為 PNG](/psd/java/advanced-techniques/save-images-to-disk/)
 - [使用 Aspose.PSD for Java 以顏色覆蓋方式將 PSD 轉換為 PNG](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

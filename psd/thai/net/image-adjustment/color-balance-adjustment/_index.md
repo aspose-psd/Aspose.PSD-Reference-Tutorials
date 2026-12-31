@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/image-adjustment/color-balance-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้การปรับสมดุลสีใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -103,10 +99,3 @@ A2: แน่นอน! Aspose.PSD มอบความสามารถใน
 ### คำถามที่ 5: Aspose.PSD สำหรับ .NET มีตัวเลือกการสนับสนุนใดบ้าง
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

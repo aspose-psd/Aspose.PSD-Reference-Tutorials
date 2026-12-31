@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora Border Information Resource v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -95,9 +91,3 @@ A1: Ano, Aspose.PSD pro .NET je kompatibilní s různými .NET frameworky.
 ### Q5: Jsou k dispozici dočasné licence?
 
  A5: Ano, můžete získat dočasné licence[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

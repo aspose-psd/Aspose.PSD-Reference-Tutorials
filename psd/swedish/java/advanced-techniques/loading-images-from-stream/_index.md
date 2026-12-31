@@ -41,10 +41,6 @@ url: /sv/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PSD till PNG – Ladda bilder från ström (Java)
 
 ## Introduktion
@@ -168,8 +164,3 @@ A: Besök [köpsidan](https://purchase.aspose.com/buy) för att skaffa Aspose.PS
 - [Spara bilder till ström med Aspose.PSD för Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Spara bilder till disk med Aspose.PSD för Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Konvertera PSD till rasterbildformat med Aspose.PSD för Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

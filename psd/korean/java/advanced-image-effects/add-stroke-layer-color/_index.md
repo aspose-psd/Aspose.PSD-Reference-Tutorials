@@ -73,10 +73,6 @@ url: /ko/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용하여 Java에서 스트로크 레이어 만들기
 
 ## 소개
@@ -234,20 +230,12 @@ A: Certainly! Grab a [free trial](https://releases.aspose.com/) to explore all f
 **Q: Aspose.PSD의 임시 라이선스는 어디서 얻을 수 있나요?**  
 A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the library in your development environment.
 
-**Last Updated:** 2026-10-24  
-**Tested with:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-24  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.PSD를 사용하여 스트로크 색상 변경 방법](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Java를 사용하여 PSD에 그림자 추가 – 고급 레이어 효과](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: Aspose.PSD for Java로 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

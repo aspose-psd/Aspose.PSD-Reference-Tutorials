@@ -90,10 +90,6 @@ url: /hu/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre radiális gradient java hatásokat az Aspose.PSD-vel
 
 ## Bevezetés
@@ -249,8 +245,6 @@ A: Igen, ingyenes próbaverziót szerezhet [itt](https://releases.aspose.com/).
 **K: Hol vásárolhatok licencet az Aspose.PSD for Java-hoz?**  
 A: Látogassa meg a [purchase page](https://purchase.aspose.com/buy) oldalt a licencinformációkért.
 
-## További GYIK
-
 **K: Programozottan megváltoztathatom a gradient irányát?**  
 A: Igen. Használja a `GradientOverlayEffect.setAngle(float angle)` metódust a gradient szögének fokban történő beállításához. Radiális gradienteknél a szög figyelmen kívül marad, de a metódust mégis hívni kell.
 
@@ -272,9 +266,9 @@ Gratulálunk! Megtanulta, **hogyan hozhat létre radiális gradient java** hatá
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (legújabb a megírás időpontjában)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-18  
+**Tesztelve:** Aspose.PSD for Java 24.12 (legújabb a megírás időpontjában)  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -315,9 +309,3 @@ Az Aspose.PSD **50+** bemeneti és kimeneti formátumot támogat – beleértve 
 - [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Apply a Color Overlay and Set Opacity in Java with Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

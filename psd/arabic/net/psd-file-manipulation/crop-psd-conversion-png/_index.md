@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص ملفات PSD عند التحويل إلى PNG في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -83,9 +79,3 @@ image.Save(destName, pngOptions);
 ### س5: هل هناك أي أمثلة أو برامج تعليمية متوفرة في الوثائق؟
 
  ج5: نعم، يمكنك العثور على وثائق وأمثلة شاملة[هنا](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

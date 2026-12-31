@@ -7,10 +7,6 @@ weight: 15
 url: /ja/java/image-editing/crop-image-by-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java で画像を四角形に切り取る
 
 ## 導入
@@ -111,9 +107,3 @@ A1: はい、Aspose.PSD for Java はさまざまな Java フレームワーク�
 ### Q5: Aspose.PSD for Java でトリミングできる画像形式は何ですか?
 
 A5: Aspose.PSD for Java は、PSD、PNG、JPEG など、さまざまな画像形式をサポートしています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert JPEG to PSD with Aspose.PSD for Java
 
 ## Introduction
@@ -174,26 +170,17 @@ You can load various raster images (like JPEG, PNG) into PSD layers using Aspose
 
 You can find comprehensive documentation [here](https://reference.aspose.com/psd/java/).
 
-**Additional Q&A**
+### Can I add more than one JPEG as separate layers?
+Absolutely. Simply repeat the load‑and‑add‑layer steps for each image.
 
-**Q: Can I add more than one JPEG as separate layers?**  
-A: Absolutely. Simply repeat the load‑and‑add‑layer steps for each image.
+### Does the library preserve JPEG metadata when converting?
+Basic EXIF data is retained, but advanced Photoshop‑specific metadata may need manual handling.
 
-**Q: Does the library preserve JPEG metadata when converting?**  
-A: Basic EXIF data is retained, but advanced Photoshop‑specific metadata may need manual handling.
-
-**Q: Is there a way to set the layer opacity programmatically?**  
-A: Yes, after creating the `Layer` you can adjust `layer.setOpacity(float opacity)` where `opacity` is between 0‑1.
+### Is there a way to set the layer opacity programmatically?
+Yes, after creating the `Layer` you can adjust `layer.setOpacity(float opacity)` where `opacity` is between 0‑1.
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.PSD 24.11 for Java  
+**作者：** Aspose  

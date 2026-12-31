@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Bradley Eşiğini Uygulama
 
 ## giriiş
@@ -96,9 +92,3 @@ Cevap1: Evet, Bradley Eşikleme, çeşitli görüntü türlerine uygun, çok yö
 ### S5: Aspose.PSD lisansını nereden satın alabilirim?
 
  A5: Bir lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

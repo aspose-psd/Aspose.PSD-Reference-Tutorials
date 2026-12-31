@@ -74,10 +74,6 @@ url: /fr/java/advanced-psd-layer-features-effects/support-clipping-mask-psd-file
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un PSD en PNG avec masque d'écrêtage à l'aide d'Aspose.PSD
 
 ## Introduction
@@ -197,11 +193,3 @@ Vous avez maintenant appris **comment exporter un PSD en PNG** tout en conservan
 - [Convertir un PSD en PNG avec prise en charge du masque de calque à l'aide d'Aspose.PSD pour Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Exporter un PSD en PNG avec effets de calque en utilisant Aspose.PSD pour Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Convertir un PSD en PNG et créer un masque vectoriel Java – Ressource Vmsk dans les fichiers PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

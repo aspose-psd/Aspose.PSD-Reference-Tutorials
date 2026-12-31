@@ -7,12 +7,7 @@ weight: 25
 url: /vi/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng hình ảnh
-
 
 ## Giới thiệu
 
@@ -32,7 +27,6 @@ Bắt tay vào cuộc hành trình kỳ diệu với Aspose.PSD cho .NET khi ch�
 
 Cho dù bạn là nhà phát triển đang tìm cách nâng cao kỹ năng của mình hay là nhà thiết kế đang tìm cách thêm sự tinh tế đó vào hình ảnh của mình, hướng dẫn Aspose.PSD cho .NET] của chúng tôi là cửa ngõ để bạn làm chủ các hiệu ứng hình ảnh. Đi sâu, khám phá và biến đổi các dự án của bạn bằng sức mạnh xử lý hình ảnh động.
 
-
 ## Hướng dẫn về hiệu ứng hình ảnh
 ### [Thêm hiệu ứng khi chạy trong Aspose.PSD cho .NET](./add-effect-runtime/)
 Khám phá các cải tiến hình ảnh động bằng Aspose.PSD cho .NET. Thêm hiệu ứng trong thời gian chạy một cách dễ dàng.
@@ -40,9 +34,3 @@ Khám phá các cải tiến hình ảnh động bằng Aspose.PSD cho .NET. Th�
 Khám phá sự kỳ diệu của Aspose.PSD cho .NET với hướng dẫn của chúng tôi về các hiệu ứng lớp phủ màu. Nâng cao trò chơi xử lý hình ảnh của bạn một cách dễ dàng.
 ### [Hiển thị hiệu ứng đổ bóng trong Aspose.PSD cho .NET](./render-drop-shadow/)
 Khám phá sức mạnh của Aspose.PSD cho .NET trong hướng dẫn này, nắm vững nghệ thuật kết xuất các hiệu ứng đổ bóng quyến rũ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

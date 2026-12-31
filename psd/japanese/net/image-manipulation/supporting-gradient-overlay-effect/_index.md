@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でのグラデーション オーバーレイ効果のサポート
 
 ## 導入
@@ -139,9 +135,3 @@ A2: はい、グラデーションオーバーレイを含むさまざまな効�
 ### Q5: Aspose.PSD のサポートを受けるにはどうすればよいですか?
 
  A5: 訪問[Aspose.PSD フォーラム](https://forum.aspose.com/c/psd/34)コミュニティサポートのため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

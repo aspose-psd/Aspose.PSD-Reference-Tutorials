@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تأثيرات في وقت التشغيل في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -102,9 +98,3 @@ im.Save(exportPath);
 ### س5: أين يمكنني العثور على دعم إضافي ومناقشات مجتمعية؟
 
  ج5: قم بزيارة[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34) للدعم والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

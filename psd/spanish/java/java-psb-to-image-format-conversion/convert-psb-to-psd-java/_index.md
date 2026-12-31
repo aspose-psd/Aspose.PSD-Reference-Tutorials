@@ -9,10 +9,6 @@ url: /es/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSB a PSD en Java
 
 ## Introducción
@@ -89,23 +85,16 @@ Sí, Aspose.PSD para Java puede integrarse sin problemas tanto en aplicaciones J
 ### ¿Dónde puedo encontrar más soporte o asistencia para Aspose.PSD para Java?
 Para obtener más ayuda, visita el [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-## Preguntas frecuentes
-**Q: ¿Qué hace que una **java image conversion library** sea diferente de las APIs de imágenes genéricas?**  
+### ¿Qué hace que una
+java image conversion library** sea diferente de las APIs de imágenes genéricas?**
 A: Una biblioteca especializada como Aspose.PSD entiende estructuras específicas de Photoshop (capas, canales, máscaras) y puede preservarlas durante la conversión, algo que las APIs genéricas a menudo no pueden.
 
-**Q: ¿Existe un límite en el tamaño de los archivos PSB que puedo convertir?**  
-A: La biblioteca admite archivos PSB grandes (hasta 2 GB). El consumo de memoria depende del tamaño del heap de la JVM, por lo que debes asignar suficiente memoria para archivos muy grandes.
+### ¿Existe un límite en el tamaño de los archivos PSB que puedo convertir?
+La biblioteca admite archivos PSB grandes (hasta 2 GB). El consumo de memoria depende del tamaño del heap de la JVM, por lo que debes asignar suficiente memoria para archivos muy grandes.
 
-**Q: ¿Cómo manejo archivos PSB protegidos con contraseña?**  
-A: Carga el archivo con `Image.load(path, new LoadOptions(password))` para proporcionar la contraseña requerida antes de la conversión.
+### ¿Cómo manejo archivos PSB protegidos con contraseña?
+Carga el archivo con `Image.load(path, new LoadOptions(password))` para proporcionar la contraseña requerida antes de la conversión.
 
 **Última actualización:** 2026-03-02  
 **Probado con:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

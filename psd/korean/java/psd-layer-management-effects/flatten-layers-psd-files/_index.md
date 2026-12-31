@@ -13,10 +13,6 @@ url: /ko/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 플래튼으로 PSD 파일 크기 줄이기 – Aspose.PSD Java
 
 ## 소개
@@ -156,12 +152,6 @@ A: Aspose.PSD는 스택 순서와 관계없이 어떤 레이어든 병합할 수
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.PSD 24.11 for Java  
+**작성자:** Aspose  

@@ -42,10 +42,6 @@ url: /ko/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 선 그리기
 
 ## 소개
@@ -158,11 +154,3 @@ Aspose 구매 포털의 [Aspose temporary license page](https://purchase.aspose.
 - [Aspose.PSD for Java로 이미지 크기 조정 – 도형 그리기 및 기본 이미지 작업](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java를 사용하여 PSD에 사각형 그리기 및 저장](/psd/java/basic-image-operations/simple-drawing/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

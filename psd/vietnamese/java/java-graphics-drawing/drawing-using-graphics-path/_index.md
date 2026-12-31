@@ -61,10 +61,6 @@ url: /vi/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh bằng Graphics Path trong Java
 
 ## Giới thiệu
@@ -192,20 +188,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách tạo hìn
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Tạo ảnh PSD trong Java bằng cách thiết lập Path với Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Thêm chữ ký vào ảnh – Vẽ ảnh trên Canvas với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

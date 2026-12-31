@@ -10,10 +10,6 @@ url: /el/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PSD ως PNG με Εφέ Στρώματος χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -127,13 +123,6 @@ image.save(exportPath, options);
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-03-23  
+**Δοκιμή με:** Aspose.PSD 24.11 for Java  
+**Συγγραφέας:** Aspose  

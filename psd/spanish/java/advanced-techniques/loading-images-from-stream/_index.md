@@ -41,10 +41,6 @@ url: /es/java/advanced-techniques/loading-images-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD a PNG – Cargar imágenes desde Stream (Java)
 
 ## Introducción
@@ -166,8 +162,3 @@ A: Visita la [página de compra](https://purchase.aspose.com/buy) para adquirir 
 - [Guardar imágenes en stream con Aspose.PSD para Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Guardar imágenes en disco con Aspose.PSD para Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Convertir PSD a formatos de imagen raster con Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

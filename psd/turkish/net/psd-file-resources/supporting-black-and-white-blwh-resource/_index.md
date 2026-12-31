@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Siyah Beyaz Kaynağın Desteklenmesi
 
 ## giriiş
@@ -95,9 +91,3 @@ A2: Kesinlikle! Aspose.PSD, birden fazla ayarlama katmanını bir araya getirere
 ### S5: Siyah Beyaz ayarlarını test etmek için herhangi bir örnek resim var mı?
 
 Cevap5: Evet, örnek görselleri Aspose.PSD belgelerinde bulabilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

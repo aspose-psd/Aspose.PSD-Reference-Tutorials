@@ -16,10 +16,6 @@ url: /el/java/psd-layer-management-effects/apply-stroke-effect-color-fill-psd/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PSD ως PNG με Εφέ Πλαισίου και Γέμιση Χρώματος – Java
 
 ## Εισαγωγή
@@ -156,10 +152,3 @@ im.save(exportPathPng, option);
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή Με:** Aspose.PSD 24.12 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /el/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση εικόνας
 
 ## Εισαγωγή
@@ -48,9 +44,3 @@ url: /el/net/image-adjustment/
 Μάθετε πώς να θολώνετε τις εικόνες χωρίς κόπο με το Aspose.PSD για .NET. Ένας βήμα προς βήμα οδηγός για απρόσκοπτη επεξεργασία εικόνας στα έργα σας C#.
 ### [Εφαρμογή προσαρμογής ισορροπίας χρώματος στο Aspose.PSD για .NET](./color-balance-adjustment/)
 Βελτιώστε τα χρώματα της εικόνας PSD χωρίς κόπο με το Aspose.PSD για τη δυνατότητα προσαρμογής ισορροπίας χρωμάτων του .NET. Ακολουθήστε τον βήμα προς βήμα οδηγό μας για εντυπωσιακά αποτελέσματα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

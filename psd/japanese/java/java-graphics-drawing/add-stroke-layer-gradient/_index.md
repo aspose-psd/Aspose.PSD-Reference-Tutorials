@@ -65,10 +65,6 @@ url: /ja/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した Java のグラデーションストロークの作成方法
 
 ## はじめに
@@ -96,7 +92,6 @@ Aspose.PSD for Java は、レイヤー、マスク、調整レイヤー、レイ
 ## パッケージのインポート
 `import` 文は必要なクラスをスコープに持ち込みます。  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -113,14 +108,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 それでは、プロセスを明確な手順に分解しましょう。
 
 ## ステップ 1: PSD ファイルの読み込み
 ソースファイルの読み込みは最初のステップです。ストローク情報を編集できるように、エフェクトリソースを有効にする必要があります。**PsdLoadOptions** は PSD ファイルの読み込み方法を設定し、特定のリソースの有効化・無効化を可能にします。  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -129,21 +122,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## ステップ 2: ストローク効果へのアクセス
 **StrokeEffect** はレイヤーに適用されるアウトラインのスタイルを表し、幅、色、グラデーション塗りを含みます。  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## ステップ 3: ストローク効果のプロパティを検証する
 何かを変更する前に、既存のプロパティを読み取ることがベストプラクティスです。これにより現在の設定を把握し、重要な設定を意図せず上書きすることを防げます。**GradientFillSettings** はストローク効果のグラデーション塗り設定を保持します。  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -159,12 +148,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## ステップ 4: グラデーション塗り設定の変更
 `GradientFill` はストローク上の色の遷移方法を定義します。タイプ（線形、放射状）、角度、ブレンドモードを変更でき、さらに新しい色ポイントと透明度ポイントを割り当てることができます。  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -177,12 +164,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## ステップ 5: カラーおよび透明度ポイントの追加と変更
 グラデーションはカラー ストップと不透明度 ストップのポイントの系列で構成されます。**GradientColorPoint** はグラデーション内のカラー ストップを定義し、色と位置を指定します。**GradientTransparencyPoint** は不透明度 ストップを定義し、透明度と位置を指定します。これらのポイントを追加または調整することで、ストロークの視覚的な流れを形作れます。  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -199,21 +184,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## ステップ 6: 変更した PSD ファイルの保存
 すべての調整が完了したら、更新されたドキュメントをディスクに保存します。Aspose.PSD は他のすべてのレイヤーやリソースを自動的に保持します。  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## ステップ 7: 変更内容の検証
 保存したファイルを再度読み込み、ストロークのグラデーションプロパティが設定した値と一致しているかアサートします。この検証ステップは自動化パイプラインに不可欠です。**Assert** は実行時に条件を検証するシンプルなテストアサーションを提供します。  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -252,7 +233,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## 一般的な落とし穴とトラブルシューティングのヒント
 - **Missing license error** – ライセンス例外が表示された場合は、API 呼び出しの前に一時ライセンスファイルが正しくロードされているか再確認してください。  
@@ -290,11 +270,3 @@ Aspose.PSD を使用して PSD ファイルで **create gradient stroke java** �
 - [Aspose.PSD を使用した Java でのグラデーション塗り PSD の作成 – グラデーション塗りレイヤーの追加](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Aspose.PSD for Java で放射状グラデーション効果を作成する方法](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD を使用した Java でストロークカラーを変更する方法](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

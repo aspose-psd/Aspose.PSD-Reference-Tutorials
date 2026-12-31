@@ -15,10 +15,6 @@ url: /pl/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie warstwy krzywych Java – Dostosowanie warstwy dopasowania krzywych w plikach PSD
 
 ## Wprowadzenie
@@ -169,10 +165,3 @@ A: Oczywiście — umieść logikę ładowania i modyfikacji w pętli iterujące
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.PSD for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

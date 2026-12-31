@@ -62,10 +62,6 @@ url: /ru/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение с помощью Graphics Path в Java
 
 ## Введение
@@ -202,11 +198,3 @@ image.save(dataDir + "DrawingUsingGraphicsPath_output.psd");
 - [Создание PSD‑изображения в Java с помощью установки пути в Aspose.PSD](/psd/java/image-editing/create-image-by-setting-path/)
 - [Изменение размера изображения с Aspose.PSD для Java – рисование фигур и базовые операции с изображениями](/psd/java/basic-image-operations/)
 - [Добавление подписи к изображению – рисование изображения на холсте с Aspose.PSD для Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

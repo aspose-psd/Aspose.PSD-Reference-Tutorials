@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับโหมดผสมผสานใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -108,9 +104,3 @@ A4: แน่นอน! โหมดผสมผสานสามารถใ�
 ### คำถามที่ 5: มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.PSD หรือไม่
 
  A5: ใช่ คุณสามารถค้นหาการสนับสนุนและเชื่อมต่อกับผู้ใช้รายอื่นได้บน[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

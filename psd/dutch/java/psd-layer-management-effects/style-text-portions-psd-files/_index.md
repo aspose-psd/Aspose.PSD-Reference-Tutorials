@@ -7,10 +7,6 @@ weight: 22
 url: /nl/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl tekstgedeelten in PSD-bestanden met behulp van Java
 
 ## Invoering
@@ -183,9 +179,3 @@ Hoewel dit niet direct wordt ondersteund, kunt u vergelijkbare effecten bereiken
 
 ### Zijn er beperkingen aan het aantal tekstgedeelten of tekens dat kan worden verwerkt?
 De praktische beperkingen zijn afhankelijk van de systeembronnen en de complexiteit van het PSD-bestand. Aspose.PSD voor Java is echter ontworpen om grote PSD-bestanden efficiënt te verwerken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

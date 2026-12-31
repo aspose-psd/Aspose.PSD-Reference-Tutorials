@@ -7,10 +7,6 @@ weight: 27
 url: /net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File and Font Handling
 
 ## Introduction
@@ -48,9 +44,3 @@ Enhance your .NET development workflow with Aspose.PSD. Learn how to seamlessly 
 Explore step-by-step font cache management in Aspose.PSD for .NET. Ensure precise rendering with this powerful .NET library. 
 ### [Removing Font Cache Files in Aspose.PSD for .NET](./remove-font-cache-files/)
 Optimize Aspose.PSD for .NET performance by removing font cache files. Follow our step-by-step guide for seamless execution.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

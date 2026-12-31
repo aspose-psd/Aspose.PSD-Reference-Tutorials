@@ -56,10 +56,6 @@ url: /nl/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PSD te bewerken: Tekstlaag begrenzingsvak aanpassen in Java
 
 ## Introductie
@@ -205,20 +201,12 @@ Ja! Download een gratis proefversie van de [Aspose website](https://releases.asp
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-28  
+**Getest met:** Aspose.PSD for Java (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [How to Edit PSD Text Layers with Aspose.PSD for Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Add Text Layer on Runtime in PSD Files using Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Render Rotated Text Layer in PSD Files using Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

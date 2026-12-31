@@ -10,10 +10,6 @@ url: /tr/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSB'yi Java'da PSD'ye Dönüştür
 
 ## Giriş
@@ -91,25 +87,17 @@ Evet, Aspose.PSD for Java hem masaüstü hem de web tabanlı Java uygulamaların
 ### Aspose.PSD for Java için daha fazla destek veya yardım nereden bulunur?
 Daha fazla yardım için, [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) adresini ziyaret edin.
 
-## Sık Sorulan Sorular
-**Q: Bir java image conversion library'yi genel image API'lerinden farklı kılan nedir?**  
-A: Aspose.PSD gibi uzmanlaşmış bir kütüphane, Photoshop‑özel yapıları (katmanlar, kanallar, maskeler) anlar ve dönüşüm sırasında bunları koruyabilir; bu, genellikle genel API'lerin yapamadığı bir şeydir.
+### Bir java image conversion library'yi genel image API'lerinden farklı kılan nedir?
+Aspose.PSD gibi uzmanlaşmış bir kütüphane, Photoshop‑özel yapıları (katmanlar, kanallar, maskeler) anlar ve dönüşüm sırasında bunları koruyabilir; bu, genellikle genel API'lerin yapamadığı bir şeydir.
 
-**Q: Dönüştürebileceğim PSB dosyalarının boyutu konusunda bir sınırlama var mı?**  
-A: Kütüphane büyük PSB dosyalarını (2 GB'a kadar) destekler. Bellek tüketimi JVM yığın boyutuna bağlıdır, bu yüzden çok büyük dosyalar için yeterli bellek ayırın.
+### Dönüştürebileceğim PSB dosyalarının boyutu konusunda bir sınırlama var mı?
+Kütüphane büyük PSB dosyalarını (2 GB'a kadar) destekler. Bellek tüketimi JVM yığın boyutuna bağlıdır, bu yüzden çok büyük dosyalar için yeterli bellek ayırın.
 
-**Q: Şifre korumalı PSB dosyalarını nasıl yönetirim?**  
-A: Dönüşümden önce gerekli şifreyi sağlamak için dosyayı `Image.load(path, new LoadOptions(password))` ile yükleyin.
+### Şifre korumalı PSB dosyalarını nasıl yönetirim?
+Dönüşümden önce gerekli şifreyi sağlamak için dosyayı `Image.load(path, new LoadOptions(password))` ile yükleyin.
 
 ---
 
 **Son Güncelleme:** 2026-03-02  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

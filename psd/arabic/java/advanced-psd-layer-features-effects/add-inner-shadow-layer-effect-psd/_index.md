@@ -70,10 +70,6 @@ url: /ar/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تأثير ظل داخلي لطبقة PSD في Java
 
 ## مقدمة
@@ -214,15 +210,8 @@ try {
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [حفظ PSD كـ PNG وتطبيق ظل إسقاط Rendering Drop Shadow في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [إضافة تأثيرات تغطية نمطية Pattern Overlay في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [كيفية تطبيق تأثيرات التدرج Gradient في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

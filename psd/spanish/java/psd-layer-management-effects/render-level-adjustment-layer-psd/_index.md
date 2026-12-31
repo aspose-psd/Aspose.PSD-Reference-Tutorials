@@ -14,10 +14,6 @@ url: /es/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar PSD a PNG y Renderizar Capa de Ajuste de Niveles en Java
 
 ## Introducción
@@ -178,10 +174,3 @@ Al dominar el flujo de trabajo de **exportar PSD a PNG** y aprender **cómo ajus
 **Última actualización:** 2026-04-05  
 **Probado con:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

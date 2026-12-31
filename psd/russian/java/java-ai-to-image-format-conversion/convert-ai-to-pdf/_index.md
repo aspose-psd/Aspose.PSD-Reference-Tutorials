@@ -64,10 +64,6 @@ url: /ru/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование AI в PDF на Java
 
 ## Введение
@@ -174,8 +170,6 @@ A: PDF содержит отрисованное изображение; изв�
 **Q: Как обрабатывать защищённые паролем файлы AI?**  
 A: В текущей версии Aspose.PSD не открывает зашифрованные файлы AI; расшифруйте их перед обработкой.
 
-## Часто задаваемые вопросы
-
 **Q: Нужна ли лицензия для коммерческих проектов?**  
 A: Да, для использования в продакшене требуется платная лицензия Aspose.PSD; доступна бесплатная пробная версия для оценки.
 
@@ -205,11 +199,3 @@ A: Используйте `PdfOptions.getMetadata()`, чтобы добавит�
 - [Конвертация изображений Java – Преобразование файлов AI в несколько форматов](/psd/java/java-ai-to-image-format-conversion/)
 - [Преобразование Illustrator в PNG на Java – Руководство Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Сохранение PSD как PDF в Java – Преобразование PSB в PDF с помощью Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

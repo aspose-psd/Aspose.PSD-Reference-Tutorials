@@ -11,10 +11,6 @@ url: /hu/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hue Saturation réteg hozzáadása PSD-hez
 
 ## Bevezetés
@@ -166,17 +162,10 @@ A grafikákkal való programozott munka új lehetőségek világát nyitja meg. 
 
 Nyugodtan fedezd fel az Aspose.PSD további funkcióit a [documentation](https://reference.aspose.com/psd/java/) segítségével, vagy fontold meg egy [temporary license](https://purchase.aspose.com/temporary-license/) beszerzését, hogy kipróbáld a könyvtár teljes erejét.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-13  
+**Tesztelve:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ---

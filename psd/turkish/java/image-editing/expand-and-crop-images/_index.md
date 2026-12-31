@@ -43,10 +43,6 @@ url: /tr/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Editing Library: Java ile Görüntü Kırpma Aspose.PSD
 
 ## Giriş
@@ -177,11 +173,9 @@ A5: Evet, Aspose.PSD'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. İndir
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-07-08  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.12  
+**Yazar:** Aspose  
 
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
@@ -192,8 +186,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Aspose.PSD ile Basit Yeniden Boyutlandırma – Java Görüntü İşleme Kütüphanesi](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java ile Görüntüyü 270 Derece Döndürme](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Aspose.PSD ile Java Görüntü İşleminde Gamma Ayarlama](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

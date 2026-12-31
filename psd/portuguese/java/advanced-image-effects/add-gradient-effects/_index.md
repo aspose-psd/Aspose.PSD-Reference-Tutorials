@@ -89,10 +89,6 @@ url: /pt/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar efeitos de gradiente radial java com Aspose.PSD
 
 ## Introdução
@@ -248,8 +244,6 @@ A: Sim, você pode obter uma avaliação gratuita [aqui](https://releases.aspose
 **Q: Onde posso comprar uma licença para Aspose.PSD para Java?**  
 A: Visite a [página de compra](https://purchase.aspose.com/buy) para informações de licenciamento.
 
-## FAQs adicionais
-
 **Q: Posso mudar a direção do gradiente programaticamente?**  
 A: Sim. Use o método `GradientOverlayEffect.setAngle(float angle)` para definir o ângulo do gradiente em graus. Para gradientes radiais o ângulo é ignorado, mas o método ainda precisa ser chamado.
 
@@ -314,9 +308,3 @@ Aspose.PSD suporta **mais de 50** formatos de entrada e saída — incluindo PSD
 - [Criar preenchimento de gradiente PSD com Java usando Aspose.PSD – Adicionar camada de preenchimento de gradiente](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Sobreposição de padrão PSD: adicionar efeitos com Aspose.PSD para Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aplicar sobreposição de cor e definir opacidade em Java com Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

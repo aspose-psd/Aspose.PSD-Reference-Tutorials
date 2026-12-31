@@ -49,10 +49,6 @@ url: /sv/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar en ellips i Java med Aspose.PSD-biblioteket
 
 ## Introduktion
@@ -143,8 +139,6 @@ saveOptions.setBitsPerPixel(32);
 image.save(outputPath, saveOptions);
 ```
 
-
-
 ## Vanliga problem och lösningar
 - **Bilden visas tom:** Se till att du anropade `graphics.clear()` med en synlig färg innan du ritar.
 - **Ellipsen ser förvrängd ut:** Verifiera att `Rectangle`‑dimensionerna matchar bildens bildförhållande.
@@ -172,20 +166,12 @@ Du har nu ett komplett, end‑to‑end‑exempel på **hur man ritar en ellips**
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.PSD for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Rita och spara en rektangel i en PSD med Aspose.PSD för Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Ändra storlek på bild med Aspose.PSD för Java – Rita former och grundläggande bildoperationer](/psd/java/basic-image-operations/)
 - [Lägg till signatur till bild – Rita bild på canvas med Aspose.PSD för Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

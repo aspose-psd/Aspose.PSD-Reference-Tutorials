@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中创建 XMP 元数据
 
 ## 介绍
@@ -176,9 +172,3 @@ A4：定期发布更新以确保与最新的 .NET 框架版本和行业标准兼
 ### Q5：是否有一个针对 Aspose.PSD 支持的社区论坛？
 
 答：是的，您可以在[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

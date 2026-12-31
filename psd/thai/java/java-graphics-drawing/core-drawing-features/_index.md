@@ -48,10 +48,6 @@ url: /th/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PSD เป็น BMP และวาดด้วย Java
 
 ## บทนำ
@@ -144,19 +140,12 @@ A: สำรวจ [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) เพ�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-03  
+**ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างเอฟเฟกต์ไล่สีรัศมีใน Aspose.PSD สำหรับ Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [วาดและบันทึกสี่เหลี่ยมใน PSD ด้วย Aspose.PSD สำหรับ Java](/psd/java/basic-image-operations/simple-drawing/)
 - [วิธีแปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

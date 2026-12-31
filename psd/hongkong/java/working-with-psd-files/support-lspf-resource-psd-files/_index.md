@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 支援 PSD 檔案中的 Lspf 資源
 
 ## 介紹
@@ -188,9 +184,3 @@ PSD 檔案中的 LspfResource 處理圖層保護設置，例如合成、位置�
 
 ### 儲存檔案後是否可以撤銷對 LspfResource 所做的變更？  
 文件儲存後，無法直接撤銷變更。但是，您可以重新載入原始檔案並根據需要重新套用變更。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

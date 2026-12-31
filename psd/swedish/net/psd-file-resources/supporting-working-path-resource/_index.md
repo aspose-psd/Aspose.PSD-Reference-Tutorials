@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för arbetsvägsresurs i Aspose.PSD för .NET
 
 ## Introduktion
@@ -94,9 +90,3 @@ Grattis! Du har framgångsrikt bemästrat användningen av 'WorkingPathResource'
 ### F5: Behöver du en tillfällig licens?
 
  A5: Skaffa en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

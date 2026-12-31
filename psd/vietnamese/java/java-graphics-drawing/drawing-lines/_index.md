@@ -44,10 +44,6 @@ url: /vi/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ các đường trong Java
 
 ## Giới thiệu
@@ -159,11 +155,3 @@ Bạn có thể lấy giấy phép tạm thời trên cổng mua hàng của Asp
 - [Thay đổi kích thước hình ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác hình ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Vẽ và Lưu một Hình chữ nhật trong PSD bằng Aspose.PSD cho Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Thêm Chữ ký vào Hình ảnh – Vẽ hình ảnh trên Canvas với Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

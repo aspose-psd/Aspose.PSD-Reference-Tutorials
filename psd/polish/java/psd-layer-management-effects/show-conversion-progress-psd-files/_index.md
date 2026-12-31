@@ -7,10 +7,6 @@ weight: 20
 url: /pl/java/psd-layer-management-effects/show-conversion-progress-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokaż postęp konwersji w plikach PSD - Java
 
 ## Wstęp
@@ -160,9 +156,3 @@ Aspose.PSD zapewnia wyjątki w obsłudze błędów. Możesz zaimplementować blo
 
 ### Gdzie mogę znaleźć bardziej zaawansowane przykłady i dokumentację?
 Dokumentacja Aspose.PSD ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)) oferuje wyczerpujące informacje i przykłady kodu umożliwiające eksplorację dalszych funkcjonalności.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

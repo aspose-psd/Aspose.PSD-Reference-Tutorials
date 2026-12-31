@@ -14,10 +14,6 @@ url: /pl/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmniejsz rozmiar pliku PSD poprzez spłaszczenie warstw – Aspose.PSD Java
 
 ## Wprowadzenie
@@ -160,9 +156,3 @@ O: Aspose.PSD pozwala scalać dowolne warstwy niezależnie od ich kolejności w 
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowano z:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

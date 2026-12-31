@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên thông tin biên giới trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET tương thích với nhiều khung 
 ### Câu hỏi 5: Có giấy phép tạm thời không?
 
  Câu trả lời 5: Có, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /cs/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obrázky
 
 ## Zavedení
@@ -120,9 +116,3 @@ Prozkoumejte sílu Outer Glow Effect v Aspose.PSD pro .NET. Vylepšete své náv
 Osvojte si umění vykreslování Gradient Overlay Effect v Aspose.PSD pro .NET. Zvyšte své dovednosti v oblasti grafického designu pomocí tohoto podrobného návodu.
 ### [Podpora efektu překrytí přechodem v Aspose.PSD pro .NET](./supporting-gradient-overlay-effect/)
 Vylepšete grafiku v .NET pomocí Aspose.PSD. Tento výukový program vás provede podporou efektů překrytí přechodem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

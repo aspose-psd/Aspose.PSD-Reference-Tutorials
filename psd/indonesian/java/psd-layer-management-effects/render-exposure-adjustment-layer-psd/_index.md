@@ -14,10 +14,6 @@ url: /id/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Lapisan Penyesuaian Eksposur dalam File PSD - Java
 
 ## Pendahuluan
@@ -164,26 +160,17 @@ Ya, percobaan gratis tersedia. Anda dapat mengunduhnya [di sini](https://release
 
 Untuk dukungan, Anda dapat mengunjungi [forum dukungan Aspose](https://forum.aspose.com/c/psd/34) di mana Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas.
 
-**Pertanyaan Tambahan**
+### Bisakah saya memproses batch banyak file PSD?
+Tentu. Bungkus logika pemuatan, penyuntingan, dan penyimpanan dalam sebuah loop yang mengiterasi daftar jalur file.
 
-**Q: Bisakah saya memproses batch banyak file PSD?**  
-A: Tentu. Bungkus logika pemuatan, penyuntingan, dan penyimpanan dalam sebuah loop yang mengiterasi daftar jalur file.
+### Apakah pustaka mempertahankan hierarki lapisan ketika saya menambahkan lapisan eksposur baru?
+Ya. Lapisan baru ditambahkan di atas lapisan yang ada, mempertahankan hierarki asli.
 
-**Q: Apakah pustaka mempertahankan hierarki lapisan ketika saya menambahkan lapisan eksposur baru?**  
-A: Ya. Lapisan baru ditambahkan di atas lapisan yang ada, mempertahankan hierarki asli.
-
-**Q: Format gambar apa yang dapat saya ekspor selain PNG?**  
-A: Aspose.PSD mendukung JPEG, BMP, TIFF, dan beberapa format lain melalui kelas `*Options` yang bersangkutan.
+### Format gambar apa yang dapat saya ekspor selain PNG?
+Aspose.PSD mendukung JPEG, BMP, TIFF, dan beberapa format lain melalui kelas `*Options` yang bersangkutan.
 
 ---
 
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.PSD for Java 24.10  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

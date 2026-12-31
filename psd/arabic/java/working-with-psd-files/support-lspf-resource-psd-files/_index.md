@@ -7,10 +7,6 @@ weight: 14
 url: /ar/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم موارد Lspf في ملفات PSD باستخدام Java
 
 ## مقدمة
@@ -188,9 +184,3 @@ try {
 
 ### هل يمكنني التراجع عن التغييرات التي تم إجراؤها على LspfResource بعد حفظ الملف؟  
 بمجرد حفظ الملف، لن يكون من الممكن التراجع عن التغييرات مباشرةً. ومع ذلك، يمكنك إعادة تحميل الملف الأصلي وإعادة تطبيق التغييرات حسب الحاجة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

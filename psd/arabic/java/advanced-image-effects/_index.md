@@ -67,10 +67,6 @@ url: /ar/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تعبئة تدرج لجاڤا باستخدام Aspose.PSD للجاڤا
 
 ## المقدمة
@@ -203,11 +199,3 @@ Aspose.PSD للجاڤا هي مكتبة جافا صافية تمكن من إنش
 - [إنشاء تعبئة تدرج PSD باستخدام Java و Aspose.PSD – إضافة طبقة تعبئة تدرج](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [كيفية إضافة تعبئة: إضافة طبقة تعبئة لون إلى ملفات PSD باستخدام Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [كيفية إضافة ظل في PSD باستخدام Java – تأثيرات طبقة متقدمة](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

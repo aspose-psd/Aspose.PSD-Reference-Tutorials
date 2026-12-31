@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer le calque d'ajustement Filtre Photo dans PSD - Java
 
 ## Introduction
@@ -159,10 +155,3 @@ Absolument ! Vous pouvez obtenir du support via le forum de support Aspose [ic
 **Dernière mise à jour:** 2026-03-28  
 **Testé avec:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

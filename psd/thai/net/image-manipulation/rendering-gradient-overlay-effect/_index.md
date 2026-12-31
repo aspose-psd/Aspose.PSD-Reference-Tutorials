@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/image-manipulation/rendering-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงผลเอฟเฟกต์การซ้อนทับไล่ระดับสีใน Aspose.PSD สำหรับ .NET
 
 ในขอบเขตของการออกแบบกราฟิกและการประมวลผลภาพด้วย .NET นั้น Aspose.PSD มีความโดดเด่นในฐานะไลบรารีที่ทรงพลัง โดยนำเสนอฟีเจอร์มากมายที่จะเพิ่มความคิดสร้างสรรค์ของคุณ ความสามารถอันน่าทึ่งประการหนึ่งคือการเรนเดอร์เอฟเฟกต์การไล่ระดับสี ซึ่งช่วยเพิ่มความลึกและความมีชีวิตชีวาให้กับภาพของคุณ ในคำแนะนำทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการโดยใช้ Aspose.PSD สำหรับ .NET
@@ -96,9 +92,3 @@ A3: แน่นอน! Aspose.PSD ช่วยให้คุณสามาร
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับ Aspose.PSD ได้ที่ไหน
 
  A5: หากมีข้อสงสัยหรือความช่วยเหลือ โปรดไปที่[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

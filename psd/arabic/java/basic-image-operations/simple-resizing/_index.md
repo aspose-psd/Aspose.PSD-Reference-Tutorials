@@ -58,10 +58,6 @@ url: /ar/java/basic-image-operations/simple-resizing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة تحجيم بسيطة باستخدام Aspose.PSD – مكتبة معالجة الصور لجافا
 
 ## مقدمة
@@ -202,10 +198,3 @@ image.save(destName, new JpegOptions());
 - [إعادة تحجيم صورة Java - باستخدام تعداد نوع التحجيم في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [تحجيم صورة عالي الجودة باستخدام Resampler بيكوبيك في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [كيفية تحويل PSD إلى PNG وإعادة التحجيم بشكل متناسب مع Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

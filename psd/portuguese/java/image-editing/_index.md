@@ -40,10 +40,6 @@ url: /pt/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Mesclar Imagens – Edição de Imagem
 
 ## Introdução
@@ -142,15 +138,8 @@ A: Use as APIs de streaming, descarte objetos intermediários prontamente e limi
 **Testado Com:** Aspose.PSD para Java 24.12  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Aplicar Efeito de Sobreposição no Aspose.PSD para Java](/psd/java/image-editing/color-overlay-effect/)
 - [Recortar Imagem por Retângulo no Aspose.PSD para Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Criar Metadados XMP com Aspose.PSD para Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

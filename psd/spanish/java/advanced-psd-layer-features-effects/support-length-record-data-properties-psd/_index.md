@@ -76,10 +76,6 @@ url: /es/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar formas vectoriales PSD con Aspose.PSD para Java
 
 ## Introducción
@@ -209,20 +205,12 @@ Ahora tienes un ejemplo completo, de extremo a extremo, de cómo **modificar for
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-23  
+**Probado con:** Aspose.PSD for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Convertir PSD a PNG y crear máscara vectorial Java – Recurso Vmsk en archivos PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Convertir PSD a PNG con soporte de máscara de capa usando Aspose.PSD para Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Agregar soporte de capa a archivos PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

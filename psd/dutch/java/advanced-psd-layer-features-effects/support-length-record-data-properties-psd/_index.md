@@ -76,10 +76,6 @@ url: /nl/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-vectorvormen wijzigen met Aspose.PSD voor Java
 
 ## Introductie
@@ -218,11 +214,3 @@ A: De `LengthRecord`‑ en `PathOperations`‑klassen zijn beschikbaar sinds Asp
 - [Converteer PSD naar PNG en maak Vector Mask Java – Vmsk Resource in PSD‑bestanden](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Converteer PSD naar PNG met laagmaskerondersteuning met Aspose.PSD voor Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Laagondersteuning toevoegen aan PSD‑bestanden](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

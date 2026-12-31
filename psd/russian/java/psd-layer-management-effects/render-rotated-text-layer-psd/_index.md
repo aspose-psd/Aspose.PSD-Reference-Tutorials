@@ -7,10 +7,6 @@ weight: 18
 url: /ru/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг слоя повернутого текста в файлах PSD с использованием Java
 
 ## Введение
@@ -141,9 +137,3 @@ try {
 ### Как я могу получить поддержку Aspose.PSD для Java?
 
 Aspose предлагает различные каналы поддержки, включая документацию ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), интернет-форумы ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)), а также специальные варианты поддержки для лицензированных пользователей.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

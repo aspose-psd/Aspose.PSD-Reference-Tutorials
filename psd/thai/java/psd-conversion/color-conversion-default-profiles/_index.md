@@ -8,10 +8,6 @@ url: /th/java/psd-conversion/color-conversion-default-profiles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rgb to cmyk java: การสอนการแปลงสีขั้นสูง - Aspose.PSD for Java
 
 ## บทนำ
@@ -133,10 +129,3 @@ A: ใช่, คุณสามารถรับใบอนุญาตชั
 **อัปเดตล่าสุด:** 2026-03-21  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

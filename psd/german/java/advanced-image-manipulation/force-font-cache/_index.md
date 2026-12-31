@@ -71,10 +71,6 @@ url: /de/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mit Schriften speichern und Schrift‑Cache erzwingen – Aspose.PSD Java
 
 ## Einleitung
@@ -195,8 +191,6 @@ Sie haben nun gelernt, wie man **PSD mit Schriften speichert** nach dem Erzwinge
 **Getestet mit:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -220,11 +214,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Fehlende Schriften in PSD‑Dateien mit Aspose.PSD für Java ersetzen](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Wie man PSD als PNG speichert und fehlende Schriften in Java mit Aspose ersetzt](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [PSD‑Bild mit Aspose.PSD für Java erstellen – Cache‑Umverteilung steuern](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

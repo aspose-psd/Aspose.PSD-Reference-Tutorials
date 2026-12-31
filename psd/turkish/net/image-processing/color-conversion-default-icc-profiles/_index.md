@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/image-processing/color-conversion-default-icc-profiles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Varsayılan ve ICC Profillerini Kullanarak Renk Dönüştürme
 
 ## giriiş
@@ -107,9 +103,3 @@ Cevap3: Aspose.PSD kesinlikle görüntülerin toplu işlenmesi için etkili ara�
 ### S5: Aspose.PSD for .NET için topluluk desteğini nerede bulabilirim?
 
  A5: ziyaret edin[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34) topluluk desteği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

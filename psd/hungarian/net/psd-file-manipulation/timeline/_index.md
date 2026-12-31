@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.PSD for .NET idővonalának használata
 
 ## Bevezetés
@@ -114,9 +110,3 @@ A1: Abszolút! Az Aspose.PSD for .NET felhasználóbarát felületet és átfog�
 ### 5. kérdés: Melyek az Aspose.PSD for .NET használatának legfontosabb előnyei?
 
 5. válasz: Az Aspose.PSD for .NET fejlett képfeldolgozási képességeket, PSD-fájlkezelést és nagy teljesítményű megjelenítést kínál.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

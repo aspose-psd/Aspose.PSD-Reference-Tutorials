@@ -82,10 +82,6 @@ url: /hi/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में लेयर में पैटर्न कैसे जोड़ें
 
 ## परिचय
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## जावा में लेयर में पैटर्न कैसे जोड़ें?
 
@@ -139,15 +134,12 @@ import java.util.UUID;
 डॉक्यूमेंट को लोड करने से आपको उसकी लेयर हायरार्की और इफ़ेक्ट कलेक्शन तक पहुंच मिलती है।  
 `PsdLoadOptions` यह निर्धारित करता है कि PSD कैसे पढ़ा जाए, जबकि `PsdImage` लोड की गई फ़ाइल को मेमोरी में प्रतिनिधित्व करता है।
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 PSD फ़ाइल को लोड करके आप अब उसकी लेयर्स और इफ़ेक्ट्स को एक्सेस और मैनीपुलेट कर सकते हैं।
@@ -156,8 +148,6 @@ PSD फ़ाइल को लोड करके आप अब उसकी ल
 `PatternResource` बनाएं जो वह बिटमैप रखता है जिसे आप स्ट्रोक पैटर्न के रूप में टाइल करना चाहते हैं।  
 `PatternResource` एक PSD ग्लोबल रिसोर्स है जो दोहराने योग्य बिटमैप पैटर्न संग्रहीत करता है। `Rectangle` पैटर्न की सीमाएँ निर्धारित करता है, और `UUID` एक यूनिक आइडेंटिफ़ायर प्रदान करता है।
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +159,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 यह पैटर्न डेटा नया स्ट्रोक इफ़ेक्ट बनाने के लिए उपयोग किया जाएगा।
 
@@ -177,8 +166,6 @@ UUID guid = UUID.randomUUID();
 उस शेप लेयर की पहचान करें जिसमें पहले से स्ट्रोक हो, फिर उसका `StrokeEffect` ऑब्जेक्ट प्राप्त करें।  
 `StrokeEffect` एक शेप लेयर पर लागू स्ट्रोक लेयर इफ़ेक्ट को दर्शाता है।
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +174,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 यह सुनिश्चित करता है कि आप सही लेयर और इफ़ेक्ट के साथ काम कर रहे हैं।
 
@@ -195,19 +181,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 अब स्ट्रोक की प्रॉपर्टीज़ को अपडेट करें ताकि वह नए पैटर्न रिसोर्स को रेफ़र करे।
 
 #### स्ट्रोक इफ़ेक्ट प्रॉपर्टीज़ अपडेट करें
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### पैटर्न रिसोर्स अपडेट करें
 `PattResource` एक PSD ग्लोबल लेयर रिसोर्स है जो पैटर्न डेटा संग्रहीत करता है।
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +202,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 ये स्निपेट्स मौजूदा पैटर्न को आपके द्वारा प्रदान किए गए पैटर्न से बदलते हैं।
 
 ### चरण 5: नया पैटर्न लागू करें
 `PatternFillSettings` पैटर्न‑आधारित स्ट्रोक इफ़ेक्ट के फ़िल सेटिंग्स को रखता है। लेयर में बदलाव कमिट करें और अपडेटेड PSD को डिस्क पर लिखें।
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 यह सुनिश्चित करता है कि नया पैटर्न सही ढंग से लागू हो और फ़ाइल में बदलाव सहेजे जाएँ।
@@ -242,8 +219,6 @@ im.save(exportPath);
 ### चरण 6: बदलावों की पुष्टि करें
 फ़ाइल को पुनः लोड करें और स्ट्रोक की जांच करें ताकि यह पुष्टि हो सके कि पैटर्न अपेक्षित रूप से दिख रहा है।
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +245,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 यह चरण पुष्टि करता है कि पैटर्न डेटा स्ट्रोक इफ़ेक्ट पर सही ढंग से लागू हुआ है।
@@ -311,10 +285,3 @@ A: आपको JDK स्थापित होना चाहिए और �
 - [रेंडर पैटर्न फ़िल लेयर Psd फ़ाइलें](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [पैटर्न ओवरले PSD: Aspose.PSD for Java के साथ इफ़ेक्ट जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [जावा में स्ट्रोक रंग कैसे बदलें Aspose.PSD का उपयोग करके](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /id/java/advanced-image-manipulation/replace-fonts/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan psd sebagai png – Ganti Font yang Hilang di Java
 
 ## Pendahuluan
@@ -203,9 +199,9 @@ Anda kini telah melihat alur kerja lengkap **save psd as png** di Java—dari me
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-06  
+**Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 
@@ -217,10 +213,3 @@ Anda kini telah melihat alur kerja lengkap **save psd as png** di Java—dari me
 PngOptions pngOptions = new PngOptions();
 psdImage.save(dataDir + "replaced_font.png", pngOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

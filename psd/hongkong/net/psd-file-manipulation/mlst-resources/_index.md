@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.PSD for .NET 中的 MLST 資源處理
 
 ## 介紹
@@ -92,9 +88,3 @@ A3：文檔可用[這裡](https://reference.aspose.com/psd/net/).
 ### Q5：如何購買 Aspose.PSD for .NET 的授權？
 
  A5：您可以購買許可證[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

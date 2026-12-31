@@ -31,10 +31,6 @@ url: /it/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifica della Trasparenza dell'Immagine Java con Aspose.PSD
 
 ## Introduzione
@@ -143,16 +139,17 @@ A4: Unisciti alla community di Aspose.PSD sul [forum di supporto](https://forum.
 
 A5: Se stai testando la libreria, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/).
 
-## Domande Frequenti
+### Q6: Posso verificare la trasparenza per uno specifico livello invece che per l'intera immagine?
 
-**Q: Posso verificare la trasparenza per uno specifico livello invece che per l'intera immagine?**  
-A: Sì. Usa `PsdImage.getLayers()` per iterare i livelli e chiama `layer.getOpacity()` su ogni oggetto `Layer`.
+A6: Sì. Usa `PsdImage.getLayers()` per iterare i livelli e chiama `layer.getOpacity()` su ogni oggetto `Layer`.
 
-**Q: Il valore di opacità considera le maschere di livello?**  
-A: Il metodo `getImageOpacity()` restituisce l'opacità complessiva dell'immagine, che include l'effetto delle maschere applicate all'immagine composita.
+### Q7: Il valore di opacità considera le maschere di livello?
 
-**Q: È possibile modificare l'opacità dopo averla controllata?**  
-A: Assolutamente. Puoi impostare una nuova opacità con `image.setImageOpacity(newOpacity)` e poi salvare il file.
+A7: Il metodo `getImageOpacity()` restituisce l'opacità complessiva dell'immagine, che include l'effetto delle maschere applicate all'immagine composita.
+
+### Q8: È possibile modificare l'opacità dopo averla controllata?
+
+A8: Assolutamente. Puoi impostare una nuova opacità con `image.setImageOpacity(newOpacity)` e poi salvare il file.
 
 ---
 
@@ -160,15 +157,8 @@ A: Assolutamente. Puoi impostare una nuova opacità con `image.setImageOpacity(n
 **Testato con:** Aspose.PSD 24.12 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Come disegnare forme Java – Operazioni di base sull'immagine](/psd/java/basic-image-operations/)
 - [Ridimensionamento semplice con Aspose.PSD – Libreria di manipolazione immagini Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Ridimensiona immagine Java - Utilizzo dell'enumerazione Resize Type in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

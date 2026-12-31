@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนำเข้าภาพ PSD ไปยังเลเยอร์โดยใช้ Aspose.PSD Java
 
 ## บทนำ
@@ -150,10 +146,3 @@ A: คุณสามารถซื้อไลเซนส์ได้โด�
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบกับ:** Aspose.PSD for Java (รุ่นล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ PSD फ़ाइलों में डायगोनल वॉटरमार्क जोड़ें
 
 ## परिचय
@@ -151,13 +147,6 @@ Aspose.PSD एक Java लाइब्रेरी है जो Adobe Photoshop
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-04  
+**परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
+**लेखक:** Aspose  

@@ -85,10 +85,6 @@ url: /zh-hant/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 在 PSD 中建立自訂圖樣
 
 如果您需要在 Java 應用程式中 **為 Photoshop (PSD) 檔案加入圖樣覆蓋**，Aspose.PSD for Java 可讓此工作變得簡單。在本教學中，您將學會如何載入 PSD、編輯其圖樣覆蓋設定，並儲存結果——全部使用清晰、可直接投入生產的程式碼。完成後，您將了解圖樣覆蓋在品牌化、紋理建立與動態影像產生上的實用性。欲取得更多資訊，請造訪 [Aspose.PSD 網站](https://releases.aspose.com/psd/java/)。
@@ -284,10 +280,3 @@ A: 可以，請透過 [Aspose 臨時授權頁面](https://purchase.aspose.com/te
 - [圖樣覆蓋 PSD：使用 Aspose.PSD for Java 新增效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [在 Java 中套用顏色覆蓋並設定不透明度](/psd/java/image-editing/color-overlay-effect/)
 - [如何新增填色：使用 Java 為 PSD 檔案加入顏色填充圖層](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Stroke Layer with Solid Color in Aspose.PSD for .NET
 
 ## Introduction
@@ -136,10 +132,3 @@ A4: Yes, you can get a free trial from the [releases page](https://releases.aspo
 ### Q5: How can I get support for Aspose.PSD for .NET?
 
 A5: Visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) to seek assistance and connect with the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

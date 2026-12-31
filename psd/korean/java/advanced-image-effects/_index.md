@@ -67,10 +67,6 @@ url: /ko/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용하여 자바에서 그라디언트 채우기 만드는 방법
 
 ## 소개
@@ -205,11 +201,3 @@ A: Aspose.PSD는 PNG, JPEG, BMP, GIF, TIFF 등으로 내보내기를 지원하�
 - [Aspose.PSD를 사용한 Java로 그라디언트 채우기 PSD 만들기 – 그라디언트 채우기 레이어 추가](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Java를 사용한 PSD 파일에 색상 채우기 레이어 추가 방법](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Java를 사용한 PSD에 그림자 추가 – 고급 레이어 효과](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

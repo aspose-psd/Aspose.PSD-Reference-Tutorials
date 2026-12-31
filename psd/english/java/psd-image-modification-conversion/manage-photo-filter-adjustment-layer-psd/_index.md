@@ -8,10 +8,6 @@ date: 2026-03-28
 url: /java/psd-image-modification-conversion/manage-photo-filter-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Photo Filter Adjustment Layer in PSD - Java
 
 ## Introduction
@@ -157,10 +153,3 @@ Absolutely! You can get support through the Aspose support forum [here](https://
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

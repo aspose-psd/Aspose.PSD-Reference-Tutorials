@@ -78,10 +78,6 @@ url: /fr/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier la ressource soco java et changer la couleur unie
 
 ## Introduction
@@ -250,11 +246,3 @@ R : Le bloc `finally` avec `im.dispose()` garantit que toutes les ressources nat
 - [Ajouter une ressource IOPA aux fichiers PSD en utilisant Aspose PSD pour Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Prise en charge de la ressource Clbl dans les fichiers PSD avec Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Prise en charge de la ressource Infx dans les fichiers PSD avec Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /hu/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-ből bélyegkép kinyerése Java-ban
 
 ## Bevezetés
@@ -84,7 +80,6 @@ Töltse be a PSD fájlt a `PsdImage` osztállyal, keresse meg a `ThumbnailResour
 ## Csomagok importálása
 `Image` az alaposztály a képek betöltéséhez. `PsdImage` egy PSD dokumentumot képvisel. A `ThumbnailResource` és a `Thumbnail4Resource` a bélyegkép erőforrásokat jelölik. A `JpegOptions` a JPEG mentési beállításokat határozza meg.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## 1. lépés: PSD fájl betöltése
 Először hozzon létre egy `PsdImage` példányt, amely az Ön PSD fájljára mutat. A konstruktor csak a fejlécet és a szükséges erőforrásokat olvassa be, így a memóriahasználat minimális.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Cserélje le a `"Your_Document_Directory/"`-t arra a könyvtárra, ahol a PSD fájlja található, és a `"your_file.psd"`-t a PSD fájl nevére.
@@ -109,7 +101,6 @@ Cserélje le a `"Your_Document_Directory/"`-t arra a könyvtárra, ahol a PSD f�
 ## 2. lépés: képi erőforrások bejárása
 Az Aspose.PSD a bélyegképeket `ThumbnailResource` objektumokként tárolja a kép erőforrásgyűjteményében. Iteráljon végig a gyűjteményen, ellenőrizze az erőforrás típusát, és rögzítse az első található bélyegképet.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## 3. lépés: kinyert bélyegkép mentése
@@ -171,11 +161,3 @@ A: Igen, az Aspose.PSD személyes és kereskedelmi projektekben egyaránt haszn�
 - [Hogyan konvertáljon PSD-t raszteres képformátumokra az Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD mentése JPEG-ként és RGB szín támogatása az Aspose.PSD Java-val](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Kép átméretezése az Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

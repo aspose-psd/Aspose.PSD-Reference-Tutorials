@@ -52,10 +52,6 @@ url: /vi/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải PSD và trích xuất tài nguyên Nvrt từ lớp điều chỉnh invert bằng Java
 
 Khi bạn cần **cách tải PSD** một cách lập trình và làm việc với **invert adjustment layer**, hệ sinh thái Java—đặc biệt là thư viện Aspose.PSD—cung cấp cho bạn toàn quyền kiểm soát. Dù bạn đang xây dựng một trình chỉnh sửa đồ họa, tự động hoá quy trình thiết kế, hoặc trích xuất tài nguyên từ tài liệu Photoshop, việc thành thạo xử lý PSD là điều thiết yếu cho các quy trình xử lý ảnh hiện đại.
@@ -197,10 +193,3 @@ A: Bạn có thể đặt câu hỏi và nhận hỗ trợ trên diễn đàn As
 - [Thư viện xử lý ảnh Java: Lớp Invert sử dụng Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Thêm lớp điều chỉnh Level vào tệp PSD với Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Đọc các lớp PSD với Aspose.PSD for Java – Sử dụng Trình tải dữ liệu thô tùy chỉnh](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

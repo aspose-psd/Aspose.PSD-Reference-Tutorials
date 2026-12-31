@@ -12,10 +12,6 @@ url: /ja/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Curves Layer Java – PSD ファイルのカーブ調整レイヤーを調整
 
 ## はじめに
@@ -166,10 +162,3 @@ A: もちろんです。ロードと変更ロジックをファイルリスト�
 **最終更新日:** 2026-04-05  
 **テスト環境:** Aspose.PSD for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

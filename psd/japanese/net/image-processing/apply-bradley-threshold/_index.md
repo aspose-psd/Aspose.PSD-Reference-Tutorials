@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET で Bradley しきい値を適用する
 
 ## 導入
@@ -96,9 +92,3 @@ A1: はい、Bradley しきい値化は、さまざまな画像タイプに適�
 ### Q5: Aspose.PSD のライセンスはどこで購入できますか?
 
  A5: ライセンスを購入することができます[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /hu/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép fényerősségének beállítása az Aspose.PSD for Java-val
 
 ## Bevezetés
@@ -226,11 +222,3 @@ A: Természetesen. A fényerő beállítása után meghívhatja a `adjustContras
 - [Java képfeldolgozó könyvtár: Réteg invertálása az Aspose.PSD segítségével](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Kép konvertálása szürkeárnyalatosra az Aspose.PSD for Java használatával](/psd/java/advanced-techniques/grayscale-image/)
 - [Hogyan forgassuk el a képet egy adott szöggel az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

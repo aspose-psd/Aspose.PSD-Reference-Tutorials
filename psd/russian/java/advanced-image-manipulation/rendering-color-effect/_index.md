@@ -75,10 +75,6 @@ url: /ru/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать PNG с альфа-каналом и наложением из PSD в Java
 
 Если вам нужно **export PNG with alpha** при добавлении динамического цветового наложения, вы попали в нужное место. В этом руководстве мы пройдем полный процесс — от загрузки PSD‑файла, манипуляций с его слоями, до экспорта PNG с альфа‑прозрачностью — используя Aspose.PSD for Java. К концу вы получите надёжный, переиспользуемый шаблон для **Java image manipulation**, который можно внедрить в любой проект.
@@ -240,10 +236,3 @@ A: Маски учитываются, если включено `loadOptions.set
 - [Экспорт PSD в PNG с эффектами слоёв с использованием Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Применить цветовое наложение и установить непрозрачность в Java с Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Сохранить PSD как PNG и применить отбрасывающую тень рендеринга в Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

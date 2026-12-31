@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用混合模式
 
 ## 介绍
@@ -108,9 +104,3 @@ A4：当然可以！混合模式可以与其他 Aspose.PSD 功能结合使用，
 ### Q5：是否有一个针对 Aspose.PSD 支持的社区论坛？
 
  A5：是的，您可以在[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

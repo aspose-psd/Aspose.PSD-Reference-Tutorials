@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ hiệu ứng lớp phủ chuyển màu trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -139,9 +135,3 @@ Câu trả lời 2: Có, bạn có thể áp dụng nhiều hiệu ứng khác n
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ cho Aspose.PSD?
 
  A5: Tham quan[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) để hỗ trợ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

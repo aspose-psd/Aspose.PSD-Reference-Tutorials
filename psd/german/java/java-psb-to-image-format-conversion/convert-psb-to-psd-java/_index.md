@@ -9,10 +9,6 @@ url: /de/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSB zu PSD in Java konvertieren
 
 ## Einführung
@@ -90,25 +86,17 @@ Ja, Aspose.PSD für Java lässt sich nahtlos sowohl in Desktop‑ als auch in we
 ### Wo finde ich weitere Unterstützung oder Hilfe zu Aspose.PSD für Java?
 Für weitere Unterstützung besuchen Sie das [Aspose.PSD‑Forum](https://forum.aspose.com/c/psd/34).
 
-## Häufig gestellte Fragen
-**F: Was unterscheidet eine java image conversion library von generischen Bild‑APIs?**  
-A: Eine spezialisierte Bibliothek wie Aspose.PSD versteht Photoshop‑spezifische Strukturen (Ebenen, Kanäle, Masken) und kann diese während der Konvertierung erhalten, was generische APIs oft nicht können.
+### Was unterscheidet eine java image conversion library von generischen Bild‑APIs?
+Eine spezialisierte Bibliothek wie Aspose.PSD versteht Photoshop‑spezifische Strukturen (Ebenen, Kanäle, Masken) und kann diese während der Konvertierung erhalten, was generische APIs oft nicht können.
 
-**F: Gibt es ein Limit für die Größe von PSB‑Dateien, die ich konvertieren kann?**  
-A: Die Bibliothek unterstützt große PSB‑Dateien (bis zu 2 GB). Der Speicherverbrauch hängt von der JVM‑Heap‑Größe ab, daher sollten Sie bei sehr großen Dateien ausreichend Speicher zuweisen.
+### Gibt es ein Limit für die Größe von PSB‑Dateien, die ich konvertieren kann?
+Die Bibliothek unterstützt große PSB‑Dateien (bis zu 2 GB). Der Speicherverbrauch hängt von der JVM‑Heap‑Größe ab, daher sollten Sie bei sehr großen Dateien ausreichend Speicher zuweisen.
 
-**F: Wie gehe ich mit passwortgeschützten PSB‑Dateien um?**  
-A: Laden Sie die Datei mit `Image.load(path, new LoadOptions(password))`, um das erforderliche Passwort vor der Konvertierung bereitzustellen.
+### Wie gehe ich mit passwortgeschützten PSB‑Dateien um?
+Laden Sie die Datei mit `Image.load(path, new LoadOptions(password))`, um das erforderliche Passwort vor der Konvertierung bereitzustellen.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-03-02  
 **Getestet mit:** Aspose.PSD für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

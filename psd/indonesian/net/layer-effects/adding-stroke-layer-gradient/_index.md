@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Layer Stroke dengan Gradient di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -125,9 +121,3 @@ A1: Ya, Aspose.PSD untuk .NET kompatibel dengan berbagai kerangka .NET.
 ### Q5: Bagaimana cara membeli lisensi Aspose.PSD untuk .NET?
 
  A5: Anda dapat membeli lisensi[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

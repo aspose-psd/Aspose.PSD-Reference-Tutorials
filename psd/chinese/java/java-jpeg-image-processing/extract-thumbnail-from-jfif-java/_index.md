@@ -70,10 +70,6 @@ url: /zh/java/java-jpeg-image-processing/extract-thumbnail-from-jfif-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中从 JFIF 提取缩略图
 
 ## 介绍
@@ -202,10 +198,3 @@ if (exif != null) {
 - [Java JPEG 图像处理](/psd/java/java-jpeg-image-processing/)
 - [使用 Aspose.PSD for Java 调整图像大小 – 绘制形状与基本图像操作](/psd/java/basic-image-operations/)
 - [如何使用 Aspose.PSD 执行简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة طبقة تعديل – خلاط القنوات في PSD (Java)
 
 ## المقدمة
@@ -192,10 +188,3 @@ img1.save(psdPathAfterChangeCmyk);
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.PSD للغة Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

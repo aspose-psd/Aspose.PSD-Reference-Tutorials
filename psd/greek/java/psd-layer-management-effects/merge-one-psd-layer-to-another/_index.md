@@ -13,10 +13,6 @@ url: /el/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Συγχώνευση μιας στρώσης PSD με άλλη
 
 ## Εισαγωγή
@@ -145,10 +141,3 @@ im2.save(exportPath);
 **Τελευταία ενημέρωση:** 2026-04-03  
 **Δοκιμή με:** Aspose.PSD for Java (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 Aspose.PSD for .NET 中的字体缓存文件
 
 ## 介绍
@@ -99,9 +95,3 @@ A2：如果可能，建议删除字体缓存文件，以防止应用程序中出
 ### Q5: 我可以购买 Aspose.PSD for .NET 吗？
 
  A5：当然可以！访问[这里](https://purchase.aspose.com/buy)探索 Aspose.PSD for .NET 的购买选项。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

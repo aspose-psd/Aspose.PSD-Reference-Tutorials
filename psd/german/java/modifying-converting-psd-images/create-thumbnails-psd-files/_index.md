@@ -10,10 +10,6 @@ url: /de/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD‑Thumbnail in Java erstellen – Thumbnails aus PSD generieren
 
 ## Einführung
@@ -179,29 +175,20 @@ Nein, Aspose.PSD arbeitet unabhängig von Photoshop.
 ### Wo finde ich weitere Informationen zu Aspose.PSD?
 Schauen Sie in die [Aspose.PSD‑Dokumentation](https://reference.aspose.com/psd/java/) für weitere Details, Tutorials und Ressourcen.
 
-## Häufig gestellte Fragen
+### Wie extrahiere ich Thumbnails aus einem passwortgeschützten PSD?
+Laden Sie das PSD mit der entsprechenden Überladung von `Image.load`, die einen Passwort‑Parameter akzeptiert.
 
-**F: Wie extrahiere ich Thumbnails aus einem passwortgeschützten PSD?**  
-A: Laden Sie das PSD mit der entsprechenden Überladung von `Image.load`, die einen Passwort‑Parameter akzeptiert.
+### Kann ich Thumbnails im PNG‑Statt im BMP‑Format erzeugen?
+Absolut. Ändern Sie die Dateierweiterung in der `save`‑Methode, und Aspose.PSD übernimmt die Konvertierung.
 
-**F: Kann ich Thumbnails im PNG‑Statt im BMP‑Format erzeugen?**  
-A: Absolut. Ändern Sie die Dateierweiterung in der `save`‑Methode, und Aspose.PSD übernimmt die Konvertierung.
+### Gibt es eine Möglichkeit, mehrere PSD‑Dateien stapelweise zu verarbeiten?
+Verpacken Sie den Code in eine Schleife, die ein Verzeichnis mit PSD‑Dateien durchläuft, und verwenden Sie dieselbe Extraktionslogik für jede Datei.
 
-**F: Gibt es eine Möglichkeit, mehrere PSD‑Dateien stapelweise zu verarbeiten?**  
-A: Verpacken Sie den Code in eine Schleife, die ein Verzeichnis mit PSD‑Dateien durchläuft, und verwenden Sie dieselbe Extraktionslogik für jede Datei.
+### Welche Java‑Version wird benötigt?
+Aspose.PSD unterstützt Java 8 und höher. Die Verwendung des neuesten JDK wird für Leistung und Sicherheit empfohlen.
 
-**F: Welche Java‑Version wird benötigt?**  
-A: Aspose.PSD unterstützt Java 8 und höher. Die Verwendung des neuesten JDK wird für Leistung und Sicherheit empfohlen.
-
-**F: Handhabt die Bibliothek große PSD‑Dateien effizient?**  
-A: Ja, Aspose.PSD nutzt Lazy Loading und optimiertes Speicher‑Management, um große Dateien zu verarbeiten, ohne den Heap zu überlasten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### Handhabt die Bibliothek große PSD‑Dateien effizient?
+Ja, Aspose.PSD nutzt Lazy Loading und optimiertes Speicher‑Management, um große Dateien zu verarbeiten, ohne den Heap zu überlasten.
 
 ---
 

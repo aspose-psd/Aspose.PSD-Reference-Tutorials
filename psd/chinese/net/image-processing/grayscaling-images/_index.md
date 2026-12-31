@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for .NET 对图像进行灰度化
 
 ## 介绍
@@ -114,9 +110,3 @@ A1：是的，Aspose.PSD 支持各种图像格式，包括 PSD、BMP、PNG 和 J
 ### Q5：如何购买 Aspose.PSD for .NET 的许可证？
 
  A5：您可以从[购买页面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

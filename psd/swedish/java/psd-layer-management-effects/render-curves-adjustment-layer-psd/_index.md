@@ -13,10 +13,6 @@ url: /sv/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera kurvlagret Java – Justera kurvjusteringslagret i PSD-filer
 
 ## Introduktion
@@ -167,10 +163,3 @@ A: Absolut—paketera laddnings‑ och modifieringslogiken i en loop över din f
 **Senast uppdaterad:** 2026-04-05  
 **Testad med:** Aspose.PSD för Java 24.11 (senaste vid skrivande tidpunkt)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

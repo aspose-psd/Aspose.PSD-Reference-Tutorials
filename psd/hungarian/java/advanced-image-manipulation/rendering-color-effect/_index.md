@@ -75,10 +75,6 @@ url: /hu/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk PNG-t alfa csatornával és átfedéssel PSD-ből Java-ban
 
 Ha **PNG-t alfa csatornával** szeretne exportálni, miközben dinamikus színátfedést ad hozzá, jó helyen jár. Ebben az útmutatóban végigvezetjük a teljes folyamatot – a PSD fájl betöltésétől, a rétegek manipulálásán át, egészen a PNG alfa átlátszósággal történő exportálásáig – az Aspose.PSD for Java használatával. A végére egy stabil, újrahasználható mintát kap a **Java image manipulation**-hez, amelyet bármely projektbe beilleszthet.
@@ -232,20 +228,12 @@ Most már tudja, hogyan **exportáljon PNG‑t alfa csatornával**, miközben sz
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-04  
+**Tesztelve:** Aspose.PSD 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Exportálja a PSD‑t PNG‑re réteg‑effektusokkal az Aspose.PSD for Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Színátfedés alkalmazása és átlátszóság beállítása Java‑ban az Aspose.PSD‑vel](/psd/java/image-editing/color-overlay-effect/)
 - [PSD mentése PNG‑ként és rendereléses árnyék hatás alkalmazása az Aspose.PSD for Java‑val](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

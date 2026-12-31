@@ -44,7 +44,7 @@ schemas:
       You can also **save psd as image** in PNG, JPEG, or BMP formats directly. The
       new file `ChannelMixerAdjustmentLayerChanged.psd` now contains the
   - name: Process a Levels Adjustment Layer (Additional Example)
-    text: '#### Load the Levels Adjustment Layer PSD'
+    text: Load the Levels Adjustment Layer PSD
   type: HowTo
 - questions:
   - answer: Aspose.PSD is a Java API that lets developers load, manipulate, and save
@@ -74,10 +74,6 @@ title: 在 Java 中將 PSD 轉換為圖像 – 使用 Aspose.PSD 套用 Adjustme
 url: /zh-hant/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Java 中將 PSD 轉換為圖像 – 使用 Aspose.PSD 套用調整圖層
 
@@ -226,15 +222,8 @@ A: 當然可以——將載入、合併與儲存的邏輯包在迴圈中，對�
 **測試環境：** Aspose.PSD Java API (latest version)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PSD for Java 轉換 PSD 為點陣圖格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [在 PSD 檔案中呈現曝光調整圖層 - Java](/psd/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/)
 - [使用 Java 套用 PSD 檔案的圖層效果](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

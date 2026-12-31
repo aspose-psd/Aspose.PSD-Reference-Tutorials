@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/image-manipulation/supporting-obar-and-unfl-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora podpisů ObAr a UnFl v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -125,9 +121,3 @@ Gratuluji! Úspěšně jste implementovali podporu pro podpisy ObAr a UnFl v Asp
 ### Q5: Kde mohu zakoupit Aspose.PSD pro .NET?
 
  A5: Můžete si koupit Aspose.PSD[zde](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

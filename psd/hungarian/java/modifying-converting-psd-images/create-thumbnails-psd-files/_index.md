@@ -10,12 +10,6 @@ url: /hu/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD bélyegkép létrehozása Java‑ban – Bélyegképek generálása PSD‑ből
 
 ## Bevezetés
@@ -182,32 +176,23 @@ Nem, az Aspose.PSD önállóan működik a Photoshoptól.
 ### Hol találok további információkat az Aspose.PSD‑ről?
 Megtekintheted az [Aspose.PSD dokumentációt](https://reference.aspose.com/psd/java/) további részletek, útmutatók és erőforrásokért.
 
-## Gyakran Ismételt Kérdések
+### Hogyan nyerhetek ki bélyegképeket egy jelszóval védett PSD‑ből?
+Töltsd be a PSD‑t a `Image.load` megfelelő túlterhelésével, amely elfogad egy jelszó paramétert.
 
-**Q: Hogyan nyerhetek ki bélyegképeket egy jelszóval védett PSD‑ből?**  
-A: Töltsd be a PSD‑t a `Image.load` megfelelő túlterhelésével, amely elfogad egy jelszó paramétert.
+### Generálhatok bélyegképeket PNG‑ben BMP helyett?
+Természetesen. Módosítsd a fájl kiterjesztését a `save` metódusban, és az Aspose.PSD elvégzi a konverziót.
 
-**Q: Generálhatok bélyegképeket PNG‑ben BMP helyett?**  
-A: Természetesen. Módosítsd a fájl kiterjesztését a `save` metódusban, és az Aspose.PSD elvégzi a konverziót.
+### Van mód több PSD fájl kötegelt feldolgozására?
+Tedd a kódot egy ciklusba, amely egy PSD fájlokat tartalmazó könyvtáron iterál, és minden fájlra ugyanazt a kinyerési logikát használja.
 
-**Q: Van mód több PSD fájl kötegelt feldolgozására?**  
-A: Tedd a kódot egy ciklusba, amely egy PSD fájlokat tartalmazó könyvtáron iterál, és minden fájlra ugyanazt a kinyerési logikát használja.
+### Milyen Java verzió szükséges?
+Az Aspose.PSD támogatja a Java 8‑at és újabbakat. A legújabb JDK használata ajánlott a teljesítmény és a biztonság érdekében.
 
-**Q: Milyen Java verzió szükséges?**  
-A: Az Aspose.PSD támogatja a Java 8‑at és újabbakat. A legújabb JDK használata ajánlott a teljesítmény és a biztonság érdekében.
-
-**Q: Kezeli a könyvtár hatékonyan a nagy PSD fájlokat?**  
-A: Igen, az Aspose.PSD lusta betöltést és optimalizált memória kezelést alkalmaz, hogy nagy fájlokkal dolgozzon a heap memória kimerülése nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### Kezeli a könyvtár hatékonyan a nagy PSD fájlokat?
+Igen, az Aspose.PSD lusta betöltést és optimalizált memória kezelést alkalmaz, hogy nagy fájlokkal dolgozzon a heap memória kimerülése nélkül.
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-13  
+**Tesztelve:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**Szerző:** Aspose

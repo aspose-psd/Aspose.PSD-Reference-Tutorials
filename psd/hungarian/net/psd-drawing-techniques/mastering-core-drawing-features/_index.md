@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.PSD for .NET fő rajzfunkcióinak elsajátítása
 
 ## Bevezetés
@@ -116,9 +112,3 @@ Gratulálok! Elsajátította az Aspose.PSD for .NET alapvető rajzolási funkci�
 ### 5. kérdés: Hol kaphatok támogatást az Aspose.PSD for .NET számára?
 
  5. válasz: Látogassa meg a támogatási fórumot[itt](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

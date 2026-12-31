@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijnlaag met patroon toevoegen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -150,9 +146,3 @@ A4: Absoluut, Aspose.PSD voor .NET biedt robuuste ondersteuning voor batchverwer
 ### Vraag 5: Waar kan ik hulp zoeken of deelnemen aan communitydiscussies?
 
  A5: Bezoek de[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34) voor ondersteuning en gemeenschapsinteracties.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek vágása téglalap szerint az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -116,9 +112,3 @@ A2: Abszolút! A kívánt eredmény elérése érdekében egymás után több v�
 ### 5. kérdés: Hol találhatok további támogatást vagy segítséget?
 
  A5: Látogassa meg a[Aspose.PSD fórum](https://forum.aspose.com/c/psd/34)kapcsolatba lépni a közösséggel és támogatást kérni.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

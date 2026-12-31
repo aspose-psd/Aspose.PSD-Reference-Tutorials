@@ -7,10 +7,6 @@ weight: 14
 url: /ja/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して PSD ファイル内の Lspf リソースをサポートする
 
 ## 導入
@@ -188,9 +184,3 @@ PSD ファイル内の LspfResource は、合成、位置、透明度の保護�
 
 ### ファイルを保存した後、LspfResource に加えた変更を元に戻すことはできますか?  
 ファイルを保存すると、変更を直接元に戻すことはできません。ただし、必要に応じて元のファイルを再読み込みして変更を再度適用することはできます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

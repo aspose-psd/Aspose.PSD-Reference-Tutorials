@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác với tệp PSD
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Tìm hiểu cách cắt các tệp PSD một cách dễ dàng bằng Aspose.PSD 
 Khám phá nghệ thuật cắt tệp PSD trong .NET với Aspose.PSD, một bộ công cụ đa năng. Nâng cao trò chơi thao tác hình ảnh của bạn một cách dễ dàng.
 ### [Xuất hình ảnh trong môi trường đa luồng bằng Aspose.PSD cho .NET](./export-images-multi-thread/)
 Nâng cao khả năng xử lý ảnh .NET với Aspose.PSD: Xuất hình ảnh trong môi trường đa luồng. Tăng hiệu suất và hiệu quả một cách dễ dàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

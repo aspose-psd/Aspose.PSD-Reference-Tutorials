@@ -7,10 +7,6 @@ weight: 21
 url: /net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD File Manipulation
 
 ## Introduction
@@ -83,9 +79,3 @@ Learn how to crop PSD files effortlessly using Aspose.PSD for .NET. Follow our s
 Explore the art of PSD file cropping in .NET with Aspose.PSD, a versatile toolkit. Elevate your image manipulation game effortlessly.
 ### [Exporting Images in Multi-Threaded Environment with Aspose.PSD for .NET](./export-images-multi-thread/)
 Enhance .NET image processing with Aspose.PSD: Export images in a multi-threaded environment. Boost performance and efficiency effortlessly.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

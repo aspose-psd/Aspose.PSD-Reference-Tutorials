@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка изображения
 
 ## Введение
@@ -48,9 +44,3 @@ url: /ru/net/image-adjustment/
 Узнайте, как легко размыть изображения с помощью Aspose.PSD для .NET. Пошаговое руководство по беспрепятственному манипулированию изображениями в проектах C#.
 ### [Применение настройки цветового баланса в Aspose.PSD для .NET](./color-balance-adjustment/)
 Улучшайте цвета PSD-изображений без особых усилий с помощью функции регулировки цветового баланса Aspose.PSD for .NET. Следуйте нашему пошаговому руководству, чтобы получить потрясающие результаты.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

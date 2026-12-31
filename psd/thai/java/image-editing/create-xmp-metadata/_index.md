@@ -7,10 +7,6 @@ weight: 12
 url: /th/java/image-editing/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างข้อมูลเมตา XMP ด้วย Aspose.PSD สำหรับ Java
 
 ## การแนะนำ
@@ -161,9 +157,3 @@ A3: Aspose.PSD ได้รับการออกแบบมาเพื่�
 ### คำถามที่ 5: ฉันจะขอรับการสนับสนุนสำหรับการสอบถามที่เกี่ยวข้องกับ Aspose.PSD ได้ที่ไหน
 
  A5: สำหรับความช่วยเหลือหรือข้อสงสัยใดๆ โปรดไปที่[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

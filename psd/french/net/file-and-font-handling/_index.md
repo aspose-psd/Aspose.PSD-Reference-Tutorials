@@ -7,10 +7,6 @@ weight: 27
 url: /fr/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des fichiers et des polices
 
 ## Introduction
@@ -48,9 +44,3 @@ Améliorez votre flux de travail de développement .NET avec Aspose.PSD. Découv
 Explorez la gestion du cache de polices étape par étape dans Aspose.PSD pour .NET. Assurez un rendu précis avec cette puissante bibliothèque .NET. 
 ### [Suppression des fichiers de cache de polices dans Aspose.PSD pour .NET](./remove-font-cache-files/)
 Optimisez Aspose.PSD pour les performances .NET en supprimant les fichiers de cache de polices. Suivez notre guide étape par étape pour une exécution fluide.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

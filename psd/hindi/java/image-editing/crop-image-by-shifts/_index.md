@@ -61,10 +61,6 @@ url: /hi/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शिफ्ट्स के साथ Aspose.PSD द्वारा जावा में इमेज क्रॉप करें
 
 ## परिचय
@@ -181,8 +177,6 @@ rasterImage.crop(leftShift, rightShift, topShift, bottomShift);
 **परीक्षित संस्करण:** Aspose.PSD 24.11 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -193,9 +187,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java में आयत द्वारा इमेज क्रॉप करें](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Crop Image Java - Aspose.PSD for Java के साथ इमेज को विस्तारित और क्रॉप करें](/psd/java/image-editing/expand-and-crop-images/)
 - [Resize Image Java - Aspose.PSD for Java में Resize Type Enumeration का उपयोग](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

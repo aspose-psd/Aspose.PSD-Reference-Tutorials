@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A rétegállapot-effektusok elsajátítása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -88,9 +84,3 @@ Gratulálok! Sikeresen dolgozott az Aspose.PSD for .NET Layer State Effects funk
 ### 5. kérdés: Támogatásra van szüksége, vagy kérdései vannak?
 
  A5: Csatlakozz a[Aspose.PSD közösségi fórum](https://forum.aspose.com/c/psd/34) segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

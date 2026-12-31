@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi PNG'ye Dışa Aktarma ve Java'da Seviye Ayarlama Katmanını İşleme
 
 ## Giriş
@@ -178,10 +174,3 @@ C: Resmi referansa ([https://reference.aspose.com/psd/java/](https://reference.a
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

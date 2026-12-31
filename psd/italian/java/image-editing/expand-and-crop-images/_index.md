@@ -44,10 +44,6 @@ url: /it/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Libreria Java per l'editing di immagini: Ritagliare immagini Java con Aspose.PSD
 
 ## Introduzione
@@ -180,8 +176,6 @@ A5: Sì, puoi provare Aspose.PSD con una versione di prova gratuita. Scaricala [
 **Testato con:** Aspose.PSD for Java 24.12  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -191,8 +185,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Ridimensionamento semplice con Aspose.PSD – Libreria Java per la manipolazione di immagini](/psd/java/basic-image-operations/simple-resizing/)
 - [Come ruotare l'immagine di 270 gradi con Aspose.PSD per Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Come regolare il gamma nella elaborazione di immagini Java con Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

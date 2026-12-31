@@ -13,10 +13,6 @@ url: /ko/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 파일에서 노출 조정 레이어 렌더링 - Java
 
 ## 소개
@@ -161,26 +157,17 @@ Aspose.PSD for Java는 Java를 사용하여 프로그래밍 방식으로 PSD 파
 
 지원이 필요하면 [Aspose 지원 포럼](https://forum.aspose.com/c/psd/34)을 방문하여 질문을 하고 커뮤니티로부터 도움을 받을 수 있습니다.
 
-**추가 질문**
+### 여러 PSD 파일을 배치 처리할 수 있습니까?
+물론입니다. 로드, 편집 및 저장 로직을 파일 경로 목록을 반복하는 루프 안에 넣으십시오.
 
-**Q: 여러 PSD 파일을 배치 처리할 수 있습니까?**  
-A: 물론입니다. 로드, 편집 및 저장 로직을 파일 경로 목록을 반복하는 루프 안에 넣으십시오.
+### 새 노출 레이어를 추가할 때 라이브러리가 레이어 계층 구조를 유지합니까?
+예. 새 레이어는 기존 레이어 위에 추가되어 원래 계층 구조를 유지합니다.
 
-**Q: 새 노출 레이어를 추가할 때 라이브러리가 레이어 계층 구조를 유지합니까?**  
-A: 예. 새 레이어는 기존 레이어 위에 추가되어 원래 계층 구조를 유지합니다.
-
-**Q: PNG 외에 어떤 이미지 형식으로 내보낼 수 있습니까?**  
-A: Aspose.PSD는 해당 `*Options` 클래스를 통해 JPEG, BMP, TIFF 및 여러 다른 형식을 지원합니다.
+### PNG 외에 어떤 이미지 형식으로 내보낼 수 있습니까?
+Aspose.PSD는 해당 `*Options` 클래스를 통해 JPEG, BMP, TIFF 및 여러 다른 형식을 지원합니다.
 
 ---
 
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.PSD for Java 24.10  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

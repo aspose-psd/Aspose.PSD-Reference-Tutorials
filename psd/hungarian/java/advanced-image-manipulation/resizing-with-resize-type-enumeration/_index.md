@@ -88,10 +88,6 @@ url: /hu/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzünk képet Java-ban a Resize Type Enumeration használatával
 
 ## Bevezetés
@@ -199,16 +195,17 @@ A4: Igen, elérhető egy **free trial version** [free trial version](https://rel
 
 A5: Ideiglenes licenc megszerzéséhez látogasd meg a **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan konvertálhatok programozott módon egy PSD fájlt JPEG-re méretezés nélkül?
 
-**Q: Hogyan konvertálhatok programozott módon egy PSD fájlt JPEG-re méretezés nélkül?**  
-A: Töltsd be a PSD-t a `Image.load` segítségével, majd hívd a `image.save("output.jpg", new JpegOptions());` metódust.
+A6: Töltsd be a PSD-t a `Image.load` segítségével, majd hívd a `image.save("output.jpg", new JpegOptions());` metódust.
 
-**Q: Lehetséges megőrizni az eredeti DPI-t a méretezés során?**  
-A: Igen, a `Resolution` tulajdonságot beállíthatod az `Image` objektumon a mentés előtt.
+### Q7: Lehetséges megőrizni az eredeti DPI-t a méretezés során?
 
-**Q: Láncolhatok több méretezési műveletet?**  
-A: Bár többször is meghívhatod a `resize`-t, hatékonyabb egyszer kiszámolni a végső méreteket és egyszer átméretezni.
+A7: Igen, a `Resolution` tulajdonságot beállíthatod az `Image` objektumon a mentés előtt.
+
+### Q8: Láncolhatok több méretezési műveletet?
+
+A8: Bár többször is meghívhatod a `resize`-t, hatékonyabb egyszer kiszámolni a végső méreteket és egyszer átméretezni.
 
 ---
 
@@ -221,10 +218,3 @@ A: Bár többször is meghívhatod a `resize`-t, hatékonyabb egyszer kiszámoln
 - [Egyszerű átméretezés az Aspose.PSD-vel – Java képmódosító könyvtár](/psd/java/basic-image-operations/simple-resizing/)
 - [Magas minőségű képméretezés Bicubic Resamplerrel az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Hogyan konvertáljunk PSD-t PNG-re és méretezzünk arányosan az Aspose.PSD for Java-val](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

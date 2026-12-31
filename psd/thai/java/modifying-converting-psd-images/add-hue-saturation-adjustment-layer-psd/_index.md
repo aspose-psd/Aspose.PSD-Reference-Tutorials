@@ -9,12 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-hue-saturation-adjustment-laye
 weight: 14
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเลเยอร์ Hue Saturation ไปยัง PSD
 
 ## Introduction
@@ -166,17 +160,10 @@ A: Aspose.PSD offers a free trial, but a license is required for long‑term use
 
 อย่าลังเลที่จะสำรวจฟังก์ชันเพิ่มเติมของ Aspose.PSD โดยอ่าน [documentation](https://reference.aspose.com/psd/java/) หรือพิจารณาใช้ [temporary license](https://purchase.aspose.com/temporary-license/) เพื่อทดสอบพลังเต็มของไลบรารี
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-13  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ---

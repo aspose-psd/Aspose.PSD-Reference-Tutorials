@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中將 PSD 影像匯出為 GIF 格式
 
 ## 介紹
@@ -74,9 +70,3 @@ A1：是的，Aspose.PSD for .NET 支援將動畫 PSD 匯出為各種格式，�
 ### Q5：哪裡可以購買 Aspose.PSD for .NET？
 
  A5：要購買圖書館，請訪問[購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/image-manipulation/crop-image-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中以矩形裁切影像
 
 ## 介紹
@@ -116,9 +112,3 @@ A3：Aspose.PSD for .NET 設計用於處理各種尺寸的影像。但是，在�
 ### 問題 5：我可以在哪裡找到額外的支援或協助？
 
  A5：訪問[Aspose.PSD 論壇](https://forum.aspose.com/c/psd/34)與社區聯繫並尋求支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

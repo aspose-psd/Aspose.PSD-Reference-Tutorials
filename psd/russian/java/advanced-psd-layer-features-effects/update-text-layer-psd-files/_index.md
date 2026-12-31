@@ -71,10 +71,6 @@ url: /ru/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать текстовые слои PSD без Photoshop с помощью Aspose.PSD для Java
 
 ## Введение
@@ -213,11 +209,3 @@ psdImage.save(dataDir + "UpdateTextLayerInPSDFile_out.psd");
 - [aspose psd java: Корректировка ограничивающего прямоугольника текстового слоя в PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Отображение текста разными цветами в текстовом слое с помощью Aspose.PSD для Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Добавление текстового слоя во время выполнения в PSD‑файлах с помощью Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

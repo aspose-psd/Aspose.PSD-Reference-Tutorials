@@ -9,10 +9,6 @@ url: /th/java/optimizing-png-files/compress-png-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัดไฟล์ PNG ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -140,10 +136,3 @@ for (int i = 0; i <= 9; i++) {
 **อัปเดตล่าสุด:** 2026-03-15  
 **ทดสอบด้วย:** Aspose.PSD สำหรับ Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

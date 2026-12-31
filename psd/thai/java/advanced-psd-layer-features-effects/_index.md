@@ -13,10 +13,6 @@ url: /th/java/advanced-psd-layer-features-effects/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณลักษณะและเอฟเฟกต์ขั้นสูงของเลเยอร์ PSD
 
 ## บทนำ
@@ -150,10 +146,3 @@ Aspose.PSD for Java ถูกออกแบบให้มีฟังก์ช
 **อัปเดตล่าสุด:** 2026-05-04  
 **ทดสอบกับ:** Aspose.PSD for Java 24.12 (latest)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

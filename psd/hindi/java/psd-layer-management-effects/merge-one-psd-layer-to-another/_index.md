@@ -13,10 +13,6 @@ url: /hi/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – एक PSD लेयर को दूसरे में मिलाएँ
 
 ## परिचय
@@ -148,10 +144,3 @@ A: आप अस्थायी लाइसेंस [Aspose website](https://p
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.PSD for Java (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

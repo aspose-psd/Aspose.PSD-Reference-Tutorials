@@ -72,10 +72,6 @@ url: /id/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PSD dengan font dan paksa cache font – Aspose.PSD Java
 
 ## Pendahuluan
@@ -198,8 +194,6 @@ Anda kini telah mempelajari cara **menyimpan PSD dengan font** setelah memaksa c
 **Diuji dengan:** Aspose.PSD untuk Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-
-
 ```java
 String dataDir = "Your Document Directory";
 
@@ -223,11 +217,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Ganti Font yang Hilang dalam File PSD Menggunakan Aspose.PSD untuk Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Cara Menyimpan PSD sebagai PNG dan Mengganti Font yang Hilang di Java dengan Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Buat Gambar PSD dengan Aspose.PSD untuk Java – Kontrol Realokasi Cache](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

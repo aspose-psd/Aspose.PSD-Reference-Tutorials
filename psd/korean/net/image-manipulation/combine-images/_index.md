@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 이미지 결합
 
 ## 소개
@@ -113,9 +109,3 @@ A2: 예, Aspose.PSD는 개인 및 상업적 목적으로 모두 사용할 수 �
 ### Q5: Aspose.PSD에 대한 임시 라이선스를 얻을 수 있나요?
 
 A5: 예, 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

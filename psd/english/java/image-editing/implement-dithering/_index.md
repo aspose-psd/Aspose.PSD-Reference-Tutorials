@@ -42,10 +42,6 @@ url: /java/image-editing/implement-dithering/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Eliminate Color Banding Using Dithering in Aspose.PSD for Java
 
 If you're a Java developer looking to **enhance image quality**, Aspose.PSD offers a simple yet powerful way to eliminate color banding. In this tutorial we’ll walk through applying Floyd‑Steinberg dithering to raster images, which not only removes unwanted banding but also **enhances image quality** for Java applications. By the end you’ll have a ready‑to‑run code sample that produces smoother gradients and richer visual results.
@@ -157,17 +153,8 @@ By leveraging Aspose.PSD’s built‑in Floyd‑Steinberg dithering, you can **e
 **Tested With:** Aspose.PSD for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [High Quality Image Scaling with Bicubic Resampler in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [How to Adjust Contrast of an Image with Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

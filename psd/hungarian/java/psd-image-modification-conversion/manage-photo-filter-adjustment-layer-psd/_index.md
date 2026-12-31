@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD - Java Fotószűrő Módosító Réteg kezelése
 
 ## Bevezetés
@@ -159,10 +155,3 @@ Természetesen! Támogatást kaphatsz az Aspose támogatási fórumon [itt](http
 **Utolsó frissítés:** 2026-03-28  
 **Tesztelve:** Aspose.PSD for Java 24.11 (a legújabb 2026-ban)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

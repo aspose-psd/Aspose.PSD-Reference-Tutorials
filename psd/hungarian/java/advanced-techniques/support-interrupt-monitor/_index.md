@@ -59,10 +59,6 @@ url: /hu/java/advanced-techniques/support-interrupt-monitor/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként az Interrupt Monitor segítségével az Aspose.PSD for Java-ban
 
 ## Bevezetés
@@ -207,15 +203,8 @@ A: Teljesen; az Aspose.PSD megőrzi a beágyazott ICC profilokat, és automatiku
 **Tesztelve a következővel:** Aspose.PSD 23.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [PSD mentése PNG‑ként és Rendering Drop Shadow alkalmazása az Aspose.PSD for Java-ban](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [PSD exportálása PNG‑re és új reguláris réteg hozzáadása az Aspose.PSD for Java használatával](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Interrupt Monitor támogatása PSD fájlokban – Java](/psd/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Stricheffekten zu Ebenen in Aspose.PSD für .NET
 
 ## Einführung
@@ -115,9 +111,3 @@ A4: Ja, Sie können mehrere PSD-Dateien durchlaufen und den Stricheffekt mit ein
 ### F5: Kann ich die Testversion verwenden, bevor ich Aspose.PSD kaufe?
 
  A5: Natürlich! Schnapp dir die[Kostenlose Testversion](https://releases.aspose.com/) um die Funktionen von Aspose.PSD zu erkunden, bevor Sie einen Kauf tätigen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

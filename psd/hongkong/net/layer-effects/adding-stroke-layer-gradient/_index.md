@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中加入帶有漸變的描邊圖層
 
 ## 介紹
@@ -125,9 +121,3 @@ A1：是的，Aspose.PSD for .NET 與各種.NET 框架相容。
 ### Q5：如何購買 Aspose.PSD for .NET 的授權？
 
  A5：您可以購買許可證[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

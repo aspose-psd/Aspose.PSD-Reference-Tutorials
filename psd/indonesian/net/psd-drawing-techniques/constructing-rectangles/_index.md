@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membangun Persegi Panjang di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -100,9 +96,3 @@ A4: Menggunakan 32 Bpp memungkinkan representasi warna yang lebih kaya, memungki
 ### Q5: Apakah ada uji coba gratis yang tersedia untuk Aspose.PSD?
 
  A5: Ya, Anda dapat menjelajahi Aspose.PSD dengan uji coba gratis. Unduh itu[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

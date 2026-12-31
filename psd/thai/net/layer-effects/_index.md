@@ -7,10 +7,6 @@ weight: 29
 url: /th/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์เลเยอร์
 
 ## การแนะนำ
@@ -23,7 +19,7 @@ url: /th/net/layer-effects/
 
 ## [การเพิ่มเลเยอร์ Stroke ด้วยสีทึบ](./adding-stroke-layer-solid-color/)
 
-เจาะลึกการปรับแต่งภาพ .NET ในขณะที่คุณเรียนรู้การเพิ่มเลเยอร์เส้นโครงร่างด้วยสีทึบโดยใช้ Aspose.PSD](./aspose-psd/) ยกระดับเกมการออกแบบของคุณด้วยคำแนะนำทีละขั้นตอนนี้ เพื่อเพิ่มพูนทักษะของคุณในทุกจังหวะ ปลดปล่อยความเป็นไปได้ที่สร้างสรรค์เพียงปลายนิ้วสัมผัส
+เจาะลึกการปรับแต่งภาพ .NET ในขณะที่คุณเรียนรู้การเพิ่มเลเยอร์เส้นโครงร่างด้วยสีทึบโดยใช้ Aspose.PSD ยกระดับเกมการออกแบบของคุณด้วยคำแนะนำทีละขั้นตอนนี้ เพื่อเพิ่มพูนทักษะของคุณในทุกจังหวะ ปลดปล่อยความเป็นไปได้ที่สร้างสรรค์เพียงปลายนิ้วสัมผัส
 
 ## [การเพิ่มเลเยอร์ Stroke ด้วยการไล่ระดับสี](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ url: /th/net/layer-effects/
 เรียนรู้วิธีปรับความทึบของเอฟเฟกต์เงาใน Aspose.PSD สำหรับ .NET ด้วยบทช่วยสอนที่ครอบคลุมนี้
 ### [การทำงานกับโหมดผสมผสานใน Aspose.PSD สำหรับ .NET](./working-with-blend-modes/)
 สำรวจพลังของโหมดผสมผสานใน Aspose.PSD สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้โหมดผสมผสานต่างๆ พร้อมตัวอย่างทีละขั้นตอน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymuszanie pamięci podręcznej czcionek w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -101,9 +97,3 @@ O1: Tak, Aspose.PSD dla .NET obsługuje różne wersje plików PSD, zapewniając
 ### P5: Czy mogę kupić bezpośrednio Aspose.PSD dla .NET?
 
  O5: Tak, możesz kupić Aspose.PSD dla .NET poprzez[strona zakupu](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

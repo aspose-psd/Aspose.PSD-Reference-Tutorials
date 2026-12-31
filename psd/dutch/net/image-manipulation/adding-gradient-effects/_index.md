@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verloopeffecten toevoegen aan afbeeldingen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -154,9 +150,3 @@ A3: Ja, u kunt de mogelijkheden van Aspose.PSD voor .NET verkennen door de grati
 ### V5: Waar kan ik Aspose.PSD voor .NET kopen?
 
  A5: U kunt de bibliotheek kopen bij de[Aspose.PSD voor .NET-aankooppagina](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

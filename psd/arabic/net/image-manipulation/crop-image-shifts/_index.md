@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصور عن طريق التحولات في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -111,10 +107,3 @@ rasterImage.Save(destName, new JpegOptions());
 ### س5: هل يمكنني شراء Aspose.PSD لـ .NET مباشرةً من موقع الويب؟
 
  ج5: نعم، يمكنك شراء المكتبة بشكل آمن من[صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

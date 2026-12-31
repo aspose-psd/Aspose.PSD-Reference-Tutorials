@@ -84,10 +84,6 @@ url: /ja/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PSDライブラリを使用してベジエ曲線を描く方法
 
 ## はじめに
@@ -221,11 +217,3 @@ A: 包括的なガイドとコードサンプルについては、[Aspose.PSD fo
 - [Aspose.PSD for Java で画像サイズ変更 – シェイプ描画と基本画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java を使用して PSD に矩形を描画・保存](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD を使用した Java のストロークカラー変更方法](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

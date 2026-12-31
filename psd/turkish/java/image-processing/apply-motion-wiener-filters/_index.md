@@ -69,10 +69,6 @@ url: /tr/java/image-processing/apply-motion-wiener-filters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java kullanarak Motion Wiener Filtrelerini Uygulama
 
 ## Giriş
@@ -200,19 +196,11 @@ C: Aspose.PSD for Java JDK 8 ve üzeri sürümleri destekler.
 **S: Kütüphane ayarlama katmanlı PSD dosyalarını işleyebiliyor mu?**  
 C: Ayarlama katmanları yükleme sırasında rasterleştirilir, bu yüzden filtreler son piksel verisi üzerinde çalışır.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-17  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Convert PSD to GIF - Apply Gaussian and Wiener Filters for Color Images with Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [How to Convert PSD to GIF Using Aspose.PSD for Java – Lossy Compressor](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

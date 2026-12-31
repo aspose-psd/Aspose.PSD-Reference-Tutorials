@@ -65,10 +65,6 @@ url: /ko/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 크기 조정 및 Aspose.PSD를 사용한 PSD를 PNG로 변환하는 방법
 
 ## 소개
@@ -214,10 +210,3 @@ A: 자세한 API 문서는 [Aspose.PSD Java API reference](https://reference.asp
 - [Aspose.PSD를 사용한 간단한 리사이징 – Java 이미지 조작 라이브러리](/psd/java/basic-image-operations/simple-resizing/)
 - [Java 이미지 리사이즈 - Aspose.PSD for Java의 Resize Type 열거형 사용](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD for Java에서 Bicubic Resampler를 사용한 고품질 이미지 스케일링](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ url: /el/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση Διαφάνειας Εικόνας Java με Aspose.PSD
 
 ## Εισαγωγή
@@ -140,32 +136,23 @@ if (opacity == 0) {
 ### Ε5: Χρειάζομαι προσωρινή άδεια για δοκιμές;
 **Α5:** Αν δοκιμάζετε τη βιβλιοθήκη, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 
-## Συχνές Ερωτήσεις
+### Ε6: Μπορώ να ελέγξω τη διαφάνεια για ένα συγκεκριμένο στρώμα αντί για ολόκληρη την εικόνα;
+**Α6:** Ναι. Χρησιμοποιήστε `PsdImage.getLayers()` για να διατρέξετε τα στρώματα και καλέστε `layer.getOpacity()` σε κάθε αντικείμενο `Layer`.
 
-**Ε: Μπορώ να ελέγξω τη διαφάνεια για ένα συγκεκριμένο στρώμα αντί για ολόκληρη την εικόνα;**  
-Α: Ναι. Χρησιμοποιήστε `PsdImage.getLayers()` για να διατρέξετε τα στρώματα και καλέστε `layer.getOpacity()` σε κάθε αντικείμενο `Layer`.
+### Ε7: Η τιμή διαφάνειας λαμβάνει υπόψη τις μάσκες στρωμάτων;
+**Α7:** Η μέθοδος `getImageOpacity()` επιστρέφει τη συνολική διαφάνεια της εικόνας, η οποία περιλαμβάνει την επίδραση των μάσκων που εφαρμόζονται στην σύνθετη εικόνα.
 
-**Ε: Η τιμή διαφάνειας λαμβάνει υπόψη τις μάσκες στρωμάτων;**  
-Α: Η μέθοδος `getImageOpacity()` επιστρέφει τη συνολική διαφάνεια της εικόνας, η οποία περιλαμβάνει την επίδραση των μάσκων που εφαρμόζονται στην σύνθετη εικόνα.
-
-**Ε: Υπάρχει τρόπος να τροποποιήσω τη διαφάνεια μετά τον έλεγχο;**  
-Α: Απόλυτα. Μπορείτε να ορίσετε νέα διαφάνεια με `image.setImageOpacity(newOpacity)` και στη συνέχεια να αποθηκεύσετε το αρχείο.
+### Ε8: Υπάρχει τρόπος να τροποποιήσω τη διαφάνεια μετά τον έλεγχο;
+**Α8:** Απόλυτα. Μπορείτε να ορίσετε νέα διαφάνεια με `image.setImageOpacity(newOpacity)` και στη συνέχεια να αποθηκεύσετε το αρχείο.
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-06-18  
+**Δοκιμή με:** Aspose.PSD 24.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Σχεδιάσετε Σχήματα Java – Βασικές Λειτουργίες Εικόνας](/psd/java/basic-image-operations/)
 - [Απλή Αλλαγή Μεγέθους με Aspose.PSD – Βιβλιοθήκη Επεξεργασίας Εικόνας Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Αλλαγή Μεγέθους Εικόνας Java - Χρήση της Καταμέτρησης Resize Type Enumeration στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

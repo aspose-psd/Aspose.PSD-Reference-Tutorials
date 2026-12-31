@@ -9,10 +9,6 @@ url: /th/java/optimizing-png-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัดไฟล์ PNG ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -110,13 +106,6 @@ weight: 20
 **Q: ฉันต้องมีลิขสิทธิ์เพื่อใช้ Aspose.PSD ในการผลิตหรือไม่?**  
 **A:** ใช่, จำเป็นต้องมีลิขสิทธิ์ Aspose.PSD ที่ถูกต้องสำหรับการใช้งานเชิงพาณิชย์ มีรุ่นทดลองฟรีสำหรับการประเมิน
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.PSD 2026.1 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-15  
+**ทดสอบด้วย:** Aspose.PSD 2026.1 for Java  
+**ผู้เขียน:** Aspose  

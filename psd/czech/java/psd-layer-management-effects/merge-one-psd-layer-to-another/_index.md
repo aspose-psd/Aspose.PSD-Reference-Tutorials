@@ -13,10 +13,6 @@ url: /cs/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Sloučit jednu vrstvu PSD s jinou
 
 ## Úvod
@@ -145,10 +141,3 @@ Postupným sledováním těchto kroků jste se naučili, jak **sloučit vrstvy P
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.PSD for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

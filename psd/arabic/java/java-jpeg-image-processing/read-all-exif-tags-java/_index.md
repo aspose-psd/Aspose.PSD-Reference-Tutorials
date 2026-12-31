@@ -7,10 +7,6 @@ weight: 17
 url: /ar/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة جميع علامات EXIF في جافا
 
 ## مقدمة
@@ -71,9 +67,3 @@ Aspose.PSD for Java هي مكتبة Java تُستخدم لمعالجة ملفا�
  قم بزيارة منتدى Aspose.PSD[هنا](https://forum.aspose.com/c/psd/34) لأية استفسارات الدعم.
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PSD لـ Java؟
  نعم، يمكنك شراء ترخيص[هنا](https://purchase.aspose.com/buy) أو الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

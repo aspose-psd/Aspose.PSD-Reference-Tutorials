@@ -10,10 +10,6 @@ url: /tr/java/optimizing-png-files/compress-png-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java kullanarak PNG dosyalarını sıkıştırma
 
 ## Giriş
@@ -141,10 +137,3 @@ C: Ayrıntılı API referansları ve ek örnekler [Aspose.PSD referansında](htt
 **Son Güncelleme:** 2026-03-15  
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

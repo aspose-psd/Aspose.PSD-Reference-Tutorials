@@ -12,10 +12,6 @@ url: /zh/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过扁平化图层减小 PSD 文件大小 – Aspose.PSD Java
 
 ## 介绍
@@ -158,9 +154,3 @@ img.save(exportPath);
 **最后更新：** 2026-04-03  
 **测试环境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

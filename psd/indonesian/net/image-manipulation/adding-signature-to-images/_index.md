@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tanda Tangan ke Gambar dengan Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -109,9 +105,3 @@ A3: Anda dapat menerapkan blok coba-tangkap untuk menangani pengecualian dengan 
 ### Q5: Dapatkah saya mencoba Aspose.PSD sebelum membeli?
 
  A5: Tentu saja, tersedia uji coba gratis[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

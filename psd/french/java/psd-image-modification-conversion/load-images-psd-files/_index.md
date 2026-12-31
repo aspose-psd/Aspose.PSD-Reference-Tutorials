@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir JPEG en PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -175,26 +171,17 @@ Vous pouvez charger diverses images raster (comme JPEG, PNG) dans des couches PS
 
 Vous pouvez trouver une documentation complète [ici](https://reference.aspose.com/psd/java/).
 
-**Questions supplémentaires**
+### Puis‑je ajouter plus d’un JPEG comme couches séparées ?
+Absolument. Répétez simplement les étapes de chargement et d’ajout de couche pour chaque image.
 
-**Q : Puis‑je ajouter plus d’un JPEG comme couches séparées ?**  
-R : Absolument. Répétez simplement les étapes de chargement et d’ajout de couche pour chaque image.
+### La bibliothèque préserve‑t‑elle les métadonnées JPEG lors de la conversion ?
+Les données EXIF de base sont conservées, mais les métadonnées spécifiques à Photoshop peuvent nécessiter une gestion manuelle.
 
-**Q : La bibliothèque préserve‑t‑elle les métadonnées JPEG lors de la conversion ?**  
-R : Les données EXIF de base sont conservées, mais les métadonnées spécifiques à Photoshop peuvent nécessiter une gestion manuelle.
-
-**Q : Existe‑t‑il un moyen de définir l’opacité de la couche par programme ?**  
-R : Oui, après avoir créé le `Layer` vous pouvez ajuster `layer.setOpacity(float opacity)` où `opacity` est compris entre 0‑1.
+### Existe‑t‑il un moyen de définir l’opacité de la couche par programme ?
+Oui, après avoir créé le `Layer` vous pouvez ajuster `layer.setOpacity(float opacity)` où `opacity` est compris entre 0‑1.
 
 ---
 
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.PSD 24.11 pour Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen einer Strichebene mit Muster in Aspose.PSD für .NET
 
 ## Einführung
@@ -150,9 +146,3 @@ A4: Absolut, Aspose.PSD für .NET bietet robuste Unterstützung für die Stapelv
 ### F5: Wo kann ich Hilfe suchen oder an den Community-Diskussionen teilnehmen?
 
  A5: Besuchen Sie die[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) für Support und Community-Interaktionen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

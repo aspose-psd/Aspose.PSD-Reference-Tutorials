@@ -38,10 +38,6 @@ url: /pl/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować prostokąt w PSD przy użyciu Aspose.PSD dla Javy
 
 ## Wprowadzenie
@@ -215,18 +211,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak rysować kształty w Javie – Podstawowe operacje na obrazach](/psd/java/basic-image-operations/)
 - [Proste skalowanie z Aspose.PSD – Biblioteka do manipulacji obrazami w Javie](/psd/java/basic-image-operations/simple-resizing/)
 - [Przycinanie obrazu prostokątem w Aspose.PSD dla Javy](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

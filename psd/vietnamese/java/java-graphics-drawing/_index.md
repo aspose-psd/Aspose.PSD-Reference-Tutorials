@@ -49,10 +49,6 @@ url: /vi/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ cung
 
 ## Giới thiệu
@@ -183,11 +179,3 @@ A: Bật tính năng ghi log của thư viện (`Logger.setLevel(Level.DEBUG)`) 
 - [Vẽ và Lưu Hình Chữ Nhật trong PSD bằng Aspose.PSD cho Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Cách Thay Đổi Màu Viền trong Java Sử Dụng Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Cách Tạo Hiệu Ứng Gradient Hình Tròn trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

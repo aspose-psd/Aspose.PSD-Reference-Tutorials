@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildjustering
 
 ## Introduktion
@@ -48,9 +44,3 @@ Utforska kraften i Aspose.PSD för .NET med vår steg-för-steg-guide för imple
 Lär dig hur du oskarpa bilder utan ansträngning med Aspose.PSD för .NET. En steg-för-steg-guide för sömlös bildmanipulation i dina C#-projekt.
 ### [Tillämpa färgbalansjustering i Aspose.PSD för .NET](./color-balance-adjustment/)
 Förbättra PSD-bildfärger utan ansträngning med Aspose.PSD för .NET:s funktion för färgbalansjustering. Följ vår steg-för-steg-guide för fantastiska resultat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren einer PSD-Ebenengruppe in ein Bild mit Java
 
 ## Einführung
@@ -125,9 +121,3 @@ Ja, Sie können die Ebenen ändern, beispielsweise Transformationen oder Effekte
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.PSD für Java erhalten?
  Eine vorläufige Lizenz erhalten Sie bei der[Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/). Dadurch können Sie die volle Funktionalität der Bibliothek testen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/image-effects/add-effect-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में रनटाइम पर प्रभाव जोड़ना
 
 ## परिचय
@@ -102,9 +98,3 @@ A3: Aspose.PSD प्रभावों की एक विस्तृत श�
 ### प्रश्न 5: मैं अतिरिक्त सहायता और सामुदायिक चर्चा कहां पा सकता हूं?
 
  A5: पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34) समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

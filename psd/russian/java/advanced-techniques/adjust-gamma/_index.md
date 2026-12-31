@@ -64,10 +64,6 @@ url: /ru/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить гамму в обработке изображений Java с Aspose.PSD
 
 ## Введение
@@ -156,18 +152,11 @@ A: Начните с умеренной гаммы (около 2.0) и про�
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Руководство по обработке изображений Java — Регулировка яркости изображения с Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Как конвертировать PSD в TIFF и скорректировать контраст с Aspose.PSD for Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Конвертировать PSD в изображение в Java — Применить корректирующие слои с Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

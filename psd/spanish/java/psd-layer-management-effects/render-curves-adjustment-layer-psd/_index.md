@@ -15,10 +15,6 @@ url: /es/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar capa de curvas Java – Ajustar capa de ajuste de curvas en archivos PSD
 
 ## Introducción
@@ -169,10 +165,3 @@ R: Absolutamente—encierra la lógica de carga y modificación en un bucle sobr
 **Última actualización:** 2026-04-05  
 **Probado con:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

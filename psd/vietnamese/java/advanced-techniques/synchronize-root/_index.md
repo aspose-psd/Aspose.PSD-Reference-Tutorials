@@ -35,10 +35,6 @@ url: /vi/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Luồng An Toàn Java – Đồng Bộ Hóa Gốc với Aspose.PSD
 
 ## Giới thiệu
@@ -158,19 +154,12 @@ A5: Để nhận giấy phép tạm thời, hãy truy cập [here](https://purch
 
 ---
 
-**Last Updated:** Cập nhật lần cuối: 2026-06-08  
-**Tested With:** Kiểm tra với: Aspose.PSD for Java (bản phát hành mới nhất)  
-**Author:** Tác giả: Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** Cập nhật lần cuối: 2026-06-08  
+**Kiểm tra với:** Kiểm tra với: Aspose.PSD for Java (bản phát hành mới nhất)  
+**Tác giả:** Tác giả: Aspose
 
 ## Hướng dẫn liên quan
 
 - [Loading Images from Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

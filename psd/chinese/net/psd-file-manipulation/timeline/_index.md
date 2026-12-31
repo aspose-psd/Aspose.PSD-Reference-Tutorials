@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中使用时间线
 
 ## 介绍
@@ -114,9 +110,3 @@ A2：Timeline 类是专门针对 PSD 图片设计的，GIF 操作可以参考 As
 ### Q5: 使用 Aspose.PSD for .NET 的主要好处是什么？
 
 A5：Aspose.PSD for .NET 提供高级图像处理功能、PSD 文件处理和高性能渲染。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

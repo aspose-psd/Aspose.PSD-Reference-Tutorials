@@ -73,10 +73,6 @@ url: /th/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับความสว่างของภาพด้วย Aspose.PSD for Java
 
 ## บทนำ
@@ -224,10 +220,3 @@ A: แน่นอน หลังจากปรับความสว่า�
 - [ไลบรารีการประมวลผลภาพ Java: กลับด้านเลเยอร์ด้วย Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [แปลงภาพเป็นระดับสีเทาโดยใช้ Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [วิธีหมุนภาพด้วยมุมเฉพาะโดยใช้ Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

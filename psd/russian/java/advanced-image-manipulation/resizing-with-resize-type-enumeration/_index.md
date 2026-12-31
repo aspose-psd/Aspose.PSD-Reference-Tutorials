@@ -88,10 +88,6 @@ url: /ru/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер изображения Java с использованием Resize Type Enumeration
 
 ## Введение
@@ -223,10 +219,3 @@ A: Хотя вы можете вызывать `resize` несколько ра�
 - [Простое изменение размера с Aspose.PSD – библиотека Java для обработки изображений](/psd/java/basic-image-operations/simple-resizing/)
 - [Масштабирование изображения высокого качества с Bicubic Resampler в Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Как конвертировать PSD в PNG и пропорционально изменить размер с Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

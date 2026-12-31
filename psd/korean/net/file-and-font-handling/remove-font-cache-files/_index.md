@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 글꼴 캐시 파일 제거
 
 ## 소개
@@ -99,9 +95,3 @@ Console.WriteLine("RemoveFontCacheFile executed successfully");
 ### Q5: .NET용 Aspose.PSD를 구입할 수 있나요?
 
  A5: 물론이죠! 방문하다[여기](https://purchase.aspose.com/buy) .NET용 Aspose.PSD 구매 옵션을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

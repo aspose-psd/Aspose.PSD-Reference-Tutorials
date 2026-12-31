@@ -46,10 +46,6 @@ url: /ko/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 TIFF로 변환하고 Aspose.PSD for Java로 대비 조정하는 방법
 
 ## 소개
@@ -183,10 +179,3 @@ A5: 네, [here](https://purchase.aspose.com/buy)에서 Aspose.PSD를 구매할 �
 - [Java 이미지 처리 튜토리얼 - Aspose.PSD for Java로 이미지 밝기 조정](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD와 함께 Java 이미지 처리에서 감마 조정하는 방법](/psd/java/advanced-techniques/adjust-gamma/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 형식으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

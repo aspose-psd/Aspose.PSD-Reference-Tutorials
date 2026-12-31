@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Curves Katmanı Java – PSD Dosyalarında Eğriler Ayar Katmanını Düzenle
 
 ## Giriş
@@ -168,10 +164,3 @@ A: Kesinlikle—yükleme ve değişiklik mantığını dosya listeniz üzerinde 
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen Sürüm:** Aspose.PSD for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

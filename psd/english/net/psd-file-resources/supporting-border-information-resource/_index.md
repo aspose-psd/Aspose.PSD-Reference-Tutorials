@@ -7,10 +7,6 @@ weight: 11
 url: /net/psd-file-resources/supporting-border-information-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporting Border Information Resource in Aspose.PSD for .NET
 
 ## Introduction
@@ -95,10 +91,3 @@ A4: Visit the [Aspose.PSD support forum](https://forum.aspose.com/c/psd/34) for 
 ### Q5: Are temporary licenses available?
 
 A5: Yes, you can obtain temporary licenses [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

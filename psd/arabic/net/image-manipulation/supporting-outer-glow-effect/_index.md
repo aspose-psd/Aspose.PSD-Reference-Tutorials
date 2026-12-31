@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم تأثير التوهج الخارجي في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -120,9 +116,3 @@ Console.WriteLine("SupportOfOuterGlowEffect executed successfully");
 ### س5: هل يمكنني شراء Aspose.PSD لـ .NET؟
 
  ج5: نعم، استكشف خيارات الترخيص وقم بالشراء[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

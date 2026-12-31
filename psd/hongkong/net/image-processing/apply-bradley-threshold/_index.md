@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中應用 Bradley 閾值
 
 ## 介紹
@@ -96,9 +92,3 @@ A3：是的，您可以探索 Aspose.PSD for .NET 的免費試用版[這裡](htt
 ### Q5: 哪裡可以購買 Aspose.PSD 的授權？
 
  A5：您可以購買許可證[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

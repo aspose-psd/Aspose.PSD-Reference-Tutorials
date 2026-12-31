@@ -80,10 +80,6 @@ url: /th/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มลายเส้นให้กับเลเยอร์ใน Java
 
 ## บทนำ
@@ -128,7 +124,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## วิธีเพิ่มลายเส้นให้กับเลเยอร์ใน Java?
 
@@ -138,8 +133,6 @@ import java.util.UUID;
 การโหลดเอกสารทำให้คุณเข้าถึงโครงสร้างเลเยอร์และคอลเลกชันเอฟเฟกต์ของมัน  
 `PsdLoadOptions` กำหนดวิธีการอ่าน PSD, ส่วน `PsdImage` แทนไฟล์ที่โหลดในหน่วยความจำ.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -147,15 +140,12 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 ```
-```
 
 โดยการโหลดไฟล์ PSD คุณสามารถเข้าถึงและจัดการเลเยอร์และเอฟเฟกต์ของมันได้แล้ว.
 
 ### ขั้นตอนที่ 2: เตรียมข้อมูลลายใหม่
 สร้าง `PatternResource` ที่เก็บบิตแมพที่คุณต้องการทำเป็นลายเส้นขอบ `PatternResource` เป็นทรัพยากรระดับโลกของ PSD ที่เก็บลายบิตแมพที่ทำซ้ำ `Rectangle` กำหนดขอบเขตของลาย, และ `UUID` ให้ตัวระบุที่ไม่ซ้ำกัน.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -167,15 +157,12 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 ข้อมูลลายนี้จะถูกใช้เพื่อสร้างเอฟเฟกต์เส้นขอบใหม่.
 
 ### ขั้นตอนที่ 3: เข้าถึงเอฟเฟกต์เส้นขอบ
 ระบุเลเยอร์รูปทรงที่มีเส้นขอบอยู่แล้ว, จากนั้นดึงออบเจ็กต์ `StrokeEffect` ของมัน `StrokeEffect` แสดงถึงเอฟเฟกต์เส้นขอบที่ใช้กับเลเยอร์รูปทรง.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -184,7 +171,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 นี่ทำให้แน่ใจว่าคุณกำลังทำงานกับเลเยอร์และเอฟเฟกต์ที่ถูกต้อง.
 
@@ -192,19 +178,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ตอนนี้อัปเดตคุณสมบัติของเส้นขอบให้อ้างอิงถึงทรัพยากรลายใหม่.
 
 #### อัปเดตคุณสมบัติของเอฟเฟกต์เส้นขอบ
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### อัปเดตทรัพยากรลาย
 `PattResource` เป็นทรัพยากรระดับโลกของ PSD ที่เก็บข้อมูลลาย.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -218,20 +199,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 โค้ดเหล่านี้แทนที่ลายเดิมด้วยลายที่คุณกำหนด.
 
 ### ขั้นตอนที่ 5: ใช้ลายใหม่
 `PatternFillSettings` เก็บการตั้งค่าการเติมสำหรับเอฟเฟกต์เส้นขอบแบบลาย. ทำการบันทึกการเปลี่ยนแปลงลงในเลเยอร์และเขียน PSD ที่อัปเดตกลับไปยังดิสก์.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 นี่ทำให้แน่ใจว่าลายใหม่ถูกนำไปใช้ถูกต้องและไฟล์ถูกบันทึกพร้อมการเปลี่ยนแปลง.
@@ -239,8 +216,6 @@ im.save(exportPath);
 ### ขั้นตอนที่ 6: ตรวจสอบการเปลี่ยนแปลง
 โหลดไฟล์ใหม่และตรวจสอบเส้นขอบเพื่อยืนยันว่าลายปรากฏตามที่คาดหวัง.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -267,7 +242,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 ขั้นตอนนี้ตรวจสอบว่าข้อมูลลายได้ถูกนำไปใช้กับเอฟเฟกต์เส้นขอบอย่างถูกต้อง.
@@ -308,10 +282,3 @@ A: คุณต้องมี JDK ติดตั้งและ IDE สำห�
 - [เรนเดอร์เลเยอร์เติมลายในไฟล์ PSD](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Pattern Overlay PSD: เพิ่มเอฟเฟกต์ด้วย Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [วิธีเปลี่ยนสีเส้นขอบใน Java ด้วย Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

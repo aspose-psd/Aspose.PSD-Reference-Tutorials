@@ -49,10 +49,6 @@ url: /hi/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.PSD के साथ EXIF थंबनेल जोड़ें
 
 ## परिचय
@@ -160,20 +156,12 @@ A: Aspose.PSD 160 × 120 पिक्सेल तक के थंबन�
 **Q: क्या कई छवियों को बैच‑प्रोसेस करने का कोई तरीका है?**  
 A: हां, आप प्रोग्रामेटिक रूप से किसी डायरेक्टरी में फ़ाइलों पर लूप करके प्रत्येक इमेज पर समान थंबनेल‑एम्बेडिंग लॉजिक लागू कर सकते हैं।
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-28  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Java में JPEG इमेज अभिविन्यास ऑटो‑करेक्ट करें](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में XMP मेटाडेटा बनाएं](/psd/java/image-editing/create-xmp-metadata/)
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शेप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

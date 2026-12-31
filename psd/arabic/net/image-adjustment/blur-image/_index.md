@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طمس صورة في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -103,9 +99,3 @@ rasterImage.Save(destName, new GifOptions());
 ### س5: أين يمكنني طلب المساعدة أو التواصل مع مجتمع Aspose.PSD؟
 
  ج5: إذا كانت لديك أية استفسارات أو مناقشات، توجه إلى[منتدى Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

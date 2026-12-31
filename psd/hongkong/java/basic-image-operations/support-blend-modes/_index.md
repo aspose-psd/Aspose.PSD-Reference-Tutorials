@@ -57,10 +57,6 @@ url: /zh-hant/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖層不透明度並支援混合模式於 Aspose.PSD for Java
 
 在本教學中，您將了解 **如何設定圖層不透明度**，同時使用 Aspose.PSD for Java 操作混合模式。無論是要打造吸睛的合成圖，或只是調整圖層的透明度，掌握 `set layer opacity` 功能即可微調 PSD 檔案中的每個視覺元素。我們將示範如何載入 PSD 檔案、套用不透明度，並將結果匯出為 PNG——全部以清晰、可直接投入生產的程式碼呈現。
@@ -183,15 +179,8 @@ A: 當然可以！Aspose.PSD for Java 提供彈性，讓您依需求自訂混合
 **測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Export PSD to PNG & Add a New Regular Layer using Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Set Fill Opacity for PSD Layers with Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Apply Layer Effects in PSD Files using Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

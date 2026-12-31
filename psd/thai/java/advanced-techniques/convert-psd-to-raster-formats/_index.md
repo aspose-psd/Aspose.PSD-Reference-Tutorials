@@ -13,10 +13,6 @@ url: /th/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงไฟล์ PSD เป็นรูปแบบภาพเรสเตอร์ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -167,10 +163,3 @@ A5: เยี่ยมชม [Aspose.PSD forum](https://forum.aspose.com/c/psd/3
 **อัปเดตล่าสุด:** 2026-05-04  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

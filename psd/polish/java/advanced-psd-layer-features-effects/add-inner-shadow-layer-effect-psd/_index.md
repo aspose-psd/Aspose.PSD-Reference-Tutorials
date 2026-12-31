@@ -71,10 +71,6 @@ url: /pl/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać efekt warstwy wewnętrznego cienia PSD w Javie
 
 ## Wprowadzenie
@@ -211,19 +207,12 @@ You’ve now seen how to **add inner shadow PSD** and **apply PSD layer effect**
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-06-23  
+**Testowano z:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 
 - [Zapisz PSD jako PNG i zastosuj renderujący cień padający w Aspose.PSD dla Javy](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Dodaj efekty nakładania wzoru w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Jak zastosować efekty gradientu w Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

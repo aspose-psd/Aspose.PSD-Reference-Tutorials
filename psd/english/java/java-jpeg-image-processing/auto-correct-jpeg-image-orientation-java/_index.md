@@ -47,10 +47,6 @@ url: /java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto correct JPEG image orientation in Java
 
 ## Introduction
@@ -171,11 +167,3 @@ In conclusion, using Aspose.PSD for Java provides a powerful solution for automa
 - [Java JPEG Image Processing](/psd/java/java-jpeg-image-processing/)
 - [Convert PSD to JPEG & Rotate 270° with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [How to Rotate Image on a Specific Angle with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

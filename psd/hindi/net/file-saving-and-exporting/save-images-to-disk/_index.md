@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/file-saving-and-exporting/save-images-to-disk/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD के साथ डिस्क पर छवियाँ सहेजना
 
 ## परिचय
@@ -96,9 +92,3 @@ A1: हां, Aspose.PSD विभिन्न प्रकार के छव
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD कहां से खरीद सकता हूं?
 
  A5: आप .NET के लिए Aspose.PSD खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

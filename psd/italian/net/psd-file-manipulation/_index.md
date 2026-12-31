@@ -7,10 +7,6 @@ weight: 21
 url: /it/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione di file PSD
 
 ## Introduzione
@@ -83,9 +79,3 @@ Scopri come ritagliare i file PSD senza sforzo utilizzando Aspose.PSD per .NET. 
 Esplora l'arte del ritaglio di file PSD in .NET con Aspose.PSD, un toolkit versatile. Migliora il tuo gioco di manipolazione delle immagini senza sforzo.
 ### [Esportazione di immagini in ambiente multi-thread con Aspose.PSD per .NET](./export-images-multi-thread/)
 Migliora l'elaborazione delle immagini .NET con Aspose.PSD: esporta immagini in un ambiente multi-thread. Aumenta le prestazioni e l'efficienza senza sforzo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

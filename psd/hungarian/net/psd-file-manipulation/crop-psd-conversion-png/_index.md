@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD-fájlok körbevágása PNG-re konvertáláskor az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -83,9 +79,3 @@ A2: Abszolút! Megtekintheti az ingyenes próbaverziót[itt](https://releases.as
 ### 5. kérdés: Vannak-e példák vagy oktatóanyagok a dokumentációban?
 
  V5: Igen, átfogó dokumentációt és példákat találhat[itt](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

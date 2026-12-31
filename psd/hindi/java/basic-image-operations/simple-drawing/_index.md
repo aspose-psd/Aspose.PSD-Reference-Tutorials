@@ -38,10 +38,6 @@ url: /hi/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD में आयत कैसे बनाएं Aspose.PSD for Java के साथ
 
 ## परिचय
@@ -185,19 +181,17 @@ A4: आप लाइसेंस [Aspose.PSD Purchase Page](https://purchase.asp
 **Q5: क्या Aspose.PSD for Java के लिए अस्थायी लाइसेंस उपलब्ध हैं?**  
 A5: हाँ, आप अस्थायी लाइसेंस [यहाँ](https://purchase.aspose.com/temporary-license/) से प्राप्त कर सकते हैं।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
+**Q6: क्या मैं आयत के अलावा अन्य आकार भी बना सकता हूँ?**  
+A6: हाँ, `Graphics` क्लास `drawPath` मेथड के माध्यम से दीर्घवृत्त, रेखाएँ और कस्टम पाथ ड्रॉ करने का भी समर्थन करता है।
 
-**Q: क्या मैं आयत के अलावा अन्य आकार भी बना सकता हूँ?**  
-A: हाँ, `Graphics` क्लास `drawPath` मेथड के माध्यम से दीर्घवृत्त, रेखाएँ और कस्टम पाथ ड्रॉ करने का भी समर्थन करता है।
+**Q7: क्या Aspose.PSD ड्रॉ किए गए आकारों में पारदर्शिता का समर्थन करता है?**  
+A7: बिल्कुल; आप `SolidBrush` को ARGB रंग के साथ उपयोग करके अल्फा पारदर्शिता शामिल कर सकते हैं, जिससे अर्ध‑पारदर्शी ओवरले सक्षम होते हैं।
 
-**Q: क्या Aspose.PSD ड्रॉ किए गए आकारों में पारदर्शिता का समर्थन करता है?**  
-A: बिल्कुल; आप `SolidBrush` को ARGB रंग के साथ उपयोग करके अल्फा पारदर्शिता शामिल कर सकते हैं, जिससे अर्ध‑पारदर्शी ओवरले सक्षम होते हैं।
+**Q8: क्या लेयर की अपारदर्शिता (opacity) को संपादित करना संभव है?**  
+A8: हाँ, प्रत्येक `Layer` ऑब्जेक्ट में `setOpacity` मेथड है जो 0 से 255 तक का मान लेता है, जिससे लेयर की पारदर्शिता पर सूक्ष्म नियंत्रण मिलता है।
 
-**Q: क्या लेयर की अपारदर्शिता (opacity) को संपादित करना संभव है?**  
-A: हाँ, प्रत्येक `Layer` ऑब्जेक्ट में `setOpacity` मेथड है जो 0 से 255 तक का मान लेता है, जिससे लेयर की पारदर्शिता पर सूक्ष्म नियंत्रण मिलता है।
-
-**Q: नया बनाने के बजाय मौजूदा PSD फ़ाइल को कैसे लोड करें?**  
-A: लेयर्स को संशोधित करने से पहले `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` का उपयोग करें। लोड की गई इमेज सभी मूल लेयर्स और मास्क को बरकरार रखती है।
+**Q9: नया बनाने के बजाय मौजूदा PSD फ़ाइल को कैसे लोड करें?**  
+A9: लेयर्स को संशोधित करने से पहले `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` का उपयोग करें। लोड की गई इमेज सभी मूल लेयर्स और मास्क को बरकरार रखती है।
 
 ## निष्कर्ष
 
@@ -209,18 +203,11 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में आकार कैसे बनाएं – बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – Java इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java में आयत द्वारा इमेज क्रॉप करें](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

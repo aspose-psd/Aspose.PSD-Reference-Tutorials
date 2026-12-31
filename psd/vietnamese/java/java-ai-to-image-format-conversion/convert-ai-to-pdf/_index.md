@@ -63,10 +63,6 @@ url: /vi/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi AI sang PDF trong Java
 
 ## Giới thiệu
@@ -173,8 +169,6 @@ A: PDF chứa một hình ảnh đã render; việc trích xuất văn bản yê
 **Q: Làm sao xử lý các tệp AI được bảo vệ bằng mật khẩu?**  
 A: Aspose.PSD hiện không mở được các tệp AI được mã hóa; cần giải mã trước khi xử lý.
 
-## Câu hỏi thường gặp
-
 **Q: Tôi có cần giấy phép cho các dự án thương mại không?**  
 A: Có, cần giấy phép Aspose.PSD trả phí cho việc sử dụng trong môi trường sản xuất; có bản dùng thử miễn phí để đánh giá.
 
@@ -195,20 +189,12 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-22  
+**Kiểm tra với:** Aspose.PSD for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Java Image Conversion – Chuyển đổi tệp AI sang nhiều định dạng](/psd/java/java-ai-to-image-format-conversion/)
 - [Convert Illustrator to PNG in Java – Hướng dẫn Aspose.PSD](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [Save PSD as PDF in Java – Chuyển đổi PSB sang PDF bằng Aspose.PSD](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

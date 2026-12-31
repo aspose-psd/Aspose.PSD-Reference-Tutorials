@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování efektu vrženého stínu v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -118,9 +114,3 @@ A2: Rozhodně! Neváhejte a upravte kód tak, aby vyhovoval vašim specifickým 
 ### Otázka 5: Jak mohu získat podporu nebo vyhledat pomoc s Aspose.PSD pro .NET?
 
  A5: Navštivte fórum Aspose.PSD[zde](https://forum.aspose.com/c/psd/34) zapojit se do komunity a vyhledat odbornou radu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

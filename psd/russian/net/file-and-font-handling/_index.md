@@ -7,10 +7,6 @@ weight: 27
 url: /ru/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка файлов и шрифтов
 
 ## Введение
@@ -48,9 +44,3 @@ url: /ru/net/file-and-font-handling/
 Изучите пошаговое управление кэшем шрифтов в Aspose.PSD для .NET. Обеспечьте точный рендеринг с помощью этой мощной библиотеки .NET. 
 ### [Удаление файлов кэша шрифтов в Aspose.PSD для .NET](./remove-font-cache-files/)
 Оптимизируйте Aspose.PSD для производительности .NET, удалив файлы кэша шрифтов. Следуйте нашему пошаговому руководству для безупречного выполнения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

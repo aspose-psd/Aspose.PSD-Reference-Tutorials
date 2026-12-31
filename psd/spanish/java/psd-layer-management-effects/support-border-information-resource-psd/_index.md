@@ -7,10 +7,6 @@ weight: 23
 url: /es/java/psd-layer-management-effects/support-border-information-resource-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recurso de información de bordes de soporte en PSD - Java
 
 ## Introducción
@@ -142,9 +138,3 @@ Aspose.PSD está optimizado para el rendimiento, pero el manejo de archivos PSD 
 ### ¿Dónde puedo encontrar más información y soporte?
 
 La documentación de Aspose.PSD para Java es un excelente recurso para obtener detalles detallados sobre la API y sus capacidades. También puede visitar los foros de Aspose para obtener ayuda e interactuar con otros desarrolladores. 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

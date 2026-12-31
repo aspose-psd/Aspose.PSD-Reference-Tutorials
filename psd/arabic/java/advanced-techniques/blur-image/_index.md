@@ -70,10 +70,6 @@ url: /ar/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمويه صورة جافا باستخدام Aspose.PSD – إضافة تأثير التمويه
 
 ## مقدمة
@@ -200,20 +196,12 @@ rasterImage.save(destName, new GifOptions());
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-01  
+**تم الاختبار مع:** Aspose.PSD for Java 24.11  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 
 - [تحويل PSD إلى GIF - تطبيق مرشحات Gaussian و Wiener للصور الملونة باستخدام Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [مرشح خطوة بخطوة - تطبيق مرشحات Motion Wiener باستخدام Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [كيفية تطبيق تأثيرات التدرج في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stödjer svartvit resurs i Aspose.PSD för .NET
 
 ## Introduktion
@@ -95,9 +91,3 @@ A2: Absolut! Aspose.PSD låter dig stapla flera justeringslager, vilket möjligg
 ### F5: Finns det några exempelbilder tillgängliga för att testa svartvita justeringar?
 
 S5: Ja, du kan hitta exempelbilder i Aspose.PSD-dokumentationen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

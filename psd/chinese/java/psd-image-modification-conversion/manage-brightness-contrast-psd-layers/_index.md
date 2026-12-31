@@ -8,10 +8,6 @@ url: /zh/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 调整亮度 PSD Java – 管理亮度和对比度
 
 ## 介绍
@@ -156,10 +152,3 @@ im.save(psdPathAfterChange);
 **最后更新：** 2026-03-28  
 **测试环境：** Aspose.PSD for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

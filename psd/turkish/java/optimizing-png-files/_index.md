@@ -10,15 +10,6 @@ url: /tr/java/optimizing-png-files/
 weight: 20
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG Dosyalarını Aspose.PSD for Java ile Nasıl Sıkıştırılır
 
 ## Giriş
@@ -118,10 +109,3 @@ C: Evet, ticari dağıtımlar için geçerli bir Aspose.PSD lisansı gereklidir.
 **Son Güncelleme:** 2026-03-15  
 **Test Edilen Versiyon:** Aspose.PSD 2026.1 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

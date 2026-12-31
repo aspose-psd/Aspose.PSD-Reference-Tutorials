@@ -31,10 +31,6 @@ url: /es/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar la transparencia de imágenes Java con Aspose.PSD
 
 ## Introducción
@@ -140,16 +136,14 @@ R4: Únase a la comunidad de Aspose.PSD en el [support forum](https://forum.aspo
 ### P5: ¿Necesito una licencia temporal para pruebas?
 R5: Si está probando la biblioteca, puede obtener una licencia temporal [here](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes
+### P6: ¿Puedo comprobar la transparencia de una capa específica en lugar de toda la imagen?
+R6: Sí. Use `PsdImage.getLayers()` para iterar las capas y llame a `layer.getOpacity()` en cada objeto `Layer`.
 
-**P: ¿Puedo comprobar la transparencia de una capa específica en lugar de toda la imagen?**  
-R: Sí. Use `PsdImage.getLayers()` para iterar las capas y llame a `layer.getOpacity()` en cada objeto `Layer`.
+### P7: ¿El valor de opacidad considera las máscaras de capa?
+R7: El método `getImageOpacity()` devuelve la opacidad general de la imagen, que incluye el efecto de las máscaras aplicadas a la imagen compuesta.
 
-**P: ¿El valor de opacidad considera las máscaras de capa?**  
-R: El método `getImageOpacity()` devuelve la opacidad general de la imagen, que incluye el efecto de las máscaras aplicadas a la imagen compuesta.
-
-**P: ¿Hay una forma de modificar la opacidad después de comprobarla?**  
-R: Por supuesto. Puede establecer una nueva opacidad con `image.setImageOpacity(newOpacity)` y luego guardar el archivo.
+### P8: ¿Hay una forma de modificar la opacidad después de comprobarla?
+R8: Por supuesto. Puede establecer una nueva opacidad con `image.setImageOpacity(newOpacity)` y luego guardar el archivo.
 
 ---
 
@@ -157,15 +151,8 @@ R: Por supuesto. Puede establecer una nueva opacidad con `image.setImageOpacity(
 **Probado con:** Aspose.PSD 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo dibujar formas Java – Operaciones básicas de imagen](/psd/java/basic-image-operations/)
 - [Redimensionamiento simple con Aspose.PSD – Biblioteca de manipulación de imágenes Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Redimensionar imagen Java - Usando la enumeración Resize Type en Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

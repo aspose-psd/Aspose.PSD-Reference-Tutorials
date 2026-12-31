@@ -72,10 +72,6 @@ url: /hu/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a PSD szövegrétegeket Photoshop nélkül az Aspose.PSD for Java használatával
 
 ## Bevezetés
@@ -218,11 +214,3 @@ A: Kérdéseket tehetsz fel és támogatást kérhetsz az **[Aspose fórumon](ht
 - [aspose psd java: Szövegréteg határoló dobozának beállítása PSD-ben](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Szöveg renderelése különböző színekkel a szövegrétegben az Aspose.PSD for Java használatával](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Szövegréteg hozzáadása futásidőben PSD fájlokhoz Java használatával](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

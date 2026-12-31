@@ -9,10 +9,6 @@ url: /ar/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط السطوع في PSD Java – إدارة السطوع والتباين
 
 ## مقدمة
@@ -160,10 +156,3 @@ im.save(psdPathAfterChange);
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

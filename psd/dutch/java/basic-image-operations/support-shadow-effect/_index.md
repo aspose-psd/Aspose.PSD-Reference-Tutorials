@@ -56,10 +56,6 @@ url: /nl/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verander schaduwkleur Java met Aspose.PSD voor Java
 
 ## Inleiding
@@ -202,15 +198,8 @@ A: Word lid van het community‑forum [hier](https://forum.aspose.com/c/psd/34) 
 **Getest met:** Aspose.PSD voor Java 24.10  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Tutorials
 
 - [Java-afbeeldingsmanipulatie - Effecten toevoegen tijdens runtime met Aspose.PSD voor Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [PSD opslaan als PNG en Rendering Drop Shadow toepassen in Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Afbeelding vervagen Java met Aspose.PSD – Voeg vervaag‑effect toe](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

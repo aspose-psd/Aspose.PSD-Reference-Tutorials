@@ -16,10 +16,6 @@ url: /hu/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD exportálása PNG-re és rétegek egyesítése az Aspose.PSD for Java segítségével
 
 ## Bevezetés
@@ -128,10 +124,3 @@ A: Igen – hozd létre a `TiffOptions` példányt, majd hívd meg a `psdImage.s
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.PSD for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

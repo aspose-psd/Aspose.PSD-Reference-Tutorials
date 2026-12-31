@@ -10,10 +10,6 @@ url: /hi/java/optimizing-png-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java के साथ PNG फ़ाइलों को संपीड़ित कैसे करें
 
 ## Introduction
@@ -115,10 +111,3 @@ A: हाँ, व्यावसायिक डिप्लॉयमेंट �
 **अंतिम अपडेट:** 2026-03-15  
 **परीक्षण किया गया:** Aspose.PSD 2026.1 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /ar/java/advanced-techniques/convert-psd-to-raster-formats/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PSD إلى صيغ الصور النقطية باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -169,10 +165,3 @@ image.save(destName + ".jp2", jpeg2000Options);
 **آخر تحديث:** 2026-05-04  
 **تم الاختبار مع:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

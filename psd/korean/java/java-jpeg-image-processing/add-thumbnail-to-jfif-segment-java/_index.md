@@ -71,10 +71,6 @@ url: /ko/java/java-jpeg-image-processing/add-thumbnail-to-jfif-segment-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JFIF 세그먼트에 썸네일 추가하는 방법
 
 ## 소개
@@ -205,11 +201,3 @@ A: 지원이 필요하면 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34)�
 - [Aspose PSD for Java를 사용하여 PSD 파일에 IOPA 리소스 추가](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [이미지에 서명 추가 – Aspose.PSD for Java로 캔버스에 이미지 그리기](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Aspose.PSD for Java로 특정 각도에서 이미지 회전하는 방법](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

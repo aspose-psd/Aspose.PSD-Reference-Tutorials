@@ -11,10 +11,6 @@ url: /pl/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie warstw GIF do TIFF – Samouczek - Aspose.PSD for Java
 
 ## Wprowadzenie
@@ -119,26 +115,17 @@ Yes, you can obtain a temporary license [here](https://purchase.aspose.com/tempo
 ### Jak mogę być na bieżąco z dokumentacją Aspose.PSD?
 Refer to the documentation [here](https://reference.aspose.com/psd/java/) for the latest updates and guides.
 
-**Dodatkowe Pytania i Odpowiedzi**
+### Czy ta metoda działa bezpośrednio z animowanymi plikami GIF?
+The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.
 
-**Q: Czy ta metoda działa bezpośrednio z animowanymi plikami GIF?**  
-A: The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.
+### Czy mogę zmienić typ kompresji TIFF?
+Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.
 
-**Q: Czy mogę zmienić typ kompresji TIFF?**  
-A: Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.
-
-**Q: Jak obsługiwać profile kolorów podczas konwersji?**  
-A: Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.
+### Jak obsługiwać profile kolorów podczas konwersji?
+Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.
 
 ---
 
 **Ostatnia aktualizacja:** 2026-03-21  
 **Testowano z:** Aspose.PSD for Java 23.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

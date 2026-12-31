@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/image-manipulation/adding-gradient-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradiens effektusok hozzáadása a képekhez az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -154,9 +150,3 @@ Ha gradiens effektusokat ad hozzá a képekhez az Aspose.PSD for .NET segítség
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD-t .NET-hez?
 
  V5: Megvásárolhatja a könyvtárat a[Aspose.PSD .NET vásárlási oldalhoz](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/export-psd-layers-raster-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกชั้น PSD เป็น PNG ด้วย Java
 
 ## คำแนะนำ
@@ -123,15 +119,8 @@ Aspose.PSD for Java เป็นไลบรารีที่ทรงพลั
 ### ฉันสามารถซื้อไลเซนส์สำหรับ Aspose.PSD ได้จากที่ไหน?
 คุณสามารถซื้อไลเซนส์สำหรับ Aspose.PSD ได้ง่าย ๆ จากหน้า purchase ของพวกเขา [here](https://purchase.aspose.com/buy)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose

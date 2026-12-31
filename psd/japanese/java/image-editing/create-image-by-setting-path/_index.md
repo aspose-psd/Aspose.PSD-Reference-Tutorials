@@ -35,10 +35,6 @@ url: /ja/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSDでパスを設定して PSD 画像を Java で作成
 
 ## はじめに
@@ -142,8 +138,6 @@ image.save();
 ## 一時ファイルまたは永続ファイルの Source プロパティを設定するには？
 `Source` プロパティは、出力ファイルが一時的な作業領域か最終的な成果物かを Aspose.PSD に伝えます。`isTemporary` フラグに `false` を渡すことで、指定した場所にファイルが永続的に書き込まれ、他のプロセスからすぐに利用できるようになります。
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 手順 4: Source プロパティを設定
 PsdOptions インスタンスの source プロパティを定義し、出力ファイルとそれが一時的かどうかを指定します。
 
@@ -151,12 +145,8 @@ PsdOptions インスタンスの source プロパティを定義し、出力フ�
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## 特定のサイズで PSD 画像を作成するには？
 `Image.create` は、指定したサイズで新しい空白キャンバスを生成し、`PsdOptions` で設定されたオプションを適用します。このメソッドは `Image` オブジェクトを返し、キャンバスが準備できたらさらに操作したり、レイヤーを追加したり、直接ディスクに保存したりできます。
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## 手順 5: 画像を作成
 `Image` のインスタンスを作成し、`PsdOptions` オブジェクトと画像サイズを渡して Create メソッドを呼び出します。
@@ -165,12 +155,8 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## 生成した PSD ファイルをディスクに保存するには？
 `Image` インスタンスの `save` メソッドを呼び出すと、先に定義したパスに画像データが書き込まれます。このメソッドは圧縮設定を考慮し、ファイルを正しくクローズして、すぐに使用または配布できる状態にします。
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 手順 6: 画像を保存
 作成した画像を保存します。
@@ -210,15 +196,8 @@ A: テスト目的の一時ライセンスは [here](https://purchase.aspose.com
 **テスト環境:** Aspose.PSD 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PSD for Java でストリームを使用して画像を作成](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD を使用したシンプルリサイズ – Java 画像操作ライブラリ](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD で画像の透明性を検証（Java）](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

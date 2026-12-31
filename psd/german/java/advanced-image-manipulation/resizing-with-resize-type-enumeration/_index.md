@@ -88,10 +88,6 @@ url: /de/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bild in Java mit Resize Type Enumeration skaliert
 
 ## Einführung
@@ -199,16 +195,17 @@ A4: Ja, Sie können eine **free trial version** [free trial version](https://rel
 
 A5: Um eine temporäre Lizenz zu erhalten, besuchen Sie die **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Häufig gestellte Fragen
+### Q6: Wie konvertiere ich programmgesteuert eine PSD‑Datei in JPEG, ohne sie zu skalieren?
 
-**Q: Wie konvertiere ich programmgesteuert eine PSD‑Datei in JPEG, ohne sie zu skalieren?**  
-A: Laden Sie die PSD mit `Image.load` und rufen Sie dann `image.save("output.jpg", new JpegOptions());` auf.
+A6: Laden Sie die PSD mit `Image.load` und rufen Sie dann `image.save("output.jpg", new JpegOptions());` auf.
 
-**Q: Ist es möglich, die ursprüngliche DPI beim Skalieren beizubehalten?**  
-A: Ja, Sie können die `Resolution`‑Eigenschaft des `Image`‑Objekts vor dem Speichern setzen.
+### Q7: Ist es möglich, die ursprüngliche DPI beim Skalieren beizubehalten?
 
-**Q: Kann ich mehrere Resize‑Operationen hintereinander ausführen?**  
-A: Obwohl Sie `resize` mehrfach aufrufen können, ist es effizienter, die endgültigen Abmessungen zu berechnen und einmal zu skalieren.
+A7: Ja, Sie können die `Resolution`‑Eigenschaft des `Image`‑Objekts vor dem Speichern setzen.
+
+### Q8: Kann ich mehrere Resize‑Operationen hintereinander ausführen?
+
+A8: Obwohl Sie `resize` mehrfach aufrufen können, ist es effizienter, die endgültigen Abmessungen zu berechnen und einmal zu skalieren.
 
 ---
 
@@ -221,10 +218,3 @@ A: Obwohl Sie `resize` mehrfach aufrufen können, ist es effizienter, die endgü
 - [Einfaches Skalieren mit Aspose.PSD – Java Bildbearbeitungsbibliothek](/psd/java/basic-image-operations/simple-resizing/)
 - [Hochqualitative Bildskalierung mit Bicubic Resampler in Aspose.PSD für Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Wie man PSD in PNG konvertiert und proportional mit Aspose.PSD für Java skaliert](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

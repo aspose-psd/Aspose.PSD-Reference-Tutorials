@@ -10,10 +10,6 @@ url: /fr/java/psd-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PSD en TIFF avec Aspose.PSD pour Java
 
 ## Introduction
@@ -64,13 +60,6 @@ Explorez la puissance d'Aspose.PSD pour Java pour l'exportation d'images dans un
 ### [Convertir les calques d'image GIF en TIFF avec Aspose.PSD pour Java](./gif-image-layers-to-tiff/)
 Convertissez sans effort les calques d'image GIF au format TIFF en Java avec Aspose.PSD. Suivez notre guide pas à pas pour une intégration fluide.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Foire aux questions
 
 **Q : Comment convertir PSD en TIFF avec Aspose.PSD pour Java ?**  
@@ -90,8 +79,8 @@ R : La page « Exporter des images dans un environnement multithread » co
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-18  
+**Testé avec :** Aspose.PSD for Java 24.12  
+**Auteur :** Aspose  
 
 ---

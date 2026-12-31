@@ -14,10 +14,6 @@ url: /vi/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD sang PNG và Render Lớp Điều Chỉnh Mức Độ trong Java
 
 ## Giới thiệu
@@ -178,10 +174,3 @@ Bằng cách nắm vững quy trình **export PSD to PNG** và học **cách đi
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.PSD 24.11 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

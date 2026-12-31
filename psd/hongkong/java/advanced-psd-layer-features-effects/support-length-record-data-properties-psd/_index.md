@@ -72,10 +72,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/support-length-record-dat
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 修改 PSD 向量形狀
 
 ## 簡介
@@ -212,11 +208,3 @@ A: `LengthRecord` 與 `PathOperations` 類別自 Aspose.PSD 20.10 起即已提
 - [將 PSD 轉換為 PNG 並建立向量遮罩 Java – PSD 檔案中的 Vmsk 資源](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [使用 Aspose.PSD for Java 轉換 PSD 為 PNG 並支援圖層遮罩](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [新增圖層支援 PSD 檔案](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

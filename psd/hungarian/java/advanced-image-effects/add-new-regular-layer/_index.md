@@ -78,10 +78,6 @@ url: /hu/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PSD-t PNG-re, és adjunk hozzá egy réteget az Aspose.PSD for Java segítségével
 
 Ebben a **Aspose.PSD tutorial**‑ban megtanulja, **hogyan konvertáljunk PSD-t PNG-re**, miközben **új szabályos réteget adunk hozzá** ugyanahhoz a fájlhoz, mindezt egy **Aspose ideiglenes licenc** használatával. Akár webes bélyegképeket készít, akár eszközöket készít elő egy tervezési folyamat számára, vagy **PSD képmódosítással** kísérletezik, ez az útmutató minden lépésen végigvezet – a forrásfájl betöltésétől az frissített PSD és egy PNG másolat mentéséig – így azonnal elkezdhet dolgozni a PSD rétegekkel.
@@ -210,8 +206,6 @@ A: Látogassa meg az ideiglenes licenc oldalt: [Aspose temporary license page](h
 **Q: Vannak közösségi fórumok az Aspose.PSD támogatásához?**  
 A: Igen, csatlakozzon a beszélgetésekhez az Aspose PSD közösségi fórumon: [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## További gyakran ismételt kérdések
-
 **Q: A PSD PNG‑re konvertálása megőrzi az átlátszóságot?**  
 A: Igen, a PNG export megőrzi a látható rétegek átlátszóságát, és megfelelő esetben alfa csatornával ellátott teljesen összerakott képet hoz létre.
 
@@ -235,10 +229,3 @@ Most már tudja, **hogyan konvertáljunk PSD-t PNG-re**, miközben **új szabál
 - [PSD exportálása PNG-re rétegeffektusokkal az Aspose.PSD for Java használatával](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD exportálása PNG-re és rétegek egyesítése az Aspose.PSD for Java használatával](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [PSD rétegcsoport exportálása képre Java használatával](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/psd-image-modification-conversion/gray-scale-support-alpha-channel
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD에서 알파 채널을 위한 그레이 스케일 지원 - Java
 
 ## 소개
@@ -112,40 +108,6 @@ psdImage.save(dataDir + "GrayScaleSupportForAlpha_out.png", pngOptions);
 | **파일을 찾을 수 없음 오류** | `dataDir` 경로가 잘못되었거나 끝에 슬래시가 없음 | 디렉터리 문자열이 실제 폴더를 가리키고 올바른 구분자를 포함하는지 확인하세요. |
 | **대용량 PSD 로드 시 메모리 부족** | 큰 PSD를 로드하면서 힙 메모리를 많이 사용 | JVM 힙 크기(`-Xmx2g`)를 늘리거나 스트리밍 API를 사용하세요. |
 
-## 자주 묻는 질문 (추가)
-
-**Q: 한 번에 여러 PSD 파일을 PNG로 변환할 수 있나요?**  
-A: 예, 로드, 옵션 설정, 저장 코드를 파일 컬렉션을 순회하는 루프 안에 넣으면 됩니다.
-
-**Q: Aspose.PSD가 알파를 지원하는 다른 출력 포맷도 있나요?**  
-A: 물론입니다 – TIFF, BMP, PDF 등에도 해당 옵션 클래스를 사용해 투명성을 유지하면서 내보낼 수 있습니다.
-
-**Q: 그레이 스케일 변환 알고리즘을 바꿀 수 있나요?**  
-A: Aspose.PSD는 Photoshop 표준 변환을 따릅니다. 맞춤 알고리즘이 필요하면 로드 후 픽셀 데이터를 직접 조작해야 합니다.
-
-**Q: PSD에 알파 채널이 없으면 어떻게 되나요?**  
-A: PNG는 투명 없이 저장됩니다. 필요하다면 프로그래밍으로 알파 채널을 추가할 수 있습니다.
-
-**Q: 개발 빌드에도 라이선스가 필요합니까?**  
-A: 임시 라이선스를 사용하면 평가 제한이 해제됩니다; 무료 체험도 가능하지만 일부 기능에 워터마크가 추가됩니다.
-
-## 결론
-
-축하합니다! 이제 Aspose.PSD for Java를 사용해 **PSD 파일에서 투명 PNG 만들기**를 성공적으로 수행했습니다. 이 과정은 Java에서 이미지 파일을 다루는 능력을 향상시킬 뿐만 아니라 그래픽 처리 작업에서 추가적인 경쟁력을 제공합니다. 이제 아트워크를 개선하거나 앱용 자산을 준비하거나 단순히 실험을 하든, 필요한 도구를 갖추게 되었습니다.
-
----
-
-**마지막 업데이트:** 2026-03-26  
-**테스트 환경:** Aspose.PSD 24.12 for Java  
-**작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## FAQ's
 
 ### Aspose.PSD란?
@@ -162,3 +124,28 @@ Aspose.PSD는 Java에서 PSD 파일을 작업할 수 있게 해 주는 라이브
 
 ### Aspose.PSD 문제에 대한 지원은 어디서 받을 수 있나요?
 Aspose 지원 포럼에서 도움을 받을 수 있습니다: [Aspose PSD support](https://forum.aspose.com/c/psd/34).
+
+### 한 번에 여러 PSD 파일을 PNG로 변환할 수 있나요?
+예, 로드, 옵션 설정, 저장 코드를 파일 컬렉션을 순회하는 루프 안에 넣으면 됩니다.
+
+### Aspose.PSD가 알파를 지원하는 다른 출력 포맷도 있나요?
+물론입니다 – TIFF, BMP, PDF 등에도 해당 옵션 클래스를 사용해 투명성을 유지하면서 내보낼 수 있습니다.
+
+### 그레이 스케일 변환 알고리즘을 바꿀 수 있나요?
+Aspose.PSD는 Photoshop 표준 변환을 따릅니다. 맞춤 알고리즘이 필요하면 로드 후 픽셀 데이터를 직접 조작해야 합니다.
+
+### PSD에 알파 채널이 없으면 어떻게 되나요?
+PNG는 투명 없이 저장됩니다. 필요하다면 프로그래밍으로 알파 채널을 추가할 수 있습니다.
+
+### 개발 빌드에도 라이선스가 필요합니까?
+임시 라이선스를 사용하면 평가 제한이 해제됩니다; 무료 체험도 가능하지만 일부 기능에 워터마크가 추가됩니다.
+
+## 결론
+
+축하합니다! 이제 Aspose.PSD for Java를 사용해 **PSD 파일에서 투명 PNG 만들기**를 성공적으로 수행했습니다. 이 과정은 Java에서 이미지 파일을 다루는 능력을 향상시킬 뿐만 아니라 그래픽 처리 작업에서 추가적인 경쟁력을 제공합니다. 이제 아트워크를 개선하거나 앱용 자산을 준비하거나 단순히 실험을 하든, 필요한 도구를 갖추게 되었습니다.
+
+---
+
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.PSD 24.12 for Java  
+**작성자:** Aspose  

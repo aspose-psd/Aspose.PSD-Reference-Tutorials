@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Superposition d'effets de couleur sur les images dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -104,9 +100,3 @@ A3 : Oui, vous pouvez explorer les capacités d'Aspose.PSD pour .NET en téléc
 ### Q5 : Puis-je obtenir une licence temporaire pour Aspose.PSD pour .NET ?
 
  A5 : Oui, vous pouvez obtenir une licence temporaire[ici](https://purchase.aspose.com/temporary-license/) à des fins d’évaluation.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

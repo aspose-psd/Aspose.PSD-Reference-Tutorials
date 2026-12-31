@@ -51,10 +51,6 @@ url: /hu/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PSD-t BMP-re és rajzoljunk Java-val
 
 ## Bevezetés
@@ -156,10 +152,3 @@ A: Fedezze fel az [Aspose.PSD fórumot](https://forum.aspose.com/c/psd/34) a kö
 - [Hogyan hozzunk létre radiális színátmenet hatásokat az Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Téglalap rajzolása és mentése PSD-ben az Aspose.PSD for Java használatával](/psd/java/basic-image-operations/simple-drawing/)
 - [Hogyan konvertáljunk PSD-t raszteres képfájl formátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

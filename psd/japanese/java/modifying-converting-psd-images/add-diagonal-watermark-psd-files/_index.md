@@ -9,16 +9,12 @@ url: /ja/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で PSD ファイルに斜めの透かしを追加する
 
 ## はじめに
 このチュートリアルでは **create graphics object java** を作成し、PSD ファイルに斜めの透かしを追加する方法を紹介します。デザイナーが作品を保護したり、マーケティング担当者が画像にブランドを付与したりする際に、きれいな透かしはプロフェッショナルで安全な印象を与えます。各ステップを明確に解説するので、すぐに自分のプロジェクトに応用できます。
 
-## よくある質問
+## クイック回答
 - **どのライブラリが必要ですか？** Aspose.PSD for Java（堅牢な Java 画像透かしライブラリ）。  
 - **このチュートリアルがカバーする主要キーワードは何ですか？** create graphics object java。  
 - **ライセンスは必要ですか？** 無料トライアルでテスト可能です。商用利用には製品ライセンスが必要です。  
@@ -150,13 +146,6 @@ Aspose.PSD は Adobe Photoshop を必要とせずに PSD ファイルの操作�
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-04  
+**テスト環境:** Aspose.PSD 24.12 for Java  
+**作者:** Aspose  

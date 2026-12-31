@@ -10,10 +10,6 @@ url: /hu/java/modifying-converting-psd-images/add-iopa-resource-psd-files/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IOPA erőforrás hozzáadása PSD fájlokhoz az Aspose PSD for Java segítségével
 
 ## Bevezetés
@@ -162,10 +158,3 @@ V: Támogatásért látogassa meg a [támogatási fórumukat](https://forum.aspo
 **Utolsó frissítés:** 2026-03-04
 **Tesztelve:** Aspose.PSD for Java 24.12 (az írás időpontjában legfrissebb)
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

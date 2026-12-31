@@ -31,10 +31,6 @@ url: /hu/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép átlátszóságának ellenőrzése Java-val az Aspose.PSD segítségével
 
 ## Bevezetés
@@ -145,16 +141,17 @@ A kép átlátszóságának ellenőrzése Java-ban egyszerű az Aspose.PSD segí
 
 **Válasz:** Ha a könyvtárat teszteli, ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-license/).
 
-## Gyakran Ismételt Kérdések
+### Ellenőrizhetem-e egy adott réteg átlátszóságát a teljes kép helyett?
 
-**K: Ellenőrizhetem-e egy adott réteg átlátszóságát a teljes kép helyett?**  
-V: Igen. Használja a `PsdImage.getLayers()` metódust a rétegek iterálásához, és hívja meg a `layer.getOpacity()`‑t minden `Layer` objektumon.
+**Válasz:** Igen. Használja a `PsdImage.getLayers()` metódust a rétegek iterálásához, és hívja meg a `layer.getOpacity()`‑t minden `Layer` objektumon.
 
-**K: Az átlátszósági érték figyelembe veszi a rétegmaszkokat?**  
-V: A `getImageOpacity()` metódus a teljes kép átlátszóságát adja vissza, amely tartalmazza a kompozit képre alkalmazott maszkok hatását is.
+### Az átlátszósági érték figyelembe veszi a rétegmaszkokat?
 
-**K: Van lehetőség az átlátszóság módosítására az ellenőrzés után?**  
-V: Természetesen. Új átlátszóságot állíthat be a `image.setImageOpacity(newOpacity)` metódussal, majd mentheti a fájlt.
+**Válasz:** A `getImageOpacity()` metódus a teljes kép átlátszóságát adja vissza, amely tartalmazza a kompozit képre alkalmazott maszkok hatását is.
+
+### Van lehetőség az átlátszóság módosítására az ellenőrzés után?
+
+**Válasz:** Természetesen. Új átlátszóságot állíthat be a `image.setImageOpacity(newOpacity)` metódussal, majd mentheti a fájlt.
 
 ---
 
@@ -162,15 +159,8 @@ V: Természetesen. Új átlátszóságot állíthat be a `image.setImageOpacity(
 **Tesztelve a következővel:** Aspose.PSD 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Resize Image Java - Using Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

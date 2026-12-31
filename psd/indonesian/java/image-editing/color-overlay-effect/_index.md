@@ -64,10 +64,6 @@ url: /id/java/image-editing/color-overlay-effect/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Opasitas Overlay Java dengan Aspose.PSD
 
 ## Pendahuluan
@@ -210,11 +206,3 @@ Kelas `ColorOverlayEffect` mewakili efek overlay warna yang diterapkan pada lapi
 - [Atur Opasitas Lapisan dan Dukung Mode Campuran di Aspose.PSD untuk Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Atur Opasitas Isi untuk Lapisan PSD dengan Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Tambahkan Efek Overlay Pola di Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

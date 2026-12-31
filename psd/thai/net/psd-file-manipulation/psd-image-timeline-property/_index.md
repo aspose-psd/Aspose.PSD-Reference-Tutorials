@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติไทม์ไลน์รูปภาพ PSD ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -91,9 +87,3 @@ Aspose.PSD สำหรับ .NET ช่วยให้นักพัฒนา
 ### คำถามที่ 5: ฉันจะหาเอกสารโดยละเอียดสำหรับ Aspose.PSD สำหรับ .NET ได้ที่ไหน
 
  A5: สำรวจเอกสารประกอบที่ครอบคลุม[ที่นี่](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /pt/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar uma elipse em Java usando a biblioteca Aspose.PSD
 
 ## Introdução
@@ -178,11 +174,3 @@ Agora você tem um exemplo completo, de ponta a ponta, de **como desenhar uma el
 - [Desenhar e salvar um retângulo em um PSD usando Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Redimensionar imagem com Aspose.PSD for Java – Desenhar formas e operações básicas de imagem](/psd/java/basic-image-operations/)
 - [Adicionar assinatura à imagem – Desenhar imagem na tela com Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

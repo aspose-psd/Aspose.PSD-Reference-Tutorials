@@ -10,10 +10,6 @@ url: /pt/java/psd-image-modification-conversion/manage-exposure-adjustment-layer
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar Camada de Ajuste de Exposição em PSD usando Java
 
 ## Introdução
@@ -141,10 +137,3 @@ A: Sim, você pode encontrar projetos de exemplo e documentação na [página de
 **Última atualização:** 2026-03-28  
 **Testado com:** Aspose.PSD for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

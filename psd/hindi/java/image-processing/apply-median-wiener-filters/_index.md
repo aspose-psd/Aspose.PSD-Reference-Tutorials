@@ -65,10 +65,6 @@ url: /hi/java/image-processing/apply-median-wiener-filters/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को GIF में बदलें: मीडियन और विईनर फ़िल्टर लागू करें (Java)
 
 यदि आप जावा में शोरयुक्त छवियों को साफ़ करने के लिए एक **स्टेप‑बाय‑स्टेप फ़िल्टर** वर्कफ़्लो की तलाश में हैं, तो आप सही जगह पर आए हैं। Aspose.PSD for Java दोनों मीडियन और विईनर फ़िल्टर लागू करना आसान बनाता है, और यह प्रोसेसिंग के बाद आपको **PSD को GIF में बदलने** की भी सुविधा देता है। इस गाइड में हम हर चरण—लाइब्रेरी सेटअप से लेकर अंतिम GIF को सहेजने तक—पर चलेंगे, ताकि आप अपने अनुप्रयोगों में उच्च‑गुणवत्ता वाली इमेज डिनॉइज़िंग को भरोसे के साथ एम्बेड कर सकें।
@@ -203,18 +199,11 @@ A5: आप उत्पाद को [here](https://purchase.aspose.com/buy) स
 **परीक्षण किया गया:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [PSD को GIF में बदलें - Aspose.PSD for Java के साथ रंगीन छवियों के लिए Gaussian और Wiener फ़िल्टर लागू करें](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [स्टेप बाय स्टेप फ़िल्टर - Aspose.PSD for Java का उपयोग करके मोशन विईनर फ़िल्टर लागू करें](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Aspose.PSD for Java का उपयोग करके PSD को GIF में कैसे बदलें – लॉसी कंप्रेसर](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String destName = dataDir + "median_test_denoise_out.gif";

@@ -7,10 +7,6 @@ weight: 13
 url: /ar/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم موارد Infx في ملفات PSD مع Java
 
 ## مقدمة
@@ -161,9 +157,3 @@ try {
 ### هل يمكنني أتمتة تعديل ملفات PSD المتعددة باستخدام Aspose.PSD لـ Java؟
 
 نعم، يمكنك إنشاء برامج نصية لمعالجة ملفات PSD متعددة دفعة واحدة، مع تطبيق نفس التعديلات على كل ملف.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /fr/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des effets de dégradé radial java avec Aspose.PSD
 
 ## Introduction
@@ -248,22 +244,20 @@ R : Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://rele
 **Q : Où puis‑je acheter une licence pour Aspose.PSD for Java ?**  
 R : Consultez la [page d’achat](https://purchase.aspose.com/buy) pour les informations de licence.
 
-## FAQ supplémentaires
+**Q: Puis‑je changer la direction du dégradé par programmation ?**  
+R: Oui. Utilisez la méthode `GradientOverlayEffect.setAngle(float angle)` pour définir l’angle du dégradé en degrés. Pour les dégradés radiaux, l’angle est ignoré, mais la méthode doit tout de même être appelée.
 
-**Q : Puis‑je changer la direction du dégradé par programmation ?**  
-R : Oui. Utilisez la méthode `GradientOverlayEffect.setAngle(float angle)` pour définir l’angle du dégradé en degrés. Pour les dégradés radiaux, l’angle est ignoré, mais la méthode doit tout de même être appelée.
+**Q: Aspose.PSD prend‑il en charge les dégradés radiaux ?**  
+R: Absolument. Réglez le style du dégradé sur `GradientStyle.Radial` via les propriétés de `GradientOverlayEffect`.
 
-**Q : Aspose.PSD prend‑il en charge les dégradés radiaux ?**  
-R : Absolument. Réglez le style du dégradé sur `GradientStyle.Radial` via les propriétés de `GradientOverlayEffect`.
+**Q: Les superpositions de dégradé sont‑elles conservées lors de la conversion du PSD vers d’autres formats (ex. : PNG) ?**  
+R: Lorsque vous rasterisez le PSD (par ex. en l’enregistrant en PNG), le rendu visuel du dégradé est conservé, mais l’effet lui‑même devient partie intégrante des données pixel.
 
-**Q : Les superpositions de dégradé sont‑elles conservées lors de la conversion du PSD vers d’autres formats (ex. : PNG) ?**  
-R : Lorsque vous rasterisez le PSD (par ex. en l’enregistrant en PNG), le rendu visuel du dégradé est conservé, mais l’effet lui‑même devient partie intégrante des données pixel.
+**Q: Comment supprimer une superposition de dégradé d’un calque ?**  
+R: Récupérez les `BlendingOptions` du calque, localisez le `GradientOverlayEffect` dans la collection `Effects` et retirez‑le avec `remove(effect)`.
 
-**Q : Comment supprimer une superposition de dégradé d’un calque ?**  
-R : Récupérez les `BlendingOptions` du calque, localisez le `GradientOverlayEffect` dans la collection `Effects` et retirez‑le avec `remove(effect)`.
-
-**Q : Est‑il possible d’animer les changements de dégradé ?**  
-R : Bien qu’Aspose.PSD ne gère pas directement l’animation, vous pouvez générer une séquence de fichiers PSD avec des paramètres de dégradé variables, puis les assembler en vidéo ou GIF à l’aide d’une autre bibliothèque.
+**Q: Est‑il possible d’animer les changements de dégradé ?**  
+R: Bien qu’Aspose.PSD ne gère pas directement l’animation, vous pouvez générer une séquence de fichiers PSD avec des paramètres de dégradé variables, puis les assembler en vidéo ou GIF à l’aide d’une autre bibliothèque.
 
 ## Conclusion
 
@@ -271,9 +265,9 @@ Félicitations ! Vous avez appris **comment créer des effets de dégradé rad
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-18  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -314,9 +308,3 @@ Aspose.PSD prend en charge **plus de 50** formats d’entrée et de sortie — n
 - [Créer un remplissage de dégradé PSD avec Java en utilisant Aspose.PSD – Ajouter un calque de remplissage de dégradé](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)  
 - [Superposition de motif PSD : ajouter des effets avec Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)  
 - [Appliquer une superposition de couleur et définir l’opacité en Java avec Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

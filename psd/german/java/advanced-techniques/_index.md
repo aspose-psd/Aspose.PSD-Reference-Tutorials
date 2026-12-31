@@ -50,10 +50,6 @@ url: /de/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graustufenbild Java – Fortgeschrittene Techniken
 
 ## Einführung
@@ -179,9 +175,3 @@ A: Besuchen Sie die Download‑Seite der offiziellen Aspose‑Website oder nutze
 - [Java‑Bildverarbeitungs‑Tutorial – Helligkeit eines Bildes mit Aspose.PSD für Java anpassen](/psd/java/advanced-techniques/adjust-brightness/)
 - [Wie man PSD zu TIFF konvertiert und den Kontrast mit Aspose.PSD für Java anpasst](/psd/java/advanced-techniques/adjust-contrast/)
 - [Wie man Gamma in der Java‑Bildverarbeitung mit Aspose.PSD anpasst](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

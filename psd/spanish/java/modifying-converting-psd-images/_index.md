@@ -11,10 +11,6 @@ url: /es/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar marca de agua diagonal – Modificar y convertir imágenes PSD
 
 ## Introducción
@@ -128,13 +124,6 @@ Aprende a crear archivos PSD indexados con Aspose.PSD for Java en nuestra guía 
 ### [Crear miniaturas a partir de archivos PSD usando Java](./create-thumbnails-psd-files/)
 Aprende a crear miniaturas de archivos PSD sin esfuerzo usando Java y Aspose.PSD. Sigue nuestra guía paso a paso para un procesamiento de imágenes sin interrupciones.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Preguntas frecuentes
 
 **Q: ¿Puedo agregar una marca de agua diagonal a un PSD que ya contiene capas de ajuste?**  
@@ -154,6 +143,6 @@ A: Todas las versiones recientes (2023‑2025) soportan Java 8+, incluyendo Ja
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-03-02  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose

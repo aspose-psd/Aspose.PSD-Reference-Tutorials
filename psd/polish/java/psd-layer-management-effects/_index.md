@@ -10,10 +10,6 @@ url: /pl/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie warstwami PSD i efekty
 
 ## Wprowadzenie
@@ -116,10 +112,3 @@ Interrupt long‑running PSD conversions in Java using Aspose.PSD's Interrupt Mo
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowane z:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

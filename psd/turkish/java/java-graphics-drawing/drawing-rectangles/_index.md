@@ -78,10 +78,6 @@ url: /tr/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde Aspose.PSD for Java ile dikdörtgen çizme
 
 ## Giriş
@@ -214,10 +210,3 @@ Artık Aspose.PSD for Java kullanarak bir görüntü üzerinde **how to draw rec
 - [Aspose.PSD for Java ile Görüntüyü Yeniden Boyutlandır – Şekil Çizme ve Temel Görüntü İşlemleri](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java ile Görüntüye İmza Ekle – Kanvasa Görüntü Çizme](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Aspose.PSD for Java ile Dikdörtgenle Görüntüyü Kırp](/psd/java/image-editing/crop-image-by-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

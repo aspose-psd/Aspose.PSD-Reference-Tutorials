@@ -59,10 +59,6 @@ url: /hi/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लेयर अपारदर्शिता सेट करें और Aspose.PSD for Java में ब्लेंड मोड्स का समर्थन करें
 
 इस ट्यूटोरियल में आप **लेयर अपारदर्शिता कैसे सेट करें** यह जानेंगे जबकि आप Aspose.PSD for Java के साथ ब्लेंड मोड्स का उपयोग कर रहे हों। चाहे आपको आकर्षक कंपोज़िट बनाने हों या सिर्फ़ लेयर की पारदर्शिता को समायोजित करना हो, `set layer opacity` फीचर को मास्टर करके आप अपने PSD फ़ाइलों के हर विज़ुअल एलिमेंट को बारीकी से ट्यून कर सकते हैं। हम PSD फ़ाइलों को लोड करने, अपारदर्शिता लागू करने, और परिणाम को PNG में एक्सपोर्ट करने की प्रक्रिया को स्पष्ट, प्रोडक्शन‑रेडी कोड के साथ दिखाएंगे।
@@ -185,15 +181,8 @@ im.save(pngExportPath50, saveOptions);
 **टेस्टेड विथ:** Aspose.PSD for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java का उपयोग करके PSD को PNG में एक्सपोर्ट करें और नया रेगुलर लेयर जोड़ें](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Aspose.PSD Java के साथ PSD लेयर्स के लिए फ़िल अपारदर्शिता सेट करें](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Java का उपयोग करके PSD फ़ाइलों में लेयर इफ़ेक्ट्स लागू करें](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

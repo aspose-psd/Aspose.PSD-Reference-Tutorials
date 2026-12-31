@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображений в потоковом режиме с помощью Aspose.PSD для .NET
 
 ## Введение
@@ -97,9 +93,3 @@ using (Image image = Image.Load(sourceFile))
 ### В5: Где я могу купить Aspose.PSD?
 
  A5: Вы можете приобрести Aspose.PSD.[здесь](https://purchase.aspose.com/buy) чтобы раскрыть весь его потенциал для ваших нужд развития.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

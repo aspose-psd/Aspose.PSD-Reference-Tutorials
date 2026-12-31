@@ -11,10 +11,6 @@ url: /hu/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színkitöltő réteg hozzáadása PSD fájlokhoz Java-val
 
 ## Bevezetés
@@ -146,10 +142,3 @@ Most már tudod, **hogyan adjunk hozzá kitöltést** egy Photoshop dokumentumho
 **Utoljára frissítve:** 2026-03-02  
 **Tesztelt verzió:** Aspose.PSD for Java 24.11 (a legújabb a kiadás időpontjában)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

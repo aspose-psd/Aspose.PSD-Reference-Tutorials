@@ -59,10 +59,6 @@ url: /tr/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katman Opaklığını Ayarlama ve Aspose.PSD for Java'da Karışım Modlarını Destekleme
 
 Bu öğreticide, Aspose.PSD for Java kullanarak karışım modlarıyla çalışırken **katman opaklığını nasıl ayarlayacağınızı** keşfedeceksiniz. Göz alıcı kompozitler oluşturmanız ya da sadece bir katmanın şeffaflığını ayarlamanız gerektiğinde, `set layer opacity` özelliğini ustalaşmak, PSD dosyalarınızda her görsel öğeyi ince ayar yapmanızı sağlar. PSD dosyalarını yükleme, opaklık uygulama ve sonuçları PNG olarak dışa aktarma adımlarını net, üretim‑hazır kodlarla göstereceğiz.
@@ -185,15 +181,8 @@ Bu kılavuzu izleyerek artık **katman opaklığını ayarlamayı**, değiştiri
 **Test Edilen Versiyon:** Aspose.PSD for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PSD for Java kullanarak PSD'yi PNG'ye Dışa Aktar ve Yeni Normal Katman Ekle](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Aspose.PSD Java ile PSD Katmanları için Dolgu Opaklığını Ayarla](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Java kullanarak PSD Dosyalarında Katman Efektlerini Uygula](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ url: /hi/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाथ सेट करके Aspose.PSD के साथ PSD इमेज जावा बनाना
 
 ## परिचय
@@ -154,8 +150,6 @@ image.save();
 
 `Source` प्रॉपर्टी Aspose.PSD को बताती है कि आउटपुट फ़ाइल टेम्पररी वर्कस्पेस है या अंतिम प्रोडक्ट। `isTemporary` फ़्लैग के लिए `false` पास करके, आप सुनिश्चित करते हैं कि फ़ाइल आपके द्वारा निर्दिष्ट लोकेशन पर स्थायी रूप से लिखी जाए, जिससे वह तुरंत अन्य प्रोसेसेस के लिए उपलब्ध हो जाए।
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## स्टेप 4: सोर्स प्रॉपर्टी सेट करें
 
 PsdOptions इंस्टेंस के लिए सोर्स प्रॉपर्टी को परिभाषित करें, आउटपुट फ़ाइल और यह टेम्पररी है या नहीं, निर्दिष्ट करते हुए।
@@ -164,13 +158,9 @@ PsdOptions इंस्टेंस के लिए सोर्स प्र�
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## विशिष्ट डाइमेंशन के साथ PSD इमेज कैसे बनाएं?
 
 `Image.create` आपके द्वारा प्रदान किए गए डाइमेंशन का उपयोग करके एक नया खाली कैनवास जेनरेट करता है, और `PsdOptions` में कॉन्फ़िगर किए गए विकल्प लागू करता है। यह मेथड एक `Image` ऑब्जेक्ट रिटर्न करता है जिसे आप आगे मैनिपुलेट कर सकते हैं, लेयर्स जोड़ सकते हैं, या कैनवास तैयार होने पर सीधे डिस्क पर सेव कर सकते हैं।
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## स्टेप 5: इमेज बनाएं
 
@@ -180,13 +170,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## जेनरेटेड PSD फ़ाइल को डिस्क पर कैसे सेव करें?
 
 `Image` इंस्टेंस पर `save` मेथड को कॉल करने से इमेज डेटा पहले परिभाषित पाथ पर लिख जाता है। यह मेथड कंप्रेशन सेटिंग्स का सम्मान करता है और फ़ाइल को सही तरीके से क्लोज़ करता है, जिससे वह तुरंत उपयोग या वितरण के लिए तैयार हो जाता है।
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## स्टेप 6: इमेज को सेव करें
 
@@ -229,14 +215,8 @@ A: आप परीक्षण उद्देश्यों के लिए 
 **परीक्षण किया गया:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java में स्ट्रीम का उपयोग करके इमेज बनाएं](/psd/java/image-editing/create-image-using-stream/)
 - [Aspose.PSD के साथ सरल रिसाइज़िंग – जावा इमेज मैनिपुलेशन लाइब्रेरी](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD के साथ जावा में इमेज ट्रांसपेरेंसी सत्यापित करें](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

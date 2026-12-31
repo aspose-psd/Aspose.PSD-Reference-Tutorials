@@ -7,10 +7,6 @@ weight: 11
 url: /fr/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un calque de réglage des courbes dans PSD à l'aide de Java
 
 ## Introduction
@@ -100,9 +96,3 @@ Non, vous n'avez pas besoin d'installer Photoshop sur votre ordinateur pour trav
 Absolument! Aspose.PSD permet la manipulation de différents types de calques dans les fichiers PSD.
 ### Où puis-je trouver plus de documentation ?
  Pour une documentation détaillée, visitez le[Aspose.PSD pour la documentation Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

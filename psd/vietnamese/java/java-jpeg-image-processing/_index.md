@@ -49,10 +49,6 @@ url: /vi/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình thu nhỏ EXIF trong Java với Aspose.PSD
 
 ## Giới thiệu
@@ -179,11 +175,3 @@ A: Có, bạn có thể lặp qua các tệp trong một thư mục, áp dụng 
 - [Tự động sửa hướng ảnh JPEG Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Tạo siêu dữ liệu XMP trong tệp PSD bằng Aspose.PSD cho Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Thay đổi kích thước ảnh với Aspose.PSD cho Java – Vẽ hình dạng & Các thao tác ảnh cơ bản](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

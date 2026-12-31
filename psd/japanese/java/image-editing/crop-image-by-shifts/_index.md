@@ -60,10 +60,6 @@ url: /ja/java/image-editing/crop-image-by-shifts/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用したシフトによる画像のクロップ（Java）
 
 ## はじめに
@@ -180,8 +176,6 @@ A: [Aspose.PSD Java Documentation](https://reference.aspose.com/psd/java/) で�
 **テスト環境:** Aspose.PSD 24.11 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String destName = dataDir + "CroppingByShifts_out.jpg";
 rasterImage.save(destName, new JpegOptions());
@@ -192,9 +186,3 @@ rasterImage.save(destName, new JpegOptions());
 - [Aspose.PSD for Java で矩形による画像のクロップ](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Crop Image Java - Aspose.PSD for Java で画像を拡張およびクロップ](/psd/java/image-editing/expand-and-crop-images/)
 - [Resize Image Java - Aspose.PSD for Java の Resize Type 列挙体を使用](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -43,10 +43,6 @@ url: /sv/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java bildredigeringsbibliotek: Beskär bild Java med Aspose.PSD
 
 ## Introduktion
@@ -174,8 +170,6 @@ A5: Ja, du kan utforska Aspose.PSD med en gratis provversion. Ladda ner den [hä
 **Testad med:** Aspose.PSD for Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -185,8 +179,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [Enkel storleksändring med Aspose.PSD – Java bildmanipuleringsbibliotek](/psd/java/basic-image-operations/simple-resizing/)
 - [Hur man roterar bild 270 grader med Aspose.PSD för Java](/psd/java/advanced-image-manipulation/rotate-image/)
 - [Hur man justerar gamma i Java bildbehandling med Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

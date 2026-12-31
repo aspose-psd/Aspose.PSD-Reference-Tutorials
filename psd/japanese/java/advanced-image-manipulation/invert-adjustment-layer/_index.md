@@ -46,10 +46,6 @@ url: /ja/java/advanced-image-manipulation/invert-adjustment-layer/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PSDを使用してインバート調整レイヤーを追加する方法
 
 ## はじめに
@@ -184,11 +180,3 @@ im.save(outputPath);
 - [Aspose.PSD for Java を使用して PSD ファイルにレベル調整レイヤーを追加する](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [PSD に調整レイヤー – チャネルミキサーを追加する方法 (Java)](/psd/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer-psd/)
 - [PSD を編集する - Java でカーブ調整レイヤーを追加する](/psd/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

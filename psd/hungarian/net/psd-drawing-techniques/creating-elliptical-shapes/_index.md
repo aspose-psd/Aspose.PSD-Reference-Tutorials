@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elliptikus alakzatok létrehozása az Aspose.PSD segítségével .NET-hez
 
 ## Bevezetés
@@ -107,9 +103,3 @@ Gratulálok! Sikeresen hozott létre elliptikus alakzatokat az Aspose.PSD for .N
 ### 5. kérdés: Szükségem van ideiglenes licencre a teszteléshez?
 
  V5: Igen, beszerezhet ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

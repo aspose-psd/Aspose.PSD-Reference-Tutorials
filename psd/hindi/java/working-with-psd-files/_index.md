@@ -7,12 +7,7 @@ weight: 26
 url: /hi/java/working-with-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD फ़ाइलों के साथ कार्य करना
-
 
 ## परिचय
 
@@ -43,9 +38,3 @@ Java के लिए Aspose.PSD का उपयोग करके PSD फ़�
 इस व्यापक, चरण-दर-चरण ट्यूटोरियल के साथ Aspose.PSD for Java का उपयोग करके PSD फ़ाइलों में Infx Resource को हेरफेर करना सीखें। सभी स्तरों के डेवलपर्स के लिए बिल्कुल सही।
 ### [जावा का उपयोग करके PSD फ़ाइलों में Lspf संसाधन का समर्थन करें](./support-lspf-resource-psd-files/)
 हमारे चरण-दर-चरण मार्गदर्शिका के साथ Java के लिए Aspose.PSD का उपयोग करके PSD फ़ाइलों में Lspf संसाधन का समर्थन और हेरफेर करने का तरीका जानें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

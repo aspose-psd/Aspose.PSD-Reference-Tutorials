@@ -7,12 +7,7 @@ weight: 31
 url: /net/psd-file-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD File Resources
-
 
 ## Introduction
 
@@ -45,9 +40,3 @@ Explore Aspose.PSD for .NET's Border Information Resource feature for enhanced i
 Explore the power of 'WorkingPathResource' in Aspose.PSD for .NET. Enhance image precision with this step-by-step guide.
 ### [Supporting Black and White (Blwh) Resource in Aspose.PSD for .NET](./supporting-black-and-white-blwh-resource/)
 Explore advanced image editing with Aspose.PSD for .NET. Learn to master Black and White adjustment layers for precise control over image elements.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

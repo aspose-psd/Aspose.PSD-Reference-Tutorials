@@ -11,10 +11,6 @@ url: /fr/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un calque de remplissage dégradé dans les fichiers PSD avec Java
 
 ## Introduction
@@ -203,13 +199,6 @@ R : Oui. Parcourez `image.getLayers()`, vérifiez chaque `FillLayer` pour `Fil
 R : Une licence Aspose.PSD valide est requise pour les déploiements en production. Un essai gratuit est disponible à des fins d’évaluation.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Dernière mise à jour :** 2026-03-23  
 **Testé avec :** Aspose.PSD for Java 24.11 (latest)  

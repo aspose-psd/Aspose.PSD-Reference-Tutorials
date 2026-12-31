@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/java/tiff-image-compression-configuration/configure-tiff-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for Java 中配置 TIFF 選項
 
 ## 介紹
@@ -92,9 +88,3 @@ TIFF 選項可讓您在將 PSD 檔案儲存為 TIFF 時自訂格式、壓縮和�
 
 ### 我需要許可證才能使用 Aspose.PSD for Java 嗎？
 是的，Aspose.PSD for Java 需要有效的授權。您可以從 Aspose 網站取得用於評估目的的臨時許可證。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

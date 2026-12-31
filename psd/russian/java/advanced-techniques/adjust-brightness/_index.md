@@ -75,10 +75,6 @@ url: /ru/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регулировка яркости изображения с помощью Aspose.PSD для Java
 
 ## Введение
@@ -230,11 +226,3 @@ A: Абсолютно. После регулировки яркости вы м�
 - [Библиотека обработки изображений Java: Инвертировать слой с помощью Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Преобразовать изображение в градации серого с помощью Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Как повернуть изображение на определённый угол с помощью Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

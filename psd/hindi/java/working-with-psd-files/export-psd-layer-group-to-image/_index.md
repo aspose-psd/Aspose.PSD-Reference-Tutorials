@@ -7,10 +7,6 @@ weight: 10
 url: /hi/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PSD लेयर समूह को छवि में निर्यात करें
 
 ## परिचय
@@ -125,9 +121,3 @@ contentFolder.save(outputDir + "content.png", new PngOptions());
 
 ### मैं Java के लिए Aspose.PSD हेतु अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?
  आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[Aspose खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/)इससे आप लाइब्रेरी की पूरी कार्यक्षमता का परीक्षण कर सकेंगे।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

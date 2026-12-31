@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstvy tahu s plnou barvou v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -136,9 +132,3 @@ A2: Rozhodně! Aspose.PSD for .NET je komerční produkt a můžete jej použív
 ### Q5: Jak mohu získat podporu pro Aspose.PSD pro .NET?
 
  A5: Navštivte[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) vyhledat pomoc a spojit se s komunitou.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

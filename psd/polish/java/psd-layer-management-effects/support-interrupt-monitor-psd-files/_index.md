@@ -7,10 +7,6 @@ weight: 24
 url: /pl/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa monitora przerwań w plikach PSD - Java
 
 ## Wstęp
@@ -133,9 +129,3 @@ Chociaż przykład skupia się na konwersji PSD do PNG, Monitora przerwań możn
 ### Czy korzystanie z Monitora przerwań ma wpływ na wydajność?
 
  Narzut związany z wydajnością korzystania z Monitora przerwań jest zazwyczaj minimalny. Jednakże częstotliwość sprawdzania przerwań w ramach`SaveImageWorker` może mieć wpływ na wydajność. Ważne jest, aby znaleźć równowagę między responsywnością a wydajnością.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

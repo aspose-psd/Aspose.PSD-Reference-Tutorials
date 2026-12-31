@@ -68,10 +68,6 @@ url: /zh-hant/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何翻轉圖像並使用 Aspose.PSD 將 PSD 轉換為 JPEG
 
 ## 介紹
@@ -193,10 +189,3 @@ A: 若您需要臨時授權，可透過 **臨時授權** 頁面取得：[tempora
 - [使用 Aspose.PSD for Java 將 PSD 轉換為點陣圖像格式](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [使用 Java 將 PSD 轉換為 PNG 並旋轉 PSD 檔案中的圖層](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [如何在 Java 中使用 Aspose.PSD 旋轉圖像](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

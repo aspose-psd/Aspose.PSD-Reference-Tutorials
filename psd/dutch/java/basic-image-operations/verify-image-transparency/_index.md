@@ -31,10 +31,6 @@ url: /nl/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer afbeeldingsdoorzichtigheid Java met Aspose.PSD
 
 ## Introductie
@@ -145,32 +141,26 @@ A4: Word lid van de Aspose.PSD‑gemeenschap op het [ondersteuningsforum](https:
 
 A5: Als je de bibliotheek test, kun je een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Q6: Kan ik de doorzichtigheid controleren voor een specifieke laag in plaats van de hele afbeelding?
 
-**Q: Kan ik de doorzichtigheid controleren voor een specifieke laag in plaats van de hele afbeelding?**  
-A: Ja. Gebruik `PsdImage.getLayers()` om door de lagen te itereren en roep `layer.getOpacity()` aan op elk `Layer`‑object.
+A6: Ja. Gebruik `PsdImage.getLayers()` om door de lagen te itereren en roep `layer.getOpacity()` aan op elk `Layer`‑object.
 
-**Q: Houdt de opacity‑waarde rekening met laag‑maskers?**  
-A: De `getImageOpacity()`‑methode retourneert de algehele image‑opacity, inclusief het effect van maskers die op de samengestelde afbeelding zijn toegepast.
+### Q7: Houdt de opacity‑waarde rekening met laag‑maskers?
 
-**Q: Is er een manier om de opacity aan te passen nadat deze is gecontroleerd?**  
-A: Absoluut. Je kunt een nieuwe opacity instellen met `image.setImageOpacity(newOpacity)` en vervolgens het bestand opslaan.
+A7: De `getImageOpacity()`‑methode retourneert de algehele image‑opacity, inclusief het effect van maskers die op de samengestelde afbeelding zijn toegepast.
+
+### Q8: Is er een manier om de opacity aan te passen nadat deze is gecontroleerd?
+
+A8: Absoluut. Je kunt een nieuwe opacity instellen met `image.setImageOpacity(newOpacity)` en vervolgens het bestand opslaan.
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [Hoe teken je vormen Java – Basisbeeldbewerkingen](/psd/java/basic-image-operations/)
 - [Eenvoudig schalen met Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Afbeelding schalen Java - Gebruik van Resize Type Enumeration in Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

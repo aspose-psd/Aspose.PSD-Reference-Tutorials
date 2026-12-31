@@ -10,10 +10,6 @@ url: /de/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG-Komprimierungsmodus und Farbtyp in Java festlegen
 
 ## Einführung
@@ -107,10 +103,3 @@ Das programmgesteuerte Ändern von Bildeigenschaften kann erheblich Zeit und Auf
 **Zuletzt aktualisiert:** 2026-01-27  
 **Getestet mit:** Aspose.PSD für Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

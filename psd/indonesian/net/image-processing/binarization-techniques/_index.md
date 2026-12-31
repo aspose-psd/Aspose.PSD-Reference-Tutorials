@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Binarisasi di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -110,9 +106,3 @@ A3: Caching meningkatkan kinerja dengan menyimpan data gambar di memori, mengura
 ### Q5: Apakah ada versi uji coba yang tersedia untuk Aspose.PSD?
 
  A5: Ya, Anda dapat mengakses[uji coba gratis](https://releases.aspose.com/)untuk menjelajahi fitur Aspose.PSD sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

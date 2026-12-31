@@ -53,10 +53,6 @@ url: /de/java/java-jpeg-image-processing/read-all-exif-tag-list-java/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF-Tags in Java lesen – alle EXIF-Metadaten aus PSD-Dateien extrahieren
 
 ### Einleitung
@@ -161,10 +157,3 @@ A: Für technische Unterstützung stellen Sie Ihre Fragen im offiziellen [Aspose
 - [Spezifische EXIF-Tag-Informationen in Java mit Aspose lesen (asp)](/psd/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/)
 - [JPEG-EXIF-Tags in Java lesen und ändern](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [XMP-Metadaten in PSD-Dateien mit Aspose.PSD für Java erstellen](/psd/java/image-editing/create-xmp-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

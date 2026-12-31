@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/image-manipulation/resize-images-proportionally/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में आनुपातिक रूप से छवियों का आकार बदलना
 
 छवि हेरफेर के क्षेत्र में, Aspose.PSD for .NET एक शक्तिशाली टूलकिट के रूप में सामने आता है, जो डेवलपर्स को आसानी से आनुपातिक रूप से छवियों का आकार बदलने की क्षमता प्रदान करता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.PSD for .NET का उपयोग करके छवियों का आकार बदलने की प्रक्रिया से अवगत कराएँगे, यह सुनिश्चित करते हुए कि आपकी छवियाँ अपने अनुपात को दोषरहित बनाए रखें।
@@ -106,9 +102,3 @@ A3: हां, .NET के लिए Aspose.PSD कई प्रकार की
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD का समर्थन कहां पा सकता हूं?
 
  A5: पर जाएँ[.NET फ़ोरम के लिए Aspose.PSD](https://forum.aspose.com/c/psd/34) सामुदायिक समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

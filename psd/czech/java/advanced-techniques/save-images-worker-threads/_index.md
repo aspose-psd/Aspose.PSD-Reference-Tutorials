@@ -38,10 +38,6 @@ url: /cs/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte PSD jako PNG pomocí pracovních vláken s Aspose.PSD pro Java
 
 ## Úvod
@@ -184,11 +180,3 @@ A: Pro nákup Aspose.PSD pro Java navštivte [stránku nákupu](https://purchase
 - [Tutoriál pro export vícevláknových obrázků - Aspose.PSD pro Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Převod PSD na rastrové formáty obrázků s Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Ukládání obrázků na disk s Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-disk/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /tr/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java ile Belirli Bir Açıda Görüntüyü Döndürme
 
 Eğer bir Java uygulamasında programlı olarak **görüntüyü nasıl döndürürüm** ihtiyacınız varsa, Aspose.PSD for Java temiz, yüksek performanslı bir API sunar ve ağır işleri halleder. Fotoğraf düzenleyici, küçük resim oluşturma ya da bir web servisi için varlık hazırlama gibi senaryolarda, tam bir dereceyle görüntüyü döndürmek yaygın bir gereksinimdir. Bu öğreticide, PSD dosyasını yüklemekten döndürülmüş sonucu kaydetmeye kadar tüm süreci adım adım inceleyecek ve önbellekleme ile arka plan yönetimi gibi en iyi uygulamaları vurgulayacağız.
@@ -214,11 +210,9 @@ C: Evet, sorular sormak ve deneyimlerinizi paylaşmak için [Aspose.PSD forumunu
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen Versiyon:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ```java
 image.save(destName, new JpegOptions());
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Aspose.PSD for Java'da Bicubic Resampler ile Yüksek Kaliteli Görüntü Ölçekleme](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Java'da Görüntü Yeniden Boyutlandırma - Aspose.PSD for Java'da Resize Type Enumeration Kullanımı](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD ile Java'da Görüntü Bulanıklaştırma – Blur Efekti Ekle](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

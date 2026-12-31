@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में गॉसियन और वीनर फ़िल्टर लागू करना
 
 ## परिचय
@@ -116,10 +112,3 @@ A2: त्रिज्या का आकार उस क्षेत्र �
 ### प्रश्न 5: क्या Aspose.PSD का निःशुल्क परीक्षण संस्करण उपलब्ध है?
 
  A5: हाँ, आप डाउनलोड करके Aspose.PSD की सुविधाओं का पता लगा सकते हैं[निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

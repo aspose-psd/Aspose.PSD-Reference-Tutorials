@@ -31,10 +31,6 @@ url: /ar/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من شفافية الصورة Java باستخدام Aspose.PSD
 
 ## المقدمة
@@ -145,30 +141,24 @@ if (opacity == 0) {
 
 إذا كنت تختبر المكتبة، يمكنك الحصول على ترخيص مؤقت [here](https://purchase.aspose.com/temporary-license/).
 
-## الأسئلة المتكررة
+### س6: هل يمكنني فحص الشفافية لطبقة محددة بدلاً من الصورة بأكملها؟
 
-**س: هل يمكنني فحص الشفافية لطبقة محددة بدلاً من الصورة بأكملها؟**  
-ج: نعم. استخدم `PsdImage.getLayers()` للتنقل بين الطبقات واستدعِ `layer.getOpacity()` على كل كائن `Layer`.
+نعم. استخدم `PsdImage.getLayers()` للتنقل بين الطبقات واستدعِ `layer.getOpacity()` على كل كائن `Layer`.
 
-**س: هل تأخذ قيمة الشفافية في الاعتبار أقنعة الطبقة؟**  
-ج: طريقة `getImageOpacity()` تُعيد شفافية الصورة العامة، والتي تشمل تأثير الأقنعة المطبقة على الصورة المركبة.
+### س7: هل تأخذ قيمة الشفافية في الاعتبار أقنعة الطبقة؟
 
-**س: هل هناك طريقة لتعديل الشفافية بعد فحصها؟**  
-ج: بالتأكيد. يمكنك تعيين شفافية جديدة باستخدام `image.setImageOpacity(newOpacity)` ثم حفظ الملف.
+طريقة `getImageOpacity()` تُعيد شفافية الصورة العامة، والتي تشمل تأثير الأقنعة المطبقة على الصورة المركبة.
+
+### س8: هل هناك طريقة لتعديل الشفافية بعد فحصها؟
+
+بالتأكيد. يمكنك تعيين شفافية جديدة باستخدام `image.setImageOpacity(newOpacity)` ثم حفظ الملف.
 
 **آخر تحديث:** 2026-06-18  
 **تم الاختبار مع:** Aspose.PSD 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الدروس ذات الصلة
 
 - [كيفية رسم الأشكال Java – عمليات الصورة الأساسية](/psd/java/basic-image-operations/)
 - [تغيير الحجم البسيط باستخدام Aspose.PSD – مكتبة معالجة صور Java](/psd/java/basic-image-operations/simple-resizing/)
 - [تغيير حجم الصورة Java - باستخدام تعداد نوع التغيير في Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

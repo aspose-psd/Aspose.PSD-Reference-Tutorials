@@ -7,10 +7,6 @@ weight: 10
 url: /net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporting Background Color Resource in Aspose.PSD for .NET
 
 ## Introduction
@@ -95,10 +91,3 @@ A4: Yes, you can get a free trial from [here](https://releases.aspose.com/).
 ### Q5: How to obtain a temporary license?
 
 A5: Follow the steps on the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /hu/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fordítsuk meg a képet és konvertáljuk a PSD-t JPEG-re az Aspose.PSD használatával
 
 ## Bevezetés
@@ -199,10 +195,3 @@ A **kép megfordítása** és a **PSD rétegek forgatása** programozott módon 
 - [PSD konvertálása raszteres képformátumokra Aspose.PSD for Java segítségével](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [PSD konvertálása PNG-re és rétegek forgatása PSD fájlokban Java használatával](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [Hogyan forgassuk el a képet Java-ban az Aspose.PSD segítségével](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

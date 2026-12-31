@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-gyorsítótár fájlok eltávolítása az Aspose.PSD for .NET fájlból
 
 ## Bevezetés
@@ -99,9 +95,3 @@ Ezen egyszerű lépések követésével hatékonyan eltávolíthatja a betűtíp
 ### 5. kérdés: Megvásárolhatom az Aspose.PSD-t .NET-hez?
 
  A5: Természetesen! Látogatás[itt](https://purchase.aspose.com/buy) az Aspose.PSD for .NET vásárlási lehetőségeinek felfedezéséhez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

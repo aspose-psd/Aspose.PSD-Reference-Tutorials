@@ -10,10 +10,6 @@ url: /fr/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement d'images Java : prise en charge du JPEG-LS avec CMYK
 
 ## Introduction
@@ -128,27 +124,20 @@ Oui, vous avez besoin d’une licence. Vous pouvez obtenir une [licence temporai
 ### Où puis‑je trouver plus de documentation sur Aspose.PSD ?
 Vous pouvez trouver la documentation complète [ici](https://reference.aspose.com/psd/java/).
 
-**Q : Le JPEG‑LS convient‑il aux gros fichiers photographiques ?**  
-R : Absolument. JPEG‑LS offre une compression sans perte efficace, ce qui le rend idéal pour les photographies haute résolution où la qualité ne peut être compromise.
+### Le JPEG‑LS convient‑il aux gros fichiers photographiques ?
+Absolument. JPEG‑LS offre une compression sans perte efficace, ce qui le rend idéal pour les photographies haute résolution où la qualité ne peut être compromise.
 
-**Q : Puis‑je traiter par lots plusieurs fichiers PSD ?**  
-R : Oui. Enveloppez la logique de chargement et d’enregistrement dans une boucle qui parcourt un répertoire de fichiers PSD.
+### Puis‑je traiter par lots plusieurs fichiers PSD ?
+Oui. Enveloppez la logique de chargement et d’enregistrement dans une boucle qui parcourt un répertoire de fichiers PSD.
 
-**Q : L’API prend‑elle en charge d’autres espaces colorimétriques comme Lab ou XYZ ?**  
-R : Aspose.PSD travaille principalement avec le RGB et le CMYK pour la sortie JPEG. Pour d’autres espaces colorimétriques, vous devrez peut‑être convertir l’image avant de l’enregistrer.
+### L’API prend‑elle en charge d’autres espaces colorimétriques comme Lab ou XYZ ?
+Aspose.PSD travaille principalement avec le RGB et le CMYK pour la sortie JPEG. Pour d’autres espaces colorimétriques, vous devrez peut‑être convertir l’image avant de l’enregistrer.
 
 ## Conclusion
 Félicitations ! Vous avez appris avec succès comment prendre en charge le JPEG‑LS avec le mode couleur CMYK en utilisant Aspose.PSD for Java. En suivant ce tutoriel **image processing java**, vous pouvez désormais gérer les fichiers PSD et les convertir en JPEG avec différents réglages de compression, tout en préservant la fidélité des couleurs prête à l’impression. Cette bibliothèque puissante rend la manipulation d’images simple, et avec ces étapes, vous êtes bien parti pour maîtriser les flux de travail de traitement d’images basés sur Java.
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-01-27  
+**Testé avec :** Aspose.PSD for Java (latest release)  
+**Auteur :** Aspose  

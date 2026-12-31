@@ -9,10 +9,6 @@ url: /vi/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSB sang PSD trong Java
 
 ## Giới thiệu
@@ -90,23 +86,15 @@ Có, Aspose.PSD for Java có thể được tích hợp một cách liền mạc
 ### Tôi có thể tìm hỗ trợ hoặc trợ giúp thêm cho Aspose.PSD cho Java ở đâu?
 Để được hỗ trợ thêm, hãy truy cập [Aspose.PSD forum](https://forum.aspose.com/c/psd/34).
 
-## Các câu hỏi thường gặp
-**Q: Điều gì làm cho một java image conversion library khác biệt so với các API hình ảnh chung?**  
-A: Một thư viện chuyên biệt như Aspose.PSD hiểu các cấu trúc đặc thù của Photoshop (lớp, kênh, mặt nạ) và có thể bảo tồn chúng trong quá trình chuyển đổi, điều mà các API chung thường không làm được.
+### Điều gì làm cho một java image conversion library khác biệt so với các API hình ảnh chung?
+Một thư viện chuyên biệt như Aspose.PSD hiểu các cấu trúc đặc thù của Photoshop (lớp, kênh, mặt nạ) và có thể bảo tồn chúng trong quá trình chuyển đổi, điều mà các API chung thường không làm được.
 
-**Q: Có giới hạn kích thước tệp PSB tôi có thể chuyển đổi không?**  
-A: Thư viện hỗ trợ các tệp PSB lớn (lên tới 2 GB). Việc tiêu thụ bộ nhớ phụ thuộc vào kích thước heap của JVM, vì vậy hãy cấp phát đủ bộ nhớ cho các tệp rất lớn.
+### Có giới hạn kích thước tệp PSB tôi có thể chuyển đổi không?
+Thư viện hỗ trợ các tệp PSB lớn (lên tới 2 GB). Việc tiêu thụ bộ nhớ phụ thuộc vào kích thước heap của JVM, vì vậy hãy cấp phát đủ bộ nhớ cho các tệp rất lớn.
 
-**Q: Làm thế nào để xử lý các tệp PSB được bảo vệ bằng mật khẩu?**  
-A: Tải tệp bằng `Image.load(path, new LoadOptions(password))` để cung cấp mật khẩu cần thiết trước khi chuyển đổi.
+### Làm thế nào để xử lý các tệp PSB được bảo vệ bằng mật khẩu?
+Tải tệp bằng `Image.load(path, new LoadOptions(password))` để cung cấp mật khẩu cần thiết trước khi chuyển đổi.
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-02  
+**Kiểm tra với:** Aspose.PSD for Java 24.12  
+**Tác giả:** Aspose  

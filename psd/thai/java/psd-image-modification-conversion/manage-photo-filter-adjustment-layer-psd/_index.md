@@ -9,10 +9,6 @@ url: /th/java/psd-image-modification-conversion/manage-photo-filter-adjustment-l
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการเลเยอร์การปรับแต่ง Photo Filter ใน PSD - Java
 
 ## บทนำ
@@ -158,10 +154,3 @@ Aspose.PSD คือไลบรารีสำหรับ .NET และ Java 
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบด้วย:** Aspose.PSD for Java 24.11 (latest as of 2026)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

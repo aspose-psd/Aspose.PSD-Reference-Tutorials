@@ -50,10 +50,6 @@ url: /ar/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصورة المصغرة من PSD باستخدام Java
 
 ## مقدمة
@@ -83,7 +79,6 @@ weight: 15
 ## استيراد الحزم
 `Image` هي الفئة الأساسية لتحميل الصور. `PsdImage` تمثل مستند PSD. `ThumbnailResource` و `Thumbnail4Resource` تمثل موارد الصور المصغرة. `JpegOptions` تحدد خيارات حفظ JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -91,16 +86,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## الخطوة 1: تحميل ملف PSD
 أولاً، أنشئ كائن `PsdImage` يشير إلى ملف PSD الخاص بك. يقرأ المُنشئ فقط الرأس والموارد المطلوبة، مما يحافظ على استهلاك منخفض للذاكرة.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 استبدل `"Your_Document_Directory/"` بمسار الدليل الذي يقع فيه ملف PSD، و `"your_file.psd"` باسم ملف PSD الخاص بك.
@@ -108,7 +100,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## الخطوة 2: التكرار على موارد الصورة
 تخزن Aspose.PSD الصور المصغرة ككائنات `ThumbnailResource` داخل مجموعة موارد الصورة. قم بالتكرار عبر المجموعة، تحقق من نوع المورد، والتقط أول صورة مصغرة تصادفها.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -130,7 +121,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## الخطوة 3: حفظ الصورة المصغرة المستخرجة
@@ -163,19 +153,12 @@ for (int i = 0; i < image.getImageResources().length; i++) {
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-03  
+**تم الاختبار مع:** Aspose.PSD for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [حفظ PSD كـ JPEG ودعم اللون RGB مع Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [تغيير حجم الصورة باستخدام Aspose.PSD for Java – رسم أشكال وعمليات صورة أساسية](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

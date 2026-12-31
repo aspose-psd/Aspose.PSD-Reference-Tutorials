@@ -67,10 +67,6 @@ url: /ru/java/java-graphics-drawing/add-stroke-layer-gradient/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать градиентную обводку в Java с Aspose.PSD
 
 ## Введение
@@ -98,7 +94,6 @@ Aspose.PSD for Java предоставляет **полную поддержку
 ## Импорт пакетов
 Операторы `import` подключают необходимые классы.  
 
-```text
 ```java
 import com.aspose.psd.Color;
 import com.aspose.psd.Image;
@@ -115,14 +110,12 @@ import com.aspose.psd.fileformats.psd.layers.fillsettings.IGradientTransparencyP
 import com.aspose.psd.fileformats.psd.layers.layereffects.StrokeEffect;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 ```
-```
 
 Теперь разобьём процесс на чёткие шаги.
 
 ## Шаг 1: Загрузка PSD‑файла
 Загрузка исходного файла — первый шаг; необходимо включить ресурсы эффектов, чтобы информация об обводке была доступна для редактирования. **PsdLoadOptions** настраивает способ загрузки PSD‑файла, позволяя включать или отключать отдельные ресурсы.  
 
-```text
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
@@ -131,21 +124,17 @@ PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage) Image.load(sourceFileName, loadOptions);
 ```
-```
 
 ## Шаг 2: Доступ к эффекту обводки
 **StrokeEffect** представляет стиль контура, применённый к слою, включая ширину, цвет и градиентную заливку.  
 
-```text
 ```java
 StrokeEffect gradientStroke = (StrokeEffect) im.getLayers()[2].getBlendingOptions().getEffects()[0];
-```
 ```
 
 ## Шаг 3: Проверка свойств эффекта обводки
 Прежде чем вносить изменения, рекомендуется прочитать существующие свойства. Это помогает понять текущую конфигурацию и избежать непреднамеренного перезаписывания важных настроек. **GradientFillSettings** хранит конфигурацию градиентной заливки для эффекта обводки.  
 
-```text
 ```java
 Assert.areEqual(BlendMode.Normal, gradientStroke.getBlendMode());
 Assert.areEqual(255, gradientStroke.getOpacity());
@@ -161,12 +150,10 @@ Assert.isTrue(Math.abs(0 - fillSettings.getHorizontalOffset()) < 0.001, "Horizon
 Assert.isTrue(Math.abs(0 - fillSettings.getVerticalOffset()) < 0.001, "Vertical offset is incorrect");
 Assert.areEqual(false, fillSettings.getReverse());
 ```
-```
 
 ## Шаг 4: Изменение настроек градиентной заливки
 `GradientFill` определяет, как цвета переходят по обводке. Вы можете изменить её тип (линейный, радиальный), угол и режим наложения, а затем задать новые точки цвета и прозрачности.  
 
-```text
 ```java
 fillSettings.setColor(Color.getGreen());
 gradientStroke.setOpacity((byte) 127);
@@ -179,12 +166,10 @@ fillSettings.setHorizontalOffset(15);
 fillSettings.setVerticalOffset(11);
 fillSettings.setReverse(true);
 ```
-```
 
 ## Шаг 5: Добавление и изменение точек цвета и прозрачности
 Градиент состоит из серии точек‑остановок цвета и непрозрачности. **GradientColorPoint** определяет точку цвета, задавая её цвет и позицию. **GradientTransparencyPoint** определяет точку прозрачности, задавая её непрозрачность и позицию. Добавление или корректировка этих точек позволяет формировать визуальный поток обводки.  
 
-```text
 ```java
 // Add new color point
 GradientColorPoint colorPoint = fillSettings.addColorPoint();
@@ -201,21 +186,17 @@ transparencyPoint.setLocation(4096);
 // Change location of previous transparency point
 fillSettings.getTransparencyPoints()[1].setLocation(2411);
 ```
-```
 
 ## Шаг 6: Сохранение изменённого PSD‑файла
 После всех корректировок запишите обновлённый документ обратно на диск. Aspose.PSD автоматически сохраняет все остальные слои и ресурсы.  
 
-```text
 ```java
 im.save(exportPath);
-```
 ```
 
 ## Шаг 7: Проверка изменений
 Перезагрузите сохранённый файл и убедитесь, что свойства градиента обводки соответствуют заданным значениям. Этот шаг важен для автоматизированных конвейеров. **Assert** предоставляет простые проверки для верификации условий во время выполнения.  
 
-```text
 ```java
 PsdImage img = (PsdImage) Image.load(exportPath, loadOptions);
 StrokeEffect gradientStrokeEffect = (StrokeEffect) img.getLayers()[2].getBlendingOptions().getEffects()[0];
@@ -254,7 +235,6 @@ Assert.areEqual(25, transparencyPoint1.getMedianPointLocation());
 Assert.areEqual(25, transparencyPoint1.getOpacity());
 Assert.areEqual(4096, transparencyPoint1.getLocation());
 ```
-```
 
 ## Распространённые подводные камни и советы по устранению неполадок
 - **Ошибка отсутствующей лицензии** — если появляется исключение лицензии, проверьте, что временный файл лицензии загружен до любого вызова API.  
@@ -292,11 +272,3 @@ Assert.areEqual(4096, transparencyPoint1.getLocation());
 - [Create Gradient Fill PSD with Java using Aspose.PSD – Add Gradient Fill Layer](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [How to Create Radial Gradient Effects in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [How to Change Stroke Color Java Using Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

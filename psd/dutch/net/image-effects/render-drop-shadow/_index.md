@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slagschaduweffect weergeven in Aspose.PSD voor .NET
 
 ## Invoering
@@ -118,9 +114,3 @@ A2: Absoluut! Voel je vrij om de code aan te passen aan jouw specifieke eisen en
 ### V5: Hoe kan ik ondersteuning krijgen of hulp zoeken bij Aspose.PSD voor .NET?
 
  A5: Bezoek het Aspose.PSD-forum[hier](https://forum.aspose.com/c/psd/34) om met de gemeenschap in gesprek te gaan en deskundig advies in te winnen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

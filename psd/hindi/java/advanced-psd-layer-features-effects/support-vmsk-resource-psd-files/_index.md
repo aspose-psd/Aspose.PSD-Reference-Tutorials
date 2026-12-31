@@ -41,10 +41,6 @@ url: /hi/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को PNG में बदलें और वेक्टर मास्क जावा बनाएं – PSD फ़ाइलों में Vmsk संसाधन
 
 ## परिचय
@@ -207,8 +203,6 @@ im.dispose();
 ## संसाधनों को साफ़ करें
 अंत में, हमें इमेज को सही ढंग से डिस्पोज़ करना चाहिए ताकि संसाधन मुक्त हो सकें।
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - यह हमेशा एक अच्छी प्रैक्टिस है कि आप किसी भी रिसोर्स को डिस्पोज़ कर दें जब आप काम समाप्त कर लें। इससे आपके एप्लिकेशन में मेमोरी लीक्स से बचा जा सकता है।
 
 ## सामान्य समस्याएँ और समाधान
@@ -245,11 +239,3 @@ CODE_BLOCK_PLACEHOLDER_9_END
 - [जावा में लेयर मास्क समर्थन के साथ PSD को PNG में निर्यात करें](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Aspose.PSD for Java के साथ PSD को PNG में बदलें और अनुपातिक रूप से आकार बदलें](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [रंग ओवरले के साथ PSD को PNG में बदलें – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

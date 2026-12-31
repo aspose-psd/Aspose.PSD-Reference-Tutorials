@@ -9,10 +9,6 @@ url: /hi/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD (Java) में एडजस्टमेंट लेयर – चैनल मिक्सर कैसे जोड़ें
 
 ## परिचय
@@ -190,10 +186,3 @@ img1.save(psdPathAfterChangeCmyk);
 **पिछला अपडेट:** 2026-03-02
 **इसके साथ टेस्ट किया गया:** Aspose.PSD for Java 24.12 (लेटेस्ट)
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

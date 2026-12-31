@@ -73,10 +73,6 @@ url: /es/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotar imagen a cualquier ángulo en Java – manipulación avanzada de imágenes
 
 ## Introducción
@@ -238,19 +234,12 @@ A: No. Aspose.PSD incluye APIs integradas para reemplazar fuentes, facilitando l
 **Q: ¿Qué versiones de Java son oficialmente compatibles?**  
 A: Aspose.PSD for Java soporta Java 8, 11, 17 y versiones LTS más recientes.
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-11-17  
+**Probado con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Cómo rotar imagen en un ángulo específico con Aspose.PSD para Java](./rotate-image-specific-angle/)
 - [Escalado de imágenes de alta calidad con remuestreador bicúbico en Aspose.PSD para Java](./implement-bicubic-resampler/)
 - [Sustitución de fuentes Aspose PSD en Java – Reemplazar fuentes faltantes](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

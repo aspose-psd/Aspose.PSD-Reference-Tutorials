@@ -57,10 +57,6 @@ url: /sv/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra storlek på bild Java – Rita former & Grundläggande bildoperationer
 
 ## Introduktion
@@ -136,17 +132,8 @@ A: Den officiella Aspose.PSD‑dokumentationen och API‑referensen innehåller 
 **Testad med:** Aspose.PSD for Java 24.11  
 **Författare:** Aspose
 
-
-
 ## Relaterade handledningar
 
 - [Hur man ritar former Java – Grundläggande bildoperationer](/psd/java/basic-image-operations/)
 - [Ställ in lageropacitet och stöd för blandningslägen i Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Verifiera bildtransparens Java med Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

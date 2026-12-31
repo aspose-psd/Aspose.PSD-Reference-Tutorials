@@ -50,10 +50,6 @@ url: /it/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta PSD in PNG – Crea oggetto grafico PSD – Flusso non compresso in Java
 
 ## Introduzione
@@ -198,22 +194,20 @@ Assolutamente! Il forum di supporto Aspose fornisce risposte dal team prodotto e
 ### Come posso ottenere una licenza temporanea per Aspose.PSD?
 Puoi richiedere una licenza temporanea direttamente dal portale di licenze Aspose, che fornisce una chiave a tempo limitato valida per 30 giorni. Questo ti permette di valutare tutte le funzionalità di Aspose.PSD senza acquistare una licenza commerciale. Dopo il periodo di prova, dovrai sostituire la chiave temporanea con una licenza permanente per continuare a usare la libreria in produzione. Visita il portale licenze temporanee per generare una chiave a tempo limitato: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
+### Posso usare l'oggetto graphics per modificare solo un livello specifico?
+Sì. Dopo aver caricato il PSD, recupera il livello desiderato tramite `psdImage.getLayers().get_Item(index)` e passa quel livello al costruttore `Graphics`.
 
-**Q: Posso usare l'oggetto graphics per modificare solo un livello specifico?**  
-A: Sì. Dopo aver caricato il PSD, recupera il livello desiderato tramite `psdImage.getLayers().get_Item(index)` e passa quel livello al costruttore `Graphics`.
+### Il metodo di compressione Raw influisce sulla dimensione del file?
+Raw memorizza i dati pixel senza alcuna compressione, quindi il file risultante è più grande rispetto a un PSD compresso, ma garantisce fedeltà al 100 % dei pixel.
 
-**Q: Il metodo di compressione Raw influisce sulla dimensione del file?**  
-A: Raw memorizza i dati pixel senza alcuna compressione, quindi il file risultante è più grande rispetto a un PSD compresso, ma garantisce fedeltà al 100 % dei pixel.
+### È possibile esportare il PSD modificato in un altro formato (ad esempio PNG)?
+Assolutamente. Dopo la modifica, chiama `psdImage.save("output.png", new PngOptions())`—questo è il modo standard per **esportare PSD in PNG** con qualità lossless.
 
-**Q: È possibile esportare il PSD modificato in un altro formato (ad esempio PNG)?**  
-A: Assolutamente. Dopo la modifica, chiama `psdImage.save("output.png", new PngOptions())`—questo è il modo standard per **esportare PSD in PNG** con qualità lossless.
+### Quale versione di Java è richiesta?
+Aspose.PSD per Java supporta JDK 8 e versioni successive, incluse tutte le release LTS fino a JDK 21.
 
-**Q: Quale versione di Java è richiesta?**  
-A: Aspose.PSD per Java supporta JDK 8 e versioni successive, incluse tutte le release LTS fino a JDK 21.
-
-**Q: Come libero le risorse dopo l'elaborazione?**  
-A: Invoca `psdImage.dispose()` e chiudi eventuali stream (ad esempio `ms.close()`) per liberare memoria nativa ed evitare perdite.
+### Come libero le risorse dopo l'elaborazione?
+Invoca `psdImage.dispose()` e chiudi eventuali stream (ad esempio `ms.close()`) per liberare memoria nativa ed evitare perdite.
 
 ---
 
@@ -221,15 +215,8 @@ A: Invoca `psdImage.dispose()` e chiudi eventuali stream (ad esempio `ms.close()
 **Testato con:** Aspose.PSD per Java (ultima release)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Salva immagini su stream con Aspose.PSD per Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Esporta gruppo di livelli PSD in immagine usando Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Crea immagine usando stream in Aspose.PSD per Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

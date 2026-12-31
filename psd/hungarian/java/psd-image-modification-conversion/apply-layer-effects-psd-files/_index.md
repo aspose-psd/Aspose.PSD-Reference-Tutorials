@@ -10,10 +10,6 @@ url: /hu/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD mentése PNG-ként rétegeffektusokkal Java használatával
 
 ## Introduction
@@ -133,10 +129,3 @@ Most már tudod, hogyan **mentheted a PSD-t PNG‑ként**, miközben megőrzöd 
 **Utolsó frissítés:** 2026-03-23  
 **Tesztelve a következővel:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

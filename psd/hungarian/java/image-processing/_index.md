@@ -52,10 +52,6 @@ url: /hu/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bináris kép létrehozása Aspose.PSD for Java segítségével
 
 A képfeldolgozás izgalmas úttá válik az Aspose.PSD for Java-val, egy olyan eszközkészlettel, amely lehetővé teszi a fejlesztők számára **bináris képek** létrehozását és a vizuális tartalom fejlesztését. Akár képek szegmentálására, OCR‑hez való adat előkészítésre, vagy egyszerűen a fájlméret csökkentésére van szükség, ez a sorozat a leghatékonyabb szűrőket és technikákat mutatja be, miközben a Java platformon a teljesítményt is magas szinten tartja.
@@ -144,20 +140,12 @@ A: Hozz létre egy ciklust, amely betölti az egyes PSD‑ket, alkalmazza a `con
 **Q: Mely Java‑verziók kompatibilisek az Aspose.PSD‑vel?**  
 A: A könyvtár támogatja a Java 8‑tól a Java 21‑ig, beleértve az összes LTS kiadást.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.PSD 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Java Image Processing Tutorial – Gaussian & Wiener Filters](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Step by Step Filter - Apply Motion Wiener Filters using Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Step by Step Filter - Apply Median & Wiener Filters (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

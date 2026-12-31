@@ -65,10 +65,6 @@ url: /fr/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PSD en JPEG et prendre en charge la couleur RVB avec Aspose.PSD Java
 
 ## Introduction
@@ -174,9 +170,9 @@ Chargez le PSD avec `Image image = Image.load("inRgb16.psd");`, créez un `JpegO
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-19  
+**Testé avec :** Aspose.PSD for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ```java
 import com.aspose.psd.Image;
@@ -222,11 +218,3 @@ image.save(outputFilePathJpg, saveOptions);
 - [Enregistrer des images sur le disque avec Aspose.PSD pour Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Tutoriel Maîtrise de la conversion de couleur - Aspose.PSD pour Java](/psd/java/psd-conversion/color-conversion-default-profiles/)
 - [Tutoriel d’exportation d’images multi‑thread - Aspose.PSD pour Java](/psd/java/psd-conversion/export-images-multi-thread/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

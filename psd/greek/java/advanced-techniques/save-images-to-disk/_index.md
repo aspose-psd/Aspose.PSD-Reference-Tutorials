@@ -54,10 +54,6 @@ url: /el/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PSD ως PNG με Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -174,20 +170,12 @@ psdImage.save(destName, new PngOptions());
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-03  
+**Δοκιμή με:** Aspose.PSD 24.10 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή PSD σε Μορφές Raster Image με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Αποθήκευση Εικόνων σε Ροή με Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Αποθήκευση PSD ως PNG και Εφαρμογή Rendering Drop Shadow στο Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /nl/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PSD naar PNG – Maak PSD Graphics Object – Niet-gecomprimeerde Stream in Java
 
 ## Inleiding
@@ -197,22 +193,20 @@ Zeker! Het Aspose‑ondersteuningsforum biedt antwoorden van het productteam en 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.PSD verkrijgen?
 Je kunt een tijdelijke licentie rechtstreeks aanvragen via het licentie‑portaal van Aspose, dat een tijd‑beperkte sleutel van 30 dagen levert. Hiermee kun je de volledige functionaliteit van Aspose.PSD evalueren zonder een commerciële licentie aan te schaffen. Na de proefperiode moet je de tijdelijke sleutel vervangen door een permanente licentie om de bibliotheek in productie te blijven gebruiken. Bezoek de tijdelijke licentie‑portal om een tijd‑beperkte sleutel te genereren: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Kan ik het graphics‑object gebruiken om slechts één specifieke laag te bewerken?
+Ja. Na het laden van de PSD haal je de gewenste laag op via `psdImage.getLayers().get_Item(index)` en geef je die laag door aan de `Graphics`‑constructor.
 
-**Q: Kan ik het graphics‑object gebruiken om slechts één specifieke laag te bewerken?**  
-A: Ja. Na het laden van de PSD haal je de gewenste laag op via `psdImage.getLayers().get_Item(index)` en geef je die laag door aan de `Graphics`‑constructor.
+### Heeft de Raw‑compressiemethode invloed op de bestandsgrootte?
+Raw slaat pixelgegevens op zonder enige compressie, dus het resulterende bestand is groter dan een gecomprimeerde PSD, maar het garandeert 100 % pixelgetrouwheid.
 
-**Q: Heeft de Raw‑compressiemethode invloed op de bestandsgrootte?**  
-A: Raw slaat pixelgegevens op zonder enige compressie, dus het resulterende bestand is groter dan een gecomprimeerde PSD, maar het garandeert 100 % pixelgetrouwheid.
+### Is het mogelijk om de bewerkte PSD naar een ander formaat te exporteren (bijv. PNG)?
+Absoluut. Na bewerking roep je `psdImage.save("output.png", new PngOptions())` aan — dit is de standaard manier om **PSD naar PNG te exporteren** met verliesvrije kwaliteit.
 
-**Q: Is het mogelijk om de bewerkte PSD naar een ander formaat te exporteren (bijv. PNG)?**  
-A: Absoluut. Na bewerking roep je `psdImage.save("output.png", new PngOptions())` aan — dit is de standaard manier om **PSD naar PNG te exporteren** met verliesvrije kwaliteit.
+### Welke Java‑versie is vereist?
+Aspose.PSD voor Java ondersteunt JDK 8 en later, inclusief alle LTS‑releases tot JDK 21.
 
-**Q: Welke Java‑versie is vereist?**  
-A: Aspose.PSD voor Java ondersteunt JDK 8 en later, inclusief alle LTS‑releases tot JDK 21.
-
-**Q: Hoe geef ik bronnen vrij na verwerking?**  
-A: Roep `psdImage.dispose()` aan en sluit eventuele streams (bijv. `ms.close()`) om native geheugen vrij te maken en lekken te voorkomen.
+### Hoe geef ik bronnen vrij na verwerking?
+Roep `psdImage.dispose()` aan en sluit eventuele streams (bijv. `ms.close()`) om native geheugen vrij te maken en lekken te voorkomen.
 
 ---
 
@@ -220,15 +214,8 @@ A: Roep `psdImage.dispose()` aan en sluit eventuele streams (bijv. `ms.close()`)
 **Getest met:** Aspose.PSD for Java (latest release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Save Images to Stream with Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Export PSD Layer Group to Image using Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

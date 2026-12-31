@@ -72,10 +72,6 @@ url: /hi/java/advanced-image-manipulation/rotate-image/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे इमेज को फ्लिप करें और Aspose.PSD का उपयोग करके PSD को JPEG में बदलें
 
 ## परिचय
@@ -189,19 +185,12 @@ image.save(destName, new JpegOptions());
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-12-06  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java के साथ PSD को रास्टर इमेज फ़ॉर्मैट्स में बदलें](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Java का उपयोग करके PSD को PNG में बदलें और PSD फ़ाइलों में लेयर्स को घुमाएँ](/psd/java/advanced-psd-layer-features-effects/rotate-layers-psd-files/)
 - [Aspose.PSD के साथ Java में इमेज को कैसे घुमाएँ](/psd/java/advanced-image-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /sv/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar PSD-textlager utan Photoshop med Aspose.PSD för Java
 
 ## Introduktion
@@ -213,11 +209,3 @@ A: Du kan ställa frågor och söka support i **[Aspose‑forumet](https://forum
 - [aspose psd java: Justera textrutans gränslåda i PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Rendera text med olika färger i textlager med Aspose.PSD för Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Lägg till textlager vid körning i PSD‑filer med Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

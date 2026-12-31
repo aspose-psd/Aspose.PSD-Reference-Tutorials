@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中应用高斯和维纳滤波器
 
 ## 介绍
@@ -116,10 +112,3 @@ A2：半径大小决定了过滤器操作的区域，而平滑值影响应用于
 ### Q5：Aspose.PSD 有免费试用版吗？
 
  A5：是的，您可以通过下载[免费试用版](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /zh/java/image-processing/apply-median-wiener-filters/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PSD 转换为 GIF：应用中值滤波器和 Wiener 滤波器（Java）
 
 如果你正在寻找 **逐步滤波** 工作流来在 Java 中清理噪声图像，你来对地方了。Aspose.PSD for Java 让应用中值滤波器和 Wiener 滤波器变得非常简单，并且还能在处理后 **将 PSD 转换为 GIF**。本指南将从库的设置一直讲到保存最终 GIF 的每个阶段，帮助你自信地在应用程序中嵌入高质量的图像去噪功能。
@@ -107,7 +103,6 @@ Aspose.PSD for Java 支持 **30+ 图像格式**，包括 PSD、PNG、JPEG、GIF�
 
 `Image` 是 Aspose.PSD 表示任何受支持图像文件的基类。
 
-``` 
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.RasterImage;
@@ -115,13 +110,11 @@ import com.aspose.psd.RasterImage;
 import com.aspose.psd.imagefilters.filteroptions.MedianFilterOptions;
 import com.aspose.psd.imageoptions.GifOptions;
 ```
-```
 
 ### 步骤 2：将 Image 强制转换为 RasterImage
 
 `RasterImage` 继承自 `Image`，提供对栅格图像的像素级访问。
 
-``` 
 ```java
 String dataDir = "Your Document Directory";
 String sourceFile = dataDir + "sample.psd";
@@ -129,13 +122,11 @@ String sourceFile = dataDir + "sample.psd";
 // Load the source image
 Image image = Image.load(sourceFile);
 ```
-```
 
 ### 步骤 3：创建 MedianFilterOptions 实例
 
 `MedianFilterOptions` 用于配置中值滤波器，可设置核大小等参数。
 
-``` 
 ```java
 // Cast the image into RasterImage
 RasterImage rasterImage = (RasterImage)image;
@@ -143,26 +134,21 @@ if (rasterImage == null) {
     return;
 }
 ```
-```
 
 ### 步骤 4：应用中值滤波器
 
-``` 
 ```java
 // Create an instance of MedianFilterOptions class and set the filter size
 MedianFilterOptions options = new MedianFilterOptions(4);
-```
 ```
 
 ### 步骤 5：保存结果图像（将 PSD 转换为 GIF）
 
 `GifOptions` 用于指定 GIF 格式的保存设置，如颜色深度和压缩方式。`ExportFormat.Gif` 是用于将图像保存为 GIF 文件的枚举值。
 
-``` 
 ```java
 // Apply MedianFilterOptions filter to RasterImage object
 rasterImage.filter(image.getBounds(), options);
-```
 ```
 
 通过上述步骤，你已经成功应用了中值滤波，并将清理后的图像导出为 GIF。
@@ -208,23 +194,14 @@ A5：您可以在 [here](https://purchase.aspose.com/buy) 购买产品。
 **测试环境：** Aspose.PSD for Java 24.12（撰写时最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Convert PSD to GIF - Apply Gaussian and Wiener Filters for Color Images with Aspose.PSD for Java](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Step by Step Filter - Apply Motion Wiener Filters using Aspose.PSD for Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [How to Convert PSD to GIF Using Aspose.PSD for Java – Lossy Compressor](/psd/java/advanced-image-manipulation/implement-lossy-gif-compressor/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-``` 
 ```java
 String destName = dataDir + "median_test_denoise_out.gif";
 // Save the resultant image as a GIF
 image.save(destName, new GifOptions());
-```
 ```

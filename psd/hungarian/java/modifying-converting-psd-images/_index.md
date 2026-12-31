@@ -11,10 +11,6 @@ url: /hu/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlós Vízjel Hozzáadása – PSD Képek Módosítása és Konvertálása
 
 ## Bevezetés
@@ -147,13 +143,6 @@ A: Minden legújabb kiadás (2023‑2025) támogatja a Java 8+, beleértve a J
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-02  
+**Tesztelve:** Aspose.PSD 24.11 for Java  
+**Szerző:** Aspose

@@ -7,10 +7,6 @@ weight: 15
 url: /pt/net/file-and-font-handling/remove-font-cache-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Removendo arquivos de cache de fontes em Aspose.PSD para .NET
 
 ## Introdução
@@ -99,9 +95,3 @@ R2: Embora seja possível, é recomendável remover os arquivos de cache de font
 ### Q5: Posso comprar Aspose.PSD para .NET?
 
  A5: Certamente! Visita[aqui](https://purchase.aspose.com/buy) para explorar as opções de compra do Aspose.PSD para .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

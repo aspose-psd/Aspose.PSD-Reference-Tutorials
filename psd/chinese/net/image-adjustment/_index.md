@@ -7,10 +7,6 @@ weight: 24
 url: /zh/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像调整
 
 ## 介绍
@@ -48,9 +44,3 @@ url: /zh/net/image-adjustment/
 了解如何使用 Aspose.PSD for .NET 轻松模糊图像。在 C# 项目中无缝处理图像的分步指南。
 ### [在 Aspose.PSD for .NET 中应用色彩平衡调整](./color-balance-adjustment/)
 使用 Aspose.PSD for .NET 的色彩平衡调整功能轻松增强 PSD 图像色彩。按照我们的分步指南操作，即可获得令人惊叹的效果。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

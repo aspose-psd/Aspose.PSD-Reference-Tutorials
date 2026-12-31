@@ -11,10 +11,6 @@ url: /pl/java/psd-conversion/export-images-multi-thread/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Eksportu Obrazów Wielowątkowego – Aspose.PSD dla Javy  
 
 Czy chcesz **usuwać pliki tymczasowe** jednocześnie zwiększając możliwości eksportu obrazów w swojej aplikacji Java w środowisku wielowątkowym? Aspose.PSD dla Javy ułatwia **konwertowanie PSD na raster**, pracę z **save pixels java** oraz utrzymanie porządku w systemie plików. W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do produkcji przykład, który pokazuje, jak eksportować obrazy, bezpiecznie zarządzać wątkami i automatycznie usuwać pozostałe pliki.
@@ -141,10 +137,3 @@ W tym samouczku omówiliśmy, jak **usuwać pliki tymczasowe** podczas eksportu 
 **Ostatnia aktualizacja:** 2026-03-21  
 **Testowano z:** Aspose.PSD for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

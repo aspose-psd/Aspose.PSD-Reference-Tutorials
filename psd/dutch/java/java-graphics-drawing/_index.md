@@ -51,10 +51,6 @@ url: /nl/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bogen tekenen
 
 ## Introductie
@@ -176,20 +172,12 @@ Learn how to create complex graphics in Java using Aspose.PSD's Graphics Path cl
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-22  
+**Getest met:** Aspose.PSD for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Een rechthoek tekenen en opslaan in een PSD met Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Hoe de stroke‑kleur te wijzigen in Java met Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Hoe radiale verloop‑effecten te maken in Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

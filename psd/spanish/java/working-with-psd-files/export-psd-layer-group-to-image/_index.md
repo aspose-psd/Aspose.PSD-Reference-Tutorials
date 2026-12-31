@@ -7,10 +7,6 @@ weight: 10
 url: /es/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar grupo de capas PSD a imagen usando Java
 
 ## Introducción
@@ -125,9 +121,3 @@ Sí, puedes modificar las capas, como aplicar transformaciones o efectos, antes 
 
 ### ¿Cómo puedo obtener una licencia temporal de Aspose.PSD para Java?
  Puede obtener una licencia temporal del[Aspose página de compra](https://purchase.aspose.com/temporary-license/). Esto le permitirá probar la funcionalidad completa de la biblioteca.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /zh-hant/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何調整圖像大小並將 PSD 轉換為 PNG（使用 Aspose.PSD）
 
 ## 介紹
@@ -204,17 +200,8 @@ A: 詳細的 API 文件可在 [Aspose.PSD Java API 參考](https://reference.asp
 **測試環境：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose
 
-
-
 ## 相關教程
 
 - [使用 Aspose.PSD 進行簡易縮放 – Java 圖像操作函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [Java 圖像縮放 - 在 Aspose.PSD for Java 中使用 Resize Type 列舉](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [使用雙三次重取樣器在 Aspose.PSD for Java 中進行高品質圖像縮放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

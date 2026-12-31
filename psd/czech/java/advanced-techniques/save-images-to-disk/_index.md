@@ -54,10 +54,6 @@ url: /cs/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit PSD jako PNG pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -174,20 +170,12 @@ Uložení PSD jako PNG s Aspose.PSD pro Java je přímočará, ale výkonná ope
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.PSD 24.10 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.PSD 24.10 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Převést PSD na rastrové formáty obrázků pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Uložit obrázky do proudu pomocí Aspose.PSD pro Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Uložit PSD jako PNG a použít renderovací stín v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

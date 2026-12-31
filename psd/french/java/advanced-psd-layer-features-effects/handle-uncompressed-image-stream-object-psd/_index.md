@@ -52,10 +52,6 @@ url: /fr/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter PSD en PNG – Créer un objet graphique PSD – Flux non compressé en Java
 
 ## Introduction
@@ -200,21 +196,20 @@ Absolument ! Le forum de support Aspose fournit des réponses de l'équipe pro
 ### Comment obtenir une licence temporaire pour Aspose.PSD ?
 Vous pouvez demander une licence temporaire directement depuis le portail de licences d'Aspose, qui fournit une clé limitée dans le temps valable 30 jours. Cela vous permet d'évaluer la pleine fonctionnalité d'Aspose.PSD sans acheter de licence commerciale. Après la période d'essai, vous devez remplacer la clé temporaire par une licence permanente pour continuer à utiliser la bibliothèque en production. Visitez la [page de licence temporaire](https://purchase.aspose.com/temporary-license/) pour générer une clé limitée dans le temps.
 
-## Questions fréquemment posées
-**Q : Puis‑je utiliser l'objet graphics pour modifier uniquement un calque spécifique ?**  
-R : Oui. Après avoir chargé le PSD, récupérez le calque souhaité via `psdImage.getLayers().get_Item(index)` et passez ce calque au constructeur `Graphics`.
+### Puis‑je utiliser l'objet graphics pour modifier uniquement un calque spécifique ?
+Oui. Après avoir chargé le PSD, récupérez le calque souhaité via `psdImage.getLayers().get_Item(index)` et passez ce calque au constructeur `Graphics`.
 
-**Q : La méthode de compression Raw affecte‑t‑elle la taille du fichier ?**  
-R : Raw stocke les données de pixels sans aucune compression, ainsi le fichier résultant est plus volumineux qu'un PSD compressé, mais il garantit une fidélité pixel à 100 %.
+### La méthode de compression Raw affecte‑t‑elle la taille du fichier ?
+Raw stocke les données de pixels sans aucune compression, ainsi le fichier résultant est plus volumineux qu'un PSD compressé, mais il garantit une fidélité pixel à 100 %.
 
-**Q : Est‑il possible d'exporter le PSD modifié vers un autre format (par ex., PNG) ?**  
-R : Absolument. Après modification, appelez `psdImage.save("output.png", new PngOptions())` — c'est la méthode standard pour **exporter PSD en PNG** avec une qualité sans perte.
+### Est‑il possible d'exporter le PSD modifié vers un autre format (par ex., PNG) ?
+Absolument. Après modification, appelez `psdImage.save("output.png", new PngOptions())` — c'est la méthode standard pour **exporter PSD en PNG** avec une qualité sans perte.
 
-**Q : Quelle version de Java est requise ?**  
-R : Aspose.PSD pour Java prend en charge JDK 8 et versions ultérieures, y compris toutes les versions LTS jusqu'à JDK 21.
+### Quelle version de Java est requise ?
+Aspose.PSD pour Java prend en charge JDK 8 et versions ultérieures, y compris toutes les versions LTS jusqu'à JDK 21.
 
-**Q : Comment libérer les ressources après le traitement ?**  
-R : Appelez `psdImage.dispose()` et fermez tous les flux (par ex., `ms.close()`) pour libérer la mémoire native et éviter les fuites.
+### Comment libérer les ressources après le traitement ?
+Appelez `psdImage.dispose()` et fermez tous les flux (par ex., `ms.close()`) pour libérer la mémoire native et éviter les fuites.
 
 ---
 
@@ -222,15 +217,8 @@ R : Appelez `psdImage.dispose()` et fermez tous les flux (par ex., `ms.close()
 **Testé avec :** Aspose.PSD for Java (latest release)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Enregistrer les images dans un flux avec Aspose.PSD pour Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Exporter le groupe de calques PSD en image avec Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Créer une image à l'aide d'un flux dans Aspose.PSD pour Java](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มข้อความลงในไฟล์ PSD ระหว่างรันไทม์ด้วย Java
 
 ## บทนำ
@@ -142,15 +138,8 @@ im.save(psdPath);
 ## สรุป
 คุณได้เห็นแล้วว่าการ **เพิ่มข้อความลงในไฟล์ PSD** ระหว่างรันไทม์ด้วย Java และ Aspose.PSD นั้นง่ายแค่ไหน เทคนิคนี้ทำให้คุณสามารถอัตโนมัติการสร้างกราฟิก, ปรับแต่งสินทรัพย์ให้เป็นส่วนตัว, และรวมการแก้ไขระดับ Photoshop เข้าไปในโซลูชันที่ใช้ Java ใดก็ได้ สำรวจ API ของ Aspose.PSD ต่อไปเพื่อเพิ่มรูปทรง, ชั้นราสเตอร์, หรือแม้แต่ใช้ฟิลเตอร์เพื่อเพิ่มความอัตโนมัติที่ลึกซึ้งยิ่งขึ้น.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-07  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose

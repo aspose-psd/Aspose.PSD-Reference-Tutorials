@@ -7,10 +7,6 @@ weight: 12
 url: /net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cropping Images by Shifts in Aspose.PSD for .NET
 
 ## Introduction
@@ -111,11 +107,3 @@ A4: Visit the [Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) for support 
 ### Q5: Can I purchase Aspose.PSD for .NET directly from the website?
 
 A5: Yes, you can purchase the library securely from the [purchase page](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

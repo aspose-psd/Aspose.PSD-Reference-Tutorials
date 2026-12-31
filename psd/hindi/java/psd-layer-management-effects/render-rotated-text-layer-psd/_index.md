@@ -7,10 +7,6 @@ weight: 18
 url: /hi/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PSD फ़ाइलों में घुमाए गए टेक्स्ट लेयर को रेंडर करें
 
 ## परिचय
@@ -141,9 +137,3 @@ try {
 ### मैं Java के लिए Aspose.PSD का समर्थन कैसे प्राप्त कर सकता हूं?
 
 Aspose विभिन्न सहायता चैनल प्रदान करता है, जिसमें उनके दस्तावेज़ भी शामिल हैं ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), ऑनलाइन फ़ोरम ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)), और लाइसेंस प्राप्त उपयोगकर्ताओं के लिए समर्पित समर्थन विकल्प।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

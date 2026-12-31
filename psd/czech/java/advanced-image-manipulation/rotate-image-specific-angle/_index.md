@@ -75,10 +75,6 @@ url: /cs/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otočit obrázek o konkrétní úhel pomocí Aspose.PSD pro Java
 
 Pokud potřebujete **how to rotate image** programově v Java aplikaci, Aspose.PSD pro Java nabízí čisté, vysoce výkonné API, které se postará o těžkou práci. Ať už vytváříte fotoeditor, generujete náhledy, nebo připravujete zdroje pro webovou službu, otáčení obrázku o přesný stupeň je běžná požadavek. V tomto tutoriálu projdeme kompletním procesem – od načtení PSD souboru po uložení otočeného výsledku – a zdůrazníme osvědčené postupy, jako je cachování a manipulace s pozadím.
@@ -218,8 +214,6 @@ A: Ano, navštivte [Aspose.PSD forum](https://forum.aspose.com/c/psd/34), kde m�
 **Testováno s:** Aspose.PSD pro Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 image.save(destName, new JpegOptions());
 ```
@@ -229,8 +223,3 @@ image.save(destName, new JpegOptions());
 - [Vysoce kvalitní škálování obrázku s bicubickým resamplérem v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Změna velikosti obrázku v Javě – použití výčtu Resize Type v Aspose.PSD pro Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Rozmazání obrázku v Javě s Aspose.PSD – přidání efektu rozmazání](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

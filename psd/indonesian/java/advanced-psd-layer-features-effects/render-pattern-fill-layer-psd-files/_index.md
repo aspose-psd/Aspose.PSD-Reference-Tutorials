@@ -94,10 +94,6 @@ url: /id/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat File PSD dengan Isian Pola Menggunakan Java
 
 ## Pendahuluan
@@ -316,11 +312,3 @@ A: Anda dapat mengambil `IPatternFillSettings` saat ini dari `FillLayer` dan men
 - [Tambahkan Lapisan Isian ke File PSD di Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Tambahkan Efek Overlay Pola di Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Tambahkan Lapisan Isian Warna ke File PSD menggunakan Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

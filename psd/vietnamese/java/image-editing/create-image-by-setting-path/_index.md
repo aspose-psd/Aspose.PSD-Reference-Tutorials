@@ -36,10 +36,6 @@ url: /vi/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo ảnh PSD Java bằng cách đặt đường dẫn với Aspose.PSD
 
 ## Giới thiệu
@@ -152,8 +148,6 @@ image.save();
 
 Thuộc tính `Source` cho Aspose.PSD biết tệp đầu ra là không gian làm việc tạm thời hay sản phẩm cuối cùng. Bằng cách truyền `false` cho cờ `isTemporary`, bạn đảm bảo tệp được ghi vĩnh viễn vào vị trí đã chỉ định, khiến nó ngay lập tức sẵn sàng cho các quy trình khác.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Bước 4: Đặt thuộc tính Source
 
 Định nghĩa thuộc tính source cho thể hiện PsdOptions, chỉ định tệp đầu ra và liệu nó có phải là tạm thời hay không.
@@ -162,13 +156,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Làm thế nào để tạo ảnh PSD với kích thước cụ thể?
 
 `Image.create` tạo một canvas trống mới dựa trên các kích thước bạn cung cấp, áp dụng các tùy chọn đã cấu hình trong `PsdOptions`. Phương thức này trả về một đối tượng `Image` mà bạn có thể tiếp tục thao tác, thêm lớp, hoặc lưu trực tiếp ra đĩa khi canvas đã sẵn sàng.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Bước 5: Tạo ảnh
 
@@ -178,13 +168,9 @@ Tạo một thể hiện của Image và gọi phương thức Create bằng cá
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Làm thế nào để lưu tệp PSD đã tạo lên đĩa?
 
 Gọi phương thức `save` trên thể hiện `Image` sẽ ghi dữ liệu ảnh vào đường dẫn đã định nghĩa trước. Phương thức này tôn trọng các cài đặt nén và đảm bảo tệp được đóng đúng cách, khiến nó sẵn sàng để sử dụng ngay hoặc phân phối.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Bước 6: Lưu ảnh
 
@@ -223,19 +209,12 @@ Chúng tôi đã bao phủ mọi bước cần thiết để **create psd image 
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-07-03  
+**Kiểm tra với:** Aspose.PSD 24.12 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Tạo ảnh bằng Stream trong Aspose.PSD cho Java](/psd/java/image-editing/create-image-using-stream/)
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Xác minh độ trong suốt của ảnh Java với Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

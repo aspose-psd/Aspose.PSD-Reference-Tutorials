@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص ملفات PSD باستخدام Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -78,9 +74,3 @@ image.Save(exportPathPng, new PngOptions() { ColorType = PngColorType.TruecolorW
 ### س5: هل أحتاج إلى ترخيص مؤقت لأغراض الاختبار؟
 
  ج5: نعم، إذا كنت بحاجة إلى ترخيص مؤقت، يمكنك الحصول عليه[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

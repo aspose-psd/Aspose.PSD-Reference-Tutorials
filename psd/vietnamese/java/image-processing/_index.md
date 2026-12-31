@@ -51,10 +51,6 @@ url: /vi/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Ảnh Nhị Phân với Aspose.PSD cho Java
 
 Xử lý ảnh trở thành một hành trình thú vị với Aspose.PSD cho Java, một bộ công cụ giúp các nhà phát triển **tạo ảnh nhị phân** và cải thiện nội dung hình ảnh. Cho dù bạn cần phân đoạn ảnh, chuẩn bị dữ liệu cho OCR, hoặc chỉ đơn giản giảm kích thước tệp, loạt hướng dẫn này sẽ dẫn bạn qua các bộ lọc và kỹ thuật hiệu quả nhất, đồng thời duy trì hiệu năng cao trên nền tảng Java.
@@ -145,10 +141,3 @@ Khám phá việc cắt tệp PSD một cách liền mạch trong Java với Asp
 - [Hướng dẫn Xử lý Ảnh Java – Bộ lọc Gaussian & Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [Bộ lọc Từng Bước - Áp dụng Bộ lọc Motion Wiener bằng Aspose.PSD cho Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Bộ lọc Từng Bước - Áp dụng Bộ lọc Median & Wiener (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

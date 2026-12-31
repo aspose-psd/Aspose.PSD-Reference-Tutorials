@@ -40,8 +40,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -68,10 +67,6 @@ title: Anwenden des Otsu‑Schwellwerts in Java mit Aspose.PSD
 url: /de/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Otsu‑Schwellenwert in Java mit Aspose.PSD anwenden
 
@@ -156,8 +151,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Häufige Probleme und Lösungen
 
 - **Memory‑out‑of‑bounds‑Fehler** – Stellen Sie sicher, dass Sie `cache()` bei großen Ebenen vor der Verarbeitung aufrufen; dies zwingt Aspose.PSD zu einem Streaming‑Ansatz.  
@@ -196,8 +189,3 @@ Ja, Sie können eine temporäre Lizenz von der Aspose‑Temporär‑Lizenz‑Sei
 - [Bild in Graustufen konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Java Bildverarbeitung Tutorial – Helligkeit eines Bildes mit Aspose.PSD für Java anpassen](/psd/java/advanced-techniques/adjust-brightness/)
 - [Gamma in der Java Bildverarbeitung mit Aspose.PSD anpassen](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

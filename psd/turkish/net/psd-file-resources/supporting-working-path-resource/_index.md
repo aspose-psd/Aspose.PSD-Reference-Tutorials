@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Çalışma Yolu Kaynağını Destekleme
 
 ## giriiş
@@ -94,9 +90,3 @@ Tebrikler! Aspose.PSD for .NET'te 'WorkingPathResource' kullanımında başarıl
 ### S5: Geçici bir lisansa mı ihtiyacınız var?
 
  Cevap5: Geçici bir lisans edinin[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

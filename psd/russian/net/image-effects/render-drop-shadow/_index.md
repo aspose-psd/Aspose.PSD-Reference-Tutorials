@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг эффекта тени в Aspose.PSD для .NET
 
 ## Введение
@@ -118,9 +114,3 @@ A1: Aspose.PSD в основном поддерживает формат PSD, н
 ### Вопрос 5: Как я могу получить поддержку или обратиться за помощью по Aspose.PSD для .NET?
 
  A5: Посетите форум Aspose.PSD.[здесь](https://forum.aspose.com/c/psd/34) взаимодействовать с сообществом и обращаться за советом к экспертам.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

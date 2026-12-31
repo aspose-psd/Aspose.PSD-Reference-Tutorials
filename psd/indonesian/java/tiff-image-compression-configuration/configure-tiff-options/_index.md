@@ -7,10 +7,6 @@ weight: 11
 url: /id/java/tiff-image-compression-configuration/configure-tiff-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Opsi TIFF di Aspose.PSD untuk Java
 
 ## Perkenalan
@@ -92,9 +88,3 @@ Untuk memastikan kualitas terbaik, pilih format kompresi lossless seperti LZW at
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.PSD untuk Java?
 Ya, Aspose.PSD untuk Java memerlukan lisensi yang valid. Anda dapat memperoleh lisensi sementara untuk tujuan evaluasi dari situs web Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

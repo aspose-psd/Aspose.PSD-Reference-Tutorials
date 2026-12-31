@@ -75,10 +75,6 @@ url: /es/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar psd como png y aplicar sombra paralela de renderizado en Aspose.PSD para Java
 
 ## Introducción
@@ -229,20 +225,12 @@ Ahora sabes cómo **save psd as png**, **export png with alpha**, **convert psd 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-11-04  
+**Probado con:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Convertir PSD a PNG con superposición de color – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Cómo agregar sombra en PSD usando Java – Efectos avanzados de capa](/psd/java/advanced-psd-layer-features-effects/)
 - [Cómo convertir PSD a formatos de imagen raster con Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /tr/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PSD Dosyalarında Döndürülmüş Metin Katmanını Oluşturma
 
 ## giriiş
@@ -141,9 +137,3 @@ Evet, büyük PSD dosyalarının işlenmesi kaynak yoğun olabilir. Uygun veri y
 ### Aspose.PSD for Java desteğini nasıl alabilirim?
 
 Aspose, belgeleri de dahil olmak üzere çeşitli destek kanalları sunar ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), çevrimiçi forumlar ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)) ve lisanslı kullanıcılar için özel destek seçenekleri.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

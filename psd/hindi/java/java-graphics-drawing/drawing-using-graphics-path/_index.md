@@ -62,10 +62,6 @@ url: /hi/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphics Path का उपयोग करके Java में इमेज कैसे बनाएं
 
 ## परिचय
@@ -202,11 +198,3 @@ A: आप समर्थन और चर्चा के लिए [Aspose’s
 - [Aspose.PSD के साथ पाथ सेट करके Java में PSD इमेज जनरेट करें](/psd/java/image-editing/create-image-by-setting-path/)
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शैप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [इमेज में सिग्नेचर जोड़ें – Aspose.PSD for Java के साथ कैनवास पर इमेज ड्रॉ करें](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

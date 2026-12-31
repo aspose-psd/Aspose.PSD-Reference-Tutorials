@@ -57,10 +57,6 @@ url: /pt/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionar Imagem Java – Desenhar Formas e Operações Básicas de Imagem
 
 ## Introdução
@@ -141,17 +137,8 @@ A: A documentação oficial do Aspose.PSD e a referência da API incluem exemplo
 **Testado com:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Tutoriais Relacionados
 
 - [Como Desenhar Formas Java – Operações Básicas de Imagem](/psd/java/basic-image-operations/)
 - [Definir Opacidade da Camada e Suporte a Modos de Mesclagem no Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Verificar Transparência da Imagem Java com Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh-hant/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 PSB 轉換為 PSD
 
 ## 介紹
@@ -90,25 +86,17 @@ image.save(dataDir + "ConvertFromPsb_out.psd", options);
 ### 我可以在哪裡取得 Aspose.PSD for Java 的進一步支援或協助？
 如需進一步協助，請造訪 [Aspose.PSD forum](https://forum.aspose.com/c/psd/34)。
 
-## 常見問題
-**Q: java image conversion library 與一般影像 API 有何不同？**  
-A: 像 Aspose.PSD 這樣的專用函式庫了解 Photoshop 特有的結構（圖層、通道、遮色片），並能在轉換過程中保留它們，而一般的 API 通常無法做到。
+### java image conversion library 與一般影像 API 有何不同？
+像 Aspose.PSD 這樣的專用函式庫了解 Photoshop 特有的結構（圖層、通道、遮色片），並能在轉換過程中保留它們，而一般的 API 通常無法做到。
 
-**Q: 可轉換的 PSB 檔案大小是否有限制？**  
-A: 此函式庫支援大型 PSB 檔案（最高可達 2 GB）。記憶體使用量取決於 JVM 堆積大小，請為極大檔案配置足夠的記憶體。
+### 可轉換的 PSB 檔案大小是否有限制？
+此函式庫支援大型 PSB 檔案（最高可達 2 GB）。記憶體使用量取決於 JVM 堆積大小，請為極大檔案配置足夠的記憶體。
 
-**Q: 如何處理受密碼保護的 PSB 檔案？**  
-A: 使用 `Image.load(path, new LoadOptions(password))` 載入檔案，提供所需密碼後再進行轉換。
+### 如何處理受密碼保護的 PSB 檔案？
+使用 `Image.load(path, new LoadOptions(password))` 載入檔案，提供所需密碼後再進行轉換。
 
 ---
 
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

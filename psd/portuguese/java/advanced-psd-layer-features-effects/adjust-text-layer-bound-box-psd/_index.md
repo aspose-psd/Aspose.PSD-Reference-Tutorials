@@ -56,10 +56,6 @@ url: /pt/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar PSD: ajustar a caixa delimitadora da camada de texto em Java
 
 ## Introdução
@@ -217,11 +213,3 @@ A: Sim! Baixe uma avaliação gratuita no [site da Aspose](https://releases.aspo
 - [Como editar camadas de texto PSD com Aspose.PSD para Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Adicionar camada de texto em tempo de execução em arquivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Renderizar camada de texto rotacionada em arquivos PSD usando Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

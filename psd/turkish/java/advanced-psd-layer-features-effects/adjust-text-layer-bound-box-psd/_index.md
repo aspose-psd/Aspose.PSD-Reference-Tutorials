@@ -56,10 +56,6 @@ url: /tr/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi Düzenleme: Java'da Metin Katmanı Sınır Kutusunu Ayarlama
 
 ## Giriş
@@ -205,20 +201,12 @@ C: Evet! [Aspose web sitesinden](https://releases.aspose.com/) ücretsiz bir den
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-28  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Aspose.PSD for Java ile PSD Metin Katmanlarını Düzenleme](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Java kullanarak PSD Dosyalarına Çalışma Zamanında Metin Katmanı Ekleme](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Java ile PSD Dosyalarında Döndürülmüş Metin Katmanını Render Etme](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /vi/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Manipulation – Thêm Hiệu Ứng Khi Chạy với Aspose.PSD
 
 ## Giới thiệu
@@ -189,18 +185,12 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí [here](h
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-27  
+**Kiểm tra với:** Aspose.PSD for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Cách áp dụng hiệu ứng Gradient trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Thêm hiệu ứng Pattern Overlay trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cách thêm Inner Shadow PSD Java – Hiệu ứng lớp nâng cao](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,16 +8,12 @@ url: /ja/java/modifying-converting-psd-images/add-channel-mixer-adjustment-layer
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD (Java) で調整レイヤー – チャネルミキサー を追加する方法
 
 ## はじめに
 Photoshop ファイルに **調整レイヤーを追加** してさらに魅力的にしたいと考えたことがあるなら、ここが最適です。調整レイヤーを使えば、元のピクセルを永久に変更することなく、色・コントラスト・トーンを微調整できます。このチュートリアルでは、Aspose.PSD for Java ライブラリを使用して、RGB と CMYK の PSD ファイルの両方に **Channel Mixer Adjustment Layer** を追加する手順を解説します。最後まで読めば、あらゆる PSD プロジェクトで使える堅牢で再利用可能なカラー操作パターンが手に入ります。
 
-## よくある質問
+## クイック回答
 - **Channel Mixer Adjustment Layer は何をするものですか？** 赤・緑・青（またはシアン・マゼンタ・イエロー・ブラック）チャンネルをリミックスして、カスタムカラー効果を作り出します。  
 - **使用するライブラリはどれですか？** Aspose.PSD for Java – PSD の読み取り、編集、書き込みが可能な純粋な Java API。  
 - **ライセンスは必要ですか？** 開発用には無料トライアルで動作しますが、商用利用には商用ライセンスが必要です。  
@@ -188,13 +184,6 @@ A: はい – [こちらから一時ライセンスをリクエスト](https://p
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.12 (latest)  
+**作者:** Aspose  

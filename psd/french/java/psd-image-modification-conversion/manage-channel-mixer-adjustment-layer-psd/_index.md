@@ -10,10 +10,6 @@ url: /fr/java/psd-image-modification-conversion/manage-channel-mixer-adjustment-
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un calque de réglage du mélangeur de canaux CMYK dans PSD – Java
 
 Le mélangeur de canaux de Photoshop est un outil puissant pour ajuster finement l’équilibre des couleurs, mais le manipuler de façon programmatique peut sembler intimidant. Avec **Aspose.PSD for Java**, vous pouvez **créer un mélangeur de canaux CMYK** sous forme de calques de réglage directement dans les fichiers PSD — aucune licence Photoshop requise. Dans ce tutoriel, nous passerons en revue tout ce que vous devez savoir, de la configuration de l’environnement à l’enregistrement du fichier modifié, afin que vous puissiez automatiser les tâches de mélange des couleurs dans vos applications Java.
@@ -163,10 +159,3 @@ Vous pouvez obtenir de l’aide et du support sur leur [forum](https://forum.asp
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.PSD for Java dernière version  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

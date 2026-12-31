@@ -57,10 +57,6 @@ url: /pl/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmienianie rozmiaru obrazu Java – Rysowanie kształtów i podstawowe operacje na obrazie
 
 ## Wprowadzenie
@@ -136,17 +132,8 @@ A: Oficjalna dokumentacja Aspose.PSD oraz odniesienie API zawierają zaawansowan
 **Testowane z:** Aspose.PSD for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Powiązane tutoriale
 
 - [Jak rysować kształty Java – podstawowe operacje na obrazie](/psd/java/basic-image-operations/)
 - [Ustaw przezroczystość warstwy i obsługa trybów mieszania w Aspose.PSD for Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Weryfikacja przezroczystości obrazu Java z Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

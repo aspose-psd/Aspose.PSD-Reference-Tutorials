@@ -8,12 +8,6 @@ url: /zh/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 文件中控制缓存重新分配
 
 ## Introduction
@@ -180,10 +174,3 @@ A: 未释放对象会导致内存泄漏，使您的应用程序使用的资源�
 **最后更新：** 2026-03-13  
 **测试环境：** Aspose.PSD for Java (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

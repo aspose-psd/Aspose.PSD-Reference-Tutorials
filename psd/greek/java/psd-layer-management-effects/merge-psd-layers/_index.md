@@ -18,10 +18,6 @@ url: /el/java/psd-layer-management-effects/merge-psd-layers/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή PSD σε PNG & Συγχώνευση Στρωμάτων χρησιμοποιώντας Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -130,10 +126,3 @@ psdImage.save(dataDir + "MergePSDlayers_output.png", jpgOptions);
 **Τελευταία ενημέρωση:** 2026-04-05  
 **Δοκιμάστηκε με:** Aspose.PSD για Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

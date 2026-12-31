@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/file-and-font-handling/create-xmp-metadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างข้อมูลเมตา XMP ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -176,9 +172,3 @@ A3: Aspose.PSD สามารถรองรับรูปภาพขนา�
 ### คำถามที่ 5: มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.PSD หรือไม่
 
  ตอบ: ได้ คุณสามารถค้นหาการสนับสนุนและการสนทนาได้ที่[ฟอรั่ม Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

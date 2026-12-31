@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/psd-drawing-techniques/utilizing-bezier-curves/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Bezier-görbék használata az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -112,9 +108,3 @@ A3: Abszolút! Az Aspose.PSD for .NET a .NET-környezetben végzett képfeldolgo
 ### 5. kérdés: Vannak ingyenes források az Aspose.PSD for .NET tanulásához?
 
  A5: Fedezze fel a[dokumentáció](https://reference.aspose.com/psd/net/) átfogó útmutatókért és példákért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

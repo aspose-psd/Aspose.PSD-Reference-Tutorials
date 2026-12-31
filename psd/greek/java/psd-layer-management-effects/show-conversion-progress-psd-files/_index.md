@@ -7,10 +7,6 @@ weight: 20
 url: /el/java/psd-layer-management-effects/show-conversion-progress-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση προόδου μετατροπής σε αρχεία PSD - Java
 
 ## Εισαγωγή
@@ -160,9 +156,3 @@ finally {
 
 ### Πού μπορώ να βρω πιο προηγμένα παραδείγματα και τεκμηρίωση;
 Η τεκμηρίωση Aspose.PSD ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)) προσφέρει ολοκληρωμένες πληροφορίες και παραδείγματα κώδικα για να εξερευνήσετε περαιτέρω λειτουργίες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

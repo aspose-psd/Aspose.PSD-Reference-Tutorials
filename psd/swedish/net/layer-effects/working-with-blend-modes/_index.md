@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med blandningslägen i Aspose.PSD för .NET
 
 ## Introduktion
@@ -108,9 +104,3 @@ A4: Absolut! Blandningslägen kan kombineras med andra Aspose.PSD-funktioner fö
 ### F5: Finns det ett communityforum för Aspose.PSD-support?
 
  S5: Ja, du kan hitta support och få kontakt med andra användare på[Aspose.PSD-forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

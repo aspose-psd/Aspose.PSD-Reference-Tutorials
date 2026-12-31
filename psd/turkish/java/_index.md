@@ -72,10 +72,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD'yi TIFF'e Dönüştür – Gri Tonlu Görüntü Java – Aspose.PSD ile Kapsamlı Eğitimler ve Örnekler
 
 ## Giriş  
@@ -240,19 +236,12 @@ C: Bit derinliğini azaltın, uygun sıkıştırma filtrelerini uygulayın ve me
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-24  
+**Test Edilen Versiyon:** Aspose.PSD for Java (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [Aspose.PSD for Java kullanarak Görüntüyü Gri Tonluya Dönüştürme](/psd/java/advanced-techniques/grayscale-image/)
 - [Aspose.PSD for Java ile PSD'yi Raster Görüntü Formatlarına Dönüştürme](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Aspose.PSD for Java kullanarak PSD Katmanlarını PNG'ye Dönüştürme – Görüntü Değiştirme ve Dönüşüm](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

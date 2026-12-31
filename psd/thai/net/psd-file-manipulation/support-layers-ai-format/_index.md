@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/psd-file-manipulation/support-layers-ai-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับเลเยอร์ในรูปแบบ AI ด้วย Aspose.PSD สำหรับ .NET
 
 ยินดีต้อนรับสู่คำแนะนำทีละขั้นตอนเกี่ยวกับการใช้ประโยชน์จาก Aspose.PSD สำหรับ .NET เพื่อจัดการเลเยอร์ที่รองรับในไฟล์รูปแบบ AI Aspose.PSD ลดความซับซ้อนของงานที่ซับซ้อน ทำให้นักพัฒนาสามารถทำงานกับไฟล์ AI ในแอปพลิเคชัน .NET ของตนได้ง่ายขึ้น ในบทช่วยสอนนี้ เราจะครอบคลุมข้อกำหนดเบื้องต้น การนำเข้าเนมสเปซ และแบ่งแต่ละตัวอย่างออกเป็นหลายขั้นตอนเพื่อให้แน่ใจว่าจะได้รับประสบการณ์การเรียนรู้ที่ราบรื่น
@@ -91,9 +87,3 @@ A1: ใช่ Aspose.PSD เข้ากันได้กับเวอร์�
 ### คำถามที่ 5: Aspose.PSD รองรับการบันทึกภาพรูปแบบใดบ้าง
 
 A5: Aspose.PSD รองรับรูปแบบต่างๆ รวมถึง PSD, PNG, JPEG และอื่นๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

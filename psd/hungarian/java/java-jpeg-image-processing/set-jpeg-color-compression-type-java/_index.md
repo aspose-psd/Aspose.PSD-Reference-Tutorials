@@ -10,10 +10,6 @@ url: /hu/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG tömörítési mód és színtípus beállítása Java-ban
 
 ## Bevezetés
@@ -101,13 +97,6 @@ A: Igen, az Aspose.PSD for Java integrálható webalkalmazásokba, hogy a szerve
 
 ## Összegzés
 A képtulajdonságok programozott manipulálása jelentős idő- és erőforrás-megtakarítást eredményez, különösen nagy mennyiségű vagy összetett grafikai feladatok esetén. Az Aspose.PSD for Java egy erőteljes, rugalmas eszközkészletet biztosít a PSD fájlok kezeléséhez és azok JPEG‑re konvertálásához a kívánt beállításokkal. Ezt az útmutatót követve könnyedén beállíthatod a JPEG színt és a **jpeg compression mode**‑t a képeidhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

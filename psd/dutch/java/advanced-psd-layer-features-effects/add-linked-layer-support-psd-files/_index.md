@@ -73,10 +73,6 @@ url: /nl/java/advanced-psd-layer-features-effects/add-linked-layer-support-psd-f
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Linked Layers PSD‑bestanden te maken met Java  
 
 ## Introductie  
@@ -237,19 +233,12 @@ Je hebt nu een volledige, productie‑klare workflow voor **hoe linked layers PS
 
 ---  
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-06-23  
+**Getest met:** Aspose.PSD 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [PSD‑lagen extraheren en laagondersteuning toevoegen voor PSD‑bestanden met Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Vullagen toevoegen aan PSD‑bestanden in Aspose.PSD voor Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Aanpassingslagen toepassen Java - PSD‑bestanden manipuleren met Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

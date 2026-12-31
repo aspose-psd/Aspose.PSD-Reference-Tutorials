@@ -71,10 +71,6 @@ url: /hi/java/advanced-psd-layer-features-effects/add-inner-shadow-layer-effect-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Inner Shadow PSD लेयर इफ़ेक्ट कैसे जोड़ें
 
 ## परिचय
@@ -212,15 +208,8 @@ A: आप Aspose.PSD के लिए व्यापक दस्तावे�
 **परीक्षित संस्करण:** Aspose.PSD 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD for Java में PSD को PNG के रूप में सहेजें और रेंडरिंग ड्रॉप शैडो लागू करें](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Aspose.PSD for Java में पैटर्न ओवरले इफ़ेक्ट्स जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aspose.PSD for Java में ग्रेडिएंट इफ़ेक्ट्स कैसे लागू करें](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

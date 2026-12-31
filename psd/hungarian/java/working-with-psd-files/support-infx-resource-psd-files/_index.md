@@ -7,10 +7,6 @@ weight: 13
 url: /hu/java/working-with-psd-files/support-infx-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Támogassa az Infx-erőforrást PSD-fájlokban Java-val
 
 ## Bevezetés
@@ -161,9 +157,3 @@ A változtatások mentése után azok véglegesek, hacsak nem készít biztonsá
 ### Automatizálhatom több PSD-fájl módosítását az Aspose.PSD for Java használatával?
 
 Igen, létrehozhat szkripteket több PSD-fájl kötegelt feldolgozásához, mindegyik fájlon ugyanazokat a módosításokat alkalmazva.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

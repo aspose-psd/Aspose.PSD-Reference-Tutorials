@@ -62,10 +62,6 @@ url: /cs/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení vrstev PSD v Javě – Použití vlastního načítače surových dat
 
 Práce se soubory Photoshop (PSD) v Javě může působit zastrašujícím dojmem, zejména když potřebujete detailní kontrolu nad pixlovými daty. **Read PSD layers Java** se stane jednoduchým, jakmile využijete rozšiřitelné body Aspose.PSD. Tento tutoriál vám ukáže, jak **implementovat rozhraní `IPartialRawDataLoader`**, což vám umožní zachytit surové pixlové proudy, zpracovat pouze oblasti, které vás zajímají, a udržet nízkou spotřebu paměti při práci s velkými PSD soubory. Na konci tohoto průvodce budete mít znovupoužitelný načítač, přehledné nastavení projektu a kroky úklidu podle osvědčených postupů – vše vysvětleno konverzačním, krok‑za‑krokem stylem.
@@ -197,15 +193,8 @@ A: Dočasnou licenci pro vyzkoušení všech funkcí můžete získat na [strán
 **Testováno s:** Aspose.PSD for Java (latest version at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Extrahovat vrstvy PSD a přidat podporu vrstev pro soubory PSD pomocí Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Použít úpravy vrstev v Javě – Manipulace se soubory PSD pomocí Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Zploštit vrstvy v souborech PSD pomocí Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

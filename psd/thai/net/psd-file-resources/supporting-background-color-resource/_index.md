@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/psd-file-resources/supporting-background-color-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับทรัพยากรสีพื้นหลังใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -95,9 +91,3 @@ A2: ได้ คุณสามารถใช้ Aspose.PSD ได้ทั้
 ### คำถามที่ 5: จะขอรับใบอนุญาตชั่วคราวได้อย่างไร
 
  A5: ทำตามขั้นตอนใน[หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

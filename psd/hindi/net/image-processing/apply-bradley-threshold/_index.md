@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ब्रैडली थ्रेशोल्ड लागू करना
 
 ## परिचय
@@ -96,9 +92,3 @@ A1: हां, ब्रैडली थ्रेशोल्डिंग एक
 ### प्रश्न 5: मैं Aspose.PSD के लिए लाइसेंस कहां से खरीद सकता हूं?
 
  A5: आप लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

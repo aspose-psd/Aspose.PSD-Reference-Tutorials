@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/manage-channel-mixer-adjust
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PSD 中建立 CMYK 通道混合器調整圖層 – Java
 
 Photoshop 的通道混合器是一個強大的顏色平衡微調工具，但以程式方式使用它可能會讓人感到望而卻步。使用 **Aspose.PSD for Java**，您可以 **在 PSD 檔案中直接建立 cmyk 通道混合器** 調整圖層——無需 Photoshop 授權。本教學將一步步說明從環境設定到儲存修改後檔案的全部流程，讓您能在 Java 應用程式中自動化顏色混合任務。
@@ -160,13 +156,6 @@ Aspose.PSD for Java 是一套函式庫，讓開發者在不安裝 Photoshop 的�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java latest version  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-03-31  
+**測試環境：** Aspose.PSD for Java latest version  
+**作者：** Aspose  

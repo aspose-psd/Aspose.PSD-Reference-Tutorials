@@ -68,10 +68,6 @@ url: /ko/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java를 사용하여 PSD 레이어 추출 및 레이어 지원 추가
 
 ## 소개
@@ -204,18 +200,12 @@ A: `image.getLayers()`를 순회하면서 각 레이어에 대해 새로운 `Bit
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-22  
+**테스트 환경:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.PSD for Java를 사용해 PSD를 PNG로 내보내고 새 일반 레이어 추가](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Java에서 레이어 마스크 지원을 포함한 PSD를 PNG로 내보내기](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Java에서 PSD를 이미지로 변환 – Aspose.PSD로 조정 레이어 적용](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

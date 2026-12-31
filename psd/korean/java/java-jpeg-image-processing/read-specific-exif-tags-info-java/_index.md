@@ -65,10 +65,6 @@ url: /ko/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose(asp)로 특정 EXIF 태그 정보 읽기
 
 ## 소개
@@ -185,11 +181,3 @@ Aspose.PSD [포럼](https://forum.aspose.com/c/psd/34)을 통해 지원을 받�
 - [Java에서 Jpeg Exif 태그 읽기 및 수정](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java Jpeg 이미지 처리](/psd/java/java-jpeg-image-processing/)
 - [Aspose.PSD for Java로 특정 각도에서 이미지 회전하기](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

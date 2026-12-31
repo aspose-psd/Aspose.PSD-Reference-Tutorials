@@ -10,10 +10,6 @@ url: /vi/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Văn Bản vào Tệp PSD Khi Chạy Sử Dụng Java
 
 ## Giới thiệu
@@ -144,13 +140,6 @@ Sau khi chạy, bạn sẽ thấy `ImageWithTextLayer.psd` trong thư mục đí
 
 ## Kết luận
 Bạn đã thấy cách **thêm văn bản vào tệp PSD** một cách dễ dàng tại thời điểm chạy bằng Java và Aspose.PSD. Kỹ thuật này cho phép bạn tự động hoá việc tạo đồ họa, cá nhân hoá tài sản và tích hợp chỉnh sửa cấp độ Photoshop vào bất kỳ giải pháp Java nào. Hãy khám phá thêm API Aspose.PSD để thêm hình dạng, lớp raster, hoặc thậm chí áp dụng bộ lọc cho tự động hoá phong phú hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

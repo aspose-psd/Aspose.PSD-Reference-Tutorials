@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 대비 조정 구현
 
 ## 소개
@@ -107,9 +103,3 @@ A1: .NET용 Aspose.PSD는 개발자 친화적으로 설계되어 초보자와 �
 ### Q5: 임시 라이센스는 어떻게 얻을 수 있나요?
 
  A5: 필요한 경우 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

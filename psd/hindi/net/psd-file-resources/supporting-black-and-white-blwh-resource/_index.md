@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ब्लैक एंड व्हाइट संसाधन का समर्थन करना
 
 ## परिचय
@@ -95,9 +91,3 @@ A2: बिल्कुल! Aspose.PSD आपको कई समायोजन 
 ### प्रश्न 5: क्या काले और सफेद समायोजन के परीक्षण के लिए कोई नमूना चित्र उपलब्ध हैं?
 
 A5: हाँ, आप Aspose.PSD दस्तावेज़ में नमूना छवियाँ पा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /it/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia il colore dell'ombra Java con Aspose.PSD per Java
 
 ## Introduzione
@@ -203,14 +199,8 @@ A: Unisciti al forum della community [qui](https://forum.aspose.com/c/psd/34) pe
 **Testato con:** Aspose.PSD per Java 24.10  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Manipolazione immagini Java - Aggiungi effetti a runtime con Aspose.PSD per Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Salva PSD come PNG e applica Rendering Drop Shadow in Aspose.PSD per Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Sfoca immagine Java con Aspose.PSD – Aggiungi effetto blur](/psd/java/advanced-techniques/blur-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

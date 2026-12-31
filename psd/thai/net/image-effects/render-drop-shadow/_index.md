@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงเอฟเฟกต์ Drop Shadow ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -118,9 +114,3 @@ A2: แน่นอน! อย่าลังเลที่จะปรับ�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนหรือขอความช่วยเหลือจาก Aspose.PSD สำหรับ .NET ได้อย่างไร
 
  A5: ไปที่ฟอรัม Aspose.PSD[ที่นี่](https://forum.aspose.com/c/psd/34) เพื่อมีส่วนร่วมกับชุมชนและขอคำแนะนำจากผู้เชี่ยวชาญ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

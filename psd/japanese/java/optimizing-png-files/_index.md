@@ -8,14 +8,6 @@ url: /ja/java/optimizing-png-files/
 weight: 20
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した PNG ファイルの圧縮方法
 
 ## はじめに
@@ -117,10 +109,3 @@ A: はい、商用展開には有効な Aspose.PSD ライセンスが必要で�
 **最終更新日:** 2026-03-15  
 **テスト環境:** Aspose.PSD 2026.1 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

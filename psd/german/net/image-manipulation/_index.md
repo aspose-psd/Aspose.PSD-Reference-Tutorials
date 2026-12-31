@@ -7,10 +7,6 @@ weight: 26
 url: /de/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildbearbeitung
 
 ## Einführung
@@ -120,9 +116,3 @@ Entdecken Sie die Leistungsfähigkeit des Outer-Glow-Effekts in Aspose.PSD für 
 Meistern Sie die Kunst des Renderns von Gradient Overlay-Effekten in Aspose.PSD für .NET. Verbessern Sie Ihre Grafikdesignfähigkeiten mit diesem Schritt-für-Schritt-Tutorial.
 ### [Unterstützung des Gradient-Overlay-Effekts in Aspose.PSD für .NET](./supporting-gradient-overlay-effect/)
 Verbessern Sie Grafiken in .NET mit Aspose.PSD. Dieses Tutorial führt Sie durch die Unterstützung von Gradient Overlay-Effekten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

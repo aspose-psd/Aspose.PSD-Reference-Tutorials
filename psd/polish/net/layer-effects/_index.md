@@ -7,10 +7,6 @@ weight: 29
 url: /pl/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty warstw
 
 ## Wstęp
@@ -23,7 +19,7 @@ Nadaj swoim obrazom profesjonalny charakter, opanowując efekty obrysów za pomo
 
 ## [Dodawanie warstwy obrysu z jednolitym kolorem](./adding-stroke-layer-solid-color/)
 
-Zanurz się głębiej w manipulację obrazami .NET, ucząc się dodawać warstwy obrysów w jednolitych kolorach za pomocą Aspose.PSD](./aspose-psd/). Podnieś poziom swojej gry w projektowanie dzięki temu przewodnikowi krok po kroku, wzbogacając swój zestaw umiejętności z każdym pociągnięciem. Uwolnij kreatywne możliwości na wyciągnięcie ręki.
+Zanurz się głębiej w manipulację obrazami .NET, ucząc się dodawać warstwy obrysów w jednolitych kolorach za pomocą Aspose.PSD. Podnieś poziom swojej gry w projektowanie dzięki temu przewodnikowi krok po kroku, wzbogacając swój zestaw umiejętności z każdym pociągnięciem. Uwolnij kreatywne możliwości na wyciągnięcie ręki.
 
 ## [Dodawanie warstwy obrysu z gradientem](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Ulepsz swoje obrazy za pomocą Aspose.PSD dla .NET! Naucz się krok po kroku wsp
 Dowiedz się, jak dostosować krycie efektu cienia w Aspose.PSD dla .NET, korzystając z tego wszechstronnego samouczka.
 ### [Praca z trybami mieszania w Aspose.PSD dla .NET](./working-with-blend-modes/)
 Poznaj moc trybów mieszania w Aspose.PSD dla .NET. W tym samouczku znajdziesz szczegółowe przykłady stosowania różnych trybów mieszania.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

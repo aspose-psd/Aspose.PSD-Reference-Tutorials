@@ -14,10 +14,6 @@ url: /hu/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD fájlméret csökkentése rétegek laposításával – Aspose.PSD Java
 
 ## Bevezetés
@@ -160,9 +156,3 @@ V: Az Aspose.PSD lehetővé teszi bármely réteg egyesítését, függetlenül 
 **Utolsó frissítés:** 2026-04-03  
 **Tesztelve ezzel:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

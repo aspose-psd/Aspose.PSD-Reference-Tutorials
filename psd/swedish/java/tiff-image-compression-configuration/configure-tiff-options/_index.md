@@ -7,10 +7,6 @@ weight: 11
 url: /sv/java/tiff-image-compression-configuration/configure-tiff-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera TIFF-alternativ i Aspose.PSD för Java
 
 ## Introduktion
@@ -92,9 +88,3 @@ För att säkerställa bästa kvalitet, välj ett förlustfritt komprimeringsfor
 
 ### Behöver jag en licens för att använda Aspose.PSD för Java?
 Ja, Aspose.PSD för Java kräver en giltig licens. Du kan få en tillfällig licens för utvärderingsändamål från Asposes webbplats.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

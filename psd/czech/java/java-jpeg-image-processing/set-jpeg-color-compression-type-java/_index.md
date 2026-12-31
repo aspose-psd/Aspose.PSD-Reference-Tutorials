@@ -9,10 +9,6 @@ url: /cs/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte režim komprese JPEG a typ barvy v Javě
 
 ## Úvod
@@ -106,10 +102,3 @@ Programová manipulace s vlastnostmi obrázku může ušetřit značné množstv
 **Poslední aktualizace:** 2026-01-27  
 **Testováno s:** Aspose.PSD pro Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

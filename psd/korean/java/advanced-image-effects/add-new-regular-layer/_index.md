@@ -74,10 +74,6 @@ url: /ko/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD를 PNG로 변환하고 Aspose.PSD for Java로 레이어 추가하는 방법
 
 이 **Aspose.PSD 튜토리얼**에서는 **PSD를 PNG로 변환하는 방법**과 동일 파일에 **새 일반 레이어를 추가하는 방법**을 **Aspose 임시 라이선스**를 사용하여 배웁니다. 웹 썸네일을 만들거나, 디자인 파이프라인을 위한 자산을 준비하거나, **PSD 이미지 조작**을 실험하든, 이 가이드는 소스 파일 로드부터 업데이트된 PSD와 PNG 복사본 저장까지 모든 단계를 안내하므로 즉시 PSD 레이어 작업을 시작할 수 있습니다.
@@ -220,8 +216,6 @@ A: 임시 라이선스 페이지인 [Aspose temporary license page](https://purc
 **Q: Aspose.PSD 지원을 위한 커뮤니티 포럼이 있나요?**  
 A: 네, Aspose PSD 커뮤니티 포럼 [Aspose PSD community forum](https://forum.aspose.com/c/psd/34)에서 토론에 참여하십시오.
 
-## 추가 자주 묻는 질문
-
 **Q: PSD를 PNG로 변환할 때 투명성이 유지되나요?**  
 A: 예, PNG 내보내기는 보이는 레이어의 투명성을 유지하여 필요할 경우 알파 채널이 포함된 완전 합성 이미지를 생성합니다.
 
@@ -246,10 +240,3 @@ A: 이 라이브러리는 **500 MB**까지의 파일을 효율적으로 처리
 - [Aspose.PSD for Java를 사용하여 레이어 효과와 함께 PSD를 PNG로 내보내기](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java를 사용하여 PSD를 PNG로 내보내고 레이어 병합하기](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Java를 사용하여 PSD 레이어 그룹을 이미지로 내보내기](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

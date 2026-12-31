@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में पैटर्न के साथ स्ट्रोक लेयर जोड़ना
 
 ## परिचय
@@ -150,9 +146,3 @@ A4: बिल्कुल, .NET के लिए Aspose.PSD बैच प्र�
 ### प्रश्न 5: मैं सहायता कहां प्राप्त कर सकता हूं या सामुदायिक चर्चा में कहां भाग ले सकता हूं?
 
  A5: पर जाएँ[Aspose.PSD फ़ोरम](https://forum.aspose.com/c/psd/34) समर्थन और सामुदायिक बातचीत के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

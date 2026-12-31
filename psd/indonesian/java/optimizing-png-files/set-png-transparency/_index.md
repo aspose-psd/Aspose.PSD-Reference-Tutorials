@@ -9,10 +9,6 @@ url: /id/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PSD ke PNG dan Menetapkan Transparansi di Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -116,31 +112,23 @@ Anda dapat mengunjungi [Aspose Support Forum](https://forum.aspose.com/c/psd/34)
 ### Bisakah saya menetapkan beberapa warna transparan?
 Saat ini, perpustakaan memungkinkan Anda menetapkan satu warna transparan per gambar PNG. Namun, Anda dapat memanipulasi berbagai lapisan dalam file PSD sebelum mengekspor jika diperlukan.
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apakah Aspose.PSD mendukung Java 17?**  
-A: Ya, perpustakaan ini kompatibel dengan Java 8 dan yang lebih baru, termasuk Java 17.
+### Apakah Aspose.PSD mendukung Java 17?
+Ya, perpustakaan ini kompatibel dengan Java 8 dan yang lebih baru, termasuk Java 17.
 
-**Q: Bisakah saya memproses batch banyak file PSD ke PNG?**  
-A: Tentu saja. Bungkus kode dalam loop dan ubah nama file untuk setiap iterasi.
+### Bisakah saya memproses batch banyak file PSD ke PNG?
+Tentu saja. Bungkus kode dalam loop dan ubah nama file untuk setiap iterasi.
 
-**Q: Apakah pengaturan warna transparan tetap dipertahankan saat saya mengedit PNG nanti?**  
-A: Transparansi menjadi bagian dari data piksel PNG, sehingga editor gambar standar akan mempertahankannya.
+### Apakah pengaturan warna transparan tetap dipertahankan saat saya mengedit PNG nanti?
+Transparansi menjadi bagian dari data piksel PNG, sehingga editor gambar standar akan mempertahankannya.
 
-**Q: Bagaimana jika PSD saya berisi lapisan dengan opasitas berbeda?**  
-A: Perpustakaan akan meratakan lapisan selama konversi; Anda dapat menyesuaikan opasitas lapisan sebelum menyimpan jika diperlukan.
+### Bagaimana jika PSD saya berisi lapisan dengan opasitas berbeda?
+Perpustakaan akan meratakan lapisan selama konversi; Anda dapat menyesuaikan opasitas lapisan sebelum menyimpan jika diperlukan.
 
-**Q: Apakah saya perlu memanggil `dispose()` pada objek gambar?**  
-A: Ya, memanggil `psdImage.dispose()` dan `pngImage.dispose()` melepaskan sumber daya native, terutama penting dalam aplikasi yang berjalan lama.
+### Apakah saya perlu memanggil `dispose()` pada objek gambar?
+Ya, memanggil `psdImage.dispose()` dan `pngImage.dispose()` melepaskan sumber daya native, terutama penting dalam aplikasi yang berjalan lama.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-03-18  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose  

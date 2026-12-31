@@ -38,10 +38,6 @@ url: /ko/java/advanced-techniques/save-images-worker-threads/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java를 사용한 워커 스레드로 PSD를 PNG로 저장하기
 
 ## 소개
@@ -184,10 +180,3 @@ A: Aspose.PSD for Java를 구매하려면 [purchase page](https://purchase.aspos
 - [다중 스레드 이미지 내보내기 튜토리얼 - Aspose.PSD for Java](/psd/java/psd-conversion/export-images-multi-thread/)
 - [Aspose.PSD for Java로 PSD를 래스터 이미지 포맷으로 변환](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java로 이미지를 디스크에 저장](/psd/java/advanced-techniques/save-images-to-disk/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

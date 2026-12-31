@@ -52,10 +52,6 @@ url: /hu/java/advanced-psd-layer-features-effects/handle-uncompressed-image-stre
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD exportálása PNG-re – PSD grafikus objektum létrehozása – Tömörítetlen adatfolyam Java-ban
 
 ## Bevezetés
@@ -201,22 +197,20 @@ Természetesen! Az Aspose támogatási fórum a termékcsapattól és a közöss
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PSD‑hez?
 Kérhet ideiglenes licencet közvetlenül az Aspose licencportáljáról, amely 30 napra érvényes, időkorlátos kulcsot biztosít. Ez lehetővé teszi az Aspose.PSD teljes funkcionalitásának kiértékelését anélkül, hogy kereskedelmi licencet vásárolna. A próbaidőszak után a temporális kulcsot állandó licencre kell cserélni a könyvtár termelésben való használatához. Látogassa meg az ideiglenes licenc portált egy időkorlátos kulcs generálásához: [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## Gyakran Ismételt Kérdések
+### Használhatom a graphics objektumot csak egy adott réteg szerkesztésére?
+Igen. A PSD betöltése után a kívánt réteget a `psdImage.getLayers().get_Item(index)` segítségével érheti el, és ezt a réteget adja át a `Graphics` konstruktorának.
 
-**Q: Használhatom a graphics objektumot csak egy adott réteg szerkesztésére?**  
-A: Igen. A PSD betöltése után a kívánt réteget a `psdImage.getLayers().get_Item(index)` segítségével érheti el, és ezt a réteget adja át a `Graphics` konstruktorának.
+### Befolyásolja a Raw tömörítési módszer a fájlméretet?
+A Raw a pixeladatokat tömörítés nélkül tárolja, így a kapott fájl nagyobb lesz, mint egy tömörített PSD, de 100 % pixel‑hűséget garantál.
 
-**Q: Befolyásolja a Raw tömörítési módszer a fájlméretet?**  
-A: A Raw a pixeladatokat tömörítés nélkül tárolja, így a kapott fájl nagyobb lesz, mint egy tömörített PSD, de 100 % pixel‑hűséget garantál.
+### Lehetséges a szerkesztett PSD-t más formátumba (pl. PNG) exportálni?
+Természetesen. Szerkesztés után hívja meg a `psdImage.save("output.png", new PngOptions())`‑t – ez a szabványos módja a **export PSD to PNG** veszteségmentes minőséggel.
 
-**Q: Lehetséges a szerkesztett PSD-t más formátumba (pl. PNG) exportálni?**  
-A: Természetesen. Szerkesztés után hívja meg a `psdImage.save("output.png", new PngOptions())`‑t – ez a szabványos módja a **export PSD to PNG** veszteségmentes minőséggel.
+### Milyen Java verzió szükséges?
+Az Aspose.PSD for Java támogatja a JDK 8‑at és újabb verziókat, beleértve az összes LTS kiadást a JDK 21‑ig.
 
-**Q: Milyen Java verzió szükséges?**  
-A: Az Aspose.PSD for Java támogatja a JDK 8‑at és újabb verziókat, beleértve az összes LTS kiadást a JDK 21‑ig.
-
-**Q: Hogyan szabadítsam fel az erőforrásokat a feldolgozás után?**  
-A: Hívja meg a `psdImage.dispose()`‑t és zárja be az összes adatfolyamot (pl. `ms.close()`), hogy felszabadítsa a natív memóriát és elkerülje a szivárgásokat.
+### Hogyan szabadítsam fel az erőforrásokat a feldolgozás után?
+Hívja meg a `psdImage.dispose()`‑t és zárja be az összes adatfolyamot (pl. `ms.close()`), hogy felszabadítsa a natív memóriát és elkerülje a szivárgásokat.
 
 ---
 
@@ -224,14 +218,8 @@ A: Hívja meg a `psdImage.dispose()`‑t és zárja be az összes adatfolyamot (
 **Tesztelve:** Aspose.PSD for Java (legújabb kiadás)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Képek mentése adatfolyamra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/save-images-to-stream/)
 - [PSD rétegcsoport exportálása képre Java használatával](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
 - [Kép létrehozása adatfolyam használatával az Aspose.PSD for Java-ban](/psd/java/image-editing/create-image-using-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

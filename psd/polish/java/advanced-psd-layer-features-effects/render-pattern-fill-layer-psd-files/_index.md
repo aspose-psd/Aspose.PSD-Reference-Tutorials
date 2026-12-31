@@ -95,10 +95,6 @@ url: /pl/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć pliki PSD z wypełnieniem wzorem przy użyciu Javy
 
 ## Wprowadzenie
@@ -308,20 +304,12 @@ A: You can retrieve the current `IPatternFillSettings` from a `FillLayer` and cl
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-22  
+**Testowano z:** Aspose.PSD for Java 24.10  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Dodaj warstwy wypełnienia do plików PSD w Aspose.PSD for Java](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [Dodaj efekty nakładania wzoru w Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Dodaj warstwę wypełnienia kolorem do plików PSD przy użyciu Javy](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

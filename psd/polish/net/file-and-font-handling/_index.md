@@ -7,10 +7,6 @@ weight: 27
 url: /pl/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa plików i czcionek
 
 ## Wstęp
@@ -48,9 +44,3 @@ Usprawnij przepływ pracy programistycznej .NET dzięki Aspose.PSD. Dowiedz się
 Poznaj szczegółowe zarządzanie pamięcią podręczną czcionek w Aspose.PSD dla .NET. Zapewnij precyzyjne renderowanie dzięki tej potężnej bibliotece .NET. 
 ### [Usuwanie plików pamięci podręcznej czcionek w Aspose.PSD dla .NET](./remove-font-cache-files/)
 Zoptymalizuj Aspose.PSD pod kątem wydajności .NET, usuwając pliki pamięci podręcznej czcionek. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemową realizację.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -87,10 +87,6 @@ url: /ja/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでResize Type列挙体を使用した画像リサイズ方法
 
 ## はじめに
@@ -200,16 +196,17 @@ A4: はい、**free trial version** にアクセスできます。[free trial ve
 
 A5: 一時ライセンスを取得するには、**temporary license page** をご覧ください。[temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## よくある質問
+### Q6: リサイズせずにプログラムで PSD ファイルを JPEG に変換するには？
 
-**Q: リサイズせずにプログラムで PSD ファイルを JPEG に変換するには？**  
-A: `Image.load` で PSD をロードし、`image.save("output.jpg", new JpegOptions());` を呼び出します。
+A6: `Image.load` で PSD をロードし、`image.save("output.jpg", new JpegOptions());` を呼び出します。
 
-**Q: リサイズ時に元の DPI を保持できますか？**  
-A: はい、保存する前に `Image` オブジェクトの `Resolution` プロパティを設定できます。
+### Q7: リサイズ時に元の DPI を保持できますか？
 
-**Q: 複数のリサイズ操作を連鎖させることはできますか？**  
-A: `resize` を複数回呼び出すことは可能ですが、最終的な寸法を計算して一度だけリサイズする方が効率的です。
+A7: はい、保存する前に `Image` オブジェクトの `Resolution` プロパティを設定できます。
+
+### Q8: 複数のリサイズ操作を連鎖させることはできますか？
+
+A8: `resize` を複数回呼び出すことは可能ですが、最終的な寸法を計算して一度だけリサイズする方が効率的です。
 
 ---
 
@@ -222,10 +219,3 @@ A: `resize` を複数回呼び出すことは可能ですが、最終的な寸�
 - [Aspose.PSD を使用したシンプルなリサイズ – Java 画像操作ライブラリ](/psd/java/basic-image-operations/simple-resizing/)
 - [Aspose.PSD for Java における Bicubic Resampler を使用した高品質画像スケーリング](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Aspose.PSD for Java で PSD を PNG に変換し、比例的にリサイズする方法](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

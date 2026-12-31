@@ -7,10 +7,6 @@ weight: 18
 url: /el/java/psd-layer-management-effects/render-rotated-text-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση περιστρεφόμενου επιπέδου κειμένου σε αρχεία PSD χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -141,9 +137,3 @@ try {
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PSD για Java;
 
 Η Aspose προσφέρει διάφορα κανάλια υποστήριξης, συμπεριλαμβανομένης της τεκμηρίωσής τους ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)), διαδικτυακά φόρουμ ([https://forum.aspose.com/c/psd/34](https://forum.aspose.com/c/psd/34)), και αποκλειστικές επιλογές υποστήριξης για αδειοδοτημένους χρήστες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

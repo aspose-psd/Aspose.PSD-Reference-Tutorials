@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recortar imágenes por turnos en Aspose.PSD para .NET
 
 ## Introducción
@@ -111,10 +107,3 @@ R1: Sí, Aspose.PSD admite varios formatos de imagen, lo que le permite recortar
 ### P5: ¿Puedo comprar Aspose.PSD para .NET directamente desde el sitio web?
 
  R5: Sí, puede comprar la biblioteca de forma segura en[pagina de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 직사각형 구성
 
 ## 소개
@@ -100,9 +96,3 @@ A4: 32Bpp를 사용하면 더욱 풍부한 색상 표현이 가능해 더욱 상
 ### Q5: Aspose.PSD에 대한 무료 평가판이 있습니까?
 
  A5: 예, 무료 평가판을 통해 Aspose.PSD를 탐색할 수 있습니다. 다운로드[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

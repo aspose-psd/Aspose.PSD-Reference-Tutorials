@@ -8,10 +8,6 @@ url: /java/psd-image-modification-conversion/manage-layer-creation-datetime-psd/
 date: 2026-03-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New PSD Layer and Manage Creation DateTime in Java
 
 ## Introduction
@@ -133,10 +129,3 @@ Feel free to visit the [support forum](https://forum.aspose.com/c/psd/34) for co
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.PSD for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

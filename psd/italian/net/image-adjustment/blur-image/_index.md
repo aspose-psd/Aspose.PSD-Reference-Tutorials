@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sfocatura di un'immagine in Aspose.PSD per .NET
 
 ## Introduzione
@@ -103,9 +99,3 @@ A4: Assolutamente! Aspose.PSD offre una serie completa di funzionalità, tra cui
 ### Q5: Dove posso cercare aiuto o connettermi con la comunità Aspose.PSD?
 
  R5: Per qualsiasi domanda o discussione, vai al[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

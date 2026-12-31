@@ -50,10 +50,6 @@ url: /hu/java/java-ai-to-image-format-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java – AI konvertálása képfájl formátumokra
 
 ## Bevezetés
@@ -167,15 +163,8 @@ V: Győződjön meg róla, hogy a `PngOptions`-t a `ColorType = PngColorType.Tru
 **Tesztelve ezzel:** Aspose.PSD for Java 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Illustrator konvertálása PNG‑re Java‑ban – Aspose.PSD útmutató](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [PSD konvertálása raszter képfájl formátumokra az Aspose.PSD for Java-val](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Hogyan tömörítsük a PNG fájlokat az Aspose.PSD for Java-val](/psd/java/optimizing-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

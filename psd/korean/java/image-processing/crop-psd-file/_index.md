@@ -64,10 +64,6 @@ url: /ko/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용한 Java에서 PSD 파일 자르기
 
 ## 소개
@@ -176,8 +172,6 @@ A4: [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/34)에서 질문�
 
 A5: 예, 완전 기능을 갖춘 무료 체험판을 [Aspose.PSD free trial download](https://releases.aspose.com/)에서 다운로드할 수 있습니다.
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -190,8 +184,3 @@ image.save(exportPathPng, options);
 - [Aspose.PSD for Java에서 사각형으로 이미지 자르기](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Aspose.PSD for Java에서 이동으로 이미지 자르기](/psd/java/image-editing/crop-image-by-shifts/)
 - [Aspose.PSD를 사용한 Java 이미지 회전 방법](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

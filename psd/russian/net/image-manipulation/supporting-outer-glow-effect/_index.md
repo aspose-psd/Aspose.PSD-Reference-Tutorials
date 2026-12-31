@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/image-manipulation/supporting-outer-glow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка эффекта внешнего свечения в Aspose.PSD для .NET
 
 ## Введение
@@ -120,9 +116,3 @@ Console.WriteLine("SupportOfOuterGlowEffect executed successfully");
 ### Вопрос 5: Могу ли я приобрести Aspose.PSD для .NET?
 
  О5: Да, изучите варианты лицензирования и совершите покупку.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

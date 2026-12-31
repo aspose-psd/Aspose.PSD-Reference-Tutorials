@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/image-manipulation/simple-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A képek egyszerű átméretezése az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -95,9 +91,3 @@ A2: Abszolút! Az Aspose.PSD for .NET számos képformátumot támogat, beleért
 ### 5. kérdés: Hogyan kaphatok támogatást, vagy hogyan léphetek kapcsolatba a közösséggel az Aspose.PSD for .NET-hez?
 
  A5: Látogassa meg a[Aspose.PSD for .NET Forum](https://forum.aspose.com/c/psd/34) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

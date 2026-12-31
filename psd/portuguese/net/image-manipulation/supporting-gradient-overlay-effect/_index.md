@@ -7,10 +7,6 @@ weight: 18
 url: /pt/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suporte ao efeito de sobreposição de gradiente em Aspose.PSD para .NET
 
 ## Introdução
@@ -139,9 +135,3 @@ A2: Sim, você pode aplicar vários efeitos, incluindo Gradient Overlay, a uma �
 ### Q5: Como posso obter suporte para Aspose.PSD?
 
  A5: Visite o[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) para apoio comunitário.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /hi/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD के साथ रेडियल ग्रेडिएंट जावा इफ़ेक्ट्स कैसे बनाएं
 
 ## परिचय
@@ -248,8 +244,6 @@ gradientOverlay.setScale(100f); // 100 % fills the layer
 **प्रश्न: Aspose.PSD for Java का लाइसेंस कहाँ खरीद सकता हूँ?**  
 **उत्तर:** लाइसेंसिंग जानकारी के लिए [purchase page](https://purchase.aspose.com/buy) देखें।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-
 **प्रश्न: क्या मैं प्रोग्रामेटिकली ग्रेडिएंट दिशा बदल सकता हूँ?**  
 **उत्तर:** हाँ। `GradientOverlayEffect.setAngle(float angle)` मेथड का उपयोग करके ग्रेडिएंट का कोण डिग्री में सेट करें। रेडियल ग्रेडिएंट्स के लिए कोण को नजरअंदाज किया जाता है, लेकिन मेथड को अभी भी कॉल करना आवश्यक है।
 
@@ -271,9 +265,9 @@ gradientOverlay.setScale(100f); // 100 % fills the layer
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-10-18  
+**परीक्षित संस्करण:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.psd.Color;
@@ -314,9 +308,3 @@ Aspose.PSD **50+** इनपुट और आउटपुट फ़ॉर्म�
 - [Aspose.PSD के साथ Java में ग्रेडिएंट फ़िल PSD बनाएं – ग्रेडिएंट फ़िल लेयर जोड़ें](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Aspose.PSD for Java के साथ इफ़ेक्ट्स जोड़ें](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java में Aspose.PSD के साथ कलर ओवरले लागू करें और अपारदर्शिता सेट करें](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

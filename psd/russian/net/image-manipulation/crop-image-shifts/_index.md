@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/image-manipulation/crop-image-shifts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезка изображений по сдвигам в Aspose.PSD для .NET
 
 ## Введение
@@ -111,10 +107,3 @@ rasterImage.Save(destName, new JpegOptions());
 ### Вопрос 5: Могу ли я приобрести Aspose.PSD для .NET прямо с сайта?
 
  О5: Да, вы можете безопасно приобрести библиотеку на сайте[страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /it/java/java-graphics-drawing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare archi
 
 ## Introduzione
@@ -181,11 +177,3 @@ A: Attiva la funzionalità di logging della libreria (`Logger.setLevel(Level.DEB
 - [Disegnare e salvare un rettangolo in un PSD usando Aspose.PSD per Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Come cambiare il colore del contorno in Java usando Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [Come creare effetti di gradiente radiale in Aspose.PSD per Java](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

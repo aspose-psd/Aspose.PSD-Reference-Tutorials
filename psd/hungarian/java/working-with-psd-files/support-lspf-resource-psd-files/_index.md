@@ -7,10 +7,6 @@ weight: 14
 url: /hu/java/working-with-psd-files/support-lspf-resource-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Támogassa az Lspf-erőforrást PSD-fájlokban Java használatával
 
 ## Bevezetés
@@ -188,9 +184,3 @@ Ha nem ellenőrzi a módosításokat, fennáll annak a veszélye, hogy a beáll�
 
 ### Visszavonhatom az LspfResource módosításait a fájl mentése után?  
 fájl mentése után a módosítások közvetlen visszavonása nem lehetséges. Szükség esetén azonban újratöltheti az eredeti fájlt, és újra alkalmazhatja a módosításokat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

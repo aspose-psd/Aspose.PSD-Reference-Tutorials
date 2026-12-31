@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用Java編寫和修改EXIF數據
 
 ## 介紹
@@ -90,9 +86,3 @@ EXIF（可交換影像檔案格式）資料是嵌入影像檔案中的元數據�
 您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### 我可以使用Aspose.PSD批次處理圖像嗎？
 是的，您可以使用 Aspose.PSD 的強大功能批次處理多個影像。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień tryb mieszania warstwy w efekcie nakładki gradientowej
 
 ## Wprowadzenie
@@ -135,10 +131,3 @@ Teraz wiesz, jak **zmienić tryb mieszania warstwy** i **dodać efekt nakładki 
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowane z:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

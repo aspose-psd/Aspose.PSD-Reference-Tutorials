@@ -14,10 +14,6 @@ url: /cs/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýraznění barvy listu v souborech PSD pomocí Aspose.PSD Java
 
 ## Úvod
@@ -150,10 +146,3 @@ A: Rozhodně. Projděte `im.getLayers()` a zavolejte `setSheetColorHighlight()` 
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.PSD 24.11 pro Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

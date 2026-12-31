@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra kärnritningsfunktioner i Aspose.PSD för .NET
 
 ## Introduktion
@@ -116,9 +112,3 @@ Grattis! Du har bemästrat de grundläggande ritfunktionerna i Aspose.PSD för .
 ### F5: Var kan jag få support för Aspose.PSD för .NET?
 
  S5: Besök supportforumet[här](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

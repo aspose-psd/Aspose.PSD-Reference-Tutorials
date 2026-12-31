@@ -10,10 +10,6 @@ url: /pt/java/java-psb-to-image-format-conversion/convert-psb-to-psd-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter PSB para PSD em Java
 
 ## Introdução
@@ -90,25 +86,17 @@ Sim, o Aspose.PSD para Java pode ser integrado perfeitamente tanto em aplicaçõ
 ### Onde posso encontrar suporte ou assistência adicional para o Aspose.PSD para Java?
 Para mais assistência, visite o [forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
 
-## Perguntas Frequentes
-**Q: O que diferencia uma java image conversion library de APIs genéricas de imagem?**  
-A: Uma biblioteca especializada como Aspose.PSD entende estruturas específicas do Photoshop (camadas, canais, máscaras) e pode preservá‑las durante a conversão, algo que APIs genéricas frequentemente não conseguem.
+### O que diferencia uma java image conversion library de APIs genéricas de imagem?
+Uma biblioteca especializada como Aspose.PSD entende estruturas específicas do Photoshop (camadas, canais, máscaras) e pode preservá‑las durante a conversão, algo que APIs genéricas frequentemente não conseguem.
 
-**Q: Existe um limite para o tamanho dos arquivos PSB que eu posso converter?**  
-A: A biblioteca suporta arquivos PSB grandes (até 2 GB). O consumo de memória depende do tamanho do heap da JVM, portanto aloque memória suficiente para arquivos muito grandes.
+### Existe um limite para o tamanho dos arquivos PSB que eu posso converter?
+A biblioteca suporta arquivos PSB grandes (até 2 GB). O consumo de memória depende do tamanho do heap da JVM, portanto aloque memória suficiente para arquivos muito grandes.
 
-**Q: Como lidar com arquivos PSB protegidos por senha?**  
-A: Carregue o arquivo com `Image.load(path, new LoadOptions(password))` para fornecer a senha necessária antes da conversão.
+### Como lidar com arquivos PSB protegidos por senha?
+Carregue o arquivo com `Image.load(path, new LoadOptions(password))` para fornecer a senha necessária antes da conversão.
 
 ---
 
 **Última atualização:** 2026-03-02  
 **Testado com:** Aspose.PSD for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

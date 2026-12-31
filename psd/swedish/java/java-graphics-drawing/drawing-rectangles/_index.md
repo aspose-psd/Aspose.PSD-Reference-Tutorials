@@ -78,10 +78,6 @@ url: /sv/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar en rektangel på en bild med Aspose.PSD för Java
 
 ## Introduktion
@@ -205,20 +201,12 @@ Du vet nu **hur man ritar en rektangel** på en bild med Aspose.PSD för Java, f
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-08  
+**Testad med:** Aspose.PSD for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
 - [Add Signature to Image – Draw Image on Canvas with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Crop Image by Rectangle with Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /zh/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 压缩 TIFF 文件
 
 ## 介绍
@@ -148,9 +144,3 @@ Aspose.PSD for Java 主要处理 PSD 文件，但它为将这些文件转换为�
 ### 灰度压缩如何影响图像质量？
 
 灰度压缩会减少图像中的颜色数量，从而导致视觉细节减少。但是，对于某些类型的图像，这种权衡是微不足道的，并且可以显著减小文件大小。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

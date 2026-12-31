@@ -9,10 +9,6 @@ url: /th/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเลเยอร์ PSD และเอฟเฟกต์
 
 ## บทนำ
@@ -102,13 +98,6 @@ A: แน่นอน—Aspose.PSD สามารถส่งออกผลล
 **Q: ฉันต้องการไลเซนส์เพื่อใช้ฟีเจอร์การทำให้แบนในการพัฒนาหรือไม่?**  
 A: ไลเซนส์ทดลองใช้ได้สำหรับการประเมิน, แต่ต้องมีไลเซนส์เชิงพาณิชย์เต็มรูปแบบสำหรับการใช้งานในสภาพแวดล้อมการผลิต  
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-31  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12  
+**ผู้เขียน:** Aspose  

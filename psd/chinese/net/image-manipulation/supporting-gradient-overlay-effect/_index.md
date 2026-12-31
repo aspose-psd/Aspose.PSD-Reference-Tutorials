@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/image-manipulation/supporting-gradient-overlay-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中支持渐变叠加效果
 
 ## 介绍
@@ -139,9 +135,3 @@ A2：是的，您可以将各种效果（包括渐变叠加）应用于单个图
 ### Q5：如何获得 Aspose.PSD 的支持？
 
  A5：访问[Aspose.PSD 论坛](https://forum.aspose.com/c/psd/34)寻求社区支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

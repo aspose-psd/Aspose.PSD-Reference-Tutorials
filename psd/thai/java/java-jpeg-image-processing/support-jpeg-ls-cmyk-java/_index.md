@@ -9,10 +9,6 @@ url: /th/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลภาพด้วย Java: การสนับสนุน JPEG-LS กับ CMYK
 
 ## บทนำ
@@ -127,14 +123,14 @@ Yes, you need a license. You can get a [temporary license](https://purchase.aspo
 ### ฉันจะหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PSD ได้จากที่ไหน?
 You can find the full documentation [here](https://reference.aspose.com/psd/java/).
 
-**Q: JPEG‑LS เหมาะกับไฟล์ภาพถ่ายขนาดใหญ่หรือไม่?**  
-A: Absolutely. JPEG‑LS provides efficient lossless compression, making it ideal for high‑resolution photographs where quality cannot be compromised.
+### JPEG‑LS เหมาะกับไฟล์ภาพถ่ายขนาดใหญ่หรือไม่?
+Absolutely. JPEG‑LS provides efficient lossless compression, making it ideal for high‑resolution photographs where quality cannot be compromised.
 
-**Q: ฉันสามารถประมวลผลหลายไฟล์ PSD พร้อมกันได้หรือไม่?**  
-A: Yes. Wrap the loading and saving logic inside a loop that iterates over a directory of PSD files.
+### ฉันสามารถประมวลผลหลายไฟล์ PSD พร้อมกันได้หรือไม่?
+Yes. Wrap the loading and saving logic inside a loop that iterates over a directory of PSD files.
 
-**Q: API รองรับพื้นที่สีอื่นเช่น Lab หรือ XYZ หรือไม่?**  
-A: Aspose.PSD primarily works with RGB and CMYK for JPEG output. For other color spaces, you may need to convert the image before saving.
+### API รองรับพื้นที่สีอื่นเช่น Lab หรือ XYZ หรือไม่?
+Aspose.PSD primarily works with RGB and CMYK for JPEG output. For other color spaces, you may need to convert the image before saving.
 
 ## สรุป
 Congratulations! You've successfully learned how to support JPEG‑LS with CMYK color mode using Aspose.PSD for Java. By following this **image processing java** tutorial, you can now handle PSD files and convert them to JPEGs with different compression settings, preserving print‑ready color fidelity. This powerful library makes image manipulation straightforward, and with these steps, you're well on your way to mastering Java‑based image processing workflows.
@@ -144,10 +140,3 @@ Congratulations! You've successfully learned how to support JPEG‑LS with CMYK 
 **อัปเดตล่าสุด:** 2026-01-27  
 **ทดสอบด้วย:** Aspose.PSD for Java (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

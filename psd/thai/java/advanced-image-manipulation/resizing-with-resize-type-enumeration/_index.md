@@ -87,10 +87,6 @@ url: /th/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับขนาดภาพ Java ด้วยการใช้ Resize Type Enumeration
 
 ## บทนำ
@@ -198,16 +194,17 @@ A4: ใช่, คุณสามารถเข้าถึง **free trial ver
 
 A5: เพื่อขอรับใบอนุญาตชั่วคราว, เยี่ยมชม **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อยเพิ่มเติม
+### Q6: ฉันจะโปรแกรมแปลงไฟล์ PSD เป็น JPEG โดยไม่ปรับขนาดได้อย่างไร?
 
-**Q: ฉันจะโปรแกรมแปลงไฟล์ PSD เป็น JPEG โดยไม่ปรับขนาดได้อย่างไร?**  
-A: โหลด PSD ด้วย `Image.load`, แล้วเรียก `image.save("output.jpg", new JpegOptions());`.
+A6: โหลด PSD ด้วย `Image.load`, แล้วเรียก `image.save("output.jpg", new JpegOptions());`.
 
-**Q: สามารถรักษา DPI ดั้งเดิมเมื่อปรับขนาดได้หรือไม่?**  
-A: ได้, คุณสามารถตั้งค่า `Resolution` บนวัตถุ `Image` ก่อนบันทึก.
+### Q7: สามารถรักษา DPI ดั้งเดิมเมื่อปรับขนาดได้หรือไม่?
 
-**Q: ฉันสามารถเรียกใช้การปรับขนาดหลายครั้งต่อเนื่องได้หรือไม่?**  
-A: แม้คุณจะเรียก `resize` หลายครั้ง, แต่การคำนวณมิติสุดท้ายและปรับขนาดครั้งเดียวจะมีประสิทธิภาพมากกว่า.
+A7: ได้, คุณสามารถตั้งค่า `Resolution` บนวัตถุ `Image` ก่อนบันทึก.
+
+### Q8: ฉันสามารถเรียกใช้การปรับขนาดหลายครั้งต่อเนื่องได้หรือไม่?
+
+A8: แม้คุณจะเรียก `resize` หลายครั้ง, แต่การคำนวณมิติสุดท้ายและปรับขนาดครั้งเดียวจะมีประสิทธิภาพมากกว่า.
 
 ---
 
@@ -220,10 +217,3 @@ A: แม้คุณจะเรียก `resize` หลายครั้ง,
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [การสเกลภาพคุณภาพสูงด้วย Bicubic Resampler ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [วิธีแปลง PSD เป็น PNG และปรับขนาดอย่างสัดส่วนด้วย Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

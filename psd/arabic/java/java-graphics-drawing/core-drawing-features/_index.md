@@ -49,10 +49,6 @@ url: /ar/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PSD إلى BMP والرسم باستخدام Java
 
 ## مقدمة
@@ -154,9 +150,3 @@ image.save(outpath, new BmpOptions());
 - [كيفية إنشاء تأثيرات تدرج شعاعي في Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [رسم وحفظ مستطيل في PSD باستخدام Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

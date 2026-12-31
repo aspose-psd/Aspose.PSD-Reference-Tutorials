@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen eines Bildes in Aspose.PSD für .NET
 
 ## Einführung
@@ -86,9 +82,3 @@ In diesem Tutorial haben wir die Grundlagen der Bildrotation mit Aspose.PSD für
 ### F5: Kann ich Aspose.PSD für die kommerzielle Nutzung kaufen?
 
  Sicherlich. Entdecken Sie die[Kaufseite](https://purchase.aspose.com/buy) um eine auf Ihre Bedürfnisse zugeschnittene Lizenz zu erwerben.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

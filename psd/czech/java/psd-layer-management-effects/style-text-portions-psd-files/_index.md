@@ -7,10 +7,6 @@ weight: 22
 url: /cs/java/psd-layer-management-effects/style-text-portions-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl textových částí v souborech PSD pomocí Java
 
 ## Zavedení
@@ -183,9 +179,3 @@ když to není přímo podporováno, můžete dosáhnout podobných efektů vytv
 
 ### Existují nějaká omezení počtu částí textu nebo znaků, které lze zpracovat?
 Praktická omezení závisí na systémových prostředcích a složitosti souboru PSD. Aspose.PSD for Java je však navržen tak, aby efektivně zpracovával velké soubory PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

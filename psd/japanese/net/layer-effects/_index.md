@@ -7,10 +7,6 @@ weight: 29
 url: /ja/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レイヤー効果
 
 ## 導入
@@ -23,7 +19,7 @@ Aspose.PSD for .NET を使用すると、画像操作の可能性を最大限に
 
 ## [単色ストロークレイヤーの追加](./adding-stroke-layer-solid-color/)
 
-Aspose.PSD](./aspose-psd/) を使用して単色のストロークのレイヤーを追加する方法を学びながら、.NET イメージ操作についてさらに詳しく学びましょう。このステップ バイ ステップ ガイドを使用してデザインのレベルを高め、ストロークごとにスキル セットを強化します。指先で創造力の可能性を解き放ちましょう。
+Aspose.PSD を使用して単色のストロークのレイヤーを追加する方法を学びながら、.NET イメージ操作についてさらに詳しく学びましょう。このステップ バイ ステップ ガイドを使用してデザインのレベルを高め、ストロークごとにスキル セットを強化します。指先で創造力の可能性を解き放ちましょう。
 
 ## [グラデーション付きのストロークレイヤーの追加](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Aspose.PSD for .NET で画像を強化しましょう。影の効果をサポー
 この包括的なチュートリアルで、Aspose.PSD for .NET で影の効果の不透明度を調整する方法を学びます。
 ### [Aspose.PSD for .NET でのブレンド モードの操作](./working-with-blend-modes/)
 Aspose.PSD for .NET のブレンド モードの威力を探ります。このチュートリアルでは、ステップ バイ ステップの例を使用して、さまざまなブレンド モードを適用する方法について説明します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

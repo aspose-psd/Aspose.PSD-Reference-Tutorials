@@ -58,10 +58,6 @@ url: /zh-hant/java/java-graphics-drawing/drawing-using-graphics-path/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Graphics Path 在 Java 中建立圖像
 
 ## 介紹
@@ -187,20 +183,12 @@ A: 您可在 [Aspose’s forum](https://forum.aspose.com/c/psd/34) 尋求支援�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-09-08  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.PSD 設定路徑在 Java 中產生 PSD 圖像](/psd/java/image-editing/create-image-by-setting-path/)
 - [使用 Aspose.PSD for Java 重新調整圖像大小 – 繪製形狀與基本圖像操作](/psd/java/basic-image-operations/)
 - [在圖像加入簽名 – 使用 Aspose.PSD for Java 在畫布上繪製圖像](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

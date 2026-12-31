@@ -75,10 +75,6 @@ url: /el/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε PNG με άλφα και επικάλυψη από PSD σε Java
 
 ## Γρήγορες απαντήσεις
@@ -239,11 +235,3 @@ A: Οι μάσκες διατηρούνται εφόσον είναι ενεργ
 - [Εξαγωγή PSD σε PNG με εφέ στρώματος χρησιμοποιώντας Aspose.PSD για Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Εφαρμογή επικάλυψης χρώματος και ορισμός αδιαφάνειας σε Java με Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Αποθήκευση PSD ως PNG και εφαρμογή σκιάς απόδοσης σε Aspose.PSD για Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

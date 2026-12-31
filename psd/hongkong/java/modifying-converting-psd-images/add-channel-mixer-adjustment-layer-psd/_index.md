@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/add-channel-mixer-adjustment-
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PSD（Java）中新增調整圖層 – 通道混合器
 
 ## 介紹
@@ -191,10 +187,3 @@ A: 有 – 你可以在此[申請臨時授權](https://purchase.aspose.com/tempo
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.PSD for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

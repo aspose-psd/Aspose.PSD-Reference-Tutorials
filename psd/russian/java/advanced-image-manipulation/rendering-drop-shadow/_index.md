@@ -75,10 +75,6 @@ url: /ru/java/advanced-image-manipulation/rendering-drop-shadow/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PNG и применить отрисовку падающей тени в Aspose.PSD для Java
 
 ## Введение
@@ -232,20 +228,12 @@ A: Опубликуйте вопрос на [форуме Aspose.PSD](https://fo
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-11-04  
+**Тестировано с:** Aspose.PSD 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Конвертировать PSD в PNG с наложением цвета – Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Как добавить тень в PSD с помощью Java – Расширенные эффекты слоёв](/psd/java/advanced-psd-layer-features-effects/)
 - [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD для Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

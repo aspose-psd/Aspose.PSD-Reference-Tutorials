@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay hình ảnh trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -86,9 +82,3 @@ Trong hướng dẫn này, chúng ta đã khám phá những kiến thức cơ b
 ### Câu hỏi 5: Tôi có thể mua Aspose.PSD cho mục đích thương mại không?
 
  Chắc chắn. Khám phá[trang mua hàng](https://purchase.aspose.com/buy) để có được giấy phép phù hợp với nhu cầu của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

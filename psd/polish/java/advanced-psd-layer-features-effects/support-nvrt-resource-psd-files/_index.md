@@ -52,10 +52,6 @@ url: /pl/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować plik PSD i wyodrębnić zasób Nvrt z warstw korekcji odwrócenia przy użyciu Javy
 
 Kiedy potrzebujesz **jak załadować PSD** programowo i pracować z **warstwą korekcji odwrócenia**, ekosystem Javy — szczególnie biblioteka Aspose.PSD — daje pełną kontrolę. Niezależnie od tego, czy tworzysz edytor graficzny, automatyzujesz pipeline projektowy, czy wyodrębniasz zasoby z dokumentów Photoshop, opanowanie obsługi PSD jest niezbędne w nowoczesnych przepływach przetwarzania obrazu.
@@ -199,11 +195,3 @@ A: Możesz zadawać pytania i uzyskać wsparcie na forum Aspose: [Aspose Support
 - [Biblioteka przetwarzania obrazu Java: Warstwa odwrócenia przy użyciu Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Dodaj warstwę korekcji poziomu do plików PSD z Aspose.PSD dla Javy](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Odczytaj warstwy PSD z Aspose.PSD dla Javy – użyj własnego ładowarki danych surowych](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

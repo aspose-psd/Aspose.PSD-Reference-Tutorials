@@ -51,10 +51,6 @@ url: /hu/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grayscale Image Java – Haladó technikák
 
 ## Bevezetés
@@ -179,8 +175,3 @@ A: Látogassa meg az Aspose hivatalos weboldalának letöltési oldalát, vagy h
 - [Java képfeldolgozási útmutató - Kép fényerősségének beállítása az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/adjust-brightness/)
 - [Hogyan konvertáljunk PSD-t TIFF-re és állítsuk be a kontrasztot az Aspose.PSD for Java‑val](/psd/java/advanced-techniques/adjust-contrast/)
 - [Hogyan állítsuk be a gamma értéket Java képfeldolgozásban az Aspose.PSD-vel](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

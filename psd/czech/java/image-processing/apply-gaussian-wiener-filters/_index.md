@@ -46,10 +46,6 @@ url: /cs/java/image-processing/apply-gaussian-wiener-filters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java tutoriál zpracování obrazu – Použití filtrů Gaussian a Wiener s Aspose.PSD
 
 ## Úvod
@@ -177,10 +173,3 @@ Právě jste dokončili kompletní **java image processing tutorial**, který uk
 - [Filtr krok za krokem – Použití Motion Wiener filtrů pomocí Aspose.PSD pro Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Filtr krok za krokem – Použití Median & Wiener filtrů (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
 - [Jak filtrovat PNG soubory v Aspose.PSD pro Java](/psd/java/optimizing-png-files/apply-filters-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

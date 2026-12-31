@@ -7,10 +7,6 @@ weight: 12
 url: /fr/net/psd-file-resources/supporting-working-path-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge de la ressource de chemin de travail dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -94,9 +90,3 @@ Félicitations! Vous maîtrisez avec succès l’utilisation de « WorkingPathRe
 ### Q5 : Besoin d'un permis temporaire ?
 
  A5 : Obtenir un permis temporaire[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

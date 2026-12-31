@@ -53,10 +53,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan manipulasi gambar lanjutan dengan Aspose.PSD
 
 Dalam panduan komprehensif ini Anda akan menemukan cara menggunakan **Aspose.PSD advanced image manipulation** untuk mengonversi, mengedit, dan mengekspor file Photoshop secara programatis. Baik Anda menargetkan .NET maupun Java, API memungkinkan Anda mengotomatisasi konversi PSD‑to‑PNG, ekspor JPEG, penyesuaian kecerahan, penambahan efek lapisan, dan pembuatan PDF tanpa pernah membuka Photoshop.
@@ -88,9 +84,8 @@ Aspose.PSD mempertahankan 100 % kesetiaan PSD asli sekaligus menyediakan satu 
 - **Konversi batch** – memproses folder besar berisi PSD semalaman untuk proyek pengarsipan atau migrasi.
 
 ## Tutorial Aspose.PSD untuk .NET
-{{% alert color="primary" %}}
-Jelajahi dunia dinamis Aspose.PSD untuk .NET melalui tutorial singkat dan informatif kami. Dirancang untuk pengembang di semua tingkat, tutorial ini menawarkan panduan praktis untuk memanfaatkan kemampuan Aspose.PSD dalam aplikasi .NET Anda. Dari konsep dasar hingga teknik lanjutan, Anda akan memperoleh wawasan tentang pemrosesan gambar yang efisien, manipulasi, dan konversi. Baik Anda profesional berpengalaman maupun pemula, tutorial ini menyediakan jalur yang terstruktur untuk menguasai Aspose.PSD, memungkinkan Anda mengintegrasikan fungsionalitas penyuntingan gambar yang kuat ke dalam proyek .NET Anda secara mulus. Mulailah perjalanan Anda untuk meningkatkan pengembangan .NET dengan Aspose.PSD hari ini!
-{{% /alert %}}
+> [!NOTE]
+> Jelajahi dunia dinamis Aspose.PSD untuk .NET melalui tutorial singkat dan informatif kami. Dirancang untuk pengembang di semua tingkat, tutorial ini menawarkan panduan praktis untuk memanfaatkan kemampuan Aspose.PSD dalam aplikasi .NET Anda. Dari konsep dasar hingga teknik lanjutan, Anda akan memperoleh wawasan tentang pemrosesan gambar yang efisien, manipulasi, dan konversi. Baik Anda profesional berpengalaman maupun pemula, tutorial ini menyediakan jalur yang terstruktur untuk menguasai Aspose.PSD, memungkinkan Anda mengintegrasikan fungsionalitas penyuntingan gambar yang kuat ke dalam proyek .NET Anda secara mulus. Mulailah perjalanan Anda untuk meningkatkan pengembangan .NET dengan Aspose.PSD hari ini!
 
 Berikut adalah tautan ke beberapa sumber daya yang berguna:
 
@@ -130,9 +125,8 @@ Buat efek konkret seperti `new DropShadowEffect()` atau `new OuterGlowEffect()`,
 Panggil `psdImage.Save("output.pdf", new PdfOptions())`. Konversi ini mempertahankan lapisan teks vektor, menyematkan profil ICC, dan menghasilkan PDF siap cetak yang mencerminkan tata letak asli.
 
 ## Tutorial Aspose.PSD untuk Java
-{{% alert color="primary" %}}
-Mulailah perjalanan kreatif dengan Aspose.PSD untuk Java! Tutorial komprehensif kami mencakup segala hal mulai dari menguasai filter pemrosesan gambar lanjutan hingga membuka rahasia konversi PSD dan menjelajahi seluk-beluk desain grafis. Tingkatkan keterampilan Anda langkah demi langkah, apakah Anda menyelami keajaiban penyuntingan gambar, manipulasi lanjutan, atau operasi dasar desain grafis. Aspose.PSD memberdayakan Anda untuk mewujudkan visi kreatif, menjadikan pemrosesan gambar Java pengalaman yang menarik dan memuaskan. Selami tutorial kami, jelajahi kemungkinan, dan lepaskan potensi penuh Anda dalam dunia desain grafis dan manipulasi gambar!
-{{% /alert %}}
+> [!NOTE]
+> Mulailah perjalanan kreatif dengan Aspose.PSD untuk Java! Tutorial komprehensif kami mencakup segala hal mulai dari menguasai filter pemrosesan gambar lanjutan hingga membuka rahasia konversi PSD dan menjelajahi seluk-beluk desain grafis. Tingkatkan keterampilan Anda langkah demi langkah, apakah Anda menyelami keajaiban penyuntingan gambar, manipulasi lanjutan, atau operasi dasar desain grafis. Aspose.PSD memberdayakan Anda untuk mewujudkan visi kreatif, menjadikan pemrosesan gambar Java pengalaman yang menarik dan memuaskan. Selami tutorial kami, jelajahi kemungkinan, dan lepaskan potensi penuh Anda dalam dunia desain grafis dan manipulasi gambar!
 
 Berikut adalah tautan ke beberapa sumber daya yang berguna:
 
@@ -181,10 +175,3 @@ Berikut adalah tautan ke beberapa sumber daya yang berguna:
 **Terakhir diperbarui:** 2026-12-23  
 **Diuji dengan:** Aspose.PSD 24.11 untuk .NET / Aspose.PSD 24.11 untuk Java  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

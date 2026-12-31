@@ -7,10 +7,6 @@ weight: 12
 url: /el/java/tiff-image-compression-configuration/apply-adobe-deflate-compression-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμόστε τη συμπίεση Adobe Deflate στο TIFF - Java
 
 ## Εισαγωγή
@@ -131,9 +127,3 @@ tiffImage.save(dataDir + "TIFFwithAdobeDeflateCompression_output.tif");
 
 ### Μπορώ να χειριστώ άλλες μορφές εικόνας με το Aspose.PSD για Java;
 Απολύτως! Το Aspose.PSD υποστηρίζει διάφορες μορφές όπως PSD, PNG, JPEG και άλλα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

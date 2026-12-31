@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementación del ajuste gamma en Aspose.PSD para .NET
 
 ## Introducción
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### P5: ¿Necesito una licencia temporal?
 
  R5: Si es necesario, puede obtener una licencia temporal[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

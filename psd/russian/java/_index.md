@@ -71,10 +71,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование PSD в TIFF – Чёрно‑белое изображение Java – Полные руководства и примеры с Aspose.PSD
 
 ## Введение  
@@ -248,10 +244,3 @@ A: Reduce bit depth, apply appropriate compression filters, and strip metadata�
 - [Конвертировать изображение в чёрно‑белое с помощью Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Как конвертировать PSD в растровые форматы изображений с Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Конвертировать слои PSD в PNG с помощью Aspose.PSD for Java – Модификация и конвертация изображений](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /th/java/advanced-image-effects/add-stroke-layer-color/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชั้นเส้นขอบใน Java ด้วย Aspose.PSD
 
 ## บทนำ
@@ -247,11 +243,3 @@ Instantiate `StrokeEffect newStroke = new StrokeEffect(); newStroke.getColorFill
 - [วิธีเปลี่ยนสีเส้นขอบใน Java ด้วย Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
 - [วิธีเพิ่มเงาใน PSD ด้วย Java – เอฟเฟกต์ชั้นขั้นสูง](/psd/java/advanced-psd-layer-features-effects/)
 - [Pattern Overlay PSD: เพิ่มเอฟเฟกต์ด้วย Aspose.PSD สำหรับ Java](/psd/java/advanced-image-effects/add-pattern-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

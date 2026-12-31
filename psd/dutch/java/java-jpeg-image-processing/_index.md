@@ -50,10 +50,6 @@ url: /nl/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF-miniatuur toevoegen in Java met Aspose.PSD
 
 ## Introductie
@@ -166,20 +162,12 @@ A: Aspose.PSD raadt miniaturen aan tot 160 × 120 pixels; grotere formaten
 **V: Is er een manier om meerdere afbeeldingen in batch te verwerken?**  
 A: Ja, u kunt over bestanden in een map itereren en dezelfde miniatuur‑invoeglogica programmatisch op elke afbeelding toepassen.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-28  
+**Getest met:** Aspose.PSD for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [JPEG‑beeldoriëntatie automatisch corrigeren Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [XMP‑metadata maken in PSD‑bestanden met Aspose.PSD voor Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Afbeelding schalen met Aspose.PSD voor Java – Vormen tekenen & basis‑beeldbewerkingen](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

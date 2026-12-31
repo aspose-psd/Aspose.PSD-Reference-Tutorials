@@ -36,10 +36,6 @@ url: /ru/java/advanced-techniques/render-text-different-colors/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PSD как PNG с цветным текстом с помощью Aspose.PSD для Java
 
 Добро пожаловать в наше пошаговое руководство о том, как **сохранить PSD как PNG** с текстом разных цветов, используя Aspose.PSD для Java. Aspose.PSD — мощная библиотека Java, позволяющая программно работать с файлами Photoshop, предоставляя обширные возможности для работы с форматами PSD и PSB.
@@ -144,14 +140,8 @@ finally
 **Тестировано с:** Aspose.PSD 24.12 for Java  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Экспортировать PSD в PNG и добавить новый обычный слой с помощью Aspose.PSD для Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Сохранить PSD как PNG и применить отбрасываемую тень в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Конвертировать PSD в PNG с наложением цвета — Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

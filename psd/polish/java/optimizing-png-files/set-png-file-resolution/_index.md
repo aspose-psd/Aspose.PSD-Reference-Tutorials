@@ -10,10 +10,6 @@ url: /pl/java/optimizing-png-files/set-png-file-resolution/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmienianie rozdzielczości PNG w Javie przy użyciu Aspose.PSD
 
 ## Wstęp
@@ -104,40 +100,36 @@ Po więcej informacji zajrzyj do oficjalnej [dokumentacji Aspose.PSD](https://re
 ## FAQ
 ### Jakie formaty mogę konwertować z plików PSD przy użyciu Aspose.PSD for Java?
 Możesz konwertować pliki PSD do formatów takich jak PNG, JPEG, BMP i TIFF.  
+
 ### Czy potrzebna jest licencja do korzystania z Aspose.PSD for Java?
 Tak, wersja próbna jest dostępna, ale po ocenie wymagana jest ważna licencja.  
+
 ### Czy mogę zmienić rozdzielczość więcej niż raz w jednym programie?
 Oczywiście! Możesz tworzyć różne instancje `PngOptions` dla różnych ustawień eksportu w tej samej aplikacji.  
+
 ### Co zrobić, jeśli mój plik PSD jest uszkodzony?
 Aspose.PSD radzi sobie z wieloma typowymi problemami, ale w przypadku poważnego uszkodzenia pliku może nie udać się jego załadowanie. Zawsze trzymaj kopię zapasową.  
+
 ### Czy Aspose.PSD nadaje się do aplikacji o wysokiej wydajności?
 Tak, biblioteka została zaprojektowana do efektywnego obsługiwania dużych plików i jest odpowiednia dla zadań wymagających intensywnego przetwarzania obrazów.
 
-## Frequently Asked Questions
-**Q: Jak programowo ustawić różne DPI dla osi poziomej i pionowej?**  
-A: Użyj `new ResolutionSetting(horizontalDpi, verticalDpi)` tak, jak pokazano w przykładzie opcji PNG.  
+### Jak programowo ustawić różne DPI dla osi poziomej i pionowej?
+Użyj `new ResolutionSetting(horizontalDpi, verticalDpi)` tak, jak pokazano w przykładzie opcji PNG.  
 
-**Q: Czy mogę przetwarzać wsadowo wiele plików PSD w jednym uruchomieniu?**  
-A: Tak — umieść kroki ładowania, konfiguracji opcji i zapisu w pętli iterującej po kolekcji plików.  
+### Czy mogę przetwarzać wsadowo wiele plików PSD w jednym uruchomieniu?
+Tak — umieść kroki ładowania, konfiguracji opcji i zapisu w pętli iterującej po kolekcji plików.  
 
-**Q: Czy zmiana DPI wpływa na rozmiar pliku?**  
-A: Zazwyczaj nie; DPI to metadane. Rozmiar pliku zmienia się tylko przy modyfikacji kompresji lub wymiarów pikseli.  
+### Czy zmiana DPI wpływa na rozmiar pliku?
+Zazwyczaj nie; DPI to metadane. Rozmiar pliku zmienia się tylko przy modyfikacji kompresji lub wymiarów pikseli.  
 
-**Q: Czy istnieje sposób, aby odczytać aktualne DPI istniejącego PNG?**  
-A: Załaduj PNG przy pomocy `Image.load()` i sprawdź `image.getResolutionSettings()` (dostępne dla plików PNG).  
+### Czy istnieje sposób, aby odczytać aktualne DPI istniejącego PNG?
+Załaduj PNG przy pomocy `Image.load()` i sprawdź `image.getResolutionSettings()` (dostępne dla plików PNG).  
 
-**Q: Jakie wersje JDK są oficjalnie wspierane?**  
-A: Aspose.PSD for Java obsługuje JDK 8 do JDK 21.
+### Jakie wersje JDK są oficjalnie wspierane?
+Aspose.PSD for Java obsługuje JDK 8 do JDK 21.
 
 ---
 
 **Ostatnia aktualizacja:** 2026-03-18  
 **Testowano z:** Aspose.PSD for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

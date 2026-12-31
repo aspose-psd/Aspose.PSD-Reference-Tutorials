@@ -56,10 +56,6 @@ url: /ru/java/basic-image-operations/support-shadow-effect/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение цвета тени в Java с Aspose.PSD для Java
 
 ## Введение
@@ -202,15 +198,8 @@ A: Join the community forum [here](https://forum.aspose.com/c/psd/34) for any su
 **Тестировано с:** Aspose.PSD for Java 24.10  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Манипуляция изображениями Java — Добавление эффектов во время выполнения с Aspose.PSD для Java](/psd/java/advanced-techniques/add-effects-runtime/)
 - [Сохранить PSD как PNG и применить рендеринг падающей тени в Aspose.PSD для Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Размытие изображения Java с Aspose.PSD – Добавление эффекта размытия](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

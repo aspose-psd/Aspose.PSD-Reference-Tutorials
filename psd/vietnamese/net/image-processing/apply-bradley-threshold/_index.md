@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Ngưỡng Bradley trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Câu trả lời 1: Có, Ngưỡng Bradley là một kỹ thuật linh hoạt ph
 ### Câu hỏi 5: Tôi có thể mua giấy phép cho Aspose.PSD ở đâu?
 
  A5: Bạn có thể mua giấy phép[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

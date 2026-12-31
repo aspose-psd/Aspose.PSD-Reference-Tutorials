@@ -10,10 +10,6 @@ url: /hi/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG को PSD में बदलें Aspose.PSD for Java
 
 ## परिचय
@@ -175,26 +171,17 @@ Aspose.PSD for Java एक शक्तिशाली लाइब्रेर�
 
 आप व्यापक दस्तावेज़ीकरण [यहाँ](https://reference.aspose.com/psd/java/) पा सकते हैं।
 
-**अतिरिक्त प्रश्नोत्तर**
+### क्या मैं एक से अधिक JPEG को अलग‑अलग लेयर्स के रूप में जोड़ सकता हूँ?
+बिल्कुल। प्रत्येक इमेज के लिए लोड‑और‑लेयर‑जोड़ने के चरणों को दोहराएँ।
 
-**Q: क्या मैं एक से अधिक JPEG को अलग‑अलग लेयर्स के रूप में जोड़ सकता हूँ?**  
-A: बिल्कुल। प्रत्येक इमेज के लिए लोड‑और‑लेयर‑जोड़ने के चरणों को दोहराएँ।
+### क्या लाइब्रेरी रूपांतरण के दौरान JPEG मेटाडेटा को संरक्षित रखती है?
+बेसिक EXIF डेटा बरकरार रहता है, लेकिन उन्नत Photoshop‑विशिष्ट मेटाडेटा को मैन्युअल रूप से संभालना पड़ सकता है।
 
-**Q: क्या लाइब्रेरी रूपांतरण के दौरान JPEG मेटाडेटा को संरक्षित रखती है?**  
-A: बेसिक EXIF डेटा बरकरार रहता है, लेकिन उन्नत Photoshop‑विशिष्ट मेटाडेटा को मैन्युअल रूप से संभालना पड़ सकता है।
-
-**Q: क्या लेयर की अपारदर्शिता को प्रोग्रामेटिक रूप से सेट करने का कोई तरीका है?**  
-A: हाँ, `Layer` बनाने के बाद आप `layer.setOpacity(float opacity)` का उपयोग कर सकते हैं जहाँ `opacity` 0‑1 के बीच होता है।
+### क्या लेयर की अपारदर्शिता को प्रोग्रामेटिक रूप से सेट करने का कोई तरीका है?
+हाँ, `Layer` बनाने के बाद आप `layer.setOpacity(float opacity)` का उपयोग कर सकते हैं जहाँ `opacity` 0‑1 के बीच होता है।
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षित संस्करण:** Aspose.PSD 24.11 for Java  
+**लेखक:** Aspose  

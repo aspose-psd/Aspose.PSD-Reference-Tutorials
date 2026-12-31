@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でレイヤーにストローク効果を追加する
 
 ## 導入
@@ -115,9 +111,3 @@ A4: はい、複数の PSD ファイルをループし、同様のアプロー�
 ### Q5: Aspose.PSD を購入する前に試用版を使用できますか?
 
  A5: もちろんです！[無料トライアル](https://releases.aspose.com/)購入する前に Aspose.PSD の機能を調べてください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

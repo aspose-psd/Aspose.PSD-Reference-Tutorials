@@ -34,10 +34,6 @@ schemas:
     answer: You can obtain a temporary license for testing purposes [temporary license request page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PSD Image Java by Setting Path with Aspose.PSD
 
 ## Introduction
@@ -150,8 +146,6 @@ image.save();
 
 The `Source` property tells Aspose.PSD whether the output file is a temporary workspace or a final product. By passing `false` for the `isTemporary` flag, you ensure the file is written permanently to the location you specified, making it immediately available for other processes.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Step 4: set source property
 
 Define the source property for the PsdOptions instance, specifying the output file and whether it is temporary.
@@ -160,13 +154,9 @@ Define the source property for the PsdOptions instance, specifying the output fi
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## How do I create the PSD image with specific dimensions?
 
 `Image.create` generates a new blank canvas using the dimensions you provide, applying the options configured in `PsdOptions`. This method returns an `Image` object that you can further manipulate, add layers to, or directly save to disk once the canvas is ready.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Step 5: create image
 
@@ -176,13 +166,9 @@ Create an instance of Image and call the Create method by passing the PsdOptions
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## How can I save the generated PSD file to disk?
 
 Calling the `save` method on the `Image` instance writes the image data to the path defined earlier. The method respects the compression settings and ensures the file is correctly closed, making it ready for immediate use or distribution.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Step 6: save the image
 
@@ -225,15 +211,8 @@ We’ve covered every step required to **create psd image java** by setting a cu
 **Tested With:** Aspose.PSD 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Image using Stream in Aspose.PSD for Java](/psd/java/image-editing/create-image-using-stream/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Verify Image Transparency Java with Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

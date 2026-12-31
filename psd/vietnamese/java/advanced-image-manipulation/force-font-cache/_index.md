@@ -71,10 +71,6 @@ url: /vi/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD với phông chữ và buộc bộ nhớ đệm phông chữ – Aspose.PSD Java
 
 ## Giới thiệu
@@ -220,10 +216,3 @@ image1.save(dataDir + "HasFont.psd");
 - [Thay thế phông chữ bị thiếu trong tệp PSD bằng Aspose.PSD cho Java](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [Cách lưu PSD dưới dạng PNG và thay thế phông chữ bị thiếu trong Java với Aspose](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [Tạo ảnh PSD với Aspose.PSD cho Java – Kiểm soát việc phân bổ lại bộ nhớ đệm](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

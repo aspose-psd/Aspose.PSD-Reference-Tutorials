@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع الجدول الزمني لصورة PSD في Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -86,9 +82,3 @@ Console.WriteLine("SupportOfPsdImageTimelineProperty executed successfully");
 ### س5: هل تحتاج إلى مساعدة أو لديك أسئلة؟
 
  ج5: قم بزيارة منتدى مجتمع Aspose.PSD[هنا](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

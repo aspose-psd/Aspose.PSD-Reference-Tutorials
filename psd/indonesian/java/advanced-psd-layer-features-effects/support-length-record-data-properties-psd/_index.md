@@ -76,10 +76,6 @@ url: /id/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifikasi Bentuk Vektor PSD dengan Aspose.PSD untuk Java
 
 ## Pendahuluan
@@ -207,20 +203,12 @@ A: `Image.load` menangani stream file secara otomatis, tetapi jika Anda memuat d
 **Q: Versi Aspose.PSD apa yang diperlukan untuk API ini?**  
 A: Kelas `LengthRecord` dan `PathOperations` telah tersedia sejak Aspose.PSD 20.10. Menggunakan versi terbaru (24.11 pada saat penulisan) disarankan.
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-23  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Konversi PSD ke PNG dan Buat Masker Vektor Java – Sumber Daya Vmsk dalam File PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Konversi PSD ke PNG dengan Dukungan Masker Lapisan Menggunakan Aspose.PSD untuk Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Tambahkan Dukungan Lapisan pada File PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /th/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการภาพ Java – เพิ่มเอฟเฟกต์ในขณะทำงานด้วย Aspose.PSD
 
 ## บทนำ
@@ -197,9 +193,3 @@ A: Yes, you can explore the free trial version [here](https://releases.aspose.co
 - [วิธีการใช้เอฟเฟกต์ไล่ระดับสีใน Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [เพิ่มเอฟเฟกต์ลายแพทเทิร์นโอเวอร์เลย์ใน Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [วิธีเพิ่มเงาภายใน PSD Java – เอฟเฟกต์เลเยอร์ขั้นสูง](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

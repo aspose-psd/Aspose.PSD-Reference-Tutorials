@@ -11,10 +11,6 @@ url: /fr/java/modifying-converting-psd-images/add-watermark-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un filigrane aux fichiers PSD avec Aspose.PSD pour Java
 
 ## Introduction
@@ -158,10 +154,3 @@ Vous avez maintenant appris à **create image watermark** dans un fichier PSD à
 **Dernière mise à jour :** 2026-03-07  
 **Testé avec :** Aspose.PSD pour Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

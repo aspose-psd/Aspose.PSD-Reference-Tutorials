@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/file-and-font-handling/force-font-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.PSD에서 글꼴 캐시 강제 적용
 
 ## 소개
@@ -101,9 +97,3 @@ A1: 예, .NET용 Aspose.PSD는 다양한 PSD 파일 버전을 지원하여 포�
 ### Q5: .NET용 Aspose.PSD를 직접 구매할 수 있나요?
 
  A5: 예, 다음을 통해 .NET용 Aspose.PSD를 구입할 수 있습니다.[구매 페이지](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

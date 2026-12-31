@@ -8,10 +8,6 @@ url: /zh-hant/java/java-jpeg-image-processing/set-jpeg-color-compression-type-ja
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 JPEG 壓縮模式與顏色類型於 Java
 
 ## 介紹
@@ -102,13 +98,6 @@ A: 適合，Aspose.PSD for Java 可整合至 Web 應用程式，於伺服器端�
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-01-27  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose

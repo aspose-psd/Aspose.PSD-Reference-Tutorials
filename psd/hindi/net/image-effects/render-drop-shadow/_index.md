@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/image-effects/render-drop-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में ड्रॉप शैडो प्रभाव का प्रतिपादन
 
 ## परिचय
@@ -118,9 +114,3 @@ A2: बिल्कुल! अपनी विशिष्ट आवश्यक
 ### प्रश्न 5: मैं .NET के लिए Aspose.PSD के लिए समर्थन कैसे प्राप्त कर सकता हूं या सहायता कैसे प्राप्त कर सकता हूं?
 
  A5: Aspose.PSD फ़ोरम पर जाएँ[यहाँ](https://forum.aspose.com/c/psd/34) समुदाय के साथ जुड़ना और विशेषज्ञ की सलाह लेना।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

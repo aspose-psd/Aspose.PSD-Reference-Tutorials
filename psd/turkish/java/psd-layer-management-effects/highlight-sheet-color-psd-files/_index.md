@@ -14,10 +14,6 @@ url: /tr/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java ile PSD Dosyalarında Sayfa Rengini Vurgulama
 
 ## Giriş
@@ -150,10 +146,3 @@ C: Kesinlikle. `im.getLayers()` üzerinden döngü kurup ihtiyacınıza göre he
 **Son Güncelleme:** 2026-04-03  
 **Test Edildi:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

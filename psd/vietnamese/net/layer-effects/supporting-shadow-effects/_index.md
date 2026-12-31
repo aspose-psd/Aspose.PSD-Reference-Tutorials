@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ hiệu ứng đổ bóng trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -115,9 +111,3 @@ Câu trả lời 2: Có, Aspose.PSD cho .NET hỗ trợ nhiều định dạng t
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.PSD cho .NET miễn phí trước khi mua không?
 
  Câu trả lời 5: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ[trang phát hành](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

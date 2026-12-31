@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperluas dan Memotong Gambar di Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -104,9 +100,3 @@ A1: Ya, Aspose.PSD mendukung berbagai format gambar, termasuk JPEG, PNG, GIF, da
 ### Q5: Di mana saya dapat membeli Aspose.PSD untuk .NET?
 
  A5: Anda dapat membeli perpustakaan di[Halaman Pembelian Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

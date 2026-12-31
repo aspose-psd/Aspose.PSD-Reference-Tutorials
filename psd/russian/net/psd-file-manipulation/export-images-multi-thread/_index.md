@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт изображений в многопоточной среде с помощью Aspose.PSD для .NET
 
 В сфере разработки .NET решающее значение имеет эффективное управление изображениями и манипулирование ими. Aspose.PSD для .NET предоставляет разработчикам надежные инструменты для беспрепятственной обработки PSD-файлов. В этом пошаговом руководстве мы рассмотрим процесс экспорта изображений в многопоточной среде с использованием Aspose.PSD для .NET.
@@ -83,9 +79,3 @@ finally
 ### Вопрос 5: Как получить временную лицензию на Aspose.PSD для .NET?
 
  А5: Посетите[эта ссылка](https://purchase.aspose.com/temporary-license/) получить временную лицензию для целей тестирования.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

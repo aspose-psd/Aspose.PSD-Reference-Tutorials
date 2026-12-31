@@ -9,10 +9,6 @@ url: /ja/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GIFレイヤーをTIFFに変換するチュートリアル - Aspose.PSD for Java
 
 ## Introduction
@@ -117,24 +113,15 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### How can I stay updated with the Aspose.PSD documentation?
 最新の情報やガイドは[こちらのドキュメント](https://reference.aspose.com/psd/java/)をご参照ください。
 
-**Additional Q&A**
-
-**Q: Does this method work with animated GIF files directly?**  
-A: The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.  
-**Q: Can I change the TIFF compression type?**  
-A: Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.  
-**Q: How do I handle color profiles during conversion?**  
-A: Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.  
+### Does this method work with animated GIF files directly?
+The code works on PSD files that contain GIF layers. For pure animated GIFs, first convert the GIF to a PSD using Aspose.Image, then apply the same layer‑extraction logic.  
+### Can I change the TIFF compression type?
+Yes, replace `TiffExpectedFormat.TiffDeflateRgb` with any other enum value such as `TiffExpectedFormat.TiffLzw` or `TiffExpectedFormat.TiffUncompressed`.  
+### How do I handle color profiles during conversion?
+Use `TiffOptions.setColorDepth()` and `TiffOptions.setResolution()` to preserve or modify color information as needed.  
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.PSD for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-21  
+**テスト環境:** Aspose.PSD for Java 23.12 (latest at time of writing)  
+**作者:** Aspose  

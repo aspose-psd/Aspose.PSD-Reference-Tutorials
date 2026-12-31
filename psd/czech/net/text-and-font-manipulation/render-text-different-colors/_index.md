@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/text-and-font-manipulation/render-text-different-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí vykreslování textu v souborech PSD pomocí Aspose.PSD pro .NET
 
 ## Zavedení
@@ -82,9 +78,3 @@ Odpověď 1: Ano, Aspose.PSD for .NET je navržen tak, aby bezproblémově fungo
 ### Q5: Jsou k dispozici dočasné licence pro Aspose.PSD pro .NET?
 
  A5: Ano, pokud potřebujete dočasnou licenci, můžete ji získat[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

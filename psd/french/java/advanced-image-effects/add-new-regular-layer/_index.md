@@ -76,10 +76,6 @@ url: /fr/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un PSD en PNG et ajouter un calque avec Aspose.PSD pour Java
 
 Dans ce **tutoriel Aspose.PSD**, vous apprendrez **comment convertir un PSD en PNG** tout en **ajoutant un nouveau calque ordinaire** au même fichier, le tout en utilisant une **licence temporaire Aspose**. Que vous créiez des miniatures web, prépariez des ressources pour un pipeline de conception, ou expérimentiez avec la **manipulation d'images PSD**, ce guide vous accompagne à chaque étape — du chargement du fichier source à l'enregistrement à la fois du PSD mis à jour et d'une copie PNG — afin que vous puissiez commencer à travailler immédiatement avec les calques PSD.
@@ -209,15 +205,14 @@ R : Visitez la page de licence temporaire [Aspose temporary license page](http
 **Q : Existe‑t‑il des forums communautaires pour le support d’Aspose.PSD ?**  
 R : Oui, rejoignez les discussions sur le forum communautaire Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Questions fréquentes supplémentaires
-**Q : La conversion d’un PSD en PNG préserve‑t‑elle la transparence ?**  
-R : Oui, l’exportation PNG conserve la transparence de tous les calques visibles, produisant une image entièrement composite avec un canal alpha le cas échéant.
+**Q: La conversion d’un PSD en PNG préserve‑t‑elle la transparence ?**  
+R: Oui, l’exportation PNG conserve la transparence de tous les calques visibles, produisant une image entièrement composite avec un canal alpha le cas échéant.
 
-**Q : Puis‑je traiter par lots plusieurs fichiers PSD en une seule exécution ?**  
-R : Absolument. Parcourez un répertoire, chargez chaque PSD avec `PsdImage`, ajoutez les calques requis, et appelez `save` avec `PngOptions` pour chaque fichier.
+**Q: Puis‑je traiter par lots plusieurs fichiers PSD en une seule exécution ?**  
+R: Absolument. Parcourez un répertoire, chargez chaque PSD avec `PsdImage`, ajoutez les calques requis, et appelez `save` avec `PngOptions` pour chaque fichier.
 
-**Q : Quelle est la taille d’image maximale que Aspose.PSD peut gérer ?**  
-R : La bibliothèque traite efficacement les fichiers jusqu’à **500 Mo** et prend en charge des dimensions bien supérieures aux tailles d’écran typiques, limitées uniquement par la mémoire du tas disponible.
+**Q: Quelle est la taille d’image maximale que Aspose.PSD peut gérer ?**  
+R: La bibliothèque traite efficacement les fichiers jusqu’à **500 Mo** et prend en charge des dimensions bien supérieures aux tailles d’écran typiques, limitées uniquement par la mémoire du tas disponible.
 
 ## Conclusion
 Vous savez maintenant **comment convertir un PSD en PNG** tout en **ajoutant de nouveaux calques ordinaires** à l’aide d’Aspose.PSD pour Java, et vous avez vu comment une **licence temporaire Aspose** vous permet d’essayer ce flux de travail sans restrictions. Ce tutoriel a couvert le chargement d’un fichier, la création de calques, le remplissage des données de pixels, le positionnement des calques et l’exportation de la composition finale. Expérimentez avec différentes tailles de rectangles, couleurs ou effets de calque pour adapter le résultat aux besoins de votre projet.
@@ -233,10 +228,3 @@ Vous savez maintenant **comment convertir un PSD en PNG** tout en **ajoutant de 
 - [Exporter un PSD en PNG avec effets de calque en utilisant Aspose.PSD pour Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Exporter un PSD en PNG et fusionner les calques en utilisant Aspose.PSD pour Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Exporter un groupe de calques PSD en image en utilisant Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

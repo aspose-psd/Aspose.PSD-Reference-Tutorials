@@ -7,10 +7,6 @@ weight: 24
 url: /ja/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像調整
 
 ## 導入
@@ -48,9 +44,3 @@ PSD画像の色を簡単に変換できます[.NET 用 Aspose.PSD](./color-balan
 Aspose.PSD for .NET を使用して画像を簡単にぼかす方法を学びます。C# プロジェクトでシームレスな画像操作を行うためのステップバイステップ ガイドです。
 ### [Aspose.PSD for .NET でカラーバランス調整を適用する](./color-balance-adjustment/)
 Aspose.PSD for .NET のカラーバランス調整機能を使用すると、PSD 画像の色を簡単に強化できます。ステップバイステップのガイドに従って、すばらしい結果を得てください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

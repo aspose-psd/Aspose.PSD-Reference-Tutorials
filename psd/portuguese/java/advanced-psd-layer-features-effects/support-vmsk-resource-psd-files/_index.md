@@ -41,10 +41,6 @@ url: /pt/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-file
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter PSD para PNG e Criar Máscara Vetorial Java – Recurso Vmsk em Arquivos PSD
 
 ## Introdução
@@ -207,8 +203,6 @@ im.dispose();
 ## Limpar Recursos
 Finalmente, precisamos garantir que descartamos corretamente a imagem para liberar recursos.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - É sempre uma boa prática descartar quaisquer recursos assim que terminar. Isso ajuda a evitar vazamentos de memória em suas aplicações.
 
 ## Problemas Comuns e Soluções
@@ -247,11 +241,3 @@ A: Uma licença de avaliação gratuita funciona para desenvolvimento e testes. 
 - [Exportar PSD para PNG com Suporte a Máscara de Camada em Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Como Converter PSD para PNG e Redimensionar Proporcionalmente com Aspose.PSD para Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Converter PSD para PNG com Sobreposição de Cor – Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

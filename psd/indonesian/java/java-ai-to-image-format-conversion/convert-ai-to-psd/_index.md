@@ -79,10 +79,6 @@ url: /id/java/java-ai-to-image-format-conversion/convert-ai-to-psd/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi AI ke PSD di Java
 
 ## Pendahuluan
@@ -195,20 +191,12 @@ Anda kini memiliki solusi lengkap yang siap produksi untuk **cara mengonversi AI
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-28  
+**Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Mengonversi Lapisan PSD ke PNG menggunakan Aspose.PSD for Java – Modifikasi & Konversi Gambar](/psd/java/psd-image-modification-conversion/)
 - [Cara Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Ekspor Gambar ke Format PSD dengan Java menggunakan Aspose.PSD](/psd/java/psd-image-modification-conversion/export-images-psd-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

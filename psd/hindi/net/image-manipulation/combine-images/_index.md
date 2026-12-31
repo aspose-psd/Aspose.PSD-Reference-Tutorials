@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PSD में छवियों का संयोजन
 
 ## परिचय
@@ -113,9 +109,3 @@ A2: हाँ, Aspose.PSD का उपयोग व्यक्तिगत औ
 ### प्रश्न 5: क्या मैं Aspose.PSD के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
 
 A5: हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

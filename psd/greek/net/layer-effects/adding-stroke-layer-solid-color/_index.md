@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Stroke Layer με στερεό χρώμα στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -136,9 +132,3 @@ A1: Ναι, το Aspose.PSD για .NET ενημερώνεται τακτικά 
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για το Aspose.PSD για .NET;
 
  A5: Επισκεφθείτε το[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34) να αναζητήσει βοήθεια και να συνδεθεί με την κοινότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

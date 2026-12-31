@@ -15,10 +15,6 @@ url: /ko/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그라디언트 오버레이 Java 수정 – PSD에서 Java를 사용한 그라디언트 오버레이 효과 수정
 
 ## 소개
@@ -175,32 +171,28 @@ Aspose.PSD for Java를 사용하면 드롭 섀도우, 내부 글로우, 외부 �
 
 아직 파일을 저장하지 않았다면 원본 PSD 파일을 다시 로드하면 됩니다. 이미 저장했다면 백업에서 복원하거나 프로그래밍 방식으로 변경을 취소해야 합니다.
 
-## 자주 묻는 질문
+### 스마트 오브젝트가 포함된 PSD 파일에서도 작동하나요?
 
-**Q: 스마트 오브젝트가 포함된 PSD 파일에서도 작동하나요?**  
-A: 예, 스마트 오브젝트는 일반 레이어처럼 처리되며, 그라디언트 오버레이는 래스터화된 표현에 영향을 줍니다.
+예, 스마트 오브젝트는 일반 레이어처럼 처리되며, 그라디언트 오버레이는 래스터화된 표현에 영향을 줍니다.
 
-**Q: 서로 다른 혼합 모드를 가진 여러 그라디언트 오버레이를 연쇄적으로 적용할 수 있나요?**  
-A: 물론입니다. 각 `GradientOverlayEffect`는 자체 혼합 모드를 가질 수 있어 복잡한 시각 구성을 만들 수 있습니다.
+### 서로 다른 혼합 모드를 가진 여러 그라디언트 오버레이를 연쇄적으로 적용할 수 있나요?
 
-**Q: 수정하기 전에 현재 그라디언트 설정을 읽을 방법이 있나요?**  
-A: 예. `gradientOverlayEffect.getSettings()`를 사용하여 기존 `GradientFillSettings`를 가져오고 속성을 확인할 수 있습니다.
+물론입니다. 각 `GradientOverlayEffect`는 자체 혼합 모드를 가질 수 있어 복잡한 시각 구성을 만들 수 있습니다.
 
-**Q: 수정된 PSD가 포토샵과의 호환성을 유지하나요?**  
-A: 저장된 파일은 PSD 사양을 따르므로 포토샵에서 문제 없이 열리며, 새로 추가하거나 편집한 그라디언트 오버레이가 보존됩니다.
+### 수정하기 전에 현재 그라디언트 설정을 읽을 방법이 있나요?
 
-**Q: 개발 빌드에 상용 라이선스가 필요합니까?**  
-A: 테스트에는 무료 평가 라이선스로 충분하지만, 프로덕션 배포에는 구매한 라이선스가 필요합니다.
+예. `gradientOverlayEffect.getSettings()`를 사용하여 기존 `GradientFillSettings`를 가져오고 속성을 확인할 수 있습니다.
+
+### 수정된 PSD가 포토샵과의 호환성을 유지하나요?
+
+저장된 파일은 PSD 사양을 따르므로 포토샵에서 문제 없이 열리며, 새로 추가하거나 편집한 그라디언트 오버레이가 보존됩니다.
+
+### 개발 빌드에 상용 라이선스가 필요합니까?
+
+테스트에는 무료 평가 라이선스로 충분하지만, 프로덕션 배포에는 구매한 라이선스가 필요합니다.
 
 ---
 
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.PSD for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

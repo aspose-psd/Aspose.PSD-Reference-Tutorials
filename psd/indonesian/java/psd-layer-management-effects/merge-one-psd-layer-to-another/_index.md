@@ -13,10 +13,6 @@ url: /id/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Menggabungkan Satu Lapisan PSD ke Lapisan Lain
 
 ## Pendahuluan
@@ -142,13 +138,6 @@ Dengan mengikuti langkah‑langkah ini Anda telah belajar cara **menggabungkan l
 
 ---
 
-**Last Updated:** 2026-04-03  
+**Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Penulis:** Aspose  

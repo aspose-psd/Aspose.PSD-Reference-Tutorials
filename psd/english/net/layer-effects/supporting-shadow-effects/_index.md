@@ -7,10 +7,6 @@ weight: 14
 url: /net/layer-effects/supporting-shadow-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporting Shadow Effects in Aspose.PSD for .NET
 
 ## Introduction
@@ -115,10 +111,3 @@ A4: Join the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) to seek suppo
 ### Q5: Can I try Aspose.PSD for .NET for free before purchasing?
 
 A5: Yes, you can download a free trial version from the [releases page](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

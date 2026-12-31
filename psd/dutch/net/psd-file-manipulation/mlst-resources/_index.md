@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/psd-file-manipulation/mlst-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van MLST-resourceverwerking in Aspose.PSD voor .NET
 
 ## Invoering
@@ -92,9 +88,3 @@ A3: De documentatie is beschikbaar[hier](https://reference.aspose.com/psd/net/).
 ### V5: Hoe koop ik een licentie voor Aspose.PSD voor .NET?
 
  A5: U kunt een licentie kopen[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

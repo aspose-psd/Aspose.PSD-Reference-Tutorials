@@ -10,10 +10,6 @@ url: /ru/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка изображений Java: поддержка JPEG-LS с CMYK
 
 ## Введение
@@ -126,15 +122,13 @@ JPEG-LS — стандарт сжатия без потерь/почти без 
 ### Где можно найти дополнительную документацию по Aspose.PSD?
 Полную документацию можно найти [here](https://reference.aspose.com/psd/java/).
 
-**Дополнительные вопросы и ответы**
-
-**В: Подходит ли JPEG‑LS для больших фотоснимков?**  
+### Подходит ли JPEG‑LS для больших фотоснимков?
 **О:** Абсолютно. JPEG‑LS обеспечивает эффективное без потерь сжатие, что делает его идеальным для высокоразрешённых фотографий, где качество нельзя компрометировать.
 
-**В: Можно ли пакетно обрабатывать несколько файлов PSD?**  
+### Можно ли пакетно обрабатывать несколько файлов PSD?
 **О:** Да. Оберните логику загрузки и сохранения в цикл, который проходит по директории с файлами PSD.
 
-**В: Поддерживает ли API другие цветовые пространства, такие как Lab или XYZ?**  
+### Поддерживает ли API другие цветовые пространства, такие как Lab или XYZ?
 **О:** Aspose.PSD в основном работает с RGB и CMYK для вывода JPEG. Для других цветовых пространств может потребоваться предварительное преобразование изображения перед сохранением.
 
 ## Заключение
@@ -142,13 +136,6 @@ JPEG-LS — стандарт сжатия без потерь/почти без 
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-01-27  
+**Тестировано с:** Aspose.PSD for Java (latest release)  
+**Автор:** Aspose  

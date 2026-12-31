@@ -57,10 +57,6 @@ url: /id/java/basic-image-operations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran Gambar Java – Menggambar Bentuk & Operasi Gambar Dasar
 
 ## Pendahuluan
@@ -141,17 +137,8 @@ A: Dokumentasi resmi Aspose.PSD dan referensi API mencakup contoh menggambar ben
 **Diuji Dengan:** Aspose.PSD for Java 24.11  
 **Penulis:** Aspose
 
-
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Bentuk Java – Operasi Gambar Dasar](/psd/java/basic-image-operations/)
 - [Atur Opasitas Lapisan dan Dukung Mode Campuran di Aspose.PSD untuk Java](/psd/java/basic-image-operations/support-blend-modes/)
 - [Verifikasi Transparansi Gambar Java dengan Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

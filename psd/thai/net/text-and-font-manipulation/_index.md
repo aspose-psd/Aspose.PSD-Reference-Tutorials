@@ -7,12 +7,7 @@ weight: 22
 url: /th/net/text-and-font-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อความและแบบอักษร
-
 
 ## การแนะนำ
 
@@ -51,9 +46,3 @@ Aspose.PSD สำหรับ .NET ช่วยให้คุณสามาร
 ปรับปรุงแอปพลิเคชัน .NET ของคุณโดยควบคุมการแสดงข้อความด้วยสีที่หลากหลายในไฟล์ PSD โดยใช้ Aspose.PSD ยกระดับความสามารถในการออกแบบของคุณได้อย่างง่ายดาย
 ### [การตั้งค่าสำหรับการแทนที่แบบอักษรที่หายไปใน Aspose.PSD สำหรับ .NET](./replace-missing-fonts/)
 ปลดล็อกศักยภาพของ Aspose.PSD สำหรับ .NET! เรียนรู้การแทนที่แบบอักษรที่หายไปอย่างราบรื่นด้วยคำแนะนำทีละขั้นตอนของเรา ยกระดับเกมการออกแบบของคุณวันนี้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

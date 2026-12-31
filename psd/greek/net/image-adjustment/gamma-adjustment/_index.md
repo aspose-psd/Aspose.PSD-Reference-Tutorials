@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή προσαρμογής γάμμα στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια;
 
  A5: Εάν απαιτείται, μπορείτε να αποκτήσετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

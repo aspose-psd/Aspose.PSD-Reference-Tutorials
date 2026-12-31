@@ -8,10 +8,6 @@ url: /ja/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで新しいPSDレイヤーを作成し、作成日時を管理する
 
 ## はじめに
@@ -137,10 +133,3 @@ Aspose.PSD は、プログラムから Photoshop（PSD）ファイルを操作�
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.PSD for Java 24.10  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

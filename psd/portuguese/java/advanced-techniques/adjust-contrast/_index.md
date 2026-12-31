@@ -48,10 +48,6 @@ url: /pt/java/advanced-techniques/adjust-contrast/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Converter PSD para TIFF e Ajustar Contraste com Aspose.PSD para Java
 
 ## Introdução
@@ -183,11 +179,3 @@ Agora você sabe **como converter PSD para TIFF** e realizar **ajuste de contras
 - [Tutorial de Processamento de Imagem Java – Ajustar Brilho de uma Imagem com Aspose.PSD para Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Como Ajustar Gamma no Processamento de Imagem Java com Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
 - [Converter PSD para Formatos de Imagem Raster com Aspose.PSD para Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

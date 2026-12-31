@@ -87,10 +87,6 @@ url: /hi/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.PSD लाइब्रेरी के साथ बीज़ियर कर्व कैसे बनाएं
 
 ## परिचय
@@ -224,11 +220,3 @@ A: व्यापक गाइड और कोड सैंपल के ल�
 - [Aspose.PSD for Java के साथ इमेज रिसाइज़ करें – शैप्स ड्रॉ करें और बेसिक इमेज ऑपरेशन्स](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java का उपयोग करके PSD में रेक्टैंगल ड्रॉ और सेव करें](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD का उपयोग करके Java में स्ट्रोक रंग कैसे बदलें](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

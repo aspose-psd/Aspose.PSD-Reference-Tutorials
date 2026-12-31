@@ -62,10 +62,6 @@ url: /th/java/java-ai-to-image-format-conversion/convert-ai-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก AI เป็น PNG ใน Java
 
 ## บทนำ
@@ -171,11 +167,3 @@ Aspose.PSD รองรับ **12+ raster and vector formats** เช่น PSD
 - [แปลงชั้น PSD เป็น PNG ด้วย Aspose.PSD for Java – การแก้ไขและแปลงรูปภาพ](/psd/java/psd-image-modification-conversion/)
 - [บันทึก PSD เป็น PNG ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [แปลง PSD เป็น PNG พร้อมสีโอเวอร์เลย์ – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

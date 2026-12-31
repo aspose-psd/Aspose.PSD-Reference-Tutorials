@@ -12,10 +12,6 @@ keywords:
 - aspose psd java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Curves Layer Java – Adjust Curves Adjustment Layer in PSD Files
 
 ## Introduction
@@ -166,10 +162,3 @@ A: Absolutely—wrap the loading and modification logic in a loop over your file
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

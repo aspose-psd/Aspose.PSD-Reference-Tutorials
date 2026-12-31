@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägger till Stroke Layer med Gradient i Aspose.PSD för .NET
 
 ## Introduktion
@@ -125,9 +121,3 @@ S1: Ja, Aspose.PSD för .NET är kompatibel med olika .NET-ramverk.
 ### F5: Hur köper jag en licens för Aspose.PSD för .NET?
 
  A5: Du kan köpa en licens[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

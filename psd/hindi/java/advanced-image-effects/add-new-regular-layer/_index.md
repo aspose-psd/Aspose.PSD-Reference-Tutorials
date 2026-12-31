@@ -75,10 +75,6 @@ url: /hi/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD को PNG में कैसे बदलें और Aspose.PSD for Java के साथ एक लेयर जोड़ें
 
 इस **Aspose.PSD tutorial** में आप सीखेंगे **कैसे PSD को PNG में बदलें** और साथ ही **एक नई नियमित लेयर** उसी फ़ाइल में जोड़ें, सब कुछ **Aspose temporary license** का उपयोग करके। चाहे आप वेब थंबनेल बना रहे हों, डिज़ाइन पाइपलाइन के लिए एसेट तैयार कर रहे हों, या **PSD image manipulation** के साथ प्रयोग कर रहे हों, यह गाइड आपको हर चरण के माध्यम से ले जाता है—स्रोत फ़ाइल लोड करने से लेकर अपडेटेड PSD और PNG कॉपी दोनों को सेव करने तक—ताकि आप तुरंत PSD लेयर्स के साथ काम करना शुरू कर सकें।
@@ -207,8 +203,6 @@ Aspose.PSD **30+ इमेज फ़ॉर्मैट** का समर्थ�
 **प्रश्न: Aspose.PSD समर्थन के लिए कोई कम्युनिटी फोरम हैं?**  
 **उत्तर:** हाँ, Aspose PSD कम्युनिटी फोरम पर चर्चा में शामिल हों [Aspose PSD community forum](https://forum.aspose.com/c/psd/34)।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-
 **प्रश्न: क्या PSD को PNG में बदलने से ट्रांसपेरेंसी बनी रहती है?**  
 **उत्तर:** हाँ, PNG निर्यात किसी भी दृश्यमान लेयर की ट्रांसपेरेंसी को बनाए रखता है, जिससे उपयुक्त होने पर अल्फा चैनल के साथ एक पूर्ण रूप से कॉम्पोज़िटेड इमेज बनती है।
 
@@ -232,10 +226,3 @@ Aspose.PSD **30+ इमेज फ़ॉर्मैट** का समर्थ�
 - [Aspose.PSD for Java का उपयोग करके लेयर इफ़ेक्ट्स के साथ PSD को PNG में एक्सपोर्ट करें](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Aspose.PSD for Java का उपयोग करके PSD को PNG में एक्सपोर्ट करें और लेयर्स मर्ज करें](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Java का उपयोग करके PSD लेयर ग्रुप को इमेज में एक्सपोर्ट करें](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

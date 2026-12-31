@@ -48,10 +48,6 @@ url: /zh-hant/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 灰階影像 Java – 進階技術
 
 ## 介紹
@@ -177,8 +173,3 @@ A: 前往官方 Aspose 網站的下載頁面，或使用 Maven Central 取得最
 - [Java 影像處理教學 - 使用 Aspose.PSD for Java 調整影像亮度](/psd/java/advanced-techniques/adjust-brightness/)
 - [如何使用 Aspose.PSD for Java 將 PSD 轉換為 TIFF 並調整對比度](/psd/java/advanced-techniques/adjust-contrast/)
 - [如何在 Java 影像處理中使用 Aspose.PSD 調整伽瑪](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

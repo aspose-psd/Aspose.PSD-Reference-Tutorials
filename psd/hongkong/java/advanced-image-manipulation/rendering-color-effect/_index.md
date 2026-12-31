@@ -73,10 +73,6 @@ url: /zh-hant/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 PSD 匯出帶透明度和疊加的 PNG
 
 If you need to **export PNG with alpha** while adding a dynamic color overlay, you’ve come to the right place. In this tutorial we’ll walk through the complete process—from loading a PSD file, manipulating its layers, to exporting a PNG with alpha transparency—using Aspose.PSD for Java. By the end you’ll have a solid, reusable pattern for **Java image manipulation** that you can drop into any project.
@@ -228,20 +224,12 @@ A: 只要啟用 `loadOptions.setLoadEffectsResource(true)`，且匯出至支援 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**最後更新：** 2026-11-04  
+**測試環境：** Aspose.PSD 24.12 for Java  
+**作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.PSD for Java 匯出帶圖層效果的 PSD 為 PNG](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [在 Java 中使用 Aspose.PSD 套用顏色疊加並設定不透明度](/psd/java/image-editing/color-overlay-effect/)
 - [將 PSD 儲存為 PNG 並在 Aspose.PSD for Java 中套用渲染投影](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

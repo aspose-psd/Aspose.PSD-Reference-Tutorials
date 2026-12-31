@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคไบนารี่ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -110,9 +106,3 @@ A3: การแคชช่วยปรับปรุงประสิทธ�
 ### คำถามที่ 5: Aspose.PSD มีเวอร์ชันทดลองใช้งานหรือไม่
 
  A5: ใช่ คุณสามารถเข้าถึง[ทดลองใช้ฟรี](https://releases.aspose.com/)เพื่อสำรวจคุณสมบัติของ Aspose.PSD ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

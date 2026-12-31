@@ -72,10 +72,6 @@ url: /vi/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PSD sang JPEG với nhị phân ngưỡng cố định trong Java
 
 ## Giới thiệu
@@ -179,8 +175,6 @@ A: Bạn có thể mua thư viện Aspose.PSD tại **[Aspose.PSD purchase page]
 **Q: Có phiên bản dùng thử miễn phí không?**  
 A: Có, bạn có thể khám phá khả năng của Aspose.PSD với phiên bản dùng thử miễn phí tại **[Aspose.PSD releases page](https://releases.aspose.com/)**.
 
-## Câu hỏi thường gặp bổ sung (mới)
-
 **Q: Quá trình nhị phân có ảnh hưởng đến siêu dữ liệu hình ảnh không?**  
 A: Không. Aspose.PSD giữ nguyên siêu dữ liệu EXIF và XMP khi bạn lưu JPEG đầu ra, trừ khi bạn tự ý chỉnh sửa chúng.
 
@@ -210,9 +204,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Nhị phân với ngưỡng Otsu trong Aspose.PSD cho Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Chuyển đổi PSD sang JPEG và hỗ trợ màu RGB với Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

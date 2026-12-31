@@ -73,10 +73,6 @@ url: /tr/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Herhangi Bir Açıda Görüntüyü Döndürme – gelişmiş görüntü işleme
 
 ## Giriş
@@ -247,10 +243,3 @@ A: Aspose.PSD for Java, Java 8, 11, 17 ve daha yeni LTS sürümlerini destekle
 - [Aspose.PSD for Java’da Belirli Bir Açıda Görüntüyü Döndürme](./rotate-image-specific-angle/)
 - [Aspose.PSD for Java’da Bikübik Yeniden Örnekleyici ile Yüksek Kaliteli Görüntü Ölçekleme](./implement-bicubic-resampler/)
 - [Java’da Aspose PSD Yazı Tipi Değiştirme – Eksik Yazı Tiplerini Değiştir](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

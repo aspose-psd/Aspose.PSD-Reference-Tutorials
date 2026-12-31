@@ -7,10 +7,6 @@ weight: 10
 url: /zh/java/working-with-psd-files/export-psd-layer-group-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 PSD 图层组导出为图像
 
 ## 介绍
@@ -125,9 +121,3 @@ contentFolder.save(outputDir + "content.png", new PngOptions());
 
 ### 如何获取 Aspose.PSD for Java 的临时许可证？
 您可以从[Aspose 购买页面](https://purchase.aspose.com/temporary-license/)。这将允许您测试该库的全部功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

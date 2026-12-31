@@ -10,10 +10,6 @@ url: /id/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Gambar Java: Dukungan untuk JPEG-LS dengan CMYK
 
 ## Pendahuluan
@@ -128,15 +124,13 @@ Ya, Anda memerlukan lisensi. Anda dapat memperoleh [lisensi sementara](https://p
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PSD?
 Anda dapat menemukan dokumentasi lengkap [di sini](https://reference.aspose.com/psd/java/).
 
-**Pertanyaan Tambahan**
-
-**Q: Apakah JPEG‑LS cocok untuk file fotografi berukuran besar?**  
+### Apakah JPEG‑LS cocok untuk file fotografi berukuran besar?
 **A:** Tentu saja. JPEG‑LS menyediakan kompresi lossless yang efisien, menjadikannya ideal untuk foto resolusi tinggi di mana kualitas tidak boleh dikompromikan.
 
-**Q: Dapatkah saya memproses batch banyak file PSD?**  
+### Dapatkah saya memproses batch banyak file PSD?
 **A:** Ya. Bungkus logika pemuatan dan penyimpanan dalam loop yang mengiterasi direktori berisi file PSD.
 
-**Q: Apakah API mendukung ruang warna lain seperti Lab atau XYZ?**  
+### Apakah API mendukung ruang warna lain seperti Lab atau XYZ?
 **A:** Aspose.PSD terutama bekerja dengan RGB dan CMYK untuk output JPEG. Untuk ruang warna lain, Anda mungkin perlu mengonversi gambar terlebih dahulu sebelum menyimpan.
 
 ## Kesimpulan
@@ -144,13 +138,6 @@ Selamat! Anda telah berhasil mempelajari cara mendukung JPEG‑LS dengan mode wa
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD untuk Java (rilis terbaru)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-01-27  
+**Diuji Dengan:** Aspose.PSD untuk Java (rilis terbaru)  
+**Penulis:** Aspose  

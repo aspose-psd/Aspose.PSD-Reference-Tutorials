@@ -7,10 +7,6 @@ weight: 17
 url: /hu/java/java-jpeg-image-processing/read-all-exif-tags-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvassa el az összes EXIF-címkét Java nyelven
 
 ## Bevezetés
@@ -71,9 +67,3 @@ Az Aspose.PSD for Java egy Java-könyvtár, amelyet PSD-fájlok programozott fel
  Látogassa meg az Aspose.PSD fórumot[itt](https://forum.aspose.com/c/psd/34) bármilyen támogatási kérdés esetén.
 ### Szükségem van licencre az Aspose.PSD for Java használatához?
  Igen, vásárolhat licencet[itt](https://purchase.aspose.com/buy) vagy szerezzen ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

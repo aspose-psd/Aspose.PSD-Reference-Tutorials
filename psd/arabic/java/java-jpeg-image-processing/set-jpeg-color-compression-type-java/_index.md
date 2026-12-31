@@ -9,10 +9,6 @@ url: /ar/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وضع ضغط JPEG ونوع اللون في Java
 
 ## المقدمة
@@ -106,10 +102,3 @@ image.save(dataDir + "ColorTypeAndCompressionType_output.jpg", options);
 **آخر تحديث:** 2026-01-27  
 **تم الاختبار باستخدام:** Aspose.PSD for Java 24.11  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

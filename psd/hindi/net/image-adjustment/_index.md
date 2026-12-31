@@ -7,10 +7,6 @@ weight: 24
 url: /hi/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि समायोजन
 
 ## परिचय
@@ -48,9 +44,3 @@ url: /hi/net/image-adjustment/
 .NET के लिए Aspose.PSD के साथ आसानी से छवियों को धुंधला करना सीखें। अपने C# प्रोजेक्ट में सहज छवि हेरफेर के लिए चरण-दर-चरण मार्गदर्शिका।
 ### [.NET के लिए Aspose.PSD में रंग संतुलन समायोजन लागू करना](./color-balance-adjustment/)
 Aspose.PSD for .NET के कलर बैलेंस एडजस्टमेंट फीचर के साथ PSD इमेज के रंगों को आसानी से निखारें। शानदार नतीजों के लिए हमारी चरण-दर-चरण गाइड का पालन करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

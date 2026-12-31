@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Размытие изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -103,9 +99,3 @@ rasterImage.Save(destName, new GifOptions());
 ### Вопрос 5: Где я могу обратиться за помощью или связаться с сообществом Aspose.PSD?
 
  A5: По любым вопросам или обсуждениям перейдите на[Форум Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

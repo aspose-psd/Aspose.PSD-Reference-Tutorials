@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie filtrów Gaussa i Wienera w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -116,10 +112,3 @@ Odpowiedź 2: Rozmiar promienia określa obszar, na którym działa filtr, natom
 ### P5: Czy dostępna jest bezpłatna wersja próbna Aspose.PSD?
 
  O5: Tak, możesz poznać funkcje Aspose.PSD, pobierając plik[bezpłatna wersja próbna](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

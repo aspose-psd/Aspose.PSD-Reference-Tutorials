@@ -65,10 +65,6 @@ url: /cs/java/image-processing/crop-psd-file/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oříznutí souboru PSD v Javě pomocí Aspose.PSD
 
 ## Úvod
@@ -177,8 +173,6 @@ A4: Navštivte [Aspose.PSD for Java forum](https://forum.aspose.com/c/psd/34), k
 
 A5: Ano, plně funkční bezplatná zkušební verze je ke stažení na [Aspose.PSD free trial download](https://releases.aspose.com/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String exportPathPng = dataDir + "CropTest.png";
 PngOptions options = new PngOptions();
@@ -191,8 +185,3 @@ image.save(exportPathPng, options);
 - [Oříznutí obrázku obdélníkem v Aspose.PSD pro Javu](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Oříznutí obrázku posuny v Aspose.PSD pro Javu](/psd/java/image-editing/crop-image-by-shifts/)
 - [Jak otočit obrázek v Javě pomocí Aspose.PSD](/psd/java/advanced-image-manipulation/rotate-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

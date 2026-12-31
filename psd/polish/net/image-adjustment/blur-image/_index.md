@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/image-adjustment/blur-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozmycie obrazu w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -103,9 +99,3 @@ A4: Absolutnie! Aspose.PSD oferuje kompleksowy zestaw funkcji, w tym zmianę roz
 ### P5: Gdzie mogę szukać pomocy lub nawiązać kontakt ze społecznością Aspose.PSD?
 
  Odpowiedź 5: W przypadku jakichkolwiek pytań lub dyskusji przejdź do[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

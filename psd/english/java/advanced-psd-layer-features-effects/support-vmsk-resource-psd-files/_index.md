@@ -38,10 +38,6 @@ schemas:
       deployments, a commercial license is required.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PSD to PNG and Create Vector Mask Java – Vmsk Resource in PSD Files
 
 ## Introduction
@@ -204,8 +200,6 @@ im.dispose();
 ## Clean Up Resources
 Finally, we need to ensure that we properly dispose of the image to free up resources.
 
-CODE_BLOCK_PLACEHOLDER_9_END
-
 - It’s always a good practice to dispose of any resources once you’re done. This helps to avoid memory leaks in your applications.
 
 ## Common Issues and Solutions
@@ -244,11 +238,3 @@ A: A free evaluation license works for development and testing. For production d
 - [Export PSD to PNG with Layer Mask Support in Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [How to Convert PSD to PNG and Resize Proportionally with Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Convert PSD to PNG with Color Overlay – Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

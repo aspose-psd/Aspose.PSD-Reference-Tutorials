@@ -72,10 +72,6 @@ url: /de/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Java verwischen mit Aspose.PSD – Unschärfeeffekt hinzufügen
 
 ## Einführung
@@ -209,11 +205,3 @@ Aspose.PSD für Java macht **blur image java** Aufgaben mühelos. Egal, ob Sie *
 - [PSD in GIF konvertieren – Gaussian- und Wiener-Filter für Farbbilder mit Aspose.PSD für Java anwenden](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [Schritt‑für‑Schritt‑Filter – Motion‑Wiener‑Filter mit Aspose.PSD für Java anwenden](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Wie man Gradient‑Effekte in Aspose.PSD für Java anwendet](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

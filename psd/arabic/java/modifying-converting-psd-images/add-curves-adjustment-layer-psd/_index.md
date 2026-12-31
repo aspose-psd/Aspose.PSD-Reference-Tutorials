@@ -7,10 +7,6 @@ weight: 11
 url: /ar/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أضف طبقة ضبط المنحنيات في PSD باستخدام Java
 
 ## مقدمة
@@ -100,9 +96,3 @@ Aspose.PSD هي مكتبة لمعالجة ملفات Photoshop PSD بلغات ا
 قطعاً! يسمح Aspose.PSD بمعالجة أنواع الطبقات المختلفة في ملفات PSD.
 ### أين يمكنني العثور على المزيد من الوثائق؟
  للحصول على وثائق مفصلة، قم بزيارة[Aspose.PSD لمستندات جافا](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

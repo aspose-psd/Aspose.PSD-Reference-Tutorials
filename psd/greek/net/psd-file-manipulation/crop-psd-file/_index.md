@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περικοπή αρχείων PSD με Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -78,9 +74,3 @@ A1: Ναι, το Aspose.PSD ενημερώνεται τακτικά για να 
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια για σκοπούς δοκιμής;
 
  A5: Ναι, εάν χρειάζεστε προσωρινή άδεια, μπορείτε να αποκτήσετε μία[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

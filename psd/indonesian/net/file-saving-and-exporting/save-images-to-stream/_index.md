@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/file-saving-and-exporting/save-images-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Gambar ke Streaming dengan Aspose.PSD untuk .NET
 
 ## Perkenalan
@@ -97,9 +93,3 @@ Selamat! Anda telah berhasil mempelajari cara menyimpan gambar ke aliran menggun
 ### Q5: Dimana saya bisa membeli Aspose.PSD?
 
  A5: Anda dapat membeli Aspose.PSD[Di Sini](https://purchase.aspose.com/buy) untuk membuka potensi penuhnya untuk kebutuhan pengembangan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

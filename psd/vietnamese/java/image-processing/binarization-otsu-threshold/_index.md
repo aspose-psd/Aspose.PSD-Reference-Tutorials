@@ -40,8 +40,7 @@ schemas:
   - name: save the resultant image
     text: '`JpegOptions` configures JPEG‑specific settings such as quality and compression
       when saving the processed image. You can also choose PNG or BMP by swapping
-      the options class – the API supports over **30 image formats** for output. {{<
-      blocks/products/products-backtop-button >}}'
+      the options class – the API supports over **30 image formats** for output.'
   type: HowTo
 - questions:
   - answer: It automatically finds the gray‑level that minimizes intra‑class variance,
@@ -68,10 +67,6 @@ title: Áp dụng otsu threshold java với Aspose.PSD
 url: /vi/java/image-processing/binarization-otsu-threshold/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Áp dụng ngưỡng Otsu trong Java với Aspose.PSD
 
@@ -156,8 +151,6 @@ String destName = dataDir + "BinarizationWithOtsuThreshold_out.jpg";
 rasterCachedImage.save(destName, new JpegOptions());
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các vấn đề thường gặp và giải pháp
 
 - **Lỗi tràn bộ nhớ** – Đảm bảo bạn gọi `cache()` trên các lớp lớn trước khi xử lý; điều này buộc Aspose.PSD sử dụng cách tiếp cận streaming.  
@@ -196,8 +189,3 @@ Có, bạn có thể nhận giấy phép tạm thời từ trang giấy phép t�
 - [Chuyển ảnh sang thang xám bằng Aspose.PSD cho Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Hướng dẫn xử lý ảnh Java - Điều chỉnh độ sáng của ảnh với Aspose.PSD cho Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cách điều chỉnh Gamma trong xử lý ảnh Java với Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/image-manipulation/supporting-different-signature-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Különböző aláírástípusok támogatása az Aspose.PSD for .NET-ben
 
 ## Bevezetés
@@ -85,10 +81,3 @@ Gratulálok! Sikeresen támogatta a különböző aláírástípusokat az Aspose
 ### 5. kérdés: Ideiglenes jogosítványt keres?
 
  V5: Szerezzen ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

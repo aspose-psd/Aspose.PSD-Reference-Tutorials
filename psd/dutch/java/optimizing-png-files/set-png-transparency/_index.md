@@ -9,10 +9,6 @@ url: /nl/java/optimizing-png-files/set-png-transparency/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer PSD naar PNG en stel transparantie in Aspose.PSD voor Java
 
 ## Introductie
@@ -116,31 +112,23 @@ Je kunt het [Aspose Support Forum](https://forum.aspose.com/c/psd/34) bezoeken v
 ### Kan ik meerdere transparante kleuren instellen?
 Momenteel staat de bibliotheek toe om één transparante kleur per PNG‑afbeelding in te stellen. Je kunt echter verschillende lagen in het PSD‑bestand manipuleren voordat je exporteert, indien nodig.
 
-## Veelgestelde vragen
-**V: Ondersteunt Aspose.PSD Java 17?**  
-A: Ja, de bibliotheek is compatibel met Java 8 en nieuwer, inclusief Java 17.
+### Ondersteunt Aspose.PSD Java 17?
+Ja, de bibliotheek is compatibel met Java 8 en nieuwer, inclusief Java 17.
 
-**V: Kan ik meerdere PSD‑bestanden batch‑verwerken naar PNG?**  
-A: Absoluut. Plaats de code in een lus en wijzig de bestandsnaam voor elke iteratie.
+### Kan ik meerdere PSD‑bestanden batch‑verwerken naar PNG?
+Absoluut. Plaats de code in een lus en wijzig de bestandsnaam voor elke iteratie.
 
-**V: Wordt de instelling voor transparante kleur behouden wanneer ik de PNG later bewerk?**  
-A: De transparantie wordt onderdeel van de PNG‑pixelgegevens, dus elke standaard beeldeditor zal deze behouden.
+### Wordt de instelling voor transparante kleur behouden wanneer ik de PNG later bewerk?
+De transparantie wordt onderdeel van de PNG‑pixelgegevens, dus elke standaard beeldeditor zal deze behouden.
 
-**V: Wat als mijn PSD lagen met verschillende opaciteit bevat?**  
-A: De bibliotheek maakt lagen plat tijdens de conversie; je kunt de laag‑opaciteit aanpassen vóór het opslaan, indien nodig.
+### Wat als mijn PSD lagen met verschillende opaciteit bevat?
+De bibliotheek maakt lagen plat tijdens de conversie; je kunt de laag‑opaciteit aanpassen vóór het opslaan, indien nodig.
 
-**V: Moet ik `dispose()` aanroepen op de afbeeldingobjecten?**  
-A: Ja, het aanroepen van `psdImage.dispose()` en `pngImage.dispose()` geeft native resources vrij, wat vooral belangrijk is in langdurige applicaties.
+### Moet ik `dispose()` aanroepen op de afbeeldingobjecten?
+Ja, het aanroepen van `psdImage.dispose()` en `pngImage.dispose()` geeft native resources vrij, wat vooral belangrijk is in langdurige applicaties.
 
 ---
 
 **Laatst bijgewerkt:** 2026-03-18  
 **Getest met:** Aspose.PSD for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

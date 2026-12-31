@@ -7,10 +7,6 @@ weight: 17
 url: /net/psd-file-manipulation/psd-image-timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handling PSD Image Timeline in Aspose.PSD for .NET
 
 ## Introduction
@@ -86,10 +82,3 @@ A4: Refer to the documentation [here](https://reference.aspose.com/psd/net/).
 ### Q5: Need assistance or have questions?
 
 A5: Visit the Aspose.PSD community forum [here](https://forum.aspose.com/c/psd/34).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen exporteren in een multi-threaded omgeving met Aspose.PSD voor .NET
 
 Op het gebied van .NET-ontwikkeling is het efficiënt beheren en manipuleren van afbeeldingen cruciaal. Aspose.PSD voor .NET biedt ontwikkelaars robuuste tools om PSD-bestanden naadloos te verwerken. In deze stapsgewijze handleiding verkennen we het proces van het exporteren van afbeeldingen in een omgeving met meerdere threads met behulp van Aspose.PSD voor .NET.
@@ -83,9 +79,3 @@ A1: Ja, Aspose.PSD voor .NET ondersteunt verschillende versies van Photoshop-bes
 ### V5: Hoe verkrijg ik een tijdelijke licentie voor Aspose.PSD voor .NET?
 
  A5: Bezoek[deze koppeling](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie voor testdoeleinden te verkrijgen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

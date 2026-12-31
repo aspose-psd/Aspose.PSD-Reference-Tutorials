@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/psd-drawing-techniques/constructing-rectangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างสี่เหลี่ยมใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -100,9 +96,3 @@ A4: การใช้ 32 Bpp ช่วยให้แสดงสีได้�
 ### คำถามที่ 5: Aspose.PSD มีรุ่นทดลองใช้ฟรีหรือไม่
 
  A5: ได้ คุณสามารถสำรวจ Aspose.PSD ได้ด้วยการทดลองใช้ฟรี ดาวน์โหลดเลย[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

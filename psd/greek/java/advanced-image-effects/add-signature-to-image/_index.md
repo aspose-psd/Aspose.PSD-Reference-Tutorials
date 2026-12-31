@@ -51,10 +51,6 @@ url: /el/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java tutorial επεξεργασίας εικόνας: σχεδίαση καμβά και προσθήκη υπογραφής σε Java
 
 ## Εισαγωγή
@@ -153,9 +149,9 @@ weight: 13
 
 Ακολουθώντας αυτά τα βήματα έχετε μάθει **πώς να draw image canvas και να προσθέσετε μια υπογραφή σε μια εικόνα** με το Aspose.PSD for Java. Το ίδιο πρότυπο μπορεί να επεκταθεί σε υδατογραφήματα, λογότυπα ή οποιαδήποτε γραφικά επικάλυψης, παρέχοντας στις εφαρμογές Java σας ισχυρές δυνατότητες **image processing java**. Ενσωματώστε την τεχνική σε εργασίες batch, υπηρεσίες web ή εργαλεία επιφάνειας εργασίας για αυτοματοποίηση της τοποθέτησης υπογραφών σε μεγάλη κλίμακα.
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-29  
+**Δοκιμή με:** Aspose.PSD for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 
@@ -202,10 +198,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

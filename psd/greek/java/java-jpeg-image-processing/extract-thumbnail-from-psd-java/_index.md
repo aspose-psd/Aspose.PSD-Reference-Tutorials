@@ -51,10 +51,6 @@ url: /el/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή μικρογραφίας από PSD σε Java
 
 ## Εισαγωγή
@@ -84,7 +80,6 @@ weight: 15
 ## Εισαγωγή πακέτων
 `Image` είναι η βασική κλάση για τη φόρτωση εικόνων. `PsdImage` αντιπροσωπεύει ένα έγγραφο PSD. `ThumbnailResource` και `Thumbnail4Resource` αντιπροσωπεύουν πόρους μικρογραφίας. `JpegOptions` καθορίζει τις επιλογές αποθήκευσης JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Βήμα 1: φόρτωση του αρχείου PSD
 Αρχικά, δημιουργήστε μια παρουσία `PsdImage` που δείχνει στο αρχείο PSD σας. Ο κατασκευαστής διαβάζει μόνο την κεφαλίδα και τους απαιτούμενους πόρους, διατηρώντας τη χρήση μνήμης στο ελάχιστο.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Αντικαταστήστε το `"Your_Document_Directory/"` με τη διαδρομή του καταλόγου όπου βρίσκεται το αρχείο PSD σας, και το `"your_file.psd"` με το όνομα του αρχείου PSD.
@@ -109,7 +101,6 @@ PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
 ## Βήμα 2: επανάληψη πάνω στους πόρους εικόνας
 Το Aspose.PSD αποθηκεύει τις μικρογραφίες ως αντικείμενα `ThumbnailResource` μέσα στη συλλογή πόρων της εικόνας. Επανάλαβε τη συλλογή, έλεγξε τον τύπο του πόρου και σύλληψε την πρώτη μικρογραφία που συναντάς.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Βήμα 3: αποθήκευση της εξαγόμενης μικρογραφίας
@@ -164,20 +154,12 @@ A: Ναι, το Aspose.PSD μπορεί να χρησιμοποιηθεί τόσ
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-03  
+**Δοκιμή με:** Aspose.PSD for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 
 - [Πώς να μετατρέψετε PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Αποθήκευση PSD ως JPEG και υποστήριξη χρώματος RGB με Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

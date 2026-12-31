@@ -49,10 +49,6 @@ url: /cs/java/java-graphics-drawing/drawing-ellipses/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit elipsu v Javě pomocí knihovny Aspose.PSD
 
 ## Úvod
@@ -178,11 +174,3 @@ Nyní máte kompletní, end‑to‑end příklad **jak nakreslit elipsu** v Jav�
 - [Nakreslit a uložit obdélník v PSD pomocí Aspose.PSD pro Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Změna velikosti obrázku s Aspose.PSD pro Java – Kreslení tvarů a základní operace s obrázky](/psd/java/basic-image-operations/)
 - [Přidat podpis k obrázku – Nakreslit obrázek na plátno s Aspose.PSD pro Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

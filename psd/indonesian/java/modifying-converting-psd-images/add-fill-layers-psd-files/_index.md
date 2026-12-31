@@ -10,10 +10,6 @@ url: /id/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memodifikasi Lapisan PSD Secara Programatis – Menambahkan Lapisan Isi (Java)
 
 Jika Anda ingin **memodifikasi lapisan PSD secara programatis**, menambahkan lapisan isi adalah salah satu cara tercepat untuk memperkaya dokumen Photoshop Anda tanpa harus membuka Photoshop. Pada tutorial ini kami akan memandu Anda langkah demi langkah untuk membuat PSD baru, menyisipkan lapisan isi warna, gradien, dan pola, lalu menyimpan hasilnya—semua menggunakan Aspose.PSD untuk Java.
@@ -154,10 +150,3 @@ Anda kini telah mempelajari cara **memodifikasi lapisan PSD secara programatis**
 **Terakhir Diperbarui:** 2026-03-04  
 **Diuji Dengan:** Aspose.PSD untuk Java (rilisan terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

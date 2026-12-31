@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/psd-drawing-techniques/mastering-core-drawing-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van de kerntekenfuncties in Aspose.PSD voor .NET
 
 ## Invoering
@@ -116,9 +112,3 @@ Gefeliciteerd! Je beheerst de belangrijkste tekenfuncties van Aspose.PSD voor .N
 ### V5: Waar kan ik ondersteuning krijgen voor Aspose.PSD voor .NET?
 
  A5: Bezoek het ondersteuningsforum[hier](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

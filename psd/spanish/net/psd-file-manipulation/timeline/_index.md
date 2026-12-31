@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/psd-file-manipulation/timeline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con la línea de tiempo en Aspose.PSD para .NET
 
 ## Introducción
@@ -114,9 +110,3 @@ A2: La clase Timeline está diseñada específicamente para imágenes PSD. Para 
 ### P5: ¿Cuáles son los beneficios clave de usar Aspose.PSD para .NET?
 
 R5: Aspose.PSD para .NET ofrece capacidades avanzadas de procesamiento de imágenes, manipulación de archivos PSD y renderizado de alto rendimiento.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /pl/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj warstwę dopasowania krzywych w PSD przy użyciu Java
 
 ## Wstęp
@@ -100,9 +96,3 @@ Nie, nie potrzebujesz zainstalowanego programu Photoshop na swoim komputerze, ab
 Absolutnie! Aspose.PSD umożliwia manipulowanie różnymi typami warstw w plikach PSD.
 ### Gdzie mogę znaleźć więcej dokumentacji?
  Szczegółową dokumentację znajdziesz na stronie[Aspose.PSD dla dokumentów Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

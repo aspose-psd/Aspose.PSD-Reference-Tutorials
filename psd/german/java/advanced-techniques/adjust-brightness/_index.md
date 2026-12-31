@@ -75,10 +75,6 @@ url: /de/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helligkeit eines Bildes mit Aspose.PSD für Java anpassen
 
 ## Einleitung
@@ -230,11 +226,3 @@ A: Absolut. Nach dem Anpassen der Helligkeit können Sie `adjustContrast`, `adju
 - [Java-Bibliothek für Bildverarbeitung: Ebene invertieren mit Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Bild in Graustufen konvertieren mit Aspose.PSD für Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Wie man ein Bild um einen bestimmten Winkel mit Aspose.PSD für Java dreht](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

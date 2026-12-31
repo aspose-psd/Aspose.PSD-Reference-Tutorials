@@ -7,10 +7,6 @@ weight: 10
 url: /pt/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compactar arquivos TIFF usando Aspose.PSD para Java
 
 ## Introdução
@@ -148,9 +144,3 @@ Aspose.PSD para Java lida principalmente com arquivos PSD, mas fornece amplo sup
 ### Como a compactação em tons de cinza afeta a qualidade da imagem?
 
 A compactação em tons de cinza reduz o número de cores na imagem, o que pode levar à redução dos detalhes visuais. No entanto, para certos tipos de imagens, esta compensação é mínima e pode resultar numa redução significativa do tamanho do ficheiro.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

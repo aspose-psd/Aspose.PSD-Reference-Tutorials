@@ -7,10 +7,6 @@ weight: 29
 url: /ko/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 효과
 
 ## 소개
@@ -23,7 +19,7 @@ url: /ko/net/layer-effects/
 
 ## [단색으로 획 레이어 추가](./adding-stroke-layer-solid-color/)
 
-Aspose.PSD](./aspose-psd/)를 사용하여 단색으로 획 레이어를 추가하는 방법을 배우면서 .NET 이미지 조작에 대해 자세히 알아보세요. 이 단계별 가이드를 통해 디자인 게임을 향상시켜 모든 스트로크에서 기술 세트를 풍부하게 만드세요. 여러분의 손끝에서 창의적인 가능성을 마음껏 펼쳐보세요.
+Aspose.PSD를 사용하여 단색으로 획 레이어를 추가하는 방법을 배우면서 .NET 이미지 조작에 대해 자세히 알아보세요. 이 단계별 가이드를 통해 디자인 게임을 향상시켜 모든 스트로크에서 기술 세트를 풍부하게 만드세요. 여러분의 손끝에서 창의적인 가능성을 마음껏 펼쳐보세요.
 
 ## [그라디언트를 사용하여 획 레이어 추가](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Aspose.PSD를 사용하여 .NET 이미지 조작 기술을 향상하세요. 단�
 이 포괄적인 튜토리얼을 통해 .NET용 Aspose.PSD에서 그림자 효과 불투명도를 조정하는 방법을 알아보세요.
 ### [.NET용 Aspose.PSD에서 블렌드 모드 작업](./working-with-blend-modes/)
 .NET용 Aspose.PSD에서 블렌드 모드의 강력한 기능을 살펴보세요. 이 튜토리얼에서는 단계별 예제를 통해 다양한 블렌드 모드를 적용하는 과정을 안내합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

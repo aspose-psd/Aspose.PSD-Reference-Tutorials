@@ -10,10 +10,6 @@ url: /nl/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verander PSD-laagopaciteit met Aspose.PSD voor Java
 
 ## Inleiding
@@ -136,10 +132,3 @@ A: Raadpleeg de uitgebreide documentatie [hier](https://reference.aspose.com/psd
 **Laatst bijgewerkt:** 2026-03-31  
 **Getest met:** Aspose.PSD for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

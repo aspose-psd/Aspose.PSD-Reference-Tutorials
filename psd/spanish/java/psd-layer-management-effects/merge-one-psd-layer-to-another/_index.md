@@ -13,10 +13,6 @@ url: /es/java/psd-layer-management-effects/merge-one-psd-layer-to-another/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose psd java – Fusionar una capa PSD con otra
 
 ## Introducción
@@ -142,13 +138,6 @@ Al seguir estos pasos has aprendido a **fusionar capas PSD usando aspose psd jav
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.PSD for Java (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-04-03  
+**Probado con:** Aspose.PSD for Java (latest)  
+**Autor:** Aspose  

@@ -38,10 +38,6 @@ url: /zh/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何合并图像 – 图像编辑
 
 ## 介绍
@@ -140,15 +136,8 @@ Aspose.PSD 能在标准 8 核服务器上在 10 秒内处理 **多达 500 页�
 **测试环境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Aspose.PSD for Java 中应用叠加效果](/psd/java/image-editing/color-overlay-effect/)
 - [在 Aspose.PSD for Java 中通过矩形裁剪图像](/psd/java/image-editing/crop-image-by-rectangle/)
 - [使用 Aspose.PSD for Java 创建 XMP 元数据](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

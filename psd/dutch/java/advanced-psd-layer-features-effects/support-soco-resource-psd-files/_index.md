@@ -76,10 +76,6 @@ url: /nl/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bewerk je soco resource java en wijzig je een effen kleur
 
 ## Introductie
@@ -253,11 +249,3 @@ A: Het `finally`‑blok met `im.dispose()` zorgt ervoor dat alle native resource
 - [IOPA‑resource toevoegen aan PSD‑bestanden met Aspose PSD voor Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Clbl‑resource ondersteunen in PSD‑bestanden met Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Infx‑resource ondersteunen in PSD‑bestanden met Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

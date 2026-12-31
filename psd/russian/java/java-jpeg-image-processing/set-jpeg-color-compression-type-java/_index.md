@@ -9,10 +9,6 @@ url: /ru/java/java-jpeg-image-processing/set-jpeg-color-compression-type-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить режим сжатия JPEG и тип цвета в Java
 
 ## Введение
@@ -106,10 +102,3 @@ image.save(dataDir + "ColorTypeAndCompressionType_output.jpg", options);
 **Последнее обновление:** 2026-01-27  
 **Тестировано с:** Aspose.PSD for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

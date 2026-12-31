@@ -75,10 +75,6 @@ url: /vi/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi PSD sang PNG và thêm lớp với Aspose.PSD cho Java
 
 Trong **bài hướng dẫn Aspose.PSD** này, bạn sẽ học **cách chuyển đổi PSD sang PNG** đồng thời **thêm một lớp thường mới** vào cùng một tệp, tất cả đều sử dụng **giấy phép tạm thời của Aspose**. Cho dù bạn đang tạo các hình thu nhỏ web, chuẩn bị tài nguyên cho quy trình thiết kế, hay thử nghiệm với **điều chỉnh ảnh PSD**, hướng dẫn này sẽ dẫn bạn qua từng bước — từ tải tệp nguồn đến lưu cả tệp PSD đã cập nhật và bản sao PNG — để bạn có thể bắt đầu làm việc với các lớp PSD ngay lập tức.
@@ -221,8 +217,6 @@ A: Truy cập trang giấy phép tạm thời của Aspose [trang giấy phép t
 **Q: Có diễn đàn cộng đồng nào hỗ trợ Aspose.PSD không?**  
 A: Có, tham gia thảo luận trên diễn đàn cộng đồng Aspose PSD [diễn đàn cộng đồng Aspose PSD](https://forum.aspose.com/c/psd/34).
 
-## Các câu hỏi thường gặp bổ sung
-
 **Q: Việc chuyển đổi PSD sang PNG có giữ độ trong suốt không?**  
 A: Có, xuất PNG giữ lại độ trong suốt từ bất kỳ lớp hiển thị nào, tạo ra một hình ảnh đã hợp nhất đầy đủ với kênh alpha khi cần thiết.
 
@@ -247,10 +241,3 @@ Bây giờ bạn đã biết **cách chuyển đổi PSD sang PNG** đồng th�
 - [Xuất PSD sang PNG với hiệu ứng lớp bằng Aspose.PSD cho Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Xuất PSD sang PNG & hợp nhất các lớp bằng Aspose.PSD cho Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Xuất nhóm lớp PSD thành ảnh bằng Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

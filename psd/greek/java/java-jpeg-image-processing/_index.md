@@ -51,10 +51,6 @@ url: /el/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μικρογραφίας EXIF σε Java με Aspose.PSD
 
 ## Εισαγωγή
@@ -178,11 +174,3 @@ weight: 23
 - [Αυτόματη διόρθωση προσανατολισμού εικόνας JPEG σε Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [Δημιουργία μεταδεδομένων XMP σε αρχεία PSD χρησιμοποιώντας Aspose.PSD για Java](/psd/java/image-editing/create-xmp-metadata/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD για Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

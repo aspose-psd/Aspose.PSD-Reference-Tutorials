@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar capa de trazo con patrón en Aspose.PSD para .NET
 
 ## Introducción
@@ -150,9 +146,3 @@ R4: Por supuesto, Aspose.PSD para .NET proporciona un soporte sólido para el pr
 ### P5: ¿Dónde puedo buscar ayuda o participar en las discusiones comunitarias?
 
  A5: Visita el[Foro Aspose.PSD](https://forum.aspose.com/c/psd/34) para apoyo e interacciones comunitarias.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

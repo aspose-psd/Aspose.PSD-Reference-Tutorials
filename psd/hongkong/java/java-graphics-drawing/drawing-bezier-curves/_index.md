@@ -84,10 +84,6 @@ url: /zh-hant/java/java-graphics-drawing/drawing-bezier-curves/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.PSD 庫繪製貝塞爾曲線
 
 ## 簡介
@@ -231,11 +227,3 @@ A: 請前往 [Aspose.PSD for Java documentation](https://reference.aspose.com/ps
 - [使用 Aspose.PSD for Java 重新調整影像大小 – 繪製形狀與基本影像操作](/psd/java/basic-image-operations/)
 - [使用 Aspose.PSD for Java 在 PSD 中繪製並儲存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [如何使用 Aspose.PSD 在 Java 中變更筆畫顏色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

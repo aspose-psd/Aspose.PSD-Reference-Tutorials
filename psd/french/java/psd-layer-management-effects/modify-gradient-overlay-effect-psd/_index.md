@@ -17,10 +17,6 @@ url: /fr/java/psd-layer-management-effects/modify-gradient-overlay-effect-psd/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le superposition de dégradé Java – Modifier l'effet de superposition de dégradé dans un PSD avec Java
 
 ## Introduction
@@ -173,32 +169,23 @@ Aspose.PSD pour Java vous permet d'appliquer divers effets, tels que les ombres 
 ### Comment revenir aux modifications apportées à un fichier PSD ?
 Si vous n'avez pas encore enregistré le fichier, vous pouvez simplement recharger le fichier PSD original. Si vous l'avez déjà enregistré, vous devrez restaurer à partir d'une sauvegarde ou annuler les modifications par programme.
 
-## Questions fréquemment posées
+### Cette méthode fonctionne‑t‑elle avec des fichiers PSD contenant des objets dynamiques ?
+Oui, mais les objets dynamiques sont traités comme des calques ordinaires ; la superposition de dégradé affectera la représentation rasterisée.
 
-**Q : Cette méthode fonctionne‑t‑elle avec des fichiers PSD contenant des objets dynamiques ?**  
-R : Oui, mais les objets dynamiques sont traités comme des calques ordinaires ; la superposition de dégradé affectera la représentation rasterisée.
+### Puis‑je chaîner plusieurs superpositions de dégradé avec différents modes de fusion ?
+Absolument. Chaque `GradientOverlayEffect` peut avoir son propre mode de fusion, permettant des compositions visuelles complexes.
 
-**Q : Puis‑je chaîner plusieurs superpositions de dégradé avec différents modes de fusion ?**  
-R : Absolument. Chaque `GradientOverlayEffect` peut avoir son propre mode de fusion, permettant des compositions visuelles complexes.
+### Existe‑t‑il un moyen de lire les paramètres actuels du dégradé avant de les modifier ?
+Oui. Utilisez `gradientOverlayEffect.getSettings()` pour récupérer les `GradientFillSettings` existants et inspecter leurs propriétés.
 
-**Q : Existe‑t‑il un moyen de lire les paramètres actuels du dégradé avant de les modifier ?**  
-R : Oui. Utilisez `gradientOverlayEffect.getSettings()` pour récupérer les `GradientFillSettings` existants et inspecter leurs propriétés.
+### Le PSD modifié restera‑t‑il compatible avec Photoshop ?
+Le fichier enregistré respecte la spécification PSD, donc Photoshop l'ouvrira sans problème, en conservant la superposition de dégradé ajoutée ou modifiée.
 
-**Q : Le PSD modifié restera‑t‑il compatible avec Photoshop ?**  
-R : Le fichier enregistré respecte la spécification PSD, donc Photoshop l'ouvrira sans problème, en conservant la superposition de dégradé ajoutée ou modifiée.
-
-**Q : Ai‑je besoin d'une licence commerciale pour les versions de développement ?**  
-R : Une licence d'évaluation gratuite suffit pour les tests, mais une licence achetée est requise pour les déploiements en production.
+### Ai‑je besoin d'une licence commerciale pour les versions de développement ?
+Une licence d'évaluation gratuite suffit pour les tests, mais une licence achetée est requise pour les déploiements en production.
 
 ---
 
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.PSD pour Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

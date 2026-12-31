@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie efektów obrysu do warstw w Aspose.PSD dla .NET
 
 ## Wstęp
@@ -115,9 +111,3 @@ Odpowiedź 4: Tak, możesz przeglądać wiele plików PSD w pętli i stosować e
 ### P5: Czy mogę skorzystać z wersji próbnej przed zakupem Aspose.PSD?
 
  A5: Oczywiście! Chwyć[bezpłatna wersja próbna](https://releases.aspose.com/) aby poznać możliwości Aspose.PSD przed dokonaniem zakupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

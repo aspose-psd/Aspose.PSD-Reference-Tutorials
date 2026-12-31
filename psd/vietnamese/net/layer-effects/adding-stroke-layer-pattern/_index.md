@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp nét với mẫu trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -150,9 +146,3 @@ Câu trả lời 4: Hoàn toàn có thể, Aspose.PSD dành cho .NET cung cấp 
 ### Câu hỏi 5: Tôi có thể tìm kiếm sự trợ giúp hoặc tham gia thảo luận cộng đồng ở đâu?
 
  A5: Tham quan[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) để được hỗ trợ và tương tác với cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

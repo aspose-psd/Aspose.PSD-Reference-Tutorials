@@ -65,10 +65,6 @@ url: /ja/java/advanced-image-manipulation/resize-image-proportionally/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD を使用した画像のリサイズと PSD から PNG への変換方法
 
 ## はじめに
@@ -215,10 +211,3 @@ A: 詳細な API ドキュメントは [Aspose.PSD Java API reference](https://r
 - [Aspose.PSD を使用したシンプルなリサイズ – Java 画像操作ライブラリ](/psd/java/basic-image-operations/simple-resizing/)
 - [Java で画像をリサイズ - Aspose.PSD for Java の Resize Type 列挙体を使用](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Aspose.PSD for Java でバイキュービックリサンプラーを使用した高品質画像スケーリング](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

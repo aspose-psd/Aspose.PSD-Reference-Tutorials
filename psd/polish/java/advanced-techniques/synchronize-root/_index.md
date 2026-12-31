@@ -35,10 +35,6 @@ url: /pl/java/advanced-techniques/synchronize-root/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strumień Java Bezpieczny wątkowo – Synchronizacja korzenia z Aspose.PSD
 
 ## Wprowadzenie
@@ -163,19 +159,12 @@ A5: Aby uzyskać tymczasową licencję, odwiedź [tutaj](https://purchase.aspose
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-06-08  
+**Testowano z:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 
 - [Ładowanie obrazów ze strumienia przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/loading-images-from-stream/)
 - [Zapis obrazów do strumienia przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Tworzenie obrazu przy użyciu strumienia w Aspose.PSD dla Javy](/psd/java/image-editing/create-image-using-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

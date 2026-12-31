@@ -31,10 +31,6 @@ url: /th/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบความโปร่งใสของภาพ Java ด้วย Aspose.PSD
 
 ## บทนำ
@@ -140,16 +136,14 @@ A4: เข้าร่วมชุมชน Aspose.PSD บน [support forum](ht
 ### คำถาม 5: ฉันต้องการใบอนุญาตชั่วคราวสำหรับการทดสอบหรือไม่?
 A5: หากคุณกำลังทดสอบไลบรารี, คุณสามารถรับใบอนุญาตชั่วคราวได้จาก [here](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อย
+### คำถาม 6: ฉันสามารถตรวจสอบความโปร่งใสของเลเยอร์เฉพาะแทนภาพทั้งหมดได้หรือไม่?
+A6: ใช่. ใช้ `PsdImage.getLayers()` เพื่อวนลูปเลเยอร์และเรียก `layer.getOpacity()` บนแต่ละอ็อบเจ็กต์ `Layer`.
 
-**Q: ฉันสามารถตรวจสอบความโปร่งใสของเลเยอร์เฉพาะแทนภาพทั้งหมดได้หรือไม่?**  
-A: ใช่. ใช้ `PsdImage.getLayers()` เพื่อวนลูปเลเยอร์และเรียก `layer.getOpacity()` บนแต่ละอ็อบเจ็กต์ `Layer`.
+### คำถาม 7: ค่าความทึบพิจารณามาสก์ของเลเยอร์หรือไม่?
+A7: เมธอด `getImageOpacity()` คืนค่าความทึบโดยรวมของภาพ, ซึ่งรวมถึงผลของมาสก์ที่ใช้กับภาพคอมโพสิต.
 
-**Q: ค่าความทึบพิจารณามาสก์ของเลเยอร์หรือไม่?**  
-A: เมธอด `getImageOpacity()` คืนค่าความทึบโดยรวมของภาพ, ซึ่งรวมถึงผลของมาสก์ที่ใช้กับภาพคอมโพสิต.
-
-**Q: มีวิธีแก้ไขค่าความทึบหลังจากตรวจสอบหรือไม่?**  
-A: แน่นอน. คุณสามารถตั้งค่าความทึบใหม่ด้วย `image.setImageOpacity(newOpacity)` แล้วบันทึกไฟล์.
+### คำถาม 8: มีวิธีแก้ไขค่าความทึบหลังจากตรวจสอบหรือไม่?
+A8: แน่นอน. คุณสามารถตั้งค่าความทึบใหม่ด้วย `image.setImageOpacity(newOpacity)` แล้วบันทึกไฟล์.
 
 ---
 
@@ -157,15 +151,8 @@ A: แน่นอน. คุณสามารถตั้งค่าควา
 **ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดรูปร่าง Java – การดำเนินการภาพพื้นฐาน](/psd/java/basic-image-operations/)
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [ปรับขนาดภาพ Java - การใช้ Resize Type Enumeration ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

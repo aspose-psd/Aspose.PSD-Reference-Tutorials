@@ -8,10 +8,6 @@ url: /zh/java/psd-conversion/gif-image-layers-to-tiff/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 GIF 图层转换为 TIFF 教程 - Aspose.PSD for Java
 
 ## 介绍
@@ -116,15 +112,13 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 ### 如何获取 Aspose.PSD 文档的最新信息？
 请参阅[文档](https://reference.aspose.com/psd/java/)获取最新的更新和指南。
 
-**附加问答**
-
-**问：此方法能直接处理动画 GIF 文件吗？**  
+### 此方法能直接处理动画 GIF 文件吗？
 **答：** 该代码适用于包含 GIF 图层的 PSD 文件。对于纯动画 GIF，需先使用 Aspose.Image 将 GIF 转换为 PSD，然后再使用相同的图层提取逻辑。
 
-**问：我可以更改 TIFF 的压缩类型吗？**  
+### 我可以更改 TIFF 的压缩类型吗？
 **答：** 可以，将 `TiffExpectedFormat.TiffDeflateRgb` 替换为其他枚举值，如 `TiffExpectedFormat.TiffLzw` 或 `TiffExpectedFormat.TiffUncompressed`。
 
-**问：转换过程中如何处理颜色配置文件？**  
+### 转换过程中如何处理颜色配置文件？
 **答：** 使用 `TiffOptions.setColorDepth()` 和 `TiffOptions.setResolution()` 可根据需要保留或修改颜色信息。
 
 ---
@@ -132,10 +126,3 @@ layer.save(dataDir + "output" + i + "_out.tiff", objTiff);
 **最后更新：** 2026-03-21  
 **测试环境：** Aspose.PSD for Java 23.12（撰写时最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

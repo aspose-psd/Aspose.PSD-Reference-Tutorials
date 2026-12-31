@@ -36,10 +36,6 @@ url: /vi/java/advanced-techniques/render-text-different-colors/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PSD dưới dạng PNG với Văn bản Màu sắc bằng Aspose.PSD cho Java
 
 Chào mừng bạn đến với hướng dẫn từng bước của chúng tôi về cách **lưu PSD dưới dạng PNG** với văn bản có màu sắc khác nhau bằng Aspose.PSD cho Java. Aspose.PSD là một thư viện Java mạnh mẽ cho phép bạn thao tác các tệp Photoshop một cách lập trình, cung cấp cho bạn khả năng rộng rãi để làm việc với các định dạng tệp PSD và PSB.
@@ -154,14 +150,8 @@ A: PNG được lưu qua Aspose.PSD giữ nguyên chất lượng không mất d
 **Kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xuất PSD sang PNG & Thêm lớp thường mới bằng Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Lưu PSD dưới dạng PNG và áp dụng Đổ bóng khi Render trong Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
 - [Chuyển đổi PSD sang PNG với Lớp phủ màu – Aspose.PSD cho Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

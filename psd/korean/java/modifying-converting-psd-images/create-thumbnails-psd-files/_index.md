@@ -9,10 +9,6 @@ url: /ko/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 썸네일 생성 Java – PSD에서 썸네일 생성
 
 ## 소개
@@ -179,32 +175,23 @@ Aspose.PSD는 Java 개발자가 Photoshop 파일을 프로그래밍 방식으로
 ### Aspose.PSD에 대한 자세한 정보를 어디서 찾을 수 있나요?
 자세한 내용, 튜토리얼 및 리소스는 [Aspose.PSD 문서](https://reference.aspose.com/psd/java/)를 확인하세요.
 
-## 자주 묻는 질문
+### 암호로 보호된 PSD에서 썸네일을 추출하려면 어떻게 해야 하나요?
+비밀번호 매개변수를 받는 `Image.load`의 적절한 오버로드를 사용해 PSD를 로드합니다.
 
-**Q: 암호로 보호된 PSD에서 썸네일을 추출하려면 어떻게 해야 하나요?**  
-A: 비밀번호 매개변수를 받는 `Image.load`의 적절한 오버로드를 사용해 PSD를 로드합니다.
+### BMP 대신 PNG 형식으로 썸네일을 생성할 수 있나요?
+물론 가능합니다. `save` 메서드에서 파일 확장자를 PNG로 바꾸면 Aspose.PSD가 자동으로 변환합니다.
 
-**Q: BMP 대신 PNG 형식으로 썸네일을 생성할 수 있나요?**  
-A: 물론 가능합니다. `save` 메서드에서 파일 확장자를 PNG로 바꾸면 Aspose.PSD가 자동으로 변환합니다.
+### 여러 PSD 파일을 배치‑처리할 방법이 있나요?
+PSD 파일이 들어 있는 디렉터리를 순회하는 루프 안에 코드를 넣어 각 파일에 동일한 추출 로직을 적용하면 됩니다.
 
-**Q: 여러 PSD 파일을 배치‑처리할 방법이 있나요?**  
-A: PSD 파일이 들어 있는 디렉터리를 순회하는 루프 안에 코드를 넣어 각 파일에 동일한 추출 로직을 적용하면 됩니다.
+### 어떤 Java 버전이 필요하나요?
+Aspose.PSD는 Java 8 이상을 지원합니다. 최신 JDK를 사용하면 성능과 보안 면에서 권장됩니다.
 
-**Q: 어떤 Java 버전이 필요하나요?**  
-A: Aspose.PSD는 Java 8 이상을 지원합니다. 최신 JDK를 사용하면 성능과 보안 면에서 권장됩니다.
-
-**Q: 라이브러리가 대용량 PSD 파일을 효율적으로 처리하나요?**  
-A: 예, Aspose.PSD는 지연 로딩과 최적화된 메모리 관리를 사용해 힙 공간을 초과하지 않고 대용량 파일을 처리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### 라이브러리가 대용량 PSD 파일을 효율적으로 처리하나요?
+예, Aspose.PSD는 지연 로딩과 최적화된 메모리 관리를 사용해 힙 공간을 초과하지 않고 대용량 파일을 처리합니다.
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-13  
+**테스트 환경:** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**작성자:** Aspose

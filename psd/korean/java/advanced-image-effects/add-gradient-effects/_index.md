@@ -87,10 +87,6 @@ url: /ko/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용한 방사형 그라디언트 Java 효과 만들기
 
 ## 소개
@@ -246,8 +242,6 @@ A: 예, 무료 체험판을 [여기](https://releases.aspose.com/)에서 받을 
 **Q: Aspose.PSD for Java 라이선스는 어디서 구매하나요?**  
 A: 라이선스 정보는 [purchase page](https://purchase.aspose.com/buy)에서 확인하십시오.
 
-## 추가 FAQ
-
 **Q: 프로그래밍 방식으로 그라디언트 방향을 바꿀 수 있나요?**  
 A: 예. `GradientOverlayEffect.setAngle(float angle)` 메서드를 사용해 각도를 설정합니다. 방사형 그라디언트에서는 각도가 무시되지만 메서드 호출은 필요합니다.
 
@@ -312,9 +306,3 @@ Aspose.PSD는 **50개 이상의** 입력 및 출력 형식을 지원합니다—
 - [Java와 Aspose.PSD를 사용하여 그라디언트 채우기 PSD 만들기 – 그라디언트 채우기 레이어 추가](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [패턴 오버레이 PSD: Aspose.PSD for Java로 효과 추가](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Java와 Aspose.PSD를 사용하여 색상 오버레이 적용 및 불투명도 설정](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

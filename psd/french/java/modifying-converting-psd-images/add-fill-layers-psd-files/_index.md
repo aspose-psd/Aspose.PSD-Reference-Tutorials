@@ -11,10 +11,6 @@ url: /fr/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les calques PSD de manière programmatique – Ajouter des calques de remplissage (Java)
 
 Si vous cherchez à **modifier les calques PSD de manière programmatique**, ajouter des calques de remplissage est l'une des façons les plus rapides d'enrichir vos documents Photoshop sans jamais ouvrir Photoshop lui‑même. Dans ce tutoriel, nous parcourrons les étapes exactes nécessaires pour créer un nouveau PSD, insérer des calques de remplissage de couleur, de dégradé et de motif, puis enregistrer le résultat — le tout en utilisant Aspose.PSD pour Java.
@@ -155,10 +151,3 @@ Vous avez maintenant appris comment **modifier les calques PSD de manière progr
 **Dernière mise à jour :** 2026-03-04  
 **Testé avec :** Aspose.PSD for Java (latest release)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

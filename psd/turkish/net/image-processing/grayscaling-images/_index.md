@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile Görüntüleri Gri Tonlamalı Hale Getirme
 
 ## giriiş
@@ -114,9 +110,3 @@ Cevap1: Evet, Aspose.PSD, PSD, BMP, PNG ve JPEG dahil olmak üzere çeşitli gö
 ### S5: Aspose.PSD for .NET lisansını nasıl satın alabilirim?
 
  Cevap5: Lisansı şuradan satın alabilirsiniz:[satın alma sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /it/java/psd-conversion/cmyk-psd-to-cmyk-tiff/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti PSD in TIFF – Padronanza della conversione da CMYK PSD a CMYK TIFF con Aspose.PSD
 
 ## Introduzione
@@ -117,10 +113,3 @@ Aspose.PSD offre un ricco insieme di funzionalità, tra cui rendering ad alta fe
 **Ultimo aggiornamento:** 2026-03-18  
 **Testato con:** Aspose.PSD per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

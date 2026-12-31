@@ -8,16 +8,12 @@ url: /ja/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して PSD ファイルにカラー フィル レイヤーを追加する
 
 ## はじめに
 Photoshop ファイルをプログラムで操作し、デザインに色を加えたいことはありませんか？ **PSD にフィルを追加する方法** を知りたいなら、ここが最適です。このチュートリアルでは、Java と Aspose.PSD ライブラリを使用して PSD（Photoshop Document）ファイルにカラー フィル レイヤーを追加する手順を解説します。PSD をデジタル キャンバスと考えてください――数行のコードでカラー フィル レイヤーの作成、色の設定、ファイルの保存ができるようになります。
 
-## よくある質問
+## クイック回答
 - **必要なライブラリは？** Aspose.PSD for Java
 - **主な用途は？** プログラムによるPSDの塗りつぶし色の追加または変更
 - **実装にかかる時間は？** 基本的なシナリオであれば約10～15分
@@ -140,15 +136,8 @@ Java でプログラム的に Photoshop ドキュメントに **fill を追加�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**作者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

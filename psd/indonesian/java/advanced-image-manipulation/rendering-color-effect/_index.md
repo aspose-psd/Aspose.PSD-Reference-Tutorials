@@ -75,10 +75,6 @@ url: /id/java/advanced-image-manipulation/rendering-color-effect/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor PNG dengan alfa dan overlay dari PSD di Java
 
 ## Jawaban Cepat
@@ -237,11 +233,3 @@ Anda kini telah mempelajari cara **mengekspor PNG dengan alfa** sambil menerapka
 - [Ekspor PSD ke PNG dengan Efek Lapisan menggunakan Aspose.PSD untuk Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Terapkan Color Overlay dan Atur Opasitas di Java dengan Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Simpan PSD sebagai PNG dan Terapkan Drop Shadow Rendering di Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/image-processing/apply-bradley-threshold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ Bradley Threshold ใน Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ using (PsdImage image = (PsdImage)Image.Load(sourceFile))
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PSD ได้ที่ไหน
 
  A5: คุณสามารถซื้อใบอนุญาตได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

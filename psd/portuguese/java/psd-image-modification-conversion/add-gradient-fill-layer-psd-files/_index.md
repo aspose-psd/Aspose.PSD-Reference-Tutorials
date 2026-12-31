@@ -11,10 +11,6 @@ url: /pt/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-file
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Camada de Preenchimento Gradiente em Arquivos PSD com Java
 
 ## Introdução
@@ -206,13 +202,6 @@ O método `fillLayer.update()` aplica as alterações à camada de preenchimento
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-03-23  
+**Testado com:** Aspose.PSD for Java 24.11 (latest)  
+**Autor:** Aspose

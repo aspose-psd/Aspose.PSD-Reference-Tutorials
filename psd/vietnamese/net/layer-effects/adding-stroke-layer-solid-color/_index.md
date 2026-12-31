@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp nét với màu đồng nhất trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -136,9 +132,3 @@ A2: Chắc chắn rồi! Aspose.PSD cho .NET là một sản phẩm thương m�
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ cho Aspose.PSD cho .NET?
 
  A5: Tham quan[Diễn đàn Aspose.PSD](https://forum.aspose.com/c/psd/34) để tìm kiếm sự hỗ trợ và kết nối với cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

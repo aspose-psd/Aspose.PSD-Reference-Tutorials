@@ -82,10 +82,6 @@ url: /pl/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać wzór do warstwy w Javie
 
 ## Wprowadzenie
@@ -130,7 +126,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## Jak dodać wzór do warstwy w Javie?
 
@@ -140,15 +135,12 @@ Załaduj docelowy plik PSD, utwórz zasób wzoru, podłącz go do efektu obrysu 
 Ładowanie dokumentu daje dostęp do hierarchii warstw i kolekcji efektów.  
 `PsdLoadOptions` konfiguruje sposób odczytu PSD, natomiast `PsdImage` reprezentuje załadowany plik w pamięci.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 Po załadowaniu pliku PSD możesz uzyskać dostęp i manipulować jego warstwami oraz efektami.
@@ -157,8 +149,6 @@ Po załadowaniu pliku PSD możesz uzyskać dostęp i manipulować jego warstwami
 Utwórz `PatternResource`, który przechowuje bitmapę, którą chcesz powielać jako wzór obrysu.  
 `PatternResource` jest globalnym zasobem PSD przechowującym powtarzalny wzór bitmapowy. `Rectangle` definiuje granice wzoru, a `UUID` zapewnia unikalny identyfikator.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -170,7 +160,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 Te dane wzoru zostaną użyte do utworzenia nowego efektu obrysu.
 
@@ -178,8 +167,6 @@ Te dane wzoru zostaną użyte do utworzenia nowego efektu obrysu.
 Zidentyfikuj warstwę kształtu, która już posiada obrys, a następnie pobierz jej obiekt `StrokeEffect`.  
 `StrokeEffect` reprezentuje efekt obrysu warstwy zastosowany do warstwy kształtu.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -188,7 +175,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 To zapewnia, że pracujesz z właściwą warstwą i efektem.
 
@@ -196,19 +182,14 @@ To zapewnia, że pracujesz z właściwą warstwą i efektem.
 Teraz zaktualizuj właściwości obrysu, aby odwoływały się do nowego zasobu wzoru.
 
 #### Aktualizacja właściwości efektu obrysu
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### Aktualizacja zasobu wzoru
 `PattResource` jest globalnym zasobem warstwy PSD przechowującym dane wzoru.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -222,20 +203,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 Te fragmenty kodu zastępują istniejący wzór tym, który dostarczyłeś.
 
 ### Krok 5: zastosuj nowy wzór
 `PatternFillSettings` przechowuje ustawienia wypełnienia dla efektu obrysu opartego na wzorze. Zatwierdź zmiany w warstwie i zapisz zaktualizowany plik PSD na dysku.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 To zapewnia prawidłowe zastosowanie nowego wzoru i zapisanie pliku ze zmianami.
@@ -243,8 +220,6 @@ To zapewnia prawidłowe zastosowanie nowego wzoru i zapisanie pliku ze zmianami.
 ### Krok 6: zweryfikuj zmiany
 Ponownie załaduj plik i sprawdź obrys, aby potwierdzić, że wzór pojawia się zgodnie z oczekiwaniami.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -271,7 +246,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 Ten krok weryfikuje, że dane wzoru zostały poprawnie zastosowane do efektu obrysu.
@@ -303,19 +277,12 @@ Teraz wiesz, jak dodać wzór do warstwy w Javie przy użyciu Aspose.PSD. Postę
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-28  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Render Pattern Fill Layer Psd Files](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [Pattern Overlay PSD: Add Effects with Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [How to Change Stroke Color Java Using Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

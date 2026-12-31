@@ -73,10 +73,6 @@ url: /el/java/image-processing/binarization-fixed-threshold/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PSD σε JPEG με σταθερή κατωφλίωση δυαδικοποίησης σε Java
 
 ## Εισαγωγή
@@ -180,8 +176,6 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη Aspose.PSD
 **Q: Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση;**  
 A: Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.PSD με μια δωρεάν δοκιμαστική έκδοση στη **[σελίδα κυκλοφοριών Aspose.PSD](https://releases.aspose.com/)**.
 
-## Πρόσθετες Συχνές Ερωτήσεις (νέο)
-
 **Q: Επηρεάζει η διαδικασία δυαδικοποίησης τα μεταδεδομένα της εικόνας;**  
 A: Όχι. Το Aspose.PSD διατηρεί τα μεταδεδομένα EXIF και XMP όταν αποθηκεύετε το JPEG εξόδου, εκτός αν τα τροποποιήσετε ρητά.
 
@@ -211,9 +205,3 @@ rasterCachedImage.save(destName, new JpegOptions());
 - [Δυαδικοποίηση με κατώφλι Otsu στο Aspose.PSD for Java](/psd/java/image-processing/binarization-otsu-threshold/)
 - [Μετατροπή PSD σε μορφές raster εικόνας με Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Μετατροπή PSD σε JPEG και υποστήριξη χρώματος RGB με Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

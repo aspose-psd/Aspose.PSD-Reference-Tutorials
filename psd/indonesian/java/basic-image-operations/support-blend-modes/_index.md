@@ -58,10 +58,6 @@ url: /id/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Opasitas Lapisan dan Dukung Mode Campuran di Aspose.PSD untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara mengatur opasitas lapisan** saat bekerja dengan mode campuran menggunakan Aspose.PSD untuk Java. Apakah Anda perlu membuat komposit yang menarik perhatian atau sekadar menyesuaikan transparansi lapisan, menguasai fitur `set layer opacity` memungkinkan Anda menyetel setiap elemen visual dalam file PSD Anda. Kami akan memandu Anda memuat file PSD, menerapkan opasitas, dan mengekspor hasilnya ke PNG—semua dengan kode yang jelas dan siap produksi.
@@ -184,14 +180,8 @@ Dengan mengikuti panduan ini Anda kini tahu cara **mengatur opasitas lapisan**, 
 **Diuji Dengan:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekspor PSD ke PNG & Tambahkan Lapisan Reguler Baru menggunakan Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Atur Opasitas Isi untuk Lapisan PSD dengan Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Terapkan Efek Lapisan dalam File PSD menggunakan Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

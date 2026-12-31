@@ -70,10 +70,6 @@ url: /fr/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel de traitement d'images Java : prise en charge des JPEG 2‑bits et 7‑bits
 
 ## Introduction
@@ -187,11 +183,3 @@ A : Oui, vous pouvez télécharger un [essai gratuit](https://releases.aspose.
 - [Traitement d'images Java – Prise en charge du JPEG-LS avec CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [Enregistrer PSD en JPEG et prise en charge de la couleur RVB avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Comment convertir PSD en formats d'image raster avec Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

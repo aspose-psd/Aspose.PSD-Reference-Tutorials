@@ -7,10 +7,6 @@ weight: 18
 url: /fr/net/psd-file-manipulation/crop-psd-conversion-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recadrage de fichiers PSD lors de la conversion en PNG dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -83,9 +79,3 @@ A2 : Absolument ! Vous pouvez explorer une version d'essai gratuite[ici](https:/
 ### Q5 : Y a-t-il des exemples ou des didacticiels disponibles dans la documentation ?
 
  A5 : Oui, vous pouvez trouver une documentation complète et des exemples[ici](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gaussiaanse en Wiener-filters toepassen in Aspose.PSD voor .NET
 
 ## Invoering
@@ -116,10 +112,3 @@ A2: De straalgrootte bepaalt het gebied waarover het filter werkt, terwijl de vl
 ### V5: Is er een gratis proefversie van Aspose.PSD beschikbaar?
 
  A5: Ja, u kunt de functies van Aspose.PSD verkennen door het bestand[gratis proefversie](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

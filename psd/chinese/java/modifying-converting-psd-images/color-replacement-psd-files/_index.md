@@ -8,12 +8,6 @@ url: /zh/java/modifying-converting-psd-images/color-replacement-psd-files/
 weight: 21
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 替换 PSD 文件中的颜色
 
 ## 简介
@@ -133,10 +127,3 @@ A: 智能对象被视为独立的图层；如果它们公开背景属性，仍�
 **最后更新：** 2026-03-13  
 **测试环境：** Aspose.PSD for Java（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

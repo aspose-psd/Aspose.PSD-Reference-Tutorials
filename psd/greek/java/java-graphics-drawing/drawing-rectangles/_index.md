@@ -78,10 +78,6 @@ url: /el/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε ορθογώνιο σε μια εικόνα με Aspose.PSD for Java
 
 ## Εισαγωγή
@@ -214,11 +210,3 @@ image.save(outpath, saveOptions);
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση Σχημάτων & Βασικές Λειτουργίες Εικόνας](/psd/java/basic-image-operations/)
 - [Προσθήκη Υπογραφής σε Εικόνα – Σχεδίαση Εικόνας σε Καμβά με Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Περικοπή Εικόνας με Ορθογώνιο με Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

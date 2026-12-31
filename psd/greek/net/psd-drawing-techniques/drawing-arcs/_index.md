@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση τόξων με Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.PSD για .NET δωρεάν πριν από την αγορά;
 
  A5: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμής[εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

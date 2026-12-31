@@ -14,10 +14,6 @@ url: /hu/java/psd-layer-management-effects/render-curves-adjustment-layer-psd/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurvák rétegének renderelése Java‑ban – Kurvák módosító réteg beállítása PSD fájlokban
 
 ## Bevezetés
@@ -166,10 +162,3 @@ A: Természetesen – a betöltési és módosítási logikát egy ciklusba csom
 **Utolsó frissítés:** 2026-04-05  
 **Tesztelve:** Aspose.PSD for Java 24.11 (legújabb a megírás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s režimy prolnutí v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -108,9 +104,3 @@ A4: Rozhodně! Režimy prolnutí lze kombinovat s dalšími funkcemi Aspose.PSD 
 ### Q5: Existuje komunitní fórum pro podporu Aspose.PSD?
 
  A5: Ano, můžete najít podporu a spojit se s ostatními uživateli na[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

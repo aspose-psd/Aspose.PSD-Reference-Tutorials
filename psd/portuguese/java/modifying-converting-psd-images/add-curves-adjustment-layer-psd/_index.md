@@ -7,10 +7,6 @@ weight: 11
 url: /pt/java/modifying-converting-psd-images/add-curves-adjustment-layer-psd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar camada de ajuste de curvas em PSD usando Java
 
 ## Introdução
@@ -100,9 +96,3 @@ Não, você não precisa do Photoshop instalado em sua máquina para trabalhar c
 Absolutamente! Aspose.PSD permite a manipulação de vários tipos de camadas em arquivos PSD.
 ### Onde posso encontrar mais documentação?
  Para documentação detalhada, visite o[Documentos Aspose.PSD para Java](https://reference.aspose.com/psd/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

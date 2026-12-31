@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/psd-file-manipulation/export-psd-to-gif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te PSD Görüntülerini GIF Formatına Aktarma
 
 ## giriiş
@@ -74,9 +70,3 @@ Cevap1: Evet, Aspose.PSD for .NET, animasyonlu PSD'lerin GIF dahil çeşitli for
 ### S5: Aspose.PSD for .NET'i nereden satın alabilirim?
 
  Cevap5: Kütüphaneyi satın almak için şu adresi ziyaret edin:[satın alma sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

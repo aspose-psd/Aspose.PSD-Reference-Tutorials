@@ -12,10 +12,6 @@ url: /zh/java/psd-layer-management-effects/render-level-adjustment-layer-psd/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 PSD 为 PNG 并在 Java 中渲染色阶调整图层
 
 ## 介绍
@@ -176,10 +172,3 @@ A: 访问官方参考文档（[https://reference.aspose.com/psd/java/](https://r
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.PSD 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

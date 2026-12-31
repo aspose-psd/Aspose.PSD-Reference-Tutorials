@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/image-manipulation/rotate-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép elforgatása az Aspose.PSD for .NET fájlban
 
 ## Bevezetés
@@ -86,9 +82,3 @@ Ebben az oktatóanyagban megvizsgáltuk a képek elforgatásának alapjait az As
 ### 5. kérdés: Megvásárolhatom az Aspose.PSD-t kereskedelmi használatra?
 
  Biztosan. Fedezze fel a[vásárlási oldal](https://purchase.aspose.com/buy) hogy az Ön igényeire szabott licencet szerezzen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

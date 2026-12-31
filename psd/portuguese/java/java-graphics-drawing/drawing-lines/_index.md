@@ -42,10 +42,6 @@ url: /pt/java/java-graphics-drawing/drawing-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desenhando linhas em Java
 
 ## Introdução
@@ -148,20 +144,12 @@ Você pode obter uma licença temporária no portal de compras da Aspose [Aspose
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-09-08  
+**Testado com:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Redimensionar Imagem com Aspose.PSD for Java – Desenhar Formas e Operações Básicas de Imagem](/psd/java/basic-image-operations/)
 - [Desenhar e Salvar um Retângulo em um PSD usando Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Adicionar Assinatura à Imagem – Desenhar Imagem na Tela com Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

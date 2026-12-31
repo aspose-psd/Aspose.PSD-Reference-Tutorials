@@ -72,10 +72,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer PSD naar TIFF – Grayscale Image Java – Uitgebreide tutorials & voorbeelden met Aspose.PSD
 
 ## Introductie  
@@ -249,10 +245,3 @@ A: Verlaag de bit‑diepte, pas geschikte compressiefilters toe, en verwijder me
 - [Afbeelding naar grijswaarden converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Hoe PSD naar rasterafbeeldingsformaten converteren met Aspose.PSD voor Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [PSD‑lagen naar PNG converteren met Aspose.PSD voor Java – Beeldmodificatie & conversie](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

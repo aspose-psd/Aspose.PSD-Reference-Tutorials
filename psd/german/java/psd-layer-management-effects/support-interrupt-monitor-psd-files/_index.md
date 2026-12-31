@@ -7,10 +7,6 @@ weight: 24
 url: /de/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützung für Interrupt Monitor in PSD-Dateien – Java
 
 ## Einführung
@@ -133,9 +129,3 @@ Während sich das Beispiel auf die Konvertierung von PSD in PNG konzentriert, ka
 ### Hat die Verwendung des Interrupt-Monitors Auswirkungen auf die Leistung?
 
  Der Leistungsaufwand bei der Verwendung des Interrupt-Monitors ist im Allgemeinen minimal. Die Häufigkeit der Interrupt-Prüfungen innerhalb des`SaveImageWorker` kann die Leistung beeinträchtigen. Es ist wichtig, ein Gleichgewicht zwischen Reaktionsfähigkeit und Effizienz zu finden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

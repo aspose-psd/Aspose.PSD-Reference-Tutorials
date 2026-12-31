@@ -10,10 +10,6 @@ url: /el/java/modifying-converting-psd-images/control-cache-reallocation-psd-fil
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος Επανακατανομής Cache σε Αρχεία PSD
 
 ## Εισαγωγή
@@ -175,13 +171,6 @@ A: Η μη καταστροφή των αντικειμένων μπορεί ν�
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-03-13  
+**Δοκιμή με:** Aspose.PSD for Java (latest release)  
+**Συγγραφέας:** Aspose  

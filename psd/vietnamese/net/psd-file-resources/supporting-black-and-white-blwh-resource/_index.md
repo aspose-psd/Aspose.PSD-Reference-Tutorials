@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tài nguyên đen trắng trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ A2: Chắc chắn rồi! Aspose.PSD cho phép bạn xếp chồng nhiều lớp 
 ### Câu hỏi 5: Có hình ảnh mẫu nào để thử nghiệm điều chỉnh Đen trắng không?
 
 Câu trả lời 5: Có, bạn có thể tìm thấy hình ảnh mẫu trong tài liệu Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

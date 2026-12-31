@@ -12,10 +12,6 @@ url: /ja/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD ファイルの露出調整レイヤーをレンダリングする - Java
 
 ## 概要
@@ -162,26 +158,17 @@ Aspose.PSD for Java は、Java を使用してプログラム的に PSD ファ�
 
 サポートが必要な場合は、[Aspose support forum](https://forum.aspose.com/c/psd/34) にアクセスして質問し、コミュニティから助けを得ることができます。
 
-**追加の質問**
+### 複数の PSD ファイルをバッチ処理できますか？
+もちろんです。ロード、編集、保存ロジックをループで囲み、ファイルパスのリストを反復処理します。
 
-**Q: 複数の PSD ファイルをバッチ処理できますか？**  
-A: もちろんです。ロード、編集、保存ロジックをループで囲み、ファイルパスのリストを反復処理します。
+### 新しい露出レイヤーを追加したときにライブラリはレイヤー階層を保持しますか？
+はい。新しいレイヤーは既存レイヤーの上に追加され、元の階層構造を維持します。
 
-**Q: 新しい露出レイヤーを追加したときにライブラリはレイヤー階層を保持しますか？**  
-A: はい。新しいレイヤーは既存レイヤーの上に追加され、元の階層構造を維持します。
-
-**Q: PNG 以外にエクスポートできる画像形式は何ですか？**  
-A: Aspose.PSD は JPEG、BMP、TIFF など、対応する `*Options` クラスを介して複数の形式をサポートしています。
+### PNG 以外にエクスポートできる画像形式は何ですか？
+Aspose.PSD は JPEG、BMP、TIFF など、対応する `*Options` クラスを介して複数の形式をサポートしています。
 
 ---
 
 **最終更新日:** 2026-04-05  
 **テスト環境:** Aspose.PSD for Java 24.10  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh-hant/java/psd-layer-management-effects/export-channel-mixer-adjustment-
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Channel Mixer 調整圖層將 PSD 儲存為 PNG
 
 ## 介紹
@@ -179,10 +175,3 @@ A: 需要。臨時授權可用於評估，但商業部署必須購買正式授�
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

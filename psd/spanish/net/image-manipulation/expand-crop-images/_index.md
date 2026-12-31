@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ampliar y recortar imágenes en Aspose.PSD para .NET
 
 ## Introducción
@@ -104,9 +100,3 @@ R1: Sí, Aspose.PSD admite una amplia gama de formatos de imagen, incluidos JPEG
 ### P5: ¿Dónde puedo comprar Aspose.PSD para .NET?
 
  R5: Puedes comprar la biblioteca en el[Página de compra de Aspose.PSD](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

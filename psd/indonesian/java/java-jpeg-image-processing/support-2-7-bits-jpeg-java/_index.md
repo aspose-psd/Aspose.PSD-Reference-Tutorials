@@ -68,10 +68,6 @@ url: /id/java/java-jpeg-image-processing/support-2-7-bits-jpeg-java/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial pemrosesan gambar Java: dukung JPEG 2‑ dan 7‑bit
 
 ## Pendahuluan
@@ -174,20 +170,12 @@ A: Ya, Anda dapat mengunduh [percobaan gratis](https://releases.aspose.com/) unt
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-08  
+**Diuji Dengan:** Aspose.PSD 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Pemrosesan Gambar Java – Dukungan JPEG-LS dengan CMYK](/psd/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/)
 - [Simpan PSD sebagai JPEG dan Dukung Warna RGB dengan Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Cara Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/psd-drawing-techniques/creating-elliptical-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ελλειπτικών σχημάτων με το Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -107,9 +103,3 @@ using (Image image = new PsdImage(100, 100))
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια για δοκιμή;
 
  A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

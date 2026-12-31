@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中合并图像
 
 ## 介绍
@@ -113,9 +109,3 @@ A2：是的，Aspose.PSD 可用于个人和商业用途。查看许可详细信�
 ### Q5：我可以获得 Aspose.PSD 的临时许可证吗？
 
 A5：是的，你可以获得临时驾照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

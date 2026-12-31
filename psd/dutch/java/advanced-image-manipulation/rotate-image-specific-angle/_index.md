@@ -75,10 +75,6 @@ url: /nl/java/advanced-image-manipulation/rotate-image-specific-angle/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding op een specifieke hoek roteren met Aspose.PSD voor Java
 
 Als je **hoe een afbeelding te roteren** programmatisch in een Java‑applicatie moet doen, biedt Aspose.PSD voor Java een nette, high‑performance API die het zware werk doet. Of je nu een foto‑editor bouwt, miniaturen genereert of assets voorbereidt voor een webservice, een afbeelding met een exacte graad roteren is een veelvoorkomende eis. In deze tutorial lopen we het volledige proces door — van het laden van een PSD‑bestand tot het opslaan van het geroteerde resultaat — en belichten we best practices zoals caching en achtergrondafhandeling.
@@ -212,11 +208,9 @@ A: De API is alleen server‑side. Voor live previews render je de geroteerde bi
 **Q: Is er een community‑forum voor Aspose.PSD waar ik hulp kan zoeken?**  
 A: Ja, bezoek het [Aspose.PSD‑forum](https://forum.aspose.com/c/psd/34) om vragen te stellen en ervaringen te delen.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.PSD for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.PSD for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 image.save(destName, new JpegOptions());
@@ -227,8 +221,3 @@ image.save(destName, new JpegOptions());
 - [Hoge kwaliteit afbeelding schalen met Bicubic Resampler in Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [Afbeeldinggrootte wijzigen Java - Gebruik van Resize Type Enumeratie in Aspose.PSD voor Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
 - [Afbeelding vervagen Java met Aspose.PSD – Voeg vervagingseffect toe](/psd/java/advanced-techniques/blur-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

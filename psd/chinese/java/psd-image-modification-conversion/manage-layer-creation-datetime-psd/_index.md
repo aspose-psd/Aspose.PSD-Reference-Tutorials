@@ -8,10 +8,6 @@ url: /zh/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新的 PSD 图层并在 Java 中管理创建日期时间
 
 ## 介绍
@@ -134,13 +130,6 @@ Aspose.PSD 是一个强大的库，可用于以编程方式处理 Photoshop (PSD
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.PSD for Java 24.10  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-28  
+**测试环境：** Aspose.PSD for Java 24.10  
+**作者：** Aspose  

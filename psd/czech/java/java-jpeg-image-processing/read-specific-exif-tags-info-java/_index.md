@@ -66,10 +66,6 @@ url: /cs/java/java-jpeg-image-processing/read-specific-exif-tags-info-java/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečtěte si informace o konkrétních EXIF značkách v Javě s Aspose (asp)
 
 ## Úvod
@@ -185,11 +181,3 @@ Použitím objektu `JpegExifData` můžete programově získat jakoukoli EXIF zn
 - [Číst a upravovat JPEG Exif značky Java](/psd/java/java-jpeg-image-processing/read-modify-jpeg-exif-tags-java/)
 - [Java JPEG zpracování obrázků](/psd/java/java-jpeg-image-processing/)
 - [Jak otočit obrázek pod konkrétním úhlem s Aspose.PSD pro Javu](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

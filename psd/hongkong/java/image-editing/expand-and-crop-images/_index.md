@@ -40,10 +40,6 @@ url: /zh-hant/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像編輯函式庫：使用 Aspose.PSD 進行 Java 圖像裁剪
 
 ## 簡介
@@ -179,8 +175,6 @@ A5：是的，您可以使用免費試用版探索 Aspose.PSD。點此下載 [he
 **測試環境：** Aspose.PSD for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -190,7 +184,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [使用 Aspose.PSD 進行簡單調整大小 – Java 圖像處理函式庫](/psd/java/basic-image-operations/simple-resizing/)
 - [如何使用 Aspose.PSD for Java 旋轉圖像 270 度](/psd/java/advanced-image-manipulation/rotate-image/)
 - [如何使用 Aspose.PSD 在 Java 圖像處理中調整 Gamma](/psd/java/advanced-techniques/adjust-gamma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

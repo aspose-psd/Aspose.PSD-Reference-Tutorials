@@ -50,10 +50,6 @@ url: /id/java/advanced-image-effects/add-signature-to-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial pemrosesan gambar Java: menggambar kanvas dan menambahkan tanda tangan di Java
 
 ## Pendahuluan
@@ -154,9 +150,9 @@ Dengan mengikuti langkah-langkah ini Anda telah mempelajari **how to draw image 
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-29  
+**Diuji Dengan:** Aspose.PSD for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 
@@ -203,10 +199,3 @@ graphics.drawImage(
 canvas.save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 //ExEnd:AddSignatureToImage
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

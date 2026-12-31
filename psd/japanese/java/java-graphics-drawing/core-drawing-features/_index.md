@@ -47,10 +47,6 @@ url: /ja/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD を BMP に変換し、Java で描画する方法
 
 ## はじめに
@@ -152,10 +148,3 @@ A: コミュニティサポートやヒント、追加リソースは [Aspose.PS
 - [Aspose.PSD for Java で放射状グラデーション効果を作成する方法](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Aspose.PSD for Java を使用して PSD に矩形を描画し保存する方法](/psd/java/basic-image-operations/simple-drawing/)
 - [Aspose.PSD for Java で PSD をラスタ画像形式に変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

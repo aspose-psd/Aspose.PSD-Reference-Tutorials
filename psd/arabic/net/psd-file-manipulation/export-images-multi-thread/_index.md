@@ -7,10 +7,6 @@ weight: 20
 url: /ar/net/psd-file-manipulation/export-images-multi-thread/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الصور في بيئة متعددة الخيوط باستخدام Aspose.PSD لـ .NET
 
 في مجال تطوير .NET، تعد إدارة الصور ومعالجتها بكفاءة أمرًا بالغ الأهمية. يعمل Aspose.PSD for .NET على تمكين المطورين بأدوات قوية للتعامل مع ملفات PSD بسلاسة. في هذا الدليل التفصيلي، سنستكشف عملية تصدير الصور في بيئة متعددة الخيوط باستخدام Aspose.PSD لـ .NET.
@@ -83,9 +79,3 @@ finally
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PSD لـ .NET؟
 
  ج5: زيارة[هذا الرابط](https://purchase.aspose.com/temporary-license/) للحصول على ترخيص مؤقت لأغراض الاختبار.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

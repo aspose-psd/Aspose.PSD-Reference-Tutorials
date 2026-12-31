@@ -54,10 +54,6 @@ url: /th/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PSD เป็น PNG ด้วย Aspose.PSD สำหรับ Java
 
 ## บทนำ
@@ -174,7 +170,7 @@ A: ได้, ตั้งค่า `PngOptions.setCompressionLevel(int level)` 
 
 ---
 
-**Last Updated:** 2026-06-03  
+**อัปเดตล่าสุด:** 2026-06-03  
 **ทดสอบด้วย:** Aspose.PSD 24.10 for Java  
 **ผู้เขียน:** Aspose
 
@@ -183,11 +179,3 @@ A: ได้, ตั้งค่า `PngOptions.setCompressionLevel(int level)` 
 - [แปลง PSD เป็นรูปแบบภาพแรสเตอร์ด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [บันทึกภาพเป็นสตรีมด้วย Aspose.PSD for Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [บันทึก PSD เป็น PNG และใช้ Rendering Drop Shadow ใน Aspose.PSD for Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/layer-effects/adjusting-shadow-effect-opacity/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή της αδιαφάνειας του εφέ σκιάς στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -111,9 +107,3 @@ A4: Ναι, το Aspose.PSD για .NET είναι συμβατό τόσο με 
 ### Ε5: Πού μπορώ να βρω υποστήριξη κοινότητας για το Aspose.PSD για .NET;
 
  A5: Επισκεφθείτε το[Φόρουμ Aspose.PSD](https://forum.aspose.com/c/psd/34) για κοινοτική υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

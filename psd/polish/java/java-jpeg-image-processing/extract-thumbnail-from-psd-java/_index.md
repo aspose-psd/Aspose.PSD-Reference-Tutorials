@@ -51,10 +51,6 @@ url: /pl/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie miniatury z PSD w Javie
 
 ## Wprowadzenie
@@ -85,7 +81,6 @@ Załaduj plik PSD przy użyciu `PsdImage`, zlokalizuj `ThumbnailResource` i zapi
 ## Importowanie pakietów
 `Image` jest klasą bazową do ładowania obrazów. `PsdImage` reprezentuje dokument PSD. `ThumbnailResource` i `Thumbnail4Resource` reprezentują zasoby miniatur. `JpegOptions` określa opcje zapisu JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +88,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Krok 1: załaduj plik PSD
 Najpierw utwórz instancję `PsdImage`, wskazującą na Twój plik PSD. Konstruktor odczytuje tylko nagłówek i niezbędne zasoby, co minimalizuje zużycie pamięci.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Zastąp `"Your_Document_Directory/"` ścieżką do katalogu, w którym znajduje się Twój plik PSD, oraz `"your_file.psd"` nazwą tego pliku.
@@ -110,7 +102,6 @@ Zastąp `"Your_Document_Directory/"` ścieżką do katalogu, w którym znajduje 
 ## Krok 2: iteruj zasoby obrazu
 Aspose.PSD przechowuje miniatury jako obiekty `ThumbnailResource` w kolekcji zasobów obrazu. Przejdź pętlą po kolekcji, sprawdź typ zasobu i przechwyć pierwszą napotkaną miniaturę.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +123,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Krok 3: zapisz wyodrębnioną miniaturę
@@ -165,20 +155,12 @@ A: Yes, Aspose.PSD can be used in both personal and commercial projects under it
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-03  
+**Testowano z:** Aspose.PSD for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [How to Convert PSD to Raster Image Formats with Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [Save PSD as JPEG and Support RGB Color with Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Resize Image with Aspose.PSD for Java – Draw Shapes & Basic Image Operations](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

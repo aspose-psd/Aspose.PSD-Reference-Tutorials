@@ -64,10 +64,6 @@ url: /hu/java/java-ai-to-image-format-conversion/convert-ai-to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI konvertálása PDF-be Java-ban
 
 ## Bevezetés
@@ -174,8 +170,6 @@ A: A PDF egy renderelt képet tartalmaz; a szövegkinyeréshez OCR szükséges, 
 **Q: Hogyan kezeljem a jelszóval védett AI fájlokat?**  
 A: Az Aspose.PSD jelenleg nem nyit meg titkosított AI fájlokat; előtte dekódolja őket.
 
-## Gyakran ismételt kérdések
-
 **Q: Szükség van licencre kereskedelmi projektekhez?**  
 A: Igen, egy fizetett Aspose.PSD licenc szükséges a termelési használathoz; ingyenes próba elérhető értékeléshez.
 
@@ -196,20 +190,12 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **ai to p
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.PSD for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-22  
+**Tesztelve:** Aspose.PSD for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Java képkonvertálás – AI fájlok konvertálása több formátumba](/psd/java/java-ai-to-image-format-conversion/)
 - [Illustrator konvertálása PNG-re Java-ban – Aspose.PSD útmutató](/psd/java/java-ai-to-image-format-conversion/convert-ai-to-png/)
 - [PSD mentése PDF-ként Java-ban – PSB konvertálása PDF-re az Aspose.PSD használatával](/psd/java/java-psb-to-image-format-conversion/convert-psb-to-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

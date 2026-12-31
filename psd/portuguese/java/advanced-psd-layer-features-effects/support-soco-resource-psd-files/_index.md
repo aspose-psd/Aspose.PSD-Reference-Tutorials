@@ -76,10 +76,6 @@ url: /pt/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar recurso soco java e mudar cor sólida
 
 ## Introdução
@@ -253,11 +249,3 @@ A: O bloco `finally` com `im.dispose()` garante que todos os recursos nativos se
 - [Adicionar recurso IOPA a arquivos PSD usando Aspose PSD para Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [Suportar recurso Clbl em arquivos PSD usando Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [Suportar recurso Infx em arquivos PSD com Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

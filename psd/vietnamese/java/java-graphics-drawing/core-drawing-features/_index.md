@@ -49,10 +49,6 @@ url: /vi/java/java-graphics-drawing/core-drawing-features/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi PSD sang BMP và vẽ bằng Java
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ A: Khám phá [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) để nhận
 - [Cách tạo hiệu ứng gradient dạng tròn trong Aspose.PSD cho Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Vẽ và lưu một hình chữ nhật trong PSD bằng Aspose.PSD cho Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Cách chuyển đổi PSD sang các định dạng ảnh raster với Aspose.PSD cho Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

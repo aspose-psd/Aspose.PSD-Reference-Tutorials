@@ -87,10 +87,6 @@ url: /zh/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Resize Type Enumeration 在 Java 中调整图像大小
 
 ## 介绍
@@ -198,16 +194,17 @@ A4: 是的，您可以获取 **免费试用版** [free trial version](https://re
 
 A5: 要获取临时许可证，请访问 **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/)。
 
-## 常见问题
+### Q6: 如何在不调整大小的情况下以编程方式将 PSD 文件转换为 JPEG？
 
-**Q: 如何在不调整大小的情况下以编程方式将 PSD 文件转换为 JPEG？**  
-A: 使用 `Image.load` 加载 PSD，然后调用 `image.save("output.jpg", new JpegOptions());`。
+A6: 使用 `Image.load` 加载 PSD，然后调用 `image.save("output.jpg", new JpegOptions());`。
 
-**Q: 在调整大小时是否可以保持原始 DPI？**  
-A: 可以，在保存之前可以在 `Image` 对象上设置 `Resolution` 属性。
+### Q7: 在调整大小时是否可以保持原始 DPI？
 
-**Q: 我可以链式调用多次 resize 吗？**  
-A: 虽然可以多次调用 `resize`，但更高效的做法是先计算最终尺寸并一次性完成缩放。
+A7: 可以，在保存之前可以在 `Image` 对象上设置 `Resolution` 属性。
+
+### Q8: 我可以链式调用多次 resize 吗？
+
+A8: 虽然可以多次调用 `resize`，但更高效的做法是先计算最终尺寸并一次性完成缩放。
 
 ---
 
@@ -220,10 +217,3 @@ A: 虽然可以多次调用 `resize`，但更高效的做法是先计算最终�
 - [使用 Aspose.PSD 的简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [在 Aspose.PSD for Java 中使用双三次重采样实现高质量图像缩放](/psd/java/advanced-image-manipulation/implement-bicubic-resampler/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为 PNG 并按比例缩放](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

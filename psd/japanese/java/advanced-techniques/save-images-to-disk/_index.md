@@ -54,10 +54,6 @@ url: /ja/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した PSD の PNG への保存
 
 ## はじめに
@@ -183,10 +179,3 @@ Aspose.PSD for Java を使用した PSD の PNG への保存は、シンプル�
 - [Aspose.PSD for Java を使用した PSD のラスタ画像形式への変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD for Java を使用した画像のストリームへの保存](/psd/java/advanced-techniques/save-images-to-stream/)
 - [Aspose.PSD for Java で PSD を PNG として保存し、レンダリングドロップシャドウを適用](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

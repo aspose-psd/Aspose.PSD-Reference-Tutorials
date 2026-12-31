@@ -70,10 +70,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PSD إلى TIFF – صورة رمادية Java – دروس شاملة وأمثلة مع Aspose.PSD
 
 ## مقدمة  
@@ -247,10 +243,3 @@ Aspose.PSD for Java هي مكتبة Java صافية تتيح لك **convert PSD 
 - [تحويل الصورة إلى رمادي باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/grayscale-image/)
 - [كيفية تحويل PSD إلى صيغ صور نقطية باستخدام Aspose.PSD for Java](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [تحويل طبقات PSD إلى PNG باستخدام Aspose.PSD for Java – تعديل الصورة والتحويل](/psd/java/psd-image-modification-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

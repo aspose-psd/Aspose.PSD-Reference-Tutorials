@@ -89,10 +89,6 @@ url: /es/java/advanced-image-effects/add-gradient-effects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear efectos de degradado radial en Java con Aspose.PSD
 
 ## Introducción
@@ -248,8 +244,6 @@ A: Sí, puedes obtener una prueba gratuita [here](https://releases.aspose.com/).
 **Q: ¿Dónde puedo comprar una licencia para Aspose.PSD for Java?**  
 A: Visita la [purchase page](https://purchase.aspose.com/buy) para obtener información sobre licencias.
 
-## Preguntas frecuentes adicionales
-
 **Q: ¿Puedo cambiar la dirección del degradado programáticamente?**  
 A: Sí. Usa el método `GradientOverlayEffect.setAngle(float angle)` para establecer el ángulo del degradado en grados. Para degradados radiales el ángulo se ignora, pero el método debe llamarse igualmente.
 
@@ -314,9 +308,3 @@ Aspose.PSD soporta **50+** formatos de entrada y salida —incluyendo PSD, PSB, 
 - [Crear relleno de degradado PSD con Java usando Aspose.PSD – Añadir capa de relleno de degradado](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Superposición de patrón PSD: Añadir efectos con Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Aplicar una superposición de color y establecer opacidad en Java con Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/image-processing/color-conversion-default-icc-profiles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion des couleurs à l'aide des profils par défaut et ICC dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -107,9 +103,3 @@ A3 : Absolument, Aspose.PSD fournit des outils efficaces pour le traitement par 
 ### Q5 : Où puis-je trouver le support communautaire pour Aspose.PSD pour .NET ?
 
  A5 : Visitez le[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour le soutien de la communauté.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

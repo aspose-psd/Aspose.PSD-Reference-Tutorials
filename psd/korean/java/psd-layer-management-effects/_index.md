@@ -9,10 +9,6 @@ url: /ko/java/psd-layer-management-effects/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD 레이어 관리 및 효과
 
 ## 소개
@@ -132,10 +128,3 @@ A: 평가용으로는 체험 라이선스로 가능하지만, 프로덕션 배�
 **마지막 업데이트:** 2026-03-31  
 **테스트 환경:** Aspose.PSD for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

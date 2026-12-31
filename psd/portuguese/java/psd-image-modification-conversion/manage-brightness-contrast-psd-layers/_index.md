@@ -10,10 +10,6 @@ url: /pt/java/psd-image-modification-conversion/manage-brightness-contrast-psd-l
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar Brilho PSD Java – Gerenciar Brilho e Contraste
 
 ## Introdução
@@ -161,10 +157,3 @@ A: Você pode obter suporte para Aspose.PSD no [fórum de suporte](https://forum
 **Última atualização:** 2026-03-28  
 **Testado com:** Aspose.PSD for Java 24.12 (mais recente no momento da escrita)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

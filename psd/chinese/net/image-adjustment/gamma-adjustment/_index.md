@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/image-adjustment/gamma-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中实现 Gamma 调整
 
 ## 介绍
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### Q5：我需要临时驾照吗？
 
  A5: 如果需要，您可以获得临时驾照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

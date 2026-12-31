@@ -63,10 +63,6 @@ url: /ko/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 이미지 처리에서 Aspose.PSD를 사용한 감마 조정 방법
 
 ## 소개
@@ -155,18 +151,11 @@ A: 중간 정도의 감마(약 2.0)로 시작하고 결과를 미리 확인한 �
 **테스트 환경:** Aspose.PSD 24.11 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 이미지 처리 튜토리얼 - Aspose.PSD for Java로 이미지 밝기 조정](/psd/java/advanced-techniques/adjust-brightness/)
 - [Aspose.PSD for Java로 PSD를 TIFF로 변환하고 대비 조정하는 방법](/psd/java/advanced-techniques/adjust-contrast/)
 - [Java에서 PSD를 이미지로 변환 – Aspose.PSD로 조정 레이어 적용](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

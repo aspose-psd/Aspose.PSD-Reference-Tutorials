@@ -50,10 +50,6 @@ url: /vi/java/advanced-techniques/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh Đen trắng Java – Kỹ thuật nâng cao
 
 ## Giới thiệu
@@ -170,18 +166,12 @@ A: Truy cập trang tải xuống chính thức của Aspose hoặc sử dụng 
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-01  
+**Kiểm tra với:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Hướng dẫn xử lý ảnh Java - Điều chỉnh độ sáng của ảnh với Aspose.PSD cho Java](/psd/java/advanced-techniques/adjust-brightness/)
 - [Cách chuyển đổi PSD sang TIFF và Điều chỉnh Độ tương phản với Aspose.PSD cho Java](/psd/java/advanced-techniques/adjust-contrast/)
 - [Cách Điều chỉnh Gamma trong Xử lý ảnh Java với Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

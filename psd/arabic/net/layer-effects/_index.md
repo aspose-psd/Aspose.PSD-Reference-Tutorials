@@ -7,10 +7,6 @@ weight: 29
 url: /ar/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأثيرات الطبقة
 
 ## مقدمة
@@ -23,7 +19,7 @@ url: /ar/net/layer-effects/
 
 ## [إضافة طبقة السكتة الدماغية مع اللون الصلب](./adding-stroke-layer-solid-color/)
 
-تعمق أكثر في معالجة صور .NET بينما تتعلم كيفية إضافة طبقات حدود ذات ألوان صلبة باستخدام Aspose.PSD](./aspose-psd/). ارفع مستوى تصميمك باستخدام هذا الدليل المفصّل خطوة بخطوة، مما يؤدي إلى إثراء مجموعة مهاراتك مع كل تمريرة. أطلق العنان للإمكانيات الإبداعية في متناول يدك.
+تعمق أكثر في معالجة صور .NET بينما تتعلم كيفية إضافة طبقات حدود ذات ألوان صلبة باستخدام Aspose.PSD. ارفع مستوى تصميمك باستخدام هذا الدليل المفصّل خطوة بخطوة، مما يؤدي إلى إثراء مجموعة مهاراتك مع كل تمريرة. أطلق العنان للإمكانيات الإبداعية في متناول يدك.
 
 ## [إضافة طبقة السكتة الدماغية مع التدرج](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ url: /ar/net/layer-effects/
 تعرف على كيفية ضبط عتامة تأثير الظل في Aspose.PSD لـ .NET باستخدام هذا البرنامج التعليمي الشامل.
 ### [العمل مع أوضاع المزج في Aspose.PSD لـ .NET](./working-with-blend-modes/)
 اكتشف قوة أوضاع المزج في Aspose.PSD لـ .NET. يرشدك هذا البرنامج التعليمي خلال تطبيق أوضاع المزج المختلفة مع أمثلة خطوة بخطوة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ja/java/java-jpeg-image-processing/add-thumbnail-to-exif-segment-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF セグメントに Java 画像メタデータサムネイルを追加する
 
 ## はじめに
@@ -147,11 +143,3 @@ A: サポートは [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) で受�
 - [Aspose.PSD for Java を使用した PSD ファイルでの XMP メタデータ作成](/psd/java/image-editing/create-xmp-metadata/)
 - [Aspose.PSD for Java で画像をリサイズ – シェイプ描画と基本的な画像操作](/psd/java/basic-image-operations/)
 - [Aspose.PSD for Java を使用して PSD をラスタ画像フォーマットに変換する方法](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /fr/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire une vignette d'un PSD en Java
 
 ## Introduction
@@ -85,7 +81,6 @@ Chargez le fichier PSD avec `PsdImage`, localisez le `ThumbnailResource` et enre
 ## Importer les packages
 `Image` est la classe de base pour charger des images. `PsdImage` représente un document PSD. `ThumbnailResource` et `Thumbnail4Resource` représentent les ressources de vignette. `JpegOptions` spécifie les options d'enregistrement JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -93,16 +88,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Étape 1 : charger le fichier PSD
 Tout d'abord, créez une instance `PsdImage` pointant vers votre fichier PSD. Le constructeur ne lit que l'en-tête et les ressources requises, maintenant ainsi une utilisation minimale de la mémoire.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Remplacez `"Your_Document_Directory/"` par le chemin du répertoire où se trouve votre fichier PSD, et `"your_file.psd"` par le nom de votre fichier PSD.
@@ -110,7 +102,6 @@ Remplacez `"Your_Document_Directory/"` par le chemin du répertoire où se trouv
 ## Étape 2 : parcourir les ressources de l'image
 Aspose.PSD stocke les vignettes sous forme d'objets `ThumbnailResource` dans la collection de ressources de l'image. Parcourez la collection, vérifiez le type de ressource et capturez la première vignette rencontrée.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -132,7 +123,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Étape 3 : enregistrer la vignette extraite
@@ -174,10 +164,3 @@ R : Oui, Aspose.PSD peut être utilisé dans des projets personnels et commercia
 - [Comment convertir un PSD en formats d'image raster avec Aspose.PSD pour Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Enregistrer un PSD en JPEG et prendre en charge la couleur RVB avec Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Redimensionner une image avec Aspose.PSD pour Java – Dessiner des formes et opérations d'image de base](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

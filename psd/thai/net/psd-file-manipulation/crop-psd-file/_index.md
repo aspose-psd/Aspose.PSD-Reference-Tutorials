@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/psd-file-manipulation/crop-psd-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การครอบตัดไฟล์ PSD ด้วย Aspose.PSD สำหรับ .NET
 
 ## การแนะนำ
@@ -78,9 +74,3 @@ image.Save(exportPathPng, new PngOptions() { ColorType = PngColorType.TruecolorW
 ### คำถามที่ 5: ฉันจำเป็นต้องมีใบอนุญาตชั่วคราวเพื่อการทดสอบหรือไม่
 
  A5: ได้ หากคุณต้องการใบอนุญาตชั่วคราว คุณสามารถขอรับได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

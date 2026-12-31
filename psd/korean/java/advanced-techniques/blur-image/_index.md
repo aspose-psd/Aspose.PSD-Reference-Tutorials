@@ -70,10 +70,6 @@ url: /ko/java/advanced-techniques/blur-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD를 사용한 Java 이미지 흐림 – 흐림 효과 추가
 
 ## 소개
@@ -207,11 +203,3 @@ Aspose.PSD for Java는 **Java 이미지 흐림** 작업을 손쉽게 만들어 �
 - [PSD를 GIF로 변환 - Aspose.PSD for Java를 사용한 컬러 이미지에 대한 Gaussian 및 Wiener 필터 적용](/psd/java/image-processing/apply-gaussian-wiener-filters-color-image/)
 - [단계별 필터 - Aspose.PSD for Java를 사용한 모션 Wiener 필터 적용](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [Aspose.PSD for Java에서 그라디언트 효과 적용 방법](/psd/java/advanced-image-effects/add-gradient-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

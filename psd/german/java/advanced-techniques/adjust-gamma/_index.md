@@ -65,10 +65,6 @@ url: /de/java/advanced-techniques/adjust-gamma/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Gamma in der Java-Bildverarbeitung mit Aspose.PSD anpasst
 
 ## Einführung
@@ -157,18 +153,11 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **how to adjust gamma** in einem 
 **Getestet mit:** Aspose.PSD 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Java-Bildverarbeitungs‑Tutorial – Helligkeit eines Bildes mit Aspose.PSD für Java anpassen](/psd/java/advanced-techniques/adjust-brightness/)
 - [Wie man PSD zu TIFF konvertiert und den Kontrast mit Aspose.PSD für Java anpasst](/psd/java/advanced-techniques/adjust-contrast/)
 - [PSD in Java zu Bild konvertieren – Anpassungsebenen mit Aspose.PSD anwenden](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.psd.Image;

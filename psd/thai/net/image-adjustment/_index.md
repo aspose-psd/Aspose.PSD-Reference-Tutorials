@@ -7,10 +7,6 @@ weight: 24
 url: /th/net/image-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับภาพ
 
 ## การแนะนำ
@@ -48,9 +44,3 @@ url: /th/net/image-adjustment/
 เรียนรู้วิธีเบลอภาพอย่างง่ายดายด้วย Aspose.PSD สำหรับ .NET คำแนะนำทีละขั้นตอนสำหรับการปรับแต่งภาพที่ราบรื่นในโปรเจ็กต์ C# ของคุณ
 ### [การใช้การปรับสมดุลสีใน Aspose.PSD สำหรับ .NET](./color-balance-adjustment/)
 ปรับปรุงสีของภาพ PSD ได้อย่างง่ายดายด้วย Aspose.PSD สำหรับคุณสมบัติการปรับสมดุลสีของ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อผลลัพธ์ที่น่าทึ่ง
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

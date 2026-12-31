@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/image-manipulation/combine-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinování obrázků v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -113,9 +109,3 @@ Odpověď 2: Ano, Aspose.PSD lze použít pro osobní i komerční účely. Zkon
 ### Q5: Mohu získat dočasnou licenci pro Aspose.PSD?
 
 A5: Ano, můžete získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

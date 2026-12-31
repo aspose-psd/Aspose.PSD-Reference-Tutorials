@@ -7,10 +7,6 @@ weight: 26
 url: /fr/net/image-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation d'images
 
 ## Introduction
@@ -120,9 +116,3 @@ Explorez la puissance de Outer Glow Effect dans Aspose.PSD pour .NET. Améliorez
 Maîtrisez l'art du rendu de l'effet de superposition de dégradé dans Aspose.PSD pour .NET. Élevez vos compétences en conception graphique avec ce didacticiel étape par étape.
 ### [Prise en charge de l'effet de superposition de dégradé dans Aspose.PSD pour .NET](./supporting-gradient-overlay-effect/)
 Améliorez les graphiques dans .NET avec Aspose.PSD. Ce didacticiel vous guide dans la prise en charge des effets de superposition de dégradé.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/java/psd-image-modification-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDレイヤーをPNGに変換 – 画像の修正と変換
 
 ## Introduction
@@ -145,13 +141,6 @@ A: Refer to the Set Fill Opacity for PSD Layers tutorial; you can adjust opacity
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.PSD for Java 24.11  
+**作者:** Aspose  

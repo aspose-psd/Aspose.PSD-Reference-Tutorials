@@ -68,10 +68,6 @@ url: /th/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงชั้น PSD และเพิ่มการสนับสนุนชั้นสำหรับไฟล์ PSD ด้วย Aspose.PSD Java
 
 ## บทนำ
@@ -210,8 +206,3 @@ A: วนลูปผ่าน `image.getLayers()`, สร้าง `Bitmap` ใ
 - [ส่งออก PSD เป็น PNG และเพิ่มเลเยอร์ปกติใหม่โดยใช้ Aspose.PSD for Java](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [ส่งออก PSD เป็น PNG พร้อมการสนับสนุน Layer Mask ใน Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [แปลง PSD เป็น Image ใน Java – ใช้ Adjustment Layers กับ Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

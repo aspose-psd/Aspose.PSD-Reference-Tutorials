@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/layer-effects/working-with-blend-modes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET'te Karışım Modlarıyla Çalışmak
 
 ## giriiş
@@ -108,9 +104,3 @@ Cevap4: Kesinlikle! Karışım modları, gelişmiş görüntü işleme için di�
 ### S5: Aspose.PSD desteği için bir topluluk forumu var mı?
 
  C5: Evet, destek bulabilir ve diğer kullanıcılarla bağlantı kurabilirsiniz.[Aspose.PSD forumu](https://forum.aspose.com/c/psd/34).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

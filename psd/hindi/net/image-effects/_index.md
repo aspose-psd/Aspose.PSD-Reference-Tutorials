@@ -7,12 +7,7 @@ weight: 25
 url: /hi/net/image-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि प्रभाव
-
 
 ## परिचय
 
@@ -32,7 +27,6 @@ Aspose.PSD for .NET के साथ एक जादुई यात्रा �
 
 चाहे आप अपने कौशल को बढ़ाने के इच्छुक डेवलपर हों या अपने विज़ुअल में अतिरिक्त आकर्षण जोड़ने के इच्छुक डिज़ाइनर हों, हमारे Aspose.PSD for .NET ट्यूटोरियल] इमेज इफ़ेक्ट में महारत हासिल करने के लिए आपके प्रवेश द्वार हैं। गतिशील इमेज प्रोसेसिंग की शक्ति के साथ अपने प्रोजेक्ट में गोता लगाएँ, अन्वेषण करें और उन्हें रूपांतरित करें।
 
-
 ## छवि प्रभाव ट्यूटोरियल
 ### [.NET के लिए Aspose.PSD में रनटाइम पर प्रभाव जोड़ना](./add-effect-runtime/)
 .NET के लिए Aspose.PSD का उपयोग करके गतिशील छवि संवर्द्धन का अन्वेषण करें। आसानी से रनटाइम पर प्रभाव जोड़ें।
@@ -40,9 +34,3 @@ Aspose.PSD for .NET के साथ एक जादुई यात्रा �
 ओवरलेइंग कलर इफ़ेक्ट पर हमारे ट्यूटोरियल के साथ .NET के लिए Aspose.PSD के जादू का अन्वेषण करें। अपने इमेज प्रोसेसिंग गेम को सहजता से बढ़ाएँ।
 ### [.NET के लिए Aspose.PSD में ड्रॉप शैडो प्रभाव का प्रतिपादन](./render-drop-shadow/)
 इस ट्यूटोरियल में .NET के लिए Aspose.PSD की शक्ति का अन्वेषण करें, और आकर्षक ड्रॉप शैडो प्रभाव प्रदान करने की कला में निपुणता प्राप्त करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

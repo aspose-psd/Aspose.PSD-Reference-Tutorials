@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-image-manipulation/force-font-cache/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PSD for Java 保存 PSD 並強制字型快取
 
 ## 介紹
@@ -187,9 +183,9 @@ A: 前往 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) �
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-10-29  
+**測試環境：** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ```java
 String dataDir = "Your Document Directory";
@@ -214,11 +210,3 @@ image1.save(dataDir + "HasFont.psd");
 - [使用 Aspose.PSD for Java 取代 PSD 檔案中缺失的字型](/psd/java/advanced-techniques/settings-replacing-missing-fonts/)
 - [如何在 Java 中使用 Aspose 將 PSD 儲存為 PNG 並取代缺失的字型](/psd/java/advanced-image-manipulation/replace-fonts/)
 - [使用 Aspose.PSD for Java 建立 PSD 圖像 – 控制快取重新分配](/psd/java/modifying-converting-psd-images/control-cache-reallocation-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

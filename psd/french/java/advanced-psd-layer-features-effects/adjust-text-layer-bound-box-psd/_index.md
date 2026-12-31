@@ -57,10 +57,6 @@ url: /fr/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier un PSD : ajuster la boîte englobante du calque texte en Java
 
 ## Introduction
@@ -212,10 +208,3 @@ R : Oui ! Téléchargez une version d’essai gratuite depuis le [site Web d
 - [Comment modifier les calques texte PSD avec Aspose.PSD pour Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Ajouter un calque texte à l’exécution dans les fichiers PSD avec Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Rendu d’un calque texte pivoté dans les fichiers PSD avec Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /id/java/java-jpeg-image-processing/extract-thumbnail-from-psd-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak thumbnail dari PSD di Java
 
 ## Pendahuluan
@@ -84,7 +80,6 @@ Muat file PSD dengan `PsdImage`, temukan `ThumbnailResource`, dan simpan data ga
 ## Impor paket
 `Image` adalah kelas dasar untuk memuat gambar. `PsdImage` mewakili dokumen PSD. `ThumbnailResource` dan `Thumbnail4Resource` mewakili sumber daya thumbnail. `JpegOptions` menentukan opsi penyimpanan JPEG.
 
-```text
 ```java
 import com.aspose.psd.Image;
 import com.aspose.psd.fileformats.psd.PsdImage;
@@ -92,16 +87,13 @@ import com.aspose.psd.fileformats.psd.resources.Thumbnail4Resource;
 import com.aspose.psd.fileformats.psd.resources.ThumbnailResource;
 import com.aspose.psd.imageoptions.JpegOptions;
 ```
-```
 
 ## Langkah 1: muat file PSD
 Pertama, buat instance `PsdImage` yang menunjuk ke file PSD Anda. Konstruktor hanya membaca header dan sumber daya yang diperlukan, sehingga penggunaan memori tetap minimal.
 
-```text
 ```java
 String dataDir = "Your_Document_Directory/";
 PsdImage image = (PsdImage)Image.load(dataDir + "your_file.psd");
-```
 ```
 
 Ganti `"Your_Document_Directory/"` dengan path direktori tempat file PSD Anda berada, dan `"your_file.psd"` dengan nama file PSD Anda.
@@ -109,7 +101,6 @@ Ganti `"Your_Document_Directory/"` dengan path direktori tempat file PSD Anda be
 ## Langkah 2: iterasi sumber daya gambar
 Aspose.PSD menyimpan thumbnail sebagai objek `ThumbnailResource` di dalam koleksi sumber daya gambar. Lakukan loop melalui koleksi, periksa tipe sumber daya, dan ambil thumbnail pertama yang Anda temui.
 
-```text
 ```java
 for (int i = 0; i < image.getImageResources().length; i++) {
     if (image.getImageResources()[i] instanceof ThumbnailResource) {
@@ -131,7 +122,6 @@ for (int i = 0; i < image.getImageResources().length; i++) {
         break; // Exit the loop once thumbnail is found and processed
     }
 }
-```
 ```
 
 ## Langkah 3: simpan thumbnail yang diekstrak
@@ -173,10 +163,3 @@ A: Ya, Aspose.PSD dapat digunakan dalam proyek pribadi maupun komersial sesuai d
 - [Cara Mengonversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Simpan PSD sebagai JPEG dan Dukung Warna RGB dengan Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/)
 - [Ubah Ukuran Gambar dengan Aspose.PSD untuk Java – Menggambar Bentuk & Operasi Gambar Dasar](/psd/java/basic-image-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

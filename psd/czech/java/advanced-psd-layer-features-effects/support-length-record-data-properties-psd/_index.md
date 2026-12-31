@@ -76,10 +76,6 @@ url: /cs/java/advanced-psd-layer-features-effects/support-length-record-data-pro
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit vektorové tvary PSD pomocí Aspose.PSD pro Java
 
 ## Úvod
@@ -218,11 +214,3 @@ A: Třídy `LengthRecord` a `PathOperations` jsou k dispozici od Aspose.PSD 20
 - [Převést PSD na PNG a vytvořit vektorovou masku Java – Vmsk Resource v souborech PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Převést PSD na PNG s podporou masky vrstvy pomocí Aspose.PSD pro Java](/psd/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/)
 - [Přidat podporu vrstev do souborů PSD](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

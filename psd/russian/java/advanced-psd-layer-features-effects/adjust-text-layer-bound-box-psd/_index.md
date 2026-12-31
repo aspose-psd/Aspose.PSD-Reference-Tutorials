@@ -56,10 +56,6 @@ url: /ru/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-ps
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать PSD: регулировка ограничивающего прямоугольника текстового слоя в Java
 
 ## Введение
@@ -217,11 +213,3 @@ A: Да! Скачайте бесплатную пробную версию с [A
 - [Как редактировать текстовые слои PSD с помощью Aspose.PSD для Java](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [Добавление текстового слоя во время выполнения в PSD файлах с использованием Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [Отрисовка повернутого текстового слоя в PSD файлах с помощью Java](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

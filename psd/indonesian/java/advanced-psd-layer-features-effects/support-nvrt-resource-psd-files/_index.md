@@ -52,10 +52,6 @@ url: /id/java/advanced-psd-layer-features-effects/support-nvrt-resource-psd-file
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat PSD dan mengekstrak sumber daya Nvrt dari lapisan penyesuaian invert menggunakan Java
 
 Ketika Anda perlu **cara memuat PSD** secara programatis dan bekerja dengan **lapisan penyesuaian invert**, ekosistem Java—khususnya perpustakaan Aspose.PSD—memberikan kontrol penuh. Baik Anda membangun editor grafis, mengotomatisasi alur kerja desain, atau mengekstrak aset dari dokumen Photoshop, menguasai penanganan PSD sangat penting untuk alur kerja pemrosesan gambar modern.
@@ -199,11 +195,3 @@ A: Anda dapat mengajukan pertanyaan dan mendapatkan dukungan di forum Aspose: [A
 - [Perpustakaan Pemrosesan Gambar Java: Lapisan Invert menggunakan Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Tambahkan Lapisan Penyesuaian Level ke File PSD dengan Aspose.PSD untuk Java](/psd/java/modifying-converting-psd-images/add-level-adjustment-layer-psd/)
 - [Baca Lapisan PSD dengan Aspose.PSD untuk Java – Gunakan Pemuat Data Mentah Kustom](/psd/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

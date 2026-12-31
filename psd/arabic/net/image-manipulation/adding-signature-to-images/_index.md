@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة التوقيع إلى الصور باستخدام Aspose.PSD لـ .NET
 
 ## مقدمة
@@ -109,9 +105,3 @@ canvas.Save(dataDir + "AddSignatureToImage_out.png", new PngOptions());
 ### س5: هل يمكنني تجربة Aspose.PSD قبل الشراء؟
 
  ج5: بالتأكيد، تتوفر نسخة تجريبية مجانية[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

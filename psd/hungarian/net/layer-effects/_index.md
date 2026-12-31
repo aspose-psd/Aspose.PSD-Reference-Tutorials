@@ -7,10 +7,6 @@ weight: 29
 url: /hu/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rétegeffektusok
 
 ## Bevezetés
@@ -23,7 +19,7 @@ Adjon professzionális hatást képeinek az ütéshatások elsajátításával a
 
 ## [Körvonalas réteg hozzáadása egyszínű színnel](./adding-stroke-layer-solid-color/)
 
-Merüljön el mélyebben a .NET-képkezelésben, miközben megtanulja, hogy az Aspose.PSD](./aspose-psd/) segítségével egyszínű körvonalrétegeket adjon hozzá. Emelje fel a tervezési játékot ezzel a lépésről-lépésre szóló útmutatóval, és minden mozdulattal gazdagítja képességeit. Engedd szabadjára a keze ügyében rejlő kreatív lehetőségeket.
+Merüljön el mélyebben a .NET-képkezelésben, miközben megtanulja, hogy az Aspose.PSD segítségével egyszínű körvonalrétegeket adjon hozzá. Emelje fel a tervezési játékot ezzel a lépésről-lépésre szóló útmutatóval, és minden mozdulattal gazdagítja képességeit. Engedd szabadjára a keze ügyében rejlő kreatív lehetőségeket.
 
 ## [Körvonalas réteg hozzáadása színátmenettel](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Javítsa képeit az Aspose.PSD for .NET segítségével! Ismerje meg az árnyék
 Ezzel az átfogó oktatóanyaggal megtudhatja, hogyan állíthatja be az árnyékhatások átlátszatlanságát az Aspose.PSD for .NET-ben.
 ### [Keverési módok használata az Aspose.PSD for .NET-ben](./working-with-blend-modes/)
 Fedezze fel a keverési módok erejét az Aspose.PSD for .NET-ben. Ez az oktatóanyag lépésről lépésre bemutatja a különféle keverési módok alkalmazását.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

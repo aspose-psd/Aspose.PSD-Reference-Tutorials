@@ -35,10 +35,6 @@ url: /th/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพ PSD ด้วย Java โดยกำหนดเส้นทางด้วย Aspose.PSD
 
 ## บทนำ
@@ -143,7 +139,6 @@ image.save();
 
 ## ฉันจะตั้งค่า property Source สำหรับไฟล์ชั่วคราวหรือถาวรได้อย่างไร?
 property `Source` บอก Aspose.PSD ว่าไฟล์ผลลัพธ์เป็นพื้นที่ทำงานชั่วคราวหรือผลิตภัณฑ์สุดท้าย โดยการส่งค่า `false` ให้กับแฟล็ก `isTemporary` คุณจะทำให้ไฟล์ถูกเขียนอย่างถาวรไปยังตำแหน่งที่ระบุ ทำให้พร้อมใช้งานทันทีสำหรับกระบวนการอื่น.
-CODE_BLOCK_PLACEHOLDER_7_END
 
 ## ขั้นตอนที่ 4: ตั้งค่า Source Property
 กำหนด property source สำหรับอินสแตนซ์ PsdOptions ระบุไฟล์ผลลัพธ์และว่ามันเป็นไฟล์ชั่วคราวหรือไม่.
@@ -151,11 +146,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 ```java
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
-CODE_BLOCK_PLACEHOLDER_8_END
 
 ## ฉันจะสร้างภาพ PSD ด้วยขนาดที่กำหนดได้อย่างไร?
 `Image.create` สร้างผืนภาพเปล่าใหม่โดยใช้ขนาดที่คุณระบุ พร้อมใช้ตัวเลือกที่กำหนดใน `PsdOptions` เมธอดนี้คืนค่าอ็อบเจกต์ `Image` ที่คุณสามารถปรับแต่งต่อ, เพิ่มเลเยอร์, หรือบันทึกลงดิสก์โดยตรงเมื่อผืนภาพพร้อม.
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## ขั้นตอนที่ 5: สร้างภาพ
 สร้างอินสแตนซ์ของ Image และเรียกเมธอด Create โดยส่งอ็อบเจกต์ PsdOptions และขนาดภาพ.
@@ -163,11 +156,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 ```java
 Image image = Image.create(psdOptions, 500, 500);
 ```
-CODE_BLOCK_PLACEHOLDER_10_END
 
 ## ฉันจะบันทึกไฟล์ PSD ที่สร้างขึ้นลงดิสก์ได้อย่างไร?
 การเรียกเมธอด `save` บนอินสแตนซ์ `Image` จะเขียนข้อมูลภาพไปยังเส้นทางที่กำหนดไว้ก่อนหน้านี้ เมธอดนี้เคารพการตั้งค่าการบีบอัดและรับประกันว่าไฟล์จะถูกปิดอย่างถูกต้อง ทำให้พร้อมใช้งานหรือแจกจ่ายทันที.
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## ขั้นตอนที่ 6: บันทึกภาพ
 บันทึกภาพที่สร้างขึ้น.
@@ -208,15 +199,8 @@ A: คุณสามารถรับใบอนุญาตชั่วค�
 **ทดสอบด้วย:** Aspose.PSD 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างภาพโดยใช้ Stream ใน Aspose.PSD สำหรับ Java](/psd/java/image-editing/create-image-using-stream/)
 - [การปรับขนาดอย่างง่ายด้วย Aspose.PSD – ไลบรารีการจัดการภาพ Java](/psd/java/basic-image-operations/simple-resizing/)
 - [ตรวจสอบความโปร่งใสของภาพ Java ด้วย Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /hi/java/psd-layer-management-effects/support-interrupt-monitor-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD फ़ाइलों में इंटरप्ट मॉनिटर के लिए समर्थन - जावा
 
 ## परिचय
@@ -133,9 +129,3 @@ if (outputFile.exists()) {
 ### क्या इंटरप्ट मॉनिटर के उपयोग से प्रदर्शन पर कोई प्रभाव पड़ता है?
 
  इंटरप्ट मॉनिटर का उपयोग करने का प्रदर्शन ओवरहेड आम तौर पर न्यूनतम होता है। हालाँकि, इंटरप्ट चेक की आवृत्ति`SaveImageWorker` प्रदर्शन पर असर पड़ सकता है। जवाबदेही और दक्षता के बीच संतुलन बनाना ज़रूरी है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,11 +9,6 @@ url: /ja/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSDサムネイル作成 Java – PSDからサムネイルを生成
 
 ## はじめに
@@ -179,29 +174,20 @@ Aspose.PSD は、Java 開発者が Photoshop ファイルをプログラムか�
 ### Aspose.PSD の詳細情報はどこで得られる？
 より詳しい情報やチュートリアルは [Aspose.PSD documentation](https://reference.aspose.com/psd/java/) をご覧ください。
 
-## Frequently Asked Questions
+### パスワード保護された PSD からサムネイルを抽出するには？
+パスワードを受け取るオーバーロード版 `Image.load` を使用して PSD をロードします。
 
-**Q: パスワード保護された PSD からサムネイルを抽出するには？**  
-A: パスワードを受け取るオーバーロード版 `Image.load` を使用して PSD をロードします。
+### BMP ではなく PNG でサムネイルを生成できる？
+もちろんです。`save` メソッドの拡張子を PNG に変更すれば、Aspose.PSD が自動的に変換します。
 
-**Q: BMP ではなく PNG でサムネイルを生成できる？**  
-A: もちろんです。`save` メソッドの拡張子を PNG に変更すれば、Aspose.PSD が自動的に変換します。
+### 複数の PSD ファイルを一括処理する方法は？
+ディレクトリ内の PSD ファイルを走査するループで、同じ抽出ロジックを繰り返し呼び出します。
 
-**Q: 複数の PSD ファイルを一括処理する方法は？**  
-A: ディレクトリ内の PSD ファイルを走査するループで、同じ抽出ロジックを繰り返し呼び出します。
+### 必要な Java バージョンは？
+Aspose.PSD は Java 8 以降をサポートしています。最新の JDK を使用すると、パフォーマンスとセキュリティが向上します。
 
-**Q: 必要な Java バージョンは？**  
-A: Aspose.PSD は Java 8 以降をサポートしています。最新の JDK を使用すると、パフォーマンスとセキュリティが向上します。
-
-**Q: 大容量 PSD ファイルでも効率的に処理できるか？**  
-A: はい、Aspose.PSD は遅延ロードと最適化されたメモリ管理を採用しており、ヒープ領域を圧迫せずに大きなファイルを扱えます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### 大容量 PSD ファイルでも効率的に処理できるか？
+はい、Aspose.PSD は遅延ロードと最適化されたメモリ管理を採用しており、ヒープ領域を圧迫せずに大きなファイルを扱えます。
 
 ---
 

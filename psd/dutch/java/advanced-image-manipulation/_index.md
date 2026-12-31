@@ -72,10 +72,6 @@ url: /nl/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding roteren onder elke hoek in Java – geavanceerde beeldbewerking
 
 ## Introductie
@@ -239,19 +235,12 @@ A: Aspose.PSD for Java ondersteunt Java 8, 11, 17 en nieuwere LTS‑releases.
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-17  
+**Getest met:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe afbeelding roteren op een specifieke hoek met Aspose.PSD voor Java](./rotate-image-specific-angle/)
 - [Hoge kwaliteit afbeeldingsschaalvergroting met Bicubic Resampler in Aspose.PSD voor Java](./implement-bicubic-resampler/)
 - [Aspose PSD lettertype‑substitutie in Java – ontbrekende lettertypen vervangen](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

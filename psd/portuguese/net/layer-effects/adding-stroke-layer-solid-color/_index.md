@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/layer-effects/adding-stroke-layer-solid-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando camada de traço com cor sólida em Aspose.PSD para .NET
 
 ## Introdução
@@ -136,9 +132,3 @@ A2: Com certeza! Aspose.PSD for .NET é um produto comercial e você pode usá-l
 ### Q5: Como posso obter suporte para Aspose.PSD para .NET?
 
  A5: Visite o[Fórum Aspose.PSD](https://forum.aspose.com/c/psd/34) para buscar assistência e se conectar com a comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

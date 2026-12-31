@@ -7,10 +7,6 @@ weight: 27
 url: /pt/net/file-and-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de arquivos e fontes
 
 ## Introdução
@@ -48,9 +44,3 @@ Aprimore seu fluxo de trabalho de desenvolvimento .NET com Aspose.PSD. Aprenda c
 Explore o gerenciamento passo a passo do cache de fontes no Aspose.PSD para .NET. Garanta uma renderização precisa com esta poderosa biblioteca .NET. 
 ### [Removendo arquivos de cache de fontes em Aspose.PSD para .NET](./remove-font-cache-files/)
 Otimize o desempenho do Aspose.PSD para .NET removendo arquivos de cache de fontes. Siga nosso guia passo a passo para uma execução perfeita.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

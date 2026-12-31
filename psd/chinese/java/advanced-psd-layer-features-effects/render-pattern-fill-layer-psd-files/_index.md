@@ -91,16 +91,12 @@ url: /zh/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建图案填充 PSD 文件
 
 ## 介绍
 如果您希望以编程方式 **创建图案填充 PSD** 文件，您来对地方了。使用 Aspose.PSD for Java，您可以自动化 Photoshop 文档中图案填充图层的创建、操作和渲染，从而节省大量手动工作时间。在本教程中，我们将演示如何加载 PSD、定位填充图层、配置其图案，最后保存更新后的文件。完成后，您将能够熟练使用 Java **创建图案填充 PSD** 文件，这些文件可以在项目之间重复使用或集成到自动化流水线中。
 
-## 常见问题快速解答
+## 快速答案
 - **需要的库是什么？** Aspose.PSD for Java  
 - **可以在任何操作系统上运行吗？** 可以，任何支持 Java 8+ 的平台均可  
 - **测试时需要许可证吗？** 免费试用版足以用于开发  
@@ -312,11 +308,3 @@ A: 您可以从 `FillLayer` 中获取当前的 `IPatternFillSettings`，并在�
 - [在 Aspose.PSD for Java 中向 PSD 文件添加填充图层](/psd/java/modifying-converting-psd-images/add-fill-layers-psd-files/)
 - [在 Aspose.PSD for Java 中添加图案叠加效果](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [使用 Java 向 PSD 文件添加颜色填充图层](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

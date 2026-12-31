@@ -7,10 +7,6 @@ weight: 29
 url: /pt/net/layer-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efeitos de camada
 
 ## Introdução
@@ -23,7 +19,7 @@ Dê um toque profissional às suas imagens dominando os efeitos de traçado com 
 
 ## [Adicionando camada de traço com cor sólida](./adding-stroke-layer-solid-color/)
 
-Mergulhe mais fundo na manipulação de imagens .NET enquanto aprende a adicionar camadas de traços com cores sólidas usando Aspose.PSD](./aspose-psd/). Eleve seu jogo de design com este guia passo a passo, enriquecendo seu conjunto de habilidades a cada golpe. Liberte as possibilidades criativas ao seu alcance.
+Mergulhe mais fundo na manipulação de imagens .NET enquanto aprende a adicionar camadas de traços com cores sólidas usando Aspose.PSD. Eleve seu jogo de design com este guia passo a passo, enriquecendo seu conjunto de habilidades a cada golpe. Liberte as possibilidades criativas ao seu alcance.
 
 ## [Adicionando camada de traço com gradiente](./adding-stroke-layer-gradient/)
 
@@ -60,9 +56,3 @@ Aprimore suas imagens com Aspose.PSD para .NET! Aprenda a suportar efeitos de so
 Aprenda como ajustar a opacidade do efeito de sombra em Aspose.PSD para .NET com este tutorial abrangente.
 ### [Trabalhando com modos de mesclagem em Aspose.PSD para .NET](./working-with-blend-modes/)
 Explore o poder dos modos de mesclagem no Aspose.PSD para .NET. Este tutorial orienta você na aplicação de vários modos de mesclagem com exemplos passo a passo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中实现对比度调整
 
 ## 介绍
@@ -107,9 +103,3 @@ A3：是的，您可以免费试用 Aspose.PSD for .NET[这里](https://releases
 ### Q5：如何取得临时驾照？
 
 A5: 如果需要，您可以申请临时驾照[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

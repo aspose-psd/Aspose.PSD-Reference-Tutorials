@@ -14,10 +14,6 @@ url: /hu/java/psd-layer-management-effects/highlight-sheet-color-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A lap színének kiemelése PSD fájlokban az Aspose.PSD Java használatával
 
 ## Bevezetés
@@ -150,10 +146,3 @@ A: Természetesen. Iteráljon a `im.getLayers()` gyűjteményen, és hívja meg 
 **Legutóbb frissítve:** 2026-04-03  
 **Tesztelve:** Aspose.PSD 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

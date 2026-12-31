@@ -50,10 +50,6 @@ url: /hu/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXIF bélyegkép hozzáadása Java-ban az Aspose.PSD-vel
 
 ## Bevezetés
@@ -180,11 +176,3 @@ A: Igen, egy könyvtárban lévő fájlokon ciklusba lépve programozottan alkal
 - [Automatikus JPEG képorientáció javítása Java](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [XMP metaadat létrehozása PSD fájlokban az Aspose.PSD for Java használatával](/psd/java/image-editing/create-xmp-metadata/)
 - [Kép átméretezése Aspose.PSD for Java-val – Alakzatok rajzolása és alapvető képműveletek](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

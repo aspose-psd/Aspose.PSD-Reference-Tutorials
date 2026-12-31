@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация настройки контрастности в Aspose.PSD для .NET
 
 ## Введение
@@ -107,9 +103,3 @@ rasterImage.Save(destName, tiffOptions);
 ### В5: Как я могу получить временную лицензию?
 
  О5: При необходимости вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

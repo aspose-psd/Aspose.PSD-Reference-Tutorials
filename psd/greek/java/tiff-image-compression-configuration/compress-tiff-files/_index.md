@@ -7,10 +7,6 @@ weight: 10
 url: /el/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπίεση αρχείων TIFF χρησιμοποιώντας Aspose.PSD για Java
 
 ## Εισαγωγή
@@ -148,9 +144,3 @@ psdImage.save(dataDir + "SampleTiff_out.tiff", outputSettings);
 ### Πώς η συμπίεση σε κλίμακα του γκρι επηρεάζει την ποιότητα της εικόνας;
 
 Η συμπίεση σε κλίμακα του γκρι μειώνει τον αριθμό των χρωμάτων στην εικόνα, γεγονός που μπορεί να οδηγήσει σε μείωση της οπτικής λεπτομέρειας. Ωστόσο, για ορισμένους τύπους εικόνων, αυτή η ανταλλαγή είναι ελάχιστη και μπορεί να οδηγήσει σε σημαντική μείωση του μεγέθους του αρχείου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

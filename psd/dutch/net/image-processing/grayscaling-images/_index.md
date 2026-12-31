@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/image-processing/grayscaling-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grijswaardenafbeeldingen met Aspose.PSD voor .NET
 
 ## Invoering
@@ -114,9 +110,3 @@ A1: Ja, Aspose.PSD ondersteunt verschillende afbeeldingsformaten, waaronder PSD,
 ### V5: Hoe koop ik een licentie voor Aspose.PSD voor .NET?
 
  A5: U kunt een licentie kopen bij de[aankooppagina](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

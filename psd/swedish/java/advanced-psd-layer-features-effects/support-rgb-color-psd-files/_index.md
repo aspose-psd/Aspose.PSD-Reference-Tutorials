@@ -63,10 +63,6 @@ url: /sv/java/advanced-psd-layer-features-effects/support-rgb-color-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PSD som JPEG och stöd RGB-färg med Aspose.PSD Java
 
 ## Introduktion
@@ -219,11 +215,3 @@ image.save(outputFilePathJpg, saveOptions);
 - [Spara bilder till disk med Aspose.PSD för Java](/psd/java/advanced-techniques/save-images-to-disk/)
 - [Mästarhandledning i färgkonvertering - Aspose.PSD för Java](/psd/java/psd-conversion/color-conversion-default-profiles/)
 - [Multitrådad bildexport‑handledning - Aspose.PSD för Java](/psd/java/psd-conversion/export-images-multi-thread/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /hi/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PSD लेयर्स पढ़ें जावा – कस्टम रॉ डेटा लोडर का उपयोग करें
 
 जावा में Photoshop (PSD) फ़ाइलों के साथ काम करना डरावना लग सकता है, विशेष रूप से जब आपको पिक्सेल डेटा पर सूक्ष्म नियंत्रण चाहिए। **Read PSD layers Java** सरल हो जाता है जब आप Aspose.PSD की विस्तार योग्य बिंदुओं का उपयोग करते हैं। यह ट्यूटोरियल आपको दिखाता है कि कैसे **`IPartialRawDataLoader` इंटरफ़ेस को लागू किया जाए**, जिससे आपको रॉ पिक्सेल स्ट्रीम को इंटरसेप्ट करने, केवल उन क्षेत्रों को प्रोसेस करने की शक्ति मिलती है जिनकी आपको ज़रूरत है, और बड़े PSD फ़ाइलों को संभालते समय मेमोरी उपयोग कम रहता है। इस गाइड के अंत तक आपके पास एक पुन: उपयोग योग्य लोडर, स्पष्ट प्रोजेक्ट सेटअप, और सर्वोत्तम प्रैक्टिस क्लीनअप कदम होंगे—सभी को वार्तालाप शैली में, चरण‑दर‑चरण समझाया गया है।
@@ -199,14 +195,8 @@ A: आप सभी फीचर्स का मूल्यांकन कर
 **परीक्षण किया गया:** Aspose.PSD for Java (latest version at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PSD Java का उपयोग करके PSD लेयर्स निकालें और लेयर सपोर्ट जोड़ें](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Adjustment लेयर्स लागू करें Java - Aspose.PSD के साथ PSD फ़ाइलों को हेरफेर करना](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Aspose.PSD Java का उपयोग करके PSD फ़ाइलों में लेयर्स को फ्लैट करें](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

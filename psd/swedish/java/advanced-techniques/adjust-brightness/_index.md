@@ -75,10 +75,6 @@ url: /sv/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera ljusstyrkan på en bild med Aspose.PSD för Java
 
 ## Introduktion
@@ -230,11 +226,3 @@ A: Absolut. Efter att ha justerat ljusstyrkan kan du anropa `adjustContrast`, `a
 - [Java‑bibliotek för bildbehandling: Invertera lager med Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Konvertera bild till gråskala med Aspose.PSD för Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Hur man roterar en bild i en specifik vinkel med Aspose.PSD för Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

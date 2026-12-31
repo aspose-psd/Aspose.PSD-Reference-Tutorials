@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/layer-effects/adding-stroke-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'effets de trait aux calques dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -115,9 +111,3 @@ A4 : Oui, vous pouvez parcourir plusieurs fichiers PSD et appliquer l'effet de 
 ### Q5 : Puis-je utiliser la version d'essai avant d'acheter Aspose.PSD ?
 
  A5 : Certainement ! Prenez le[essai gratuit](https://releases.aspose.com/) pour explorer les capacités d'Aspose.PSD avant de faire un achat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

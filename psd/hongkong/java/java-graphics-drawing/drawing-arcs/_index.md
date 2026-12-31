@@ -74,10 +74,6 @@ url: /zh-hant/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 java graphics draw arc
 
 ## 介紹
@@ -180,20 +176,12 @@ A: 可以，它能處理最高 2 GB 的檔案，且在不將整個文件載入
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.PSD for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.PSD for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 
 - [在 PSD 中使用 Aspose.PSD for Java 繪製並儲存矩形](/psd/java/basic-image-operations/simple-drawing/)
 - [使用 Aspose.PSD for Java 調整影像大小 – 繪製形狀與基本影像操作](/psd/java/basic-image-operations/)
 - [如何使用 Aspose.PSD 在 Java 中變更描邊顏色](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

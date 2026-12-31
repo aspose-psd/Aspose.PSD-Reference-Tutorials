@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/image-effects/overlay-color-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Наложение цветовых эффектов на изображения в Aspose.PSD для .NET
 
 ## Введение
@@ -104,9 +100,3 @@ A2: Вы можете обратиться к документации[здес�
 ### В5: Могу ли я получить временную лицензию на Aspose.PSD для .NET?
 
  О5: Да, вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/) в целях оценки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

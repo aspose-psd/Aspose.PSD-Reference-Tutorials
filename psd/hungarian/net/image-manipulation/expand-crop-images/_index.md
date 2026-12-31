@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/image-manipulation/expand-crop-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek kibontása és kivágása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -104,9 +100,3 @@ Gratulálok! Sikeresen megtanulta, hogyan bővítheti és vághatja le a képeke
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.PSD-t .NET-hez?
 
  V5: Megvásárolhatja a könyvtárat a[Aspose.PSD vásárlási oldal](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /id/java/advanced-techniques/settings-replacing-missing-fonts/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengganti Font dalam File PSD dengan Aspose.PSD untuk Java
 
 Dalam pengembangan Java modern, **cara mengganti font** dalam file Photoshop (PSD) adalah tantangan umum yang dapat merusak tata letak visual desain Anda. Aspose.PSD untuk Java menawarkan API yang kuat yang mengotomatisasi substitusi font, memungkinkan Anda menjaga gambar tetap terlihat persis seperti yang diinginkan. Panduan ini memandu Anda melalui setiap langkah—dari menyiapkan lingkungan hingga menyimpan PNG akhir—sehingga Anda dapat menangani font yang hilang dalam file PSD dengan percaya diri.
@@ -161,14 +157,8 @@ A5: Dapatkan lisensi sementara [di sini](https://purchase.aspose.com/temporary-l
 **Diuji Dengan:** Aspose.PSD 24.12 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Konversi PSD ke PNG dengan Overlay Warna – Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/rendering-color-effect/)
 - [Cara Mengonversi PSD ke PNG dan Mengubah Ukuran Proporsional dengan Aspose.PSD untuk Java](/psd/java/advanced-image-manipulation/resize-image-proportionally/)
 - [Konversi PSD ke Format Gambar Raster dengan Aspose.PSD untuk Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

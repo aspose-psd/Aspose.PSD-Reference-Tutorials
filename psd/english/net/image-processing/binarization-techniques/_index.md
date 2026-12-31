@@ -7,10 +7,6 @@ weight: 12
 url: /net/image-processing/binarization-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarization Techniques in Aspose.PSD for .NET
 
 ## Introduction
@@ -110,10 +106,3 @@ A4: Visit the [Aspose.PSD forum](https://forum.aspose.com/c/psd/34) for communit
 ### Q5: Is there a trial version available for Aspose.PSD?
 
 A5: Yes, you can access the [free trial](https://releases.aspose.com/) to explore Aspose.PSD's features before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /fr/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment fusionner des images – Édition d'images
 
 ## Introduction
@@ -142,15 +138,8 @@ Apprenez les subtilités de [expanding and cropping images](./expand-and-crop-im
 **Testé avec :** Aspose.PSD for Java 24.12  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment appliquer l'effet de superposition dans Aspose.PSD pour Java](/psd/java/image-editing/color-overlay-effect/)
 - [Recadrer une image par rectangle dans Aspose.PSD pour Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Créer des métadonnées XMP avec Aspose.PSD pour Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

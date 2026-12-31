@@ -9,10 +9,6 @@ url: /th/java/modifying-converting-psd-images/add-iopa-resource-psd-files/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มทรัพยากร IOPA ให้ไฟล์ PSD ด้วย Aspose PSD for Java
 
 ## การแนะนำ
@@ -153,13 +149,6 @@ A: สำหรับการสนับสนุน คุณสามาร�
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-04  
+**ทดสอบด้วย:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

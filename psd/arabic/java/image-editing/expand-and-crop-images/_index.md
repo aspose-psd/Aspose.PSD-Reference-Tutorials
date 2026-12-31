@@ -42,10 +42,6 @@ url: /ar/java/image-editing/expand-and-crop-images/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مكتبة تحرير الصور لجافا: قص الصورة بجافا باستخدام Aspose.PSD
 
 ## مقدمة
@@ -178,8 +174,6 @@ A5: نعم، يمكنك استكشاف Aspose.PSD عبر نسخة تجريبية
 **تم الاختبار مع:** Aspose.PSD for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 rasterImage.save(destName, new JpegOptions(), destRect);
 ```
@@ -189,8 +183,3 @@ rasterImage.save(destName, new JpegOptions(), destRect);
 - [تغيير الحجم البسيط باستخدام Aspose.PSD – مكتبة معالجة الصور لجافا](/psd/java/basic-image-operations/simple-resizing/)
 - [كيفية تدوير الصورة 270 درجة باستخدام Aspose.PSD لجافا](/psd/java/advanced-image-manipulation/rotate-image/)
 - [كيفية تعديل جاما في معالجة الصور بجافا باستخدام Aspose.PSD](/psd/java/advanced-techniques/adjust-gamma/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

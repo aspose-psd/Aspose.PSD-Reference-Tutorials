@@ -11,10 +11,6 @@ url: /pl/java/modifying-converting-psd-images/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj Przekątną Znak Wodny – Modyfikowanie i Konwertowanie Obrazów PSD
 
 ## Wprowadzenie
@@ -147,13 +143,6 @@ A: Wszystkie najnowsze wydania (2023‑2025) obsługują Java 8+, w tym Java�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-03-02  
+**Testowano z:** Aspose.PSD 24.11 for Java  
+**Autor:** Aspose

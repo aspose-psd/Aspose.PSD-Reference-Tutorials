@@ -9,10 +9,6 @@ url: /ar/java/psd-image-modification-conversion/manage-layer-creation-datetime-p
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء طبقة PSD جديدة وإدارة تاريخ ووقت الإنشاء في Java
 
 ## مقدمة
@@ -137,10 +133,3 @@ Aspose.PSD هي مكتبة قوية للعمل مع ملفات Photoshop (PSD) �
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.PSD for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

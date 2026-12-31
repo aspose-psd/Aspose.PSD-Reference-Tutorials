@@ -36,10 +36,6 @@ url: /cs/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PSD obrázku v Javě nastavením cesty pomocí Aspose.PSD
 
 ## Úvod
@@ -152,8 +148,6 @@ image.save();
 
 Vlastnost `Source` říká Aspose.PSD, zda je výstupní soubor dočasným pracovním prostorem nebo finálním produktem. Předáním hodnoty `false` pro příznak `isTemporary` zajistíte, že soubor bude trvale zapsán do vámi zadaného umístění a bude okamžitě k dispozici pro další procesy.
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## Krok 4: Nastavit vlastnost Source
 
 Definujte vlastnost source pro instanci PsdOptions, specifikujte výstupní soubor a zda je dočasný.
@@ -162,13 +156,9 @@ Definujte vlastnost source pro instanci PsdOptions, specifikujte výstupní soub
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## Jak vytvořit PSD obrázek s konkrétními rozměry?
 
 `Image.create` generuje nové prázdné plátno s rozměry, které zadáte, a použije nastavení nakonfigurovaná v `PsdOptions`. Tato metoda vrací objekt `Image`, který můžete dále upravovat, přidávat vrstvy nebo jej přímo uložit na disk, jakmile je plátno připravené.
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## Krok 5: Vytvořit obrázek
 
@@ -178,13 +168,9 @@ Vytvořte instanci Image a zavolejte metodu Create předáním objektu PsdOption
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## Jak uložit vygenerovaný PSD soubor na disk?
 
 Volání metody `save` na instanci `Image` zapíše data obrázku do dříve definované cesty. Metoda respektuje nastavení komprese a zajistí, že soubor bude správně uzavřen, což jej připraví k okamžitému použití nebo distribuci.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Krok 6: Uložit obrázek
 
@@ -223,19 +209,12 @@ Prošli jsme všemi kroky potřebnými k **vytvoření psd image java** nastaven
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PSD 24.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.PSD 24.12 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Vytvořit obrázek pomocí streamu v Aspose.PSD pro Java](/psd/java/image-editing/create-image-using-stream/)
 - [Jednoduché změny velikosti s Aspose.PSD – knihovna pro manipulaci s obrázky v Javě](/psd/java/basic-image-operations/simple-resizing/)
 - [Ověřit průhlednost obrázku v Javě s Aspose.PSD](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

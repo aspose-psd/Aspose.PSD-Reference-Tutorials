@@ -83,10 +83,6 @@ url: /hi/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में लेयर मास्क समर्थन के साथ PSD को PNG में निर्यात करें
 
 ## परिचय
@@ -221,11 +217,3 @@ Aspose विशेषज्ञों और समुदाय से मदद
 - [Aspose.PSD for Java का उपयोग करके लेयर इफ़ेक्ट्स के साथ PSD को PNG में निर्यात करें](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [PSD को PNG में बदलें और Java में वेक्टर मास्क बनाएं – PSD फ़ाइलों में Vmsk रिसोर्स](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Aspose.PSD for Java का उपयोग करके PNG फ़ाइलों को कैसे संपीड़ित करें](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

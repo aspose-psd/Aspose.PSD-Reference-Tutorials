@@ -13,10 +13,6 @@ url: /ru/java/psd-layer-management-effects/flatten-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сократите размер PSD‑файла, объединяя слои – Aspose.PSD Java
 
 ## Введение
@@ -159,9 +155,3 @@ A: Aspose.PSD позволяет объединять любые слои нез
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.PSD 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

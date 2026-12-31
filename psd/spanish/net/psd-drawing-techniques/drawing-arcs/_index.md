@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/psd-drawing-techniques/drawing-arcs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dibujar arcos con Aspose.PSD para .NET
 
 ## Introducción
@@ -116,10 +112,3 @@ image.Save(outpath, saveOptions);
 ### P5: ¿Puedo probar Aspose.PSD para .NET de forma gratuita antes de comprarlo?
 
  R5: Sí, puedes descargar una prueba gratuita[aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

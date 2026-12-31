@@ -10,10 +10,6 @@ url: /cs/java/java-jpeg-image-processing/support-jpeg-ls-cmyk-java/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování obrazu v Javě: Podpora JPEG-LS s CMYK
 
 ## Úvod
@@ -144,13 +140,6 @@ Gratulujeme! Úspěšně jste se naučili, jak podpořit JPEG‑LS s barevným r
 
 ---
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.PSD for Java (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-01-27  
+**Testováno s:** Aspose.PSD for Java (latest release)  
+**Autor:** Aspose  

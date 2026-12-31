@@ -8,10 +8,6 @@ url: /zh-hant/java/modifying-converting-psd-images/create-thumbnails-psd-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PSD 縮圖 Java – 從 PSD 產生縮圖
 
 ## 簡介
@@ -177,32 +173,23 @@ Aspose.PSD 是一套 Java 函式庫，讓開發者能以程式方式操作 Photo
 ### 在哪裡可以取得更多 Aspose.PSD 資訊？
 您可以參閱 [Aspose.PSD 文件](https://reference.aspose.com/psd/java/) 取得更多細節、教學與資源。
 
-## 常見問題
+### 如何從受密碼保護的 PSD 提取縮圖？
+使用接受密碼參數的 `Image.load` 重載方法載入 PSD。
 
-**Q: 如何從受密碼保護的 PSD 提取縮圖？**  
-A: 使用接受密碼參數的 `Image.load` 重載方法載入 PSD。
+### 我可以產生 PNG 格式的縮圖而非 BMP 嗎？
+當然可以。只要在 `save` 方法中更改檔案副檔名，Aspose.PSD 會自動處理轉換。
 
-**Q: 我可以產生 PNG 格式的縮圖而非 BMP 嗎？**  
-A: 當然可以。只要在 `save` 方法中更改檔案副檔名，Aspose.PSD 會自動處理轉換。
+### 有沒有辦法批次處理多個 PSD 檔案？
+將程式碼包在迴圈中，遍歷 PSD 檔案目錄，對每個檔案重複相同的提取邏輯。
 
-**Q: 有沒有辦法批次處理多個 PSD 檔案？**  
-A: 將程式碼包在迴圈中，遍歷 PSD 檔案目錄，對每個檔案重複相同的提取邏輯。
+### 需要哪個版本的 Java？
+Aspose.PSD 支援 Java 8 及以上版本。建議使用最新的 JDK，以獲得更佳效能與安全性。
 
-**Q: 需要哪個版本的 Java？**  
-A: Aspose.PSD 支援 Java 8 及以上版本。建議使用最新的 JDK，以獲得更佳效能與安全性。
-
-**Q: 此函式庫能有效處理大型 PSD 檔案嗎？**  
-A: 可以，Aspose.PSD 採用延遲載入與最佳化的記憶體管理，能在不耗盡堆積空間的情況下處理大型檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+### 此函式庫能有效處理大型 PSD 檔案嗎？
+可以，Aspose.PSD 採用延遲載入與最佳化的記憶體管理，能在不耗盡堆積空間的情況下處理大型檔案。
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.PSD 24.11 for Java (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-03-13  
+**測試環境：** Aspose.PSD 24.11 for Java (latest at time of writing)  
+**作者：** Aspose

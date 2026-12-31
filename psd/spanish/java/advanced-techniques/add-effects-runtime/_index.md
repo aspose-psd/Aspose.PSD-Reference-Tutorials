@@ -70,10 +70,6 @@ url: /es/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de Imágenes en Java – Añadir Efectos en Tiempo de Ejecución con Aspose.PSD
 
 ## Introducción
@@ -191,8 +187,3 @@ R: Sí, puede explorar la versión de prueba gratuita [aquí](https://releases.a
 - [Cómo aplicar efectos de degradado en Aspose.PSD for Java](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Añadir efectos de superposición de patrón en Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Cómo añadir sombra interna PSD Java – Efectos avanzados de capa](/psd/java/advanced-psd-layer-features-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -78,10 +78,6 @@ url: /nl/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek tekenen op een afbeelding met Aspose.PSD voor Java
 
 ## Inleiding
@@ -214,11 +210,3 @@ Je weet nu **how to draw rectangle** op een afbeelding met Aspose.PSD voor Java,
 - [Afbeelding verkleinen met Aspose.PSD for Java – Vormen tekenen & basis afbeeldingsbewerkingen](/psd/java/basic-image-operations/)
 - [Handtekening toevoegen aan afbeelding – Afbeelding tekenen op canvas met Aspose.PSD for Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Afbeelding bijsnijden met rechthoek met Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

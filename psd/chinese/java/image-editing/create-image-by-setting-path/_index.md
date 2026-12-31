@@ -34,10 +34,6 @@ url: /zh/java/image-editing/create-image-by-setting-path/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过设置路径使用 Aspose.PSD 创建 PSD 图像 Java
 
 ## 介绍
@@ -150,8 +146,6 @@ image.save();
 
 `Source` 属性告诉 Aspose.PSD 输出文件是临时工作区还是最终产品。将 `isTemporary` 标志设为 `false`，即可确保文件永久写入您指定的位置，并可立即供其他进程使用。
 
-CODE_BLOCK_PLACEHOLDER_7_END
-
 ## 步骤 4：设置 Source 属性
 
 为 PsdOptions 实例定义 source 属性，指定输出文件及其是否为临时文件。
@@ -160,13 +154,9 @@ CODE_BLOCK_PLACEHOLDER_7_END
 psdOptions.setSource(new FileCreateSource(desName, false));
 ```
 
-CODE_BLOCK_PLACEHOLDER_8_END
-
 ## 如何使用特定尺寸创建 PSD 图像？
 
 `Image.create` 使用您提供的尺寸生成新的空白画布，并应用在 `PsdOptions` 中配置的选项。此方法返回一个 `Image` 对象，您可以进一步操作、添加图层，或在画布准备好后直接保存到磁盘。
-
-CODE_BLOCK_PLACEHOLDER_9_END
 
 ## 步骤 5：创建图像
 
@@ -176,13 +166,9 @@ CODE_BLOCK_PLACEHOLDER_9_END
 Image image = Image.create(psdOptions, 500, 500);
 ```
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ## 如何将生成的 PSD 文件保存到磁盘？
 
 在 `Image` 实例上调用 `save` 方法，将图像数据写入先前定义的路径。该方法遵循压缩设置并确保文件正确关闭，使其可立即使用或分发。
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 步骤 6：保存图像
 
@@ -225,15 +211,8 @@ image.save();
 **测试于：** Aspose.PSD 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.PSD for Java 中使用流创建图像](/psd/java/image-editing/create-image-using-stream/)
 - [使用 Aspose.PSD 简单缩放 – Java 图像处理库](/psd/java/basic-image-operations/simple-resizing/)
 - [使用 Aspose.PSD 验证图像透明度 Java](/psd/java/basic-image-operations/verify-image-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

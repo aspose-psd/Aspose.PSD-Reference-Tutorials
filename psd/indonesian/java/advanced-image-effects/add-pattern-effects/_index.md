@@ -87,10 +87,6 @@ url: /id/java/advanced-image-effects/add-pattern-overlay/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat pola khusus di PSD dengan Aspose.PSD untuk Java
 
 Jika Anda perlu **menambahkan pattern overlay** ke file Photoshop (PSD) dari aplikasi Java, Aspose.PSD untuk Java membuat tugas ini menjadi mudah. Dalam tutorial ini Anda akan belajar cara memuat PSD, mengedit pengaturan pattern overlay‑nya, dan menyimpan hasilnya—semua dengan kode yang jelas dan siap produksi. Pada akhir tutorial Anda akan memahami mengapa pattern overlay berguna untuk branding, pembuatan tekstur, dan generasi gambar dinamis. Untuk informasi lebih lanjut, kunjungi [Aspose.PSD website](https://releases.aspose.com/psd/java/).
@@ -277,19 +273,12 @@ A: Ya, lisensi sementara tersedia melalui [Aspose temporary license page](https:
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.PSD untuk Java 24.12 (terbaru pada saat penulisan)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-29  
+**Diuji Dengan:** Aspose.PSD untuk Java 24.12 (terbaru pada saat penulisan)  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 
 - [Pattern Overlay PSD: Tambahkan Efek dengan Aspose.PSD untuk Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Terapkan Color Overlay dan Atur Opacity di Java dengan Aspose.PSD](/psd/java/image-editing/color-overlay-effect/)
 - [Cara Menambahkan Fill: Tambahkan Layer Color Fill ke File PSD menggunakan Java](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

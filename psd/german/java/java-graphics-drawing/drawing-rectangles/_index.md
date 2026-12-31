@@ -78,10 +78,6 @@ url: /de/java/java-graphics-drawing/drawing-rectangles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Rechteck auf einem Bild mit Aspose.PSD für Java zeichnet
 
 ## Einleitung
@@ -214,11 +210,3 @@ Sie wissen jetzt, **how to draw rectangle** auf einem Bild mit Aspose.PSD für J
 - [Bildgröße ändern mit Aspose.PSD für Java – Formen zeichnen & grundlegende Bildoperationen](/psd/java/basic-image-operations/)
 - [Signatur zum Bild hinzufügen – Bild auf Leinwand zeichnen mit Aspose.PSD für Java](/psd/java/advanced-image-effects/add-signature-to-image/)
 - [Bild per Rechteck zuschneiden mit Aspose.PSD für Java](/psd/java/image-editing/crop-image-by-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

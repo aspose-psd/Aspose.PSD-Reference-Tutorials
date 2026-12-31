@@ -76,10 +76,6 @@ url: /el/java/java-graphics-drawing/drawing-arcs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε τόξο με Java graphics σε Java
 
 ## Εισαγωγή
@@ -191,11 +187,3 @@ A: Ναι, μπορεί να επεξεργαστεί αρχεία έως 2 GB
 - [Σχεδίαση και αποθήκευση ορθογωνίου σε PSD χρησιμοποιώντας Aspose.PSD for Java](/psd/java/basic-image-operations/simple-drawing/)
 - [Αλλαγή μεγέθους εικόνας με Aspose.PSD for Java – Σχεδίαση σχημάτων & βασικές λειτουργίες εικόνας](/psd/java/basic-image-operations/)
 - [Πώς να αλλάξετε το χρώμα γραμμής Java χρησιμοποιώντας Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

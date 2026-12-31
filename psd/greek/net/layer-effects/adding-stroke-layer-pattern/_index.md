@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Stroke Layer με μοτίβο στο Aspose.PSD για .NET
 
 ## Εισαγωγή
@@ -150,9 +146,3 @@ A4: Οπωσδήποτε, το Aspose.PSD για .NET παρέχει ισχυρ�
 ### Ε5: Πού μπορώ να αναζητήσω βοήθεια ή να συμμετάσχω στις συζητήσεις της κοινότητας;
 
  A5: Επισκεφθείτε το[Aspose.PSD Forum](https://forum.aspose.com/c/psd/34) για υποστήριξη και αλληλεπιδράσεις με την κοινότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

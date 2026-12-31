@@ -7,10 +7,6 @@ weight: 20
 url: /cs/java/psd-layer-management-effects/show-conversion-progress-psd-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit průběh převodu v souborech PSD - Java
 
 ## Zavedení
@@ -160,9 +156,3 @@ Aspose.PSD poskytuje výjimky pro zpracování chyb. Můžete implementovat blok
 
 ### Kde najdu pokročilejší příklady a dokumentaci?
 Dokumentace Aspose.PSD ([https://reference.aspose.com/psd/java/](https://reference.aspose.com/psd/java/)) nabízí komplexní informace a příklady kódu k prozkoumání dalších funkcí.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

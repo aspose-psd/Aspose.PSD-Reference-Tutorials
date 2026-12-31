@@ -10,10 +10,6 @@ url: /tr/java/psd-image-modification-conversion/apply-layer-effects-psd-files/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Katman Efektleri Kullanarak PSD'yi PNG Olarak Kaydet
 
 ## Introduction
@@ -131,10 +127,3 @@ Artık Aspose.PSD for Java kullanarak **PSD'yi PNG olarak kaydetmenin** tüm san
 **Son Güncelleme:** 2026-03-23  
 **Test Edilen Versiyon:** Aspose.PSD 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

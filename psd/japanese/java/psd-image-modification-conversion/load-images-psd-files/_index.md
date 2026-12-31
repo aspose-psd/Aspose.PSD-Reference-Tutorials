@@ -9,17 +9,13 @@ url: /ja/java/psd-image-modification-conversion/load-images-psd-files/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した JPEG から PSD への変換
 
 ## はじめに
 
 画像ファイルを扱う際、特にプロのデザインパイプラインでは、**JPEG を PSD にプログラムで変換**できることは自動化タスクを大幅に高速化します。Aspose.PSD for Java を使用すれば、画像を PSD にロードし、画像レイヤー PSD を追加し、最後に PSD ファイルにレイヤーを追加することが、数行のシンプルな Java コードで実現できます。プロセスを一緒に見ていき、JPEG を PSD に変換する方法を自分のプロジェクトで始められるようにしましょう。
 
-## よくある質問
+## クイック回答
 
 - **Aspose.PSD は JPEG ファイルをロードできますか？** はい、JPEG、PNG、BMP など多数のラスタ形式をサポートしています。  
 - **開発にライセンスは必要ですか？** 無料トライアルが利用可能です。製品版の使用にはライセンスが必要です。  
@@ -175,26 +171,17 @@ JPEG、PNG などのさまざまなラスタ画像を Aspose.PSD を使って PS
 
 詳細なドキュメントは [here](https://reference.aspose.com/psd/java/) にあります。
 
-**Additional Q&A**
+### 複数の JPEG を別々のレイヤーとして追加できますか？
+もちろんです。各画像に対してロード‑および‑レイヤー追加の手順を繰り返すだけです。
 
-**Q: 複数の JPEG を別々のレイヤーとして追加できますか？**  
-A: もちろんです。各画像に対してロード‑および‑レイヤー追加の手順を繰り返すだけです。
+### 変換時にライブラリは JPEG のメタデータを保持しますか？
+基本的な EXIF データは保持されますが、Photoshop 固有の高度なメタデータは手動で処理する必要がある場合があります。
 
-**Q: 変換時にライブラリは JPEG のメタデータを保持しますか？**  
-A: 基本的な EXIF データは保持されますが、Photoshop 固有の高度なメタデータは手動で処理する必要がある場合があります。
-
-**Q: レイヤーの不透明度をプログラムで設定する方法はありますか？**  
-A: はい、`Layer` を作成した後に `layer.setOpacity(float opacity)` を使用して不透明度を 0‑1 の範囲で調整できます。
+### レイヤーの不透明度をプログラムで設定する方法はありますか？
+はい、`Layer` を作成した後に `layer.setOpacity(float opacity)` を使用して不透明度を 0‑1 の範囲で調整できます。
 
 ---
 
 **最終更新日:** 2026-03-26  
 **テスト環境:** Aspose.PSD 24.11 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

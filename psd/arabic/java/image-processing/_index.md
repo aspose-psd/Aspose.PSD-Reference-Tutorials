@@ -50,10 +50,6 @@ url: /ar/java/image-processing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة ثنائية باستخدام Aspose.PSD للـ Java
 
 تصبح معالجة الصور رحلة مثيرة مع Aspose.PSD للـ Java، مجموعة أدوات تمكّن المطورين من **إنشاء صورة ثنائية** وحسين المحتوى البصري. سواء كنت بحاجة إلى تقسيم الصور، إعداد البيانات للتعرف الضوئي على الأحرف (OCR)، أو ببساطة تقليل حجم الملف، فإن سلسلة الدروس هذه ترشدك عبر أكثر الفلاتر والتقنيات فاعلية، مع الحفاظ على الأداء العالي على منصة Java.
@@ -145,10 +141,3 @@ weight: 20
 - [دروس معالجة صور Java – مرشحات Gaussian & Wiener](/psd/java/image-processing/apply-gaussian-wiener-filters/)
 - [دليل خطوة بخطوة - تطبيق مرشحات Motion Wiener باستخدام Aspose.PSD للـ Java](/psd/java/image-processing/apply-motion-wiener-filters/)
 - [دليل خطوة بخطوة - تطبيق مرشحات Median & Wiener (Java)](/psd/java/image-processing/apply-median-wiener-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

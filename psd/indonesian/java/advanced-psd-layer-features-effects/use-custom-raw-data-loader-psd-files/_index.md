@@ -62,10 +62,6 @@ url: /id/java/advanced-psd-layer-features-effects/use-custom-raw-data-loader-psd
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Lapisan PSD Java – Gunakan Custom Raw Data Loader
 
 Bekerja dengan file Photoshop (PSD) di Java dapat terasa menakutkan, terutama ketika Anda memerlukan kontrol yang sangat detail atas data piksel. **Read PSD layers Java** menjadi sederhana setelah Anda memanfaatkan titik ekstensi Aspose.PSD. Tutorial ini menunjukkan cara **mengimplementasikan antarmuka `IPartialRawDataLoader`**, memberi Anda kemampuan untuk menyela aliran piksel mentah, memproses hanya wilayah yang Anda butuhkan, dan menjaga penggunaan memori tetap rendah saat menangani file PSD besar. Pada akhir panduan ini Anda akan memiliki loader yang dapat digunakan kembali, pengaturan proyek yang jelas, dan langkah‑langkah pembersihan terbaik—semua dijelaskan dalam gaya percakapan, langkah demi langkah.
@@ -199,15 +195,8 @@ J: Anda dapat memperoleh lisensi sementara untuk mengevaluasi semua fitur dengan
 **Diuji Dengan:** Aspose.PSD untuk Java (versi terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekstrak Lapisan PSD dan Tambahkan Dukungan Lapisan untuk File PSD menggunakan Aspose.PSD Java](/psd/java/advanced-psd-layer-features-effects/add-layer-support-psd-files/)
 - [Terapkan Lapisan Penyesuaian Java - Memanipulasi File PSD dengan Aspose.PSD](/psd/java/advanced-psd-layer-features-effects/apply-adjustment-layers-psd-files/)
 - [Ratakan Lapisan dalam File PSD menggunakan Aspose.PSD Java](/psd/java/psd-layer-management-effects/flatten-layers-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

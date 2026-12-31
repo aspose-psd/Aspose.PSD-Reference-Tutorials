@@ -54,10 +54,6 @@ url: /ar/java/advanced-techniques/save-images-to-disk/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PSD كـ PNG باستخدام Aspose.PSD للـ Java
 
 ## مقدمة
@@ -178,10 +174,3 @@ psdImage.save(destName, new PngOptions());
 - [تحويل PSD إلى صيغ صور نقطية مع Aspose.PSD للـ Java](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [حفظ الصور إلى تدفق مع Aspose.PSD للـ Java](/psd/java/advanced-techniques/save-images-to-stream/)
 - [حفظ PSD كـ PNG وتطبيق ظل إسقاط Rendering في Aspose.PSD للـ Java](/psd/java/advanced-image-manipulation/rendering-drop-shadow/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

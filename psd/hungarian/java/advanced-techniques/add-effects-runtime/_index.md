@@ -70,10 +70,6 @@ url: /hu/java/advanced-techniques/add-effects-runtime/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Képműveletek – Hatások hozzáadása futásidőben az Aspose.PSD-vel
 
 ## Bevezetés
@@ -198,9 +194,3 @@ A: Igen, a ingyenes próbaverziót felfedezheti [itt](https://releases.aspose.co
 - [Hogyan alkalmazzunk színátmenet hatásokat az Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-gradient-effects/)
 - [Mintaátfedés hatások hozzáadása az Aspose.PSD for Java-ban](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [Hogyan adjunk hozzá belső árnyékot PSD Java – Haladó réteg hatások](/psd/java/advanced-psd-layer-features-effects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/image-manipulation/adding-signature-to-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET ile Görüntülere İmza Ekleme
 
 ## giriiş
@@ -109,9 +105,3 @@ Cevap3: İstisnaları düzgün bir şekilde ele almak için try-catch blokların
 ### S5: Satın almadan önce Aspose.PSD'yi deneyebilir miyim?
 
  A5: Kesinlikle ücretsiz deneme sürümü mevcut[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

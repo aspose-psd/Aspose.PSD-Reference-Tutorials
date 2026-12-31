@@ -75,10 +75,6 @@ url: /es/java/advanced-techniques/adjust-brightness/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar el brillo de una imagen con Aspose.PSD para Java
 
 ## Introducción
@@ -228,11 +224,3 @@ Finalmente, guarda la imagen modificada usando los `TiffOptions` especificados.
 - [Biblioteca de procesamiento de imágenes Java: Invertir capa usando Aspose.PSD](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
 - [Convertir imagen a escala de grises usando Aspose.PSD para Java](/psd/java/advanced-techniques/grayscale-image/)
 - [Cómo rotar una imagen en un ángulo específico con Aspose.PSD para Java](/psd/java/advanced-image-manipulation/rotate-image-specific-angle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

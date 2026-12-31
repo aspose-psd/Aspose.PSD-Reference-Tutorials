@@ -69,10 +69,6 @@ url: /pt/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Editar Camadas de Texto PSD Sem Photoshop Usando Aspose.PSD para Java
 
 ## Introdução
@@ -215,11 +211,3 @@ A: Você pode fazer perguntas e buscar suporte no **[forum Aspose](https://forum
 - [aspose psd java: Ajustar Caixa de Limites da Camada de Texto em PSD](/psd/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-box-psd/)
 - [Renderizar Texto com Cores Diferentes em Camada de Texto usando Aspose.PSD para Java](/psd/java/advanced-techniques/render-text-different-colors/)
 - [Adicionar Camada de Texto em Tempo de Execução em Arquivos PSD usando Java](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

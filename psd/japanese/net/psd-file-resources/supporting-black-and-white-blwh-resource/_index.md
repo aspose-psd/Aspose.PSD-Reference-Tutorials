@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/psd-file-resources/supporting-black-and-white-blwh-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET での白黒リソースのサポート
 
 ## 導入
@@ -95,9 +91,3 @@ A2: もちろんです! Aspose.PSD では、複数の調整レイヤーを積み
 ### Q5: 白黒調整をテストするためのサンプル画像はありますか?
 
 A5: はい、Aspose.PSD ドキュメントにサンプル画像があります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

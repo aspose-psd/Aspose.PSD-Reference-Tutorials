@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/layer-effects/adding-stroke-layer-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un calque de trait avec motif dans Aspose.PSD pour .NET
 
 ## Introduction
@@ -150,9 +146,3 @@ A4 : Absolument, Aspose.PSD pour .NET offre une prise en charge robuste du trait
 ### Q5 : Où puis-je demander de l'aide ou participer aux discussions communautaires ?
 
  A5 : Visitez le[Forum Aspose.PSD](https://forum.aspose.com/c/psd/34) pour le soutien et les interactions communautaires.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

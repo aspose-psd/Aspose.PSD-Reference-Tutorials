@@ -14,10 +14,6 @@ url: /de/java/psd-layer-management-effects/render-exposure-adjustment-layer-psd/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render-Expositionsanpassungsebene in PSD-Dateien – Java
 
 ## Einführung
@@ -162,24 +158,15 @@ Ja, eine kostenlose Testversion ist verfügbar. Sie können sie [hier](https://r
 
 Für Support können Sie das [Aspose‑Support‑Forum](https://forum.aspose.com/c/psd/34) besuchen, wo Sie Fragen stellen und Hilfe von der Community erhalten können.
 
-**Zusätzliche Fragen**
+### Kann ich mehrere PSD‑Dateien stapelweise verarbeiten?
+Absolut. Packen Sie die Lade-, Bearbeitungs‑ und Speicherlogik in eine Schleife, die über eine Liste von Dateipfaden iteriert.
 
-**F: Kann ich mehrere PSD‑Dateien stapelweise verarbeiten?**  
-A: Absolut. Packen Sie die Lade-, Bearbeitungs‑ und Speicherlogik in eine Schleife, die über eine Liste von Dateipfaden iteriert.
+### Bewahrt die Bibliothek die Ebenenhierarchie, wenn ich eine neue Expositions‑Ebene hinzufüge?
+Ja. Die neue Ebene wird über den bestehenden Ebenen eingefügt und behält die ursprüngliche Hierarchie bei.
 
-**F: Bewahrt die Bibliothek die Ebenenhierarchie, wenn ich eine neue Expositions‑Ebene hinzufüge?**  
-A: Ja. Die neue Ebene wird über den bestehenden Ebenen eingefügt und behält die ursprüngliche Hierarchie bei.
-
-**F: In welche Bildformate kann ich neben PNG exportieren?**  
-A: Aspose.PSD unterstützt JPEG, BMP, TIFF und mehrere weitere Formate über die entsprechenden `*Options`‑Klassen.
+### In welche Bildformate kann ich neben PNG exportieren?
+Aspose.PSD unterstützt JPEG, BMP, TIFF und mehrere weitere Formate über die entsprechenden `*Options`‑Klassen.
 
 **Zuletzt aktualisiert:** 2026-04-05  
 **Getestet mit:** Aspose.PSD für Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

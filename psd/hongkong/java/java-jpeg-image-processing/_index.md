@@ -46,10 +46,6 @@ url: /zh-hant/java/java-jpeg-image-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.PSD 新增 EXIF 縮圖
 
 ## 介紹
@@ -173,11 +169,3 @@ A: 有，你可以在程式中遍歷目錄內的檔案，對每張圖像套用�
 - [在 Java 中自動校正 JPEG 圖像方向](/psd/java/java-jpeg-image-processing/auto-correct-jpeg-image-orientation-java/)
 - [使用 Aspose.PSD for Java 在 PSD 檔案中建立 XMP Metadata](/psd/java/image-editing/create-xmp-metadata/)
 - [使用 Aspose.PSD for Java 調整圖像大小 – 繪製形狀與基本圖像操作](/psd/java/basic-image-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

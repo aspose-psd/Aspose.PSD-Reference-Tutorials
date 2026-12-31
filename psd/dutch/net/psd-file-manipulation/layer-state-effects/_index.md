@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/psd-file-manipulation/layer-state-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van laagstatuseffecten in Aspose.PSD voor .NET
 
 ## Invoering
@@ -88,9 +84,3 @@ Gefeliciteerd! Je hebt met succes gewerkt met Layer State Effects in Aspose.PSD 
 ### Q5: Ondersteuning nodig of vragen?
 
  A5: Sluit je aan bij de[Aspose.PSD-communityforum](https://forum.aspose.com/c/psd/34) voor hulp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

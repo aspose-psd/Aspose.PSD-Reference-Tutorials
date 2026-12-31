@@ -75,10 +75,6 @@ url: /th/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PSD เป็น PNG และเพิ่มเลเยอร์ด้วย Aspose.PSD สำหรับ Java
 
 ใน **บทแนะนำ Aspose.PSD** นี้คุณจะได้เรียนรู้ **วิธีแปลง PSD เป็น PNG** พร้อมกับ **การเพิ่มเลเยอร์ปกติใหม่** ไปยังไฟล์เดียวกัน ทั้งหมดโดยใช้ **ใบอนุญาตชั่วคราวของ Aspose** ไม่ว่าคุณจะสร้างภาพขนาดย่อสำหรับเว็บ, เตรียมทรัพยากรสำหรับสายงานออกแบบ, หรือทดลอง **การจัดการภาพ PSD**, คู่มือนี้จะพาคุณผ่านทุกขั้นตอน—from การโหลดไฟล์ต้นฉบับจนถึงการบันทึกทั้งไฟล์ PSD ที่อัปเดตและสำเนา PNG—เพื่อให้คุณเริ่มทำงานกับเลเยอร์ PSD ได้ทันที
@@ -238,19 +234,12 @@ A: ไลบรารีสามารถประมวลผลไฟล์�
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-23  
+**ทดสอบด้วย:** Aspose.PSD 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ส่งออก PSD เป็น PNG พร้อมเอฟเฟกต์เลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [ส่งออก PSD เป็น PNG & รวมเลเยอร์โดยใช้ Aspose.PSD for Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [ส่งออกกลุ่มเลเยอร์ PSD เป็นภาพโดยใช้ Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

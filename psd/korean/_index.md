@@ -50,10 +50,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD 고급 이미지 조작 수행 방법
 
 이 포괄적인 가이드에서는 **Aspose.PSD advanced image manipulation**을 사용하여 Photoshop 파일을 프로그래밍 방식으로 변환, 편집 및 내보내는 방법을 알아봅니다. .NET이든 Java이든, API를 통해 Photoshop을 실행하지 않고도 PSD‑to‑PNG 변환, JPEG 내보내기, 밝기 조정, 레이어 효과 추가 및 PDF 생성을 자동화할 수 있습니다.
@@ -85,9 +81,8 @@ Aspose.PSD는 원본 PSD 충실도를 100 % 유지하면서 .NET 및 Java 플�
 - **배치 변환** – 아카이브 또는 마이그레이션 프로젝트를 위해 대용량 PSD 폴더를 야간에 처리합니다.
 
 ## Aspose.PSD for .NET tutorials
-{{% alert color="primary" %}}
-Aspose.PSD for .NET의 역동적인 세계를 간결하고 유익한 튜토리얼을 통해 탐험해 보세요. 모든 수준의 개발자를 위해 설계된 이 튜토리얼은 .NET 애플리케이션에서 Aspose.PSD의 기능을 활용하는 실전 가이드를 제공합니다. 기본 개념부터 고급 기술까지, 효율적인 이미지 처리, 조작 및 변환에 대한 통찰을 얻을 수 있습니다. 숙련된 전문가이든 신규 개발자이든, 이 튜토리얼은 Aspose.PSD를 마스터하는 간소화된 경로를 제공하여 강력한 이미지 편집 기능을 .NET 프로젝트에 원활히 통합할 수 있도록 지원합니다. 오늘 바로 Aspose.PSD와 함께 .NET 개발을 한 단계 끌어올리세요!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.PSD for .NET의 역동적인 세계를 간결하고 유익한 튜토리얼을 통해 탐험해 보세요. 모든 수준의 개발자를 위해 설계된 이 튜토리얼은 .NET 애플리케이션에서 Aspose.PSD의 기능을 활용하는 실전 가이드를 제공합니다. 기본 개념부터 고급 기술까지, 효율적인 이미지 처리, 조작 및 변환에 대한 통찰을 얻을 수 있습니다. 숙련된 전문가이든 신규 개발자이든, 이 튜토리얼은 Aspose.PSD를 마스터하는 간소화된 경로를 제공하여 강력한 이미지 편집 기능을 .NET 프로젝트에 원활히 통합할 수 있도록 지원합니다. 오늘 바로 Aspose.PSD와 함께 .NET 개발을 한 단계 끌어올리세요!
 
 - [이미지 처리](./net/image-processing/)
 - [PSD 파일 조작](./net/psd-file-manipulation/)
@@ -125,9 +120,8 @@ Aspose.PSD for .NET의 역동적인 세계를 간결하고 유익한 튜토리�
 `psdImage.Save("output.pdf", new PdfOptions())`를 호출합니다. 변환은 벡터 텍스트 레이어를 유지하고 ICC 프로필을 임베드하여 원본 레이아웃을 그대로 반영하는 인쇄‑준비 PDF를 생성합니다.
 
 ## Aspose.PSD for Java tutorials
-{{% alert color="primary" %}}
-Aspose.PSD for Java와 함께 창의적인 여정을 시작하세요! 우리의 포괄적인 튜토리얼은 고급 이미지 처리 필터 마스터부터 PSD 변환 비밀 해제, 그래픽 디자인 복잡성 탐구까지 모든 것을 다룹니다. 이미지 편집 마법, 고급 조작 또는 기본 그래픽 디자인 작업을 단계별로 배우며 실력을 향상시키세요. Aspose.PSD는 여러분의 창의적 비전을 실현하도록 돕고, Java 이미지 처리를 흥미롭고 보람 있는 경험으로 만들어 줍니다. 튜토리얼에 뛰어들어 가능성을 탐색하고 그래픽 디자인 및 이미지 조작 분야에서 잠재력을 최대한 발휘하세요!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.PSD for Java와 함께 창의적인 여정을 시작하세요! 우리의 포괄적인 튜토리얼은 고급 이미지 처리 필터 마스터부터 PSD 변환 비밀 해제, 그래픽 디자인 복잡성 탐구까지 모든 것을 다룹니다. 이미지 편집 마법, 고급 조작 또는 기본 그래픽 디자인 작업을 단계별로 배우며 실력을 향상시키세요. Aspose.PSD는 여러분의 창의적 비전을 실현하도록 돕고, Java 이미지 처리를 흥미롭고 보람 있는 경험으로 만들어 줍니다. 튜토리얼에 뛰어들어 가능성을 탐색하고 그래픽 디자인 및 이미지 조작 분야에서 잠재력을 최대한 발휘하세요!
 
 - [이미지 처리](./java/image-processing/)
 - [PSD 변환](./java/psd-conversion/)
@@ -169,13 +163,6 @@ A: 예. PDF로 저장하면 Aspose.PSD가 벡터 텍스트 레이어를 유지�
 **Q: PNG와 JPEG 외에 지원되는 이미지 변환 형식은 무엇인가요?**  
 A: API는 TIFF, BMP, GIF, WebP 등도 지원하므로 다양한 다운스트림 시나리오에 유연하게 대응할 수 있습니다.
 
-**Last updated:** 2026-12-23  
-**Tested with:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-12-23  
+**테스트 환경:** Aspose.PSD 24.11 for .NET / Aspose.PSD 24.11 for Java  
+**작성자:** Aspose

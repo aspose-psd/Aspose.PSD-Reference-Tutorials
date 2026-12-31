@@ -10,10 +10,6 @@ url: /ru/java/modifying-converting-psd-images/add-fill-layers-psd-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное изменение слоёв PSD – Добавление слоёв заливки (Java)
 
 Если вы хотите **программно изменить слой PSD**, добавьте слои заливки — один из самых быстрых способов обогатить ваши документы Photoshop, не открывая сам Photoshop. В этом руководстве мы пройдём по лучшим шагам: макет для создания нового PSD, вставка цветовых, градиентных и шаблонных слоев заливки, а затем сохранение результата — всё с использованием Aspose.PSD для Java.
@@ -154,10 +150,3 @@ A: Да, вы можете получить помощь от сообществ
 **Последнее обновление:** 4 марта 2026 г.
 **Протестировано с:** Aspose.PSD для Java (последняя версия)
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /ar/java/advanced-psd-layer-features-effects/support-soco-resource-psd-file
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل مورد soco في جافا وتغيير اللون الصلب
 
 ## مقدمة
@@ -249,11 +245,3 @@ finally {
 - [إضافة مورد IOPA إلى ملفات PSD باستخدام Aspose PSD for Java](/psd/java/modifying-converting-psd-images/add-iopa-resource-psd-files/)
 - [دعم مورد Clbl في ملفات PSD باستخدام Java](/psd/java/working-with-psd-files/support-clbl-resource-psd-files/)
 - [دعم مورد Infx في ملفات PSD باستخدام Java](/psd/java/working-with-psd-files/support-infx-resource-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

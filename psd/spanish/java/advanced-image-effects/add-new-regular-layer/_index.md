@@ -76,10 +76,6 @@ url: /es/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir PSD a PNG y agregar una capa con Aspose.PSD para Java
 
 En este **tutorial de Aspose.PSD** aprenderás **cómo convertir PSD a PNG** mientras también **agregas una nueva capa regular** al mismo archivo, todo usando una **licencia temporal de Aspose**. Ya sea que estés creando miniaturas web, preparando recursos para una cadena de diseño, o experimentando con **manipulación de imágenes PSD**, esta guía te lleva paso a paso—desde cargar el archivo fuente hasta guardar tanto el PSD actualizado como una copia PNG—para que puedas comenzar a trabajar con capas PSD de inmediato.
@@ -213,8 +209,6 @@ R: Visita la página de licencia temporal [Aspose temporary license page](https:
 **P: ¿Existen foros de la comunidad para soporte de Aspose.PSD?**  
 R: Sí, únete a las discusiones en el foro de la comunidad Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Preguntas frecuentes adicionales
-
 **P: ¿La conversión de PSD a PNG preserva la transparencia?**  
 R: Sí, la exportación a PNG mantiene la transparencia de cualquier capa visible, produciendo una imagen totalmente compuesta con un canal alfa cuando corresponde.
 
@@ -239,10 +233,3 @@ Ahora sabes **cómo convertir PSD a PNG** mientras **agregas nuevas capas regula
 - [Exportar PSD a PNG con efectos de capa usando Aspose.PSD para Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Exportar PSD a PNG y combinar capas usando Aspose.PSD para Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Exportar grupo de capas PSD a imagen usando Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

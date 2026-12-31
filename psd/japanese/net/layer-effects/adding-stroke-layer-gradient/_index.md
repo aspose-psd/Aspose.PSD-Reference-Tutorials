@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/layer-effects/adding-stroke-layer-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for .NET でグラデーション付きのストローク レイヤーを追加する
 
 ## 導入
@@ -125,9 +121,3 @@ A1: はい、Aspose.PSD for .NET はさまざまな .NET フレームワーク�
 ### Q5: Aspose.PSD for .NET のライセンスを購入するにはどうすればよいですか?
 
  A5: ライセンスを購入することができます[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

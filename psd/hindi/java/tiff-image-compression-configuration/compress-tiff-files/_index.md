@@ -7,10 +7,6 @@ weight: 10
 url: /hi/java/tiff-image-compression-configuration/compress-tiff-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.PSD का उपयोग करके TIFF फ़ाइलें संपीड़ित करें
 
 ## परिचय
@@ -148,9 +144,3 @@ Aspose.PSD for Java मुख्य रूप से PSD फाइलों क�
 ### ग्रेस्केल संपीड़न छवि गुणवत्ता को कैसे प्रभावित करता है?
 
 ग्रेस्केल कम्प्रेशन से छवि में रंगों की संख्या कम हो जाती है, जिससे दृश्य विवरण में कमी आ सकती है। हालाँकि, कुछ प्रकार की छवियों के लिए, यह समझौता न्यूनतम है और इसके परिणामस्वरूप फ़ाइल आकार में महत्वपूर्ण कमी आ सकती है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

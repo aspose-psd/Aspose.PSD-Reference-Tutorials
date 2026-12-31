@@ -40,10 +40,6 @@ url: /it/java/image-editing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come unire le immagini – Modifica delle immagini
 
 ## Introduzione
@@ -142,15 +138,8 @@ A: Utilizzate le API di streaming, dispose degli oggetti intermedi tempestivamen
 **Testato con:** Aspose.PSD per Java 24.12  
 **Autore:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come applicare l'effetto Overlay in Aspose.PSD per Java](/psd/java/image-editing/color-overlay-effect/)
 - [Ritagliare l'immagine per rettangolo in Aspose.PSD per Java](/psd/java/image-editing/crop-image-by-rectangle/)
 - [Creare metadati XMP con Aspose.PSD per Java](/psd/java/image-editing/create-xmp-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

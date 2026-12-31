@@ -56,10 +56,6 @@ url: /ja/java/advanced-techniques/grayscale-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD for Java を使用した画像のグレースケール化方法
 
 ## はじめに
@@ -180,13 +176,6 @@ A: サポートや質問は Aspose.PSD フォーラム [here](https://forum.aspo
 - [Aspose.PSD for Java を使用した PSD のラスタ画像形式への変換](/psd/java/advanced-techniques/convert-psd-to-raster-formats/)
 - [Aspose.PSD を使用した Java 画像処理でのガンマ調整方法](/psd/java/advanced-techniques/adjust-gamma/)
 - [画像処理 Java ライブラリ: Aspose.PSD を使用したレイヤーの反転](/psd/java/advanced-image-manipulation/invert-adjustment-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 rasterCachedImage.save(destName, new JpegOptions());

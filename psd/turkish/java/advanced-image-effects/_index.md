@@ -68,10 +68,6 @@ url: /tr/java/advanced-image-effects/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.PSD for Java kullanarak gradient doldurma nasıl oluşturulur
 
 ## Giriş
@@ -174,26 +170,33 @@ Ayrıntılı talimatlar için, [Aspose.PSD for Java'da Stroke Katman Rengi Ekle]
 
 ## Sıkça sorulan sorular
 
-**S: Bu öğreticileri ticari bir projede kullanabilir miyim?**  
-**C: Evet, üretim kullanımı için geçerli bir Aspose.PSD lisansınız olduğu sürece.**
+**Bu öğreticileri ticari bir projede kullanabilir miyim?**
 
-**S: Örnekleri çalıştırmak için Photoshop yüklü olması gerekiyor mu?**  
-**C: Hayır. Aspose.PSD, Photoshop'tan bağımsız çalışan saf bir Java kütüphanesidir.**
+**Evet, üretim kullanımı için geçerli bir Aspose.PSD lisansınız olduğu sürece.**
 
-**S: Hangi Aspose.PSD sürümü önerilir?**  
-**C: Hata düzeltmeleri ve yeni özelliklerden yararlanmak için Maven Central'dan en son kararlı sürüm önerilir.**
+**Örnekleri çalıştırmak için Photoshop yüklü olması gerekiyor mu?**
 
-**S: Gradient render sorunlarını nasıl debug edebilirim?**  
-**C: Kütüphanenin dahili günlük kaydını etkinleştirin, seçilen gradient tipini (lineer, radyal vb.) doğrulayın ve renk‑durak konumlarının %0‑%100 aralığında olduğundan emin olun.**
+**Hayır. Aspose.PSD, Photoshop'tan bağımsız çalışan saf bir Java kütüphanesidir.**
 
-**S: Büyük PSD dosyaları için performans hususları var mı?**  
-**C: Evet. Yalnızca gerekli katmanları yükleyin, işleme sonrası `PsdImage.dispose()` çağırın ve 200 MB'den büyük dosyalar için bellek kullanımını düşük tutmak amacıyla akış modunu kullanın.**
+**Hangi Aspose.PSD sürümü önerilir?**
 
-**S: Tek bir katmanda birden fazla efekti birleştirebilir miyim?**  
-**C: Kesinlikle. Aynı katmanda bir `GradientFill`, `PatternFill` ve `Stroke` yığını oluşturabilirsiniz; atama sırası render sırasını belirler.**
+**Hata düzeltmeleri ve yeni özelliklerden yararlanmak için Maven Central'dan en son kararlı sürüm önerilir.**
 
-**S: Son PSD'yi diğer formatlara dönüştürmek mümkün mü?**  
-**C: Aspose.PSD, PNG, JPEG, BMP, GIF ve TIFF formatlarına dışa aktarmayı destekler; böylece düzenlenmiş PSD'den doğrudan web‑hazır varlıklar oluşturabilirsiniz.**
+**Gradient render sorunlarını nasıl debug edebilirim?**
+
+**Kütüphanenin dahili günlük kaydını etkinleştirin, seçilen gradient tipini (lineer, radyal vb.) doğrulayın ve renk‑durak konumlarının %0‑%100 aralığında olduğundan emin olun.**
+
+**Büyük PSD dosyaları için performans hususları var mı?**
+
+**Evet. Yalnızca gerekli katmanları yükleyin, işleme sonrası `PsdImage.dispose()` çağırın ve 200 MB'den büyük dosyalar için bellek kullanımını düşük tutmak amacıyla akış modunu kullanın.**
+
+**Tek bir katmanda birden fazla efekti birleştirebilir miyim?**
+
+**Kesinlikle. Aynı katmanda bir `GradientFill`, `PatternFill` ve `Stroke` yığını oluşturabilirsiniz; atama sırası render sırasını belirler.**
+
+**Son PSD'yi diğer formatlara dönüştürmek mümkün mü?**
+
+**Aspose.PSD, PNG, JPEG, BMP, GIF ve TIFF formatlarına dışa aktarmayı destekler; böylece düzenlenmiş PSD'den doğrudan web‑hazır varlıklar oluşturabilirsiniz.**
 
 ---
 **Son Güncelleme:** 2026-11-04  
@@ -205,10 +208,3 @@ Ayrıntılı talimatlar için, [Aspose.PSD for Java'da Stroke Katman Rengi Ekle]
 - [Java kullanarak Aspose.PSD ile Gradient Doldurma PSD Oluştur – Gradient Doldurma Katmanı Ekle](/psd/java/psd-image-modification-conversion/add-gradient-fill-layer-psd-files/)
 - [Nasıl Doldurma Eklenir: Java kullanarak PSD Dosyalarına Renk Doldurma Katmanı Ekle](/psd/java/modifying-converting-psd-images/add-color-fill-layer-psd-files/)
 - [Java kullanarak PSD'ye Gölge Ekleme – Gelişmiş Katman Efektleri](/psd/java/advanced-psd-layer-features-effects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

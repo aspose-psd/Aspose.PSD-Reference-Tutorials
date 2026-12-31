@@ -31,10 +31,6 @@ url: /vi/java/basic-image-operations/verify-image-transparency/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh độ trong suốt hình ảnh Java với Aspose.PSD
 
 ## Giới thiệu
@@ -137,15 +133,13 @@ A4: Tham gia cộng đồng Aspose.PSD trên [diễn đàn hỗ trợ](https://f
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời để thử nghiệm không?
 A5: Nếu bạn đang thử nghiệm thư viện, bạn có thể lấy giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
-
-**Q: Tôi có thể kiểm tra độ trong suốt cho một lớp cụ thể thay vì toàn bộ hình ảnh không?**  
+### Tôi có thể kiểm tra độ trong suốt cho một lớp cụ thể thay vì toàn bộ hình ảnh không?
 A: Có. Sử dụng `PsdImage.getLayers()` để lặp qua các lớp và gọi `layer.getOpacity()` trên mỗi đối tượng `Layer`.
 
-**Q: Giá trị độ trong suốt có tính đến mặt nạ lớp không?**  
+### Giá trị độ trong suốt có tính đến mặt nạ lớp không?
 A: Phương thức `getImageOpacity()` trả về độ trong suốt tổng thể của hình ảnh, bao gồm ảnh hưởng của các mặt nạ được áp dụng lên hình ảnh tổng hợp.
 
-**Q: Có cách nào để chỉnh sửa độ trong suốt sau khi kiểm tra không?**  
+### Có cách nào để chỉnh sửa độ trong suốt sau khi kiểm tra không?
 A: Chắc chắn. Bạn có thể đặt độ trong suốt mới bằng `image.setImageOpacity(newOpacity)` và sau đó lưu tệp.
 
 ---
@@ -154,15 +148,8 @@ A: Chắc chắn. Bạn có thể đặt độ trong suốt mới bằng `image.
 **Kiểm tra với:** Aspose.PSD 24.12 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách vẽ hình dạng Java – Các thao tác hình ảnh cơ bản](/psd/java/basic-image-operations/)
 - [Thay đổi kích thước đơn giản với Aspose.PSD – Thư viện xử lý hình ảnh Java](/psd/java/basic-image-operations/simple-resizing/)
 - [Thay đổi kích thước hình ảnh Java - Sử dụng enum Resize Type trong Aspose.PSD for Java](/psd/java/advanced-image-manipulation/resizing-with-resize-type-enumeration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

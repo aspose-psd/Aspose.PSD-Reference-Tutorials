@@ -38,10 +38,6 @@ url: /it/java/basic-image-operations/simple-drawing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare un rettangolo in PSD con Aspose.PSD per Java
 
 ## Introduzione
@@ -191,19 +187,17 @@ A4: Puoi acquistare una licenza dalla [Aspose.PSD Purchase Page](https://purchas
 **Q5: Sono disponibili licenze temporanee per Aspose.PSD per Java?**  
 A5: Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/).
 
-## Altre domande frequenti
+**Q6: Posso disegnare altre forme oltre ai rettangoli?**  
+A6: Sì, la classe `Graphics` supporta anche il disegno di ellissi, linee e percorsi personalizzati tramite il metodo `drawPath`.
 
-**Q: Posso disegnare altre forme oltre ai rettangoli?**  
-A: Sì, la classe `Graphics` supporta anche il disegno di ellissi, linee e percorsi personalizzati tramite il metodo `drawPath`.
+**Q7: Aspose.PSD supporta la trasparenza nelle forme disegnate?**  
+A7: Assolutamente; puoi usare `SolidBrush` con un colore ARGB per includere la trasparenza alfa, consentendo sovrapposizioni semi‑trasparenti.
 
-**Q: Aspose.PSD supporta la trasparenza nelle forme disegnate?**  
-A: Assolutamente; puoi usare `SolidBrush` con un colore ARGB per includere la trasparenza alfa, consentendo sovrapposizioni semi‑trasparenti.
+**Q8: È possibile modificare l'opacità di un livello?**  
+A8: Sì, ogni oggetto `Layer` dispone del metodo `setOpacity` che accetta un valore da 0 a 255, permettendo un controllo fine sulla trasparenza del livello.
 
-**Q: È possibile modificare l'opacità di un livello?**  
-A: Sì, ogni oggetto `Layer` dispone del metodo `setOpacity` che accetta un valore da 0 a 255, permettendo un controllo fine sulla trasparenza del livello.
-
-**Q: Come carico un file PSD esistente invece di crearne uno nuovo?**  
-A: Usa `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` prima di manipolare i livelli. L'immagine caricata conserva tutti i livelli e le maschere originali.
+**Q9: Come carico un file PSD esistente invece di crearne uno nuovo?**  
+A9: Usa `PsdImage image = (PsdImage)Image.load("path/to/file.psd");` prima di manipolare i livelli. L'immagine caricata conserva tutti i livelli e le maschere originali.
 
 ## Conclusione
 
@@ -215,21 +209,14 @@ image.save(outPsdFilePath);
 //ExEnd:SaveChanges
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [How to Draw Shapes Java – Basic Image Operations](/psd/java/basic-image-operations/)
 - [Simple Resizing with Aspose.PSD – Java Image Manipulation Library](/psd/java/basic-image-operations/simple-resizing/)
 - [Crop Image by Rectangle in Aspose.PSD for Java](/psd/java/image-editing/crop-image-by-rectangle/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.PSD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-13  
+**Testato con:** Aspose.PSD for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose

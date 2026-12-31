@@ -9,10 +9,6 @@ url: /ja/java/modifying-converting-psd-images/change-blend-mode-gradient-overlay
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラデーションオーバーレイ効果でレイヤーのブレンドモードを変更する
 
 ## はじめに
@@ -134,10 +130,3 @@ A: 求める視覚効果に依存します。`Multiply` は暗くし、`Screen` 
 **最終更新日:** 2026-03-07  
 **テスト環境:** Aspose.PSD for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

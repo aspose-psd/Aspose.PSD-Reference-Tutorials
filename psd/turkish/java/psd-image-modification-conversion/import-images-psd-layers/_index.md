@@ -11,10 +11,6 @@ url: /tr/java/psd-image-modification-conversion/import-images-psd-layers/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PSD Java kullanarak PSD Görüntülerini Katmanlara Nasıl İçe Aktarılır
 
 ## Giriş
@@ -152,10 +148,3 @@ C: Lisans satın almak için [Aspose satın alma sayfasını](https://purchase.a
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen:** Aspose.PSD for Java (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

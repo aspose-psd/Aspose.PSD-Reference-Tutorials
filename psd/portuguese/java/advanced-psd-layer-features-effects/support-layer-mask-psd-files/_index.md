@@ -79,10 +79,6 @@ url: /pt/java/advanced-psd-layer-features-effects/support-layer-mask-psd-files/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar PSD para PNG com suporte a máscara de camada em Java
 
 ## Introdução
@@ -215,11 +211,3 @@ Você agora aprendeu **como exportar PSD para PNG** enquanto preserva máscaras 
 - [Exportar PSD para PNG com Efeitos de Camada usando Aspose.PSD para Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Converter PSD para PNG e Criar Máscara Vetorial Java – Recurso Vmsk em Arquivos PSD](/psd/java/advanced-psd-layer-features-effects/support-vmsk-resource-psd-files/)
 - [Como compactar arquivos PNG usando Aspose.PSD para Java](/psd/java/optimizing-png-files/compress-png-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

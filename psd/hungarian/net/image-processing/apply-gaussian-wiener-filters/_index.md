@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gauss- és Wiener-szűrők alkalmazása az Aspose.PSD-ben .NET-hez
 
 ## Bevezetés
@@ -116,10 +112,3 @@ V2: A sugár mérete határozza meg azt a területet, amelyen a szűrő működi
 ### 5. kérdés: Elérhető az Aspose.PSD ingyenes próbaverziója?
 
  5. válasz: Igen, felfedezheti az Aspose.PSD szolgáltatásait, ha letölti a[ingyenes próbaverzió](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

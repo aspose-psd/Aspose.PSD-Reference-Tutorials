@@ -68,10 +68,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PSD 转换为 TIFF – Java 灰度图像 – Aspose.PSD 综合教程与示例
 
 ## 介绍  
@@ -245,11 +241,3 @@ Aspose.PSD for Java 是一个纯 Java 库，可让您 **将 PSD 转换为 TIFF**
 - [使用 Aspose.PSD for Java 将图像转换为灰度](/psd/java/advanced-techniques/grayscale-image/)
 - [如何使用 Aspose.PSD for Java 将 PSD 转换为光栅图像格式](/psd/java/advanced-techniques/convert-psd-to-raster-forms/)
 - [使用 Aspose.PSD for Java 将 PSD 图层转换为 PNG – 图像修改与转换](/psd/java/psd-image-modification-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

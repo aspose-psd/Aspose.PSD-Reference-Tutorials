@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/psd-file-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ملفات PSD
 
 ## مقدمة
@@ -83,9 +79,3 @@ url: /ar/net/psd-file-manipulation/
 استكشف فن قص ملفات PSD في .NET باستخدام Aspose.PSD، وهي مجموعة أدوات متعددة الاستخدامات. ارفع مستوى لعبة معالجة الصور الخاصة بك دون عناء.
 ### [تصدير الصور في بيئة متعددة الخيوط باستخدام Aspose.PSD لـ .NET](./export-images-multi-thread/)
 تحسين معالجة الصور .NET باستخدام Aspose.PSD: تصدير الصور في بيئة متعددة الخيوط. تعزيز الأداء والكفاءة دون عناء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

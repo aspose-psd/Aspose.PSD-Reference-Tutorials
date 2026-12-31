@@ -55,10 +55,6 @@ url: /zh-hant/java/advanced-psd-layer-features-effects/adjust-text-layer-bound-b
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何編輯 PSD：在 Java 中調整文字圖層邊框
 
 ## 介紹
@@ -216,11 +212,3 @@ A: 有！可從 [Aspose website](https://releases.aspose.com/) 下載免費試�
 - [如何使用 Aspose.PSD for Java 編輯 PSD 文字圖層](/psd/java/advanced-psd-layer-features-effects/update-text-layer-psd-files/)
 - [在 Java 中於執行時於 PSD 檔案新增文字圖層](/psd/java/modifying-converting-psd-images/add-text-layer-runtime-psd-files/)
 - [在 Java 中於 PSD 檔案渲染旋轉文字圖層](/psd/java/psd-layer-management-effects/render-rotated-text-layer-psd/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

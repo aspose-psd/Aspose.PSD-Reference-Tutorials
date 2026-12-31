@@ -76,10 +76,6 @@ url: /id/java/advanced-image-effects/add-new-regular-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi PSD ke PNG dan menambahkan lapisan dengan Aspose.PSD untuk Java
 
 Dalam **tutorial Aspose.PSD** ini Anda akan belajar **cara mengonversi PSD ke PNG** sekaligus **menambahkan lapisan reguler baru** ke file yang sama, semuanya menggunakan **lisensi sementara Aspose**. Baik Anda membuat thumbnail web, menyiapkan aset untuk alur kerja desain, atau bereksperimen dengan **manipulasi gambar PSD**, panduan ini akan memandu Anda melalui setiap langkah—dari memuat file sumber hingga menyimpan baik PSD yang diperbarui maupun salinan PNG—sehingga Anda dapat mulai bekerja dengan lapisan PSD segera.
@@ -222,8 +218,6 @@ A: Kunjungi halaman lisensi sementara [Aspose temporary license page](https://pu
 **Q: Apakah ada forum komunitas untuk dukungan Aspose.PSD?**  
 A: Ya, bergabunglah dalam diskusi di forum komunitas Aspose PSD [Aspose PSD community forum](https://forum.aspose.com/c/psd/34).
 
-## Pertanyaan tambahan yang sering diajukan
-
 **Q: Apakah mengonversi PSD ke PNG mempertahankan transparansi?**  
 A: Ya, ekspor PNG mempertahankan transparansi dari semua lapisan yang terlihat, menghasilkan gambar yang sepenuhnya digabung dengan saluran alfa bila diperlukan.
 
@@ -248,10 +242,3 @@ Anda kini tahu **cara mengonversi PSD ke PNG** sambil **menambahkan lapisan regu
 - [Ekspor PSD ke PNG dengan Efek Lapisan menggunakan Aspose.PSD untuk Java](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
 - [Ekspor PSD ke PNG & Gabungkan Lapisan menggunakan Aspose.PSD untuk Java](/psd/java/psd-layer-management-effects/merge-psd-layers/)
 - [Ekspor Grup Lapisan PSD ke Gambar menggunakan Java](/psd/java/working-with-psd-files/export-psd-layer-group-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

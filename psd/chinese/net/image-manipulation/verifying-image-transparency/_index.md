@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/image-manipulation/verifying-image-transparency/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中验证图像透明度
 
 ## 介绍
@@ -97,9 +93,3 @@ A1：是的，Aspose.PSD 与最新的.NET 框架兼容。
 ### Q5：在购买之前我可以免费试用 Aspose.PSD 吗？
 
 A5：是的，您可以免费试用[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

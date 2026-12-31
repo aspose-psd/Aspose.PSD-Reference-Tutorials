@@ -73,10 +73,6 @@ url: /hi/java/advanced-image-manipulation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में किसी भी कोण पर छवि घुमाएँ – उन्नत छवि हेरफेर
 
 ## परिचय
@@ -238,10 +234,3 @@ A: Aspose.PSD for Java Java 8, 11, 17, और नए LTS रिलीज़ �
 - [Aspose.PSD for Java के साथ विशिष्ट कोण पर छवि घुमाने का तरीका](./rotate-image-specific-angle/)
 - [Aspose.PSD for Java में बिक्यूबिक रीसम्पलर के साथ उच्च गुणवत्ता इमेज स्केलिंग](./implement-bicubic-resampler/)
 - [Aspose PSD फ़ॉन्ट प्रतिस्थापन Java में – लापता फ़ॉन्ट बदलें](./replace-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/psd-image-modification-conversion/apply-layer-effects-psd-fil
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將 PSD 儲存為 PNG 並保留圖層效果
 
 ## 介紹
@@ -127,13 +123,6 @@ A: 官方文件是很好的起點：[Aspose.PSD for Java documentation](https://
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.PSD 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-03-23  
+**測試環境：** Aspose.PSD 24.11 for Java  
+**作者：** Aspose  

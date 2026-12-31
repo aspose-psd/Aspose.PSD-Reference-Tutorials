@@ -82,10 +82,6 @@ url: /ar/java/java-graphics-drawing/add-stroke-layer-pattern/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نمط إلى طبقة في Java
 
 ## مقدمة
@@ -129,7 +125,6 @@ import com.aspose.psd.fileformats.psd.layers.layerresources.PattResource;
 import com.aspose.psd.imageloadoptions.PsdLoadOptions;
 import java.util.UUID;
 ```
-```
 
 ## كيفية إضافة نمط إلى طبقة في Java؟
 
@@ -139,15 +134,12 @@ import java.util.UUID;
 تحميل المستند يمنحك الوصول إلى هيكلية طبقاته ومجموعة التأثيرات.  
 `PsdLoadOptions` يحدد كيفية قراءة ملف PSD، بينما `PsdImage` يمثل الملف المحمّل في الذاكرة.
 
-```
-// Placeholder for original code.
 ```java
 String dataDir = "Your Document Directory";
 String sourceFileName = dataDir + "Stroke.psd";
 PsdLoadOptions loadOptions = new PsdLoadOptions();
 loadOptions.setLoadEffectsResource(true);
 PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
-```
 ```
 
 من خلال تحميل ملف PSD، يمكنك الآن الوصول إلى طبقاته وتعديل تأثيراته.
@@ -156,8 +148,6 @@ PsdImage im = (PsdImage)Image.load(sourceFileName, loadOptions);
 أنشئ `PatternResource` الذي يحتوي على الصورة النقطية التي تريد تكرارها كنمط للحد.  
 `PatternResource` هو مورد عالمي في PSD يخزن نمط صورة نقطية متكررة. `Rectangle` يحدد حدود النمط، و`UUID` يوفر معرفًا فريدًا.
 
-```
-// Placeholder for original code.
 ```java
 int[] newPattern = new int[]
 {
@@ -169,7 +159,6 @@ int[] newPattern = new int[]
 Rectangle newPatternBounds = new Rectangle(0, 0, 4, 4);
 UUID guid = UUID.randomUUID();
 ```
-```
 
 ستُستخدم بيانات النمط هذه لإنشاء تأثير الحد الجديد.
 
@@ -177,8 +166,6 @@ UUID guid = UUID.randomUUID();
 حدد طبقة الشكل التي لديها حد بالفعل، ثم استرجع كائن `StrokeEffect` الخاص بها.  
 `StrokeEffect` يمثل تأثير الحد المطبق على طبقة الشكل.
 
-```
-// Placeholder for original code.
 ```java
 StrokeEffect patternStroke = (StrokeEffect)im.getLayers()[3].getBlendingOptions().getEffects()[0];
 Assert.areEqual(BlendMode.Normal, patternStroke.getBlendMode());
@@ -187,7 +174,6 @@ Assert.areEqual(true, patternStroke.isVisible());
 PatternFillSettings fillSettings = (PatternFillSettings)patternStroke.getFillSettings();
 Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 ```
-```
 
 هذا يضمن أنك تعمل على الطبقة والتأثير الصحيحين.
 
@@ -195,19 +181,14 @@ Assert.areEqual(FillType.Pattern, fillSettings.getFillType());
 الآن قم بتحديث خصائص الحد للإشارة إلى مورد النمط الجديد.
 
 #### تحديث خصائص تأثير الحد
-```
-// Placeholder for original code.
 ```java
 patternStroke.setOpacity((byte)127);
 patternStroke.setBlendMode(BlendMode.Color);
-```
 ```
 
 #### تحديث مورد النمط
 `PattResource` هو مورد طبقة عالمي في PSD يخزن بيانات النمط.
 
-```
-// Placeholder for original code.
 ```java
 PattResource resource;
 for (int i = 0; i < im.getGlobalLayerResources().length; i++)
@@ -221,20 +202,16 @@ for (int i = 0; i < im.getGlobalLayerResources().length; i++)
     }
 }
 ```
-```
 
 تستبدل هذه المقاطع النمط الحالي بالنمط الذي قدمته.
 
 ### الخطوة 5: تطبيق النمط الجديد
 `PatternFillSettings` يحتوي على إعدادات التعبئة لتأثير حد يعتمد على نمط. قم بتطبيق التغييرات على الطبقة واحفظ ملف PSD المحدث إلى القرص.
 
-```
-// Placeholder for original code.
 ```java
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternName("$$/Presets/Patterns/HorizontalLine1=Horizontal Line 9\0");
 ((PatternFillSettings)patternStroke.getFillSettings()).setPatternId(guid.toString() + "\0");
 im.save(exportPath);
-```
 ```
 
 هذا يضمن تطبيق النمط الجديد بشكل صحيح وحفظ الملف مع التغييرات.
@@ -242,8 +219,6 @@ im.save(exportPath);
 ### الخطوة 6: التحقق من التغييرات
 أعد تحميل الملف وتفقد الحد للتأكد من ظهور النمط كما هو متوقع.
 
-```
-// Placeholder for original code.
 ```java
 PsdImage img = (PsdImage)Image.load(sourceFileName, loadOptions);
 StrokeEffect patternStrokeEffect = (StrokeEffect)img.getLayers()[3].getBlendingOptions().getEffects()[0];
@@ -270,7 +245,6 @@ catch (Exception e)
 {
     System.out.println(e.getMessage());
 }
-```
 ```
 
 هذه الخطوة تتحقق من أن بيانات النمط قد تم تطبيقها بشكل صحيح على تأثير الحد.
@@ -311,10 +285,3 @@ catch (Exception e)
 - [عرض طبقة تعبئة النمط في ملفات Psd](/psd/java/advanced-psd-layer-features-effects/render-pattern-fill-layer-psd-files/)
 - [تراكب نمط PSD: إضافة تأثيرات باستخدام Aspose.PSD for Java](/psd/java/advanced-image-effects/add-pattern-effects/)
 - [كيفية تغيير لون الحد في Java باستخدام Aspose.PSD](/psd/java/advanced-image-effects/add-stroke-layer-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

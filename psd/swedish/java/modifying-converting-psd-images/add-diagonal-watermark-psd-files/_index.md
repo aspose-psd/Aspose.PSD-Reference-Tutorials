@@ -10,10 +10,6 @@ url: /sv/java/modifying-converting-psd-images/add-diagonal-watermark-psd-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till diagonal vattenstämpel i PSD-filer med Java
 
 ## Introduktion
@@ -154,10 +150,3 @@ Du kan kolla dokumentationen [here](https://reference.aspose.com/psd/java/).
 **Senast uppdaterad:** 2026-03-04  
 **Testat med:** Aspose.PSD 24.12 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

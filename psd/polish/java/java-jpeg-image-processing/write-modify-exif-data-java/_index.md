@@ -7,10 +7,6 @@ weight: 22
 url: /pl/java/java-jpeg-image-processing/write-modify-exif-data-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisuj i modyfikuj dane EXIF w Javie
 
 ## Wstęp
@@ -90,9 +86,3 @@ Możesz skorzystać z bezpłatnej wersji próbnej, ale aby uzyskać pełne funkc
  Możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy mogę używać Aspose.PSD do przetwarzania wsadowego obrazów?
 Tak, możesz przetwarzać wiele obrazów wsadowo, korzystając z niezawodnych funkcji Aspose.PSD.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/image-adjustment/contrast-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PSD for .NET 中實現對比調整
 
 ## 介紹
@@ -107,9 +103,3 @@ A3：是的，您可以探索 Aspose.PSD for .NET 的免費試用版[這裡](htt
 ### Q5：如何取得臨時駕照？
 
 A5：如果需要，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

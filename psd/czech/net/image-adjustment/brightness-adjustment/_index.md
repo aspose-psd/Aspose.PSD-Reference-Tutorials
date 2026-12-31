@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/image-adjustment/brightness-adjustment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace úpravy jasu v Aspose.PSD pro .NET
 
 ## Zavedení
@@ -103,9 +99,3 @@ Aspose.PSD for .NET zjednodušuje proces implementace úprav jasu v souborech PS
 ### Q5: Jak získám dočasnou licenci pro Aspose.PSD pro .NET?
 
  A5: Můžete získat dočasnou licenci[zde](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

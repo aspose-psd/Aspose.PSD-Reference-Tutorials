@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/psd-file-manipulation/psd-image-timeline-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính dòng thời gian của hình ảnh PSD trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Câu trả lời 1: Có, Aspose.PSD cho .NET tương thích với nhiều khung 
 ### Câu hỏi 5: Tôi có thể tìm tài liệu chi tiết về Aspose.PSD cho .NET ở đâu?
 
  A5: Khám phá tài liệu toàn diện[đây](https://reference.aspose.com/psd/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

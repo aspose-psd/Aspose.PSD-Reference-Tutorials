@@ -59,10 +59,6 @@ url: /pl/java/basic-image-operations/support-blend-modes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw przezroczystość warstwy i obsługuj tryby mieszania w Aspose.PSD dla Javy
 
 W tym samouczku odkryjesz **jak ustawić przezroczystość warstwy** podczas pracy z trybami mieszania przy użyciu Aspose.PSD dla Javy. Niezależnie od tego, czy potrzebujesz tworzyć przyciągające uwagę kompozycje, czy po prostu dostosować przezroczystość warstwy, opanowanie funkcji `set layer opacity` pozwala precyzyjnie dostroić każdy element wizualny w plikach PSD. Przejdziemy przez ładowanie plików PSD, stosowanie przezroczystości i eksport wyników do PNG — wszystko przy użyciu przejrzystego, gotowego do produkcji kodu.
@@ -185,15 +181,8 @@ Korzystając z tego przewodnika, teraz wiesz, jak **ustawić przezroczystość w
 **Testowano z:** Aspose.PSD for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Eksportuj PSD do PNG i dodaj nową zwykłą warstwę przy użyciu Aspose.PSD dla Javy](/psd/java/advanced-image-effects/add-new-regular-layer/)
 - [Ustaw przezroczystość wypełnienia warstw PSD przy użyciu Aspose.PSD Java](/psd/java/psd-image-modification-conversion/set-fill-opacity-psd-layers/)
 - [Zastosuj efekty warstw w plikach PSD przy użyciu Javy](/psd/java/psd-image-modification-conversion/apply-layer-effects-psd-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

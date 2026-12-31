@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/image-processing/apply-gaussian-wiener-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng bộ lọc Gaussian và Wiener trong Aspose.PSD cho .NET
 
 ## Giới thiệu
@@ -116,10 +112,3 @@ A2: Kích thước bán kính xác định khu vực mà bộ lọc hoạt độ
 ### Câu hỏi 5: Có phiên bản dùng thử miễn phí của Aspose.PSD không?
 
  Câu trả lời 5: Có, bạn có thể khám phá các tính năng của Aspose.PSD bằng cách tải xuống[phiên bản dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
